@@ -1,0 +1,1460 @@
+{
+  "config": {
+    "id": "H4-I01",
+    "capacity": 1100000,
+    "steps": 480,
+    "batch": 128,
+    "rate": 0.001,
+    "width": 16,
+    "threads": 2,
+    "interval": 120,
+    "seeds": [
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210
+    ]
+  },
+  "pilot": "4a68e4775cf1913d6ca81b6fdd06df16d7ae454ff87812595759d81cf29ce437",
+  "torch": "2.10.0+cu126",
+  "python": "3.13.2",
+  "device": "cpu",
+  "fit": "6c27871b5496f653c9bda10b0c4553a6c0068d4b1a742cebd9d2ae5985a83725",
+  "scorer": "e4f5d1825c7c355d8b104e11d1e695a298d375ce5dee0f314f9e1218b513a6f0",
+  "summary": {
+    "means": {
+      "staged": {
+        "single": 0.12638888888888888,
+        "seen": 0.8702777777777778,
+        "novel": 0.5805555555555556
+      },
+      "norm": {
+        "single": 0.09027777777777778,
+        "seen": 0.9311111111111111,
+        "novel": 0.8347222222222223
+      },
+      "fixed": {
+        "single": 0.15416666666666667,
+        "seen": 0.9763888888888889,
+        "novel": 0.9652777777777778
+      },
+      "learned": {
+        "single": 0.15555555555555556,
+        "seen": 0.96,
+        "novel": 0.9444444444444444
+      }
+    },
+    "learned_minus_control": {
+      "staged": {
+        "mean": 0.36388888888888893,
+        "low": 0.26291314780141023,
+        "high": 0.4648646299763676
+      },
+      "norm": {
+        "mean": 0.10972222222222223,
+        "low": 0.07013225828711046,
+        "high": 0.149312186157334
+      },
+      "fixed": {
+        "mean": -0.020833333333333336,
+        "low": -0.052339334252027366,
+        "high": 0.010672667585360694
+      }
+    },
+    "internal_tests": {
+      "chance": {
+        "mean": 0.861111111111111,
+        "low": 0.8279927382180855,
+        "high": 0.8942294840041366
+      },
+      "decode": {
+        "mean": 0.9055555555555556,
+        "low": 0.8760077300522657,
+        "high": 0.9351033810588454
+      },
+      "redirect": {
+        "mean": 0.9202020202020202,
+        "low": 0.8662601354423366,
+        "high": 0.9741439049617039
+      },
+      "reset": {
+        "mean": -0.001388888888888895,
+        "low": -0.004530773611111131,
+        "high": 0.0017529958333333412
+      }
+    },
+    "refinement": {
+      "destination": {
+        "mean": 0.008333333333333326,
+        "low": -0.0023470210053801056,
+        "high": 0.01901368767204676
+      },
+      "share": {
+        "mean": 0.3086767397121468,
+        "low": 0.28993314220174254,
+        "high": 0.3274203372225511
+      }
+    },
+    "useful": false,
+    "refined": false,
+    "superior": false
+  },
+  "runs": [
+    {
+      "seed": 201,
+      "staged": {
+        "correct": {
+          "single": 7,
+          "seen": 313,
+          "novel": 47
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.9861111111111112,
+            "action": 1.0,
+            "share": 0.45834938724428587
+          },
+          "after": {
+            "destination": 0.9861111111111112,
+            "action": 1.0,
+            "share": 0.45834938724428587
+          },
+          "intact": 0.6527777777777778,
+          "redirect": 0.7222222222222222,
+          "shifted": 0.041666666666666664
+        },
+        "parameters": 1066764,
+        "trainable": 1066764,
+        "seconds": 11.862241499999072,
+        "score_seconds": 0.013998000002175104,
+        "diagnostic_seconds": 0.03537309999956051,
+        "bytes": 12820341,
+        "sha256": "7f7fa1ad1a342d32d8cc3ae8247a03bdbf190a234ef95e15000c933e6f7ee30e"
+      },
+      "norm": {
+        "correct": {
+          "single": 8,
+          "seen": 345,
+          "novel": 63
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 1.0,
+            "action": 0.9305555555555556,
+            "share": 0.6240289806329942
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.9583333333333334,
+            "share": 0.6251237352866126
+          },
+          "intact": 0.875,
+          "redirect": 0.9406565656565656,
+          "shifted": 0.016414141414141416
+        },
+        "parameters": 1066764,
+        "trainable": 1066764,
+        "seconds": 12.21396189999723,
+        "score_seconds": 0.01998529999764287,
+        "diagnostic_seconds": 0.0354371000030369,
+        "bytes": 12820239,
+        "sha256": "f30b18ce5fd1ef701c18402aa2d8d4f82a6382b656295cfc37e43fca0f767a06"
+      },
+      "fixed": {
+        "correct": {
+          "single": 4,
+          "seen": 353,
+          "novel": 71
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.9583333333333334,
+            "action": 1.0,
+            "share": 0.4284335253398526
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.2361111111111111,
+            "share": 0.9290130965501809
+          },
+          "intact": 0.9861111111111112,
+          "redirect": 0.9823232323232324,
+          "shifted": 0.0012626262626262627
+        },
+        "parameters": 1083148,
+        "trainable": 1066764,
+        "seconds": 12.472062600005302,
+        "score_seconds": 0.01861060000010184,
+        "diagnostic_seconds": 0.052037000001291744,
+        "bytes": 12886400,
+        "sha256": "31c9ef37b119c230ccefaea13d3dd58f62e6eed51626c52987a619dafb625e09"
+      },
+      "initial": {
+        "before": {
+          "destination": 0.1388888888888889,
+          "action": 1.0,
+          "share": 0.09877533093785315
+        },
+        "after": {
+          "destination": 0.1111111111111111,
+          "action": 0.9444444444444444,
+          "share": 0.10207552295362979
+        },
+        "intact": 0.08333333333333333,
+        "redirect": 0.08585858585858586,
+        "shifted": 0.08333333333333333
+      },
+      "reset": 71,
+      "learned": {
+        "correct": {
+          "single": 12,
+          "seen": 355,
+          "novel": 70
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 1.0,
+            "action": 0.9861111111111112,
+            "share": 0.5635726254822171
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.25,
+            "share": 0.9042561741395873
+          },
+          "intact": 0.9722222222222222,
+          "redirect": 0.9810606060606061,
+          "shifted": 0.003787878787878788
+        },
+        "parameters": 1083148,
+        "trainable": 1083148,
+        "seconds": 12.525841300004686,
+        "score_seconds": 0.013469699999404838,
+        "diagnostic_seconds": 0.08243429999856744,
+        "bytes": 13019248,
+        "sha256": "915a61e6ddb81adf2ff952a66fc0fe015e22daf2b8169aa8e63136d574901859"
+      }
+    },
+    {
+      "seed": 202,
+      "staged": {
+        "correct": {
+          "single": 3,
+          "seen": 284,
+          "novel": 44
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.9305555555555556,
+            "action": 1.0,
+            "share": 0.4087636119649495
+          },
+          "after": {
+            "destination": 0.9305555555555556,
+            "action": 1.0,
+            "share": 0.4087636119649495
+          },
+          "intact": 0.6111111111111112,
+          "redirect": 0.6578282828282829,
+          "shifted": 0.039141414141414144
+        },
+        "parameters": 1066764,
+        "trainable": 1066764,
+        "seconds": 12.422793800004001,
+        "score_seconds": 0.013907999997172737,
+        "diagnostic_seconds": 0.033828399999038083,
+        "bytes": 12820341,
+        "sha256": "cd6123101cb36b104e0259e191df7ccc8730f538f39e4a3d493c73baafb1c5c1"
+      },
+      "norm": {
+        "correct": {
+          "single": 1,
+          "seen": 311,
+          "novel": 59
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 1.0,
+            "action": 0.9027777777777778,
+            "share": 0.618690627942661
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.9166666666666666,
+            "share": 0.6198920602222155
+          },
+          "intact": 0.8194444444444444,
+          "redirect": 0.8409090909090909,
+          "shifted": 0.017676767676767676
+        },
+        "parameters": 1066764,
+        "trainable": 1066764,
+        "seconds": 11.582854699998279,
+        "score_seconds": 0.012426700002833968,
+        "diagnostic_seconds": 0.034739700000500306,
+        "bytes": 12820239,
+        "sha256": "0089832217f345c1a8bb6138dbd0aa7b242229b0ddb9c3c3b7b97b228598a60a"
+      },
+      "fixed": {
+        "correct": {
+          "single": 0,
+          "seen": 359,
+          "novel": 71
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.9583333333333334,
+            "action": 1.0,
+            "share": 0.43810142265245533
+          },
+          "after": {
+            "destination": 0.9861111111111112,
+            "action": 0.20833333333333334,
+            "share": 0.895747310412426
+          },
+          "intact": 0.9861111111111112,
+          "redirect": 0.9873737373737373,
+          "shifted": 0.0025252525252525255
+        },
+        "parameters": 1083148,
+        "trainable": 1066764,
+        "seconds": 11.526671899995563,
+        "score_seconds": 0.012368299998342991,
+        "diagnostic_seconds": 0.043413700001110556,
+        "bytes": 12886400,
+        "sha256": "32e1642da16ee08ec3eca180fac16fa8cdefd2885c8c70acda20d856efa4b08c"
+      },
+      "initial": {
+        "before": {
+          "destination": 0.16666666666666666,
+          "action": 1.0,
+          "share": 0.11792849450232683
+        },
+        "after": {
+          "destination": 0.16666666666666666,
+          "action": 0.9583333333333334,
+          "share": 0.1018925424870748
+        },
+        "intact": 0.041666666666666664,
+        "redirect": 0.0845959595959596,
+        "shifted": 0.0707070707070707
+      },
+      "reset": 69,
+      "learned": {
+        "correct": {
+          "single": 0,
+          "seen": 346,
+          "novel": 69
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.9722222222222222,
+            "action": 0.9583333333333334,
+            "share": 0.5400725418577198
+          },
+          "after": {
+            "destination": 0.9722222222222222,
+            "action": 0.25,
+            "share": 0.8435981644064966
+          },
+          "intact": 0.9583333333333334,
+          "redirect": 0.9078282828282829,
+          "shifted": 0.005050505050505051
+        },
+        "parameters": 1083148,
+        "trainable": 1083148,
+        "seconds": 13.08979879999606,
+        "score_seconds": 0.016922700000577606,
+        "diagnostic_seconds": 0.08155840000108583,
+        "bytes": 13019248,
+        "sha256": "f6fbba50088f383d4c1af8cb22bc8a308681e78bc11a74e83069d6d35672a187"
+      }
+    },
+    {
+      "seed": 203,
+      "staged": {
+        "correct": {
+          "single": 10,
+          "seen": 310,
+          "novel": 24
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.8333333333333334,
+            "action": 1.0,
+            "share": 0.3407840039665969
+          },
+          "after": {
+            "destination": 0.8333333333333334,
+            "action": 1.0,
+            "share": 0.3407840039665969
+          },
+          "intact": 0.3333333333333333,
+          "redirect": 0.6212121212121212,
+          "shifted": 0.07575757575757576
+        },
+        "parameters": 1066764,
+        "trainable": 1066764,
+        "seconds": 11.209343500002433,
+        "score_seconds": 0.012462399998184992,
+        "diagnostic_seconds": 0.03295360000265646,
+        "bytes": 12820341,
+        "sha256": "1c5d7c9fbd7566322cfc11f92ac874d0a3bdb7b4551c6ccc892a9d09beaa6228"
+      },
+      "norm": {
+        "correct": {
+          "single": 0,
+          "seen": 340,
+          "novel": 56
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.9861111111111112,
+            "action": 0.8194444444444444,
+            "share": 0.6004061883805564
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.8333333333333334,
+            "share": 0.6036700058140825
+          },
+          "intact": 0.7777777777777778,
+          "redirect": 0.8371212121212122,
+          "shifted": 0.025252525252525252
+        },
+        "parameters": 1066764,
+        "trainable": 1066764,
+        "seconds": 11.439832800002478,
+        "score_seconds": 0.012905099996714853,
+        "diagnostic_seconds": 0.033232699999643955,
+        "bytes": 12820239,
+        "sha256": "d5d805992bcf8dcdfae23fc4fcb10814c8ab420133ebdf182caf1986373a6aa1"
+      },
+      "fixed": {
+        "correct": {
+          "single": 5,
+          "seen": 343,
+          "novel": 66
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.9583333333333334,
+            "action": 0.9861111111111112,
+            "share": 0.47738476914147393
+          },
+          "after": {
+            "destination": 0.9722222222222222,
+            "action": 0.2777777777777778,
+            "share": 0.857094589393749
+          },
+          "intact": 0.9166666666666666,
+          "redirect": 0.9305555555555556,
+          "shifted": 0.011363636363636364
+        },
+        "parameters": 1083148,
+        "trainable": 1066764,
+        "seconds": 11.94770900000367,
+        "score_seconds": 0.012684900000749622,
+        "diagnostic_seconds": 0.04651739999826532,
+        "bytes": 12886400,
+        "sha256": "ad36d38f86a4623b103333775968b79d33fd37e0a24f335b44c75544decf3dbe"
+      },
+      "initial": {
+        "before": {
+          "destination": 0.027777777777777776,
+          "action": 1.0,
+          "share": 0.07161751459596595
+        },
+        "after": {
+          "destination": 0.013888888888888888,
+          "action": 1.0,
+          "share": 0.07523223737407587
+        },
+        "intact": 0.027777777777777776,
+        "redirect": 0.08207070707070707,
+        "shifted": 0.08333333333333333
+      },
+      "reset": 62,
+      "learned": {
+        "correct": {
+          "single": 2,
+          "seen": 325,
+          "novel": 62
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.9027777777777778,
+            "action": 0.9166666666666666,
+            "share": 0.49374483717931633
+          },
+          "after": {
+            "destination": 0.9305555555555556,
+            "action": 0.25,
+            "share": 0.8194361834626644
+          },
+          "intact": 0.8611111111111112,
+          "redirect": 0.8472222222222222,
+          "shifted": 0.01893939393939394
+        },
+        "parameters": 1083148,
+        "trainable": 1083148,
+        "seconds": 12.016991600001347,
+        "score_seconds": 0.01327099999980419,
+        "diagnostic_seconds": 0.08360159999938332,
+        "bytes": 13019248,
+        "sha256": "5c6e7c1bdcbbf51f1469a5a5b75b6a73838eb37e7543e9586ae9ba61c94c6693"
+      }
+    },
+    {
+      "seed": 204,
+      "staged": {
+        "correct": {
+          "single": 7,
+          "seen": 323,
+          "novel": 44
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.9305555555555556,
+            "action": 1.0,
+            "share": 0.4693361856911922
+          },
+          "after": {
+            "destination": 0.9305555555555556,
+            "action": 1.0,
+            "share": 0.4693361856911922
+          },
+          "intact": 0.6111111111111112,
+          "redirect": 0.7323232323232324,
+          "shifted": 0.04292929292929293
+        },
+        "parameters": 1066764,
+        "trainable": 1066764,
+        "seconds": 13.072738299997582,
+        "score_seconds": 0.017969000000448432,
+        "diagnostic_seconds": 0.0368994999989809,
+        "bytes": 12820341,
+        "sha256": "a2545459e29212fc9ac69026e009b0c7ccf59f95140946af152b33e61d4ae008"
+      },
+      "norm": {
+        "correct": {
+          "single": 6,
+          "seen": 330,
+          "novel": 61
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 1.0,
+            "action": 0.9583333333333334,
+            "share": 0.6284983434836756
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.9583333333333334,
+            "share": 0.6288148712133037
+          },
+          "intact": 0.8472222222222222,
+          "redirect": 0.9015151515151515,
+          "shifted": 0.016414141414141416
+        },
+        "parameters": 1066764,
+        "trainable": 1066764,
+        "seconds": 12.548689800005377,
+        "score_seconds": 0.012959600000613136,
+        "diagnostic_seconds": 0.039216599998326274,
+        "bytes": 12820239,
+        "sha256": "826ea62a2bd97f3d7c91bbf63b9de2c67a99f3fdb3b14d7fc13311c4326de11d"
+      },
+      "fixed": {
+        "correct": {
+          "single": 8,
+          "seen": 349,
+          "novel": 68
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.9583333333333334,
+            "action": 1.0,
+            "share": 0.4644853913658868
+          },
+          "after": {
+            "destination": 0.9861111111111112,
+            "action": 0.2222222222222222,
+            "share": 0.9068219449315335
+          },
+          "intact": 0.9444444444444444,
+          "redirect": 0.9633838383838383,
+          "shifted": 0.008838383838383838
+        },
+        "parameters": 1083148,
+        "trainable": 1066764,
+        "seconds": 12.583309300003748,
+        "score_seconds": 0.013293299998622388,
+        "diagnostic_seconds": 0.048446200002217665,
+        "bytes": 12886400,
+        "sha256": "2dfcf6c36a1098e200e74fe93cb7d4f7bf7a2e7982890b5bf1b36f197e3d39d5"
+      },
+      "initial": {
+        "before": {
+          "destination": 0.06944444444444445,
+          "action": 1.0,
+          "share": 0.09096498246143232
+        },
+        "after": {
+          "destination": 0.1111111111111111,
+          "action": 0.9583333333333334,
+          "share": 0.08857375425512944
+        },
+        "intact": 0.08333333333333333,
+        "redirect": 0.07575757575757576,
+        "shifted": 0.08207070707070707
+      },
+      "reset": 68,
+      "learned": {
+        "correct": {
+          "single": 7,
+          "seen": 349,
+          "novel": 68
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 1.0,
+            "action": 1.0,
+            "share": 0.5613894989767818
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.18055555555555555,
+            "share": 0.9140963425957696
+          },
+          "intact": 0.9444444444444444,
+          "redirect": 0.9583333333333334,
+          "shifted": 0.010101010101010102
+        },
+        "parameters": 1083148,
+        "trainable": 1083148,
+        "seconds": 13.71322300000611,
+        "score_seconds": 0.012629900000320049,
+        "diagnostic_seconds": 0.08171560000118916,
+        "bytes": 13019248,
+        "sha256": "75427e1d3054d90d70822256dc4eb290282f42d3295da024c5348dae2d4b73a3"
+      }
+    },
+    {
+      "seed": 205,
+      "staged": {
+        "correct": {
+          "single": 6,
+          "seen": 317,
+          "novel": 39
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.9861111111111112,
+            "action": 1.0,
+            "share": 0.4452492922903494
+          },
+          "after": {
+            "destination": 0.9861111111111112,
+            "action": 1.0,
+            "share": 0.4452492922903494
+          },
+          "intact": 0.5416666666666666,
+          "redirect": 0.7234848484848485,
+          "shifted": 0.04040404040404041
+        },
+        "parameters": 1066764,
+        "trainable": 1066764,
+        "seconds": 12.553100899996934,
+        "score_seconds": 0.012305899999773828,
+        "diagnostic_seconds": 0.0325738999999885,
+        "bytes": 12820341,
+        "sha256": "c2ea235bb49005d2f8e6d6f31b0541ec0ef4973113c5e8f35e41096317ee94b3"
+      },
+      "norm": {
+        "correct": {
+          "single": 3,
+          "seen": 329,
+          "novel": 59
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 1.0,
+            "action": 0.9027777777777778,
+            "share": 0.6255068456633737
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.9166666666666666,
+            "share": 0.6214757433509916
+          },
+          "intact": 0.8194444444444444,
+          "redirect": 0.8838383838383839,
+          "shifted": 0.026515151515151516
+        },
+        "parameters": 1066764,
+        "trainable": 1066764,
+        "seconds": 12.96378239999467,
+        "score_seconds": 0.015053099999931874,
+        "diagnostic_seconds": 0.03136780000204453,
+        "bytes": 12820239,
+        "sha256": "530ffd5c3d021d54e434d481ea5b0c37c474bbb5e8cea9f8df6de10db45533b4"
+      },
+      "fixed": {
+        "correct": {
+          "single": 12,
+          "seen": 352,
+          "novel": 69
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.9861111111111112,
+            "action": 0.9583333333333334,
+            "share": 0.46111899749286933
+          },
+          "after": {
+            "destination": 0.9861111111111112,
+            "action": 0.2638888888888889,
+            "share": 0.8683537422129565
+          },
+          "intact": 0.9583333333333334,
+          "redirect": 0.9482323232323232,
+          "shifted": 0.010101010101010102
+        },
+        "parameters": 1083148,
+        "trainable": 1066764,
+        "seconds": 12.448577499995736,
+        "score_seconds": 0.013390399999479996,
+        "diagnostic_seconds": 0.04415819999849191,
+        "bytes": 12886400,
+        "sha256": "27c8d51cc8adf94d88c1a12ec30342dbcc9a4c3acfcd6852a1994624893b5db0"
+      },
+      "initial": {
+        "before": {
+          "destination": 0.013888888888888888,
+          "action": 1.0,
+          "share": 0.07948006738316722
+        },
+        "after": {
+          "destination": 0.041666666666666664,
+          "action": 0.9861111111111112,
+          "share": 0.09120431142252006
+        },
+        "intact": 0.09722222222222222,
+        "redirect": 0.09343434343434344,
+        "shifted": 0.09343434343434344
+      },
+      "reset": 72,
+      "learned": {
+        "correct": {
+          "single": 6,
+          "seen": 360,
+          "novel": 72
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 1.0,
+            "action": 0.9861111111111112,
+            "share": 0.6229014067389271
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.18055555555555555,
+            "share": 0.9393635050181565
+          },
+          "intact": 1.0,
+          "redirect": 1.0,
+          "shifted": 0.0012626262626262627
+        },
+        "parameters": 1083148,
+        "trainable": 1083148,
+        "seconds": 12.581473999998707,
+        "score_seconds": 0.013388100000156555,
+        "diagnostic_seconds": 0.07977129999926547,
+        "bytes": 13019248,
+        "sha256": "65e29cc3dbc66cfcdedd12846453579ccea352f7a827d11c7dca61f0db4d038f"
+      }
+    },
+    {
+      "seed": 206,
+      "staged": {
+        "correct": {
+          "single": 19,
+          "seen": 311,
+          "novel": 57
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.9861111111111112,
+            "action": 1.0,
+            "share": 0.45649238133035075
+          },
+          "after": {
+            "destination": 0.9861111111111112,
+            "action": 1.0,
+            "share": 0.45649238133035075
+          },
+          "intact": 0.7916666666666666,
+          "redirect": 0.7815656565656566,
+          "shifted": 0.023989898989898988
+        },
+        "parameters": 1066764,
+        "trainable": 1066764,
+        "seconds": 11.308220999999321,
+        "score_seconds": 0.013538200000766665,
+        "diagnostic_seconds": 0.03360590000011143,
+        "bytes": 12820341,
+        "sha256": "f1e14848095de23fd952de62afc3fd30b90f288b08988bc2e0602e32e324822b"
+      },
+      "norm": {
+        "correct": {
+          "single": 15,
+          "seen": 340,
+          "novel": 67
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 1.0,
+            "action": 0.9166666666666666,
+            "share": 0.6259255346831089
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.9583333333333334,
+            "share": 0.6271365759645032
+          },
+          "intact": 0.9305555555555556,
+          "redirect": 0.9267676767676768,
+          "shifted": 0.010101010101010102
+        },
+        "parameters": 1066764,
+        "trainable": 1066764,
+        "seconds": 13.578159500000766,
+        "score_seconds": 0.012294299998757197,
+        "diagnostic_seconds": 0.033980399999563815,
+        "bytes": 12820239,
+        "sha256": "33fc5295f896c6276587a8e3961906dee44916055fa858ec6c53fe847ed7cb70"
+      },
+      "fixed": {
+        "correct": {
+          "single": 36,
+          "seen": 355,
+          "novel": 70
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.9583333333333334,
+            "action": 1.0,
+            "share": 0.4417311813287291
+          },
+          "after": {
+            "destination": 0.9722222222222222,
+            "action": 0.2361111111111111,
+            "share": 0.8760755648031061
+          },
+          "intact": 0.9722222222222222,
+          "redirect": 0.9823232323232324,
+          "shifted": 0.003787878787878788
+        },
+        "parameters": 1083148,
+        "trainable": 1066764,
+        "seconds": 13.766001300002245,
+        "score_seconds": 0.017295899997407105,
+        "diagnostic_seconds": 0.04702880000331788,
+        "bytes": 12886400,
+        "sha256": "7499ec6c3111ef64c888faf7ddf8da4df4ac12ff53f8bbcefd9b57aaf6bed883"
+      },
+      "initial": {
+        "before": {
+          "destination": 0.05555555555555555,
+          "action": 1.0,
+          "share": 0.09835759293995992
+        },
+        "after": {
+          "destination": 0.08333333333333333,
+          "action": 0.9444444444444444,
+          "share": 0.09890167148255705
+        },
+        "intact": 0.08333333333333333,
+        "redirect": 0.07828282828282829,
+        "shifted": 0.08207070707070707
+      },
+      "reset": 68,
+      "learned": {
+        "correct": {
+          "single": 28,
+          "seen": 345,
+          "novel": 68
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.9861111111111112,
+            "action": 0.875,
+            "share": 0.5905273685258131
+          },
+          "after": {
+            "destination": 0.9861111111111112,
+            "action": 0.2361111111111111,
+            "share": 0.8993402217430516
+          },
+          "intact": 0.9444444444444444,
+          "redirect": 0.952020202020202,
+          "shifted": 0.008838383838383838
+        },
+        "parameters": 1083148,
+        "trainable": 1083148,
+        "seconds": 12.06990869999936,
+        "score_seconds": 0.014426900001126342,
+        "diagnostic_seconds": 0.07953489999999874,
+        "bytes": 13019248,
+        "sha256": "6415e68a4e2609d354e3b91359e2cc5f6a26e1cd09a5d442bcb2929bda87f6b6"
+      }
+    },
+    {
+      "seed": 207,
+      "staged": {
+        "correct": {
+          "single": 4,
+          "seen": 313,
+          "novel": 50
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.9583333333333334,
+            "action": 1.0,
+            "share": 0.44526814570299483
+          },
+          "after": {
+            "destination": 0.9583333333333334,
+            "action": 1.0,
+            "share": 0.44526814570299483
+          },
+          "intact": 0.6944444444444444,
+          "redirect": 0.7133838383838383,
+          "shifted": 0.03409090909090909
+        },
+        "parameters": 1066764,
+        "trainable": 1066764,
+        "seconds": 11.436890900000435,
+        "score_seconds": 0.013018800000281772,
+        "diagnostic_seconds": 0.04401839999991353,
+        "bytes": 12820341,
+        "sha256": "ff38fb0808234c039e3ef5d50aac3c5818667cb1da6cd28d2e46b51be2fe7887"
+      },
+      "norm": {
+        "correct": {
+          "single": 1,
+          "seen": 340,
+          "novel": 59
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 1.0,
+            "action": 0.8472222222222222,
+            "share": 0.5985711708598758
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.9305555555555556,
+            "share": 0.6050523107254666
+          },
+          "intact": 0.8194444444444444,
+          "redirect": 0.9053030303030303,
+          "shifted": 0.027777777777777776
+        },
+        "parameters": 1066764,
+        "trainable": 1066764,
+        "seconds": 11.816921199995704,
+        "score_seconds": 0.013701899999432499,
+        "diagnostic_seconds": 0.03248080000048503,
+        "bytes": 12820239,
+        "sha256": "ad72b74360b5963e1bf6f65fff95ac41f3500dcd9b60d073c457e8046cc9160c"
+      },
+      "fixed": {
+        "correct": {
+          "single": 9,
+          "seen": 355,
+          "novel": 71
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 1.0,
+            "action": 1.0,
+            "share": 0.4778854482778503
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.19444444444444445,
+            "share": 0.9354579645288107
+          },
+          "intact": 0.9861111111111112,
+          "redirect": 0.9861111111111112,
+          "shifted": 0.0012626262626262627
+        },
+        "parameters": 1083148,
+        "trainable": 1066764,
+        "seconds": 11.270367299995996,
+        "score_seconds": 0.01744459999827086,
+        "diagnostic_seconds": 0.05015560000174446,
+        "bytes": 12886400,
+        "sha256": "3f646689f1fa31fca7dcaaa9529a27c23146397e8103c6dc095e9611b01b64c7"
+      },
+      "initial": {
+        "before": {
+          "destination": 0.09722222222222222,
+          "action": 1.0,
+          "share": 0.09102657924408326
+        },
+        "after": {
+          "destination": 0.041666666666666664,
+          "action": 0.9861111111111112,
+          "share": 0.07245439329856708
+        },
+        "intact": 0.08333333333333333,
+        "redirect": 0.09722222222222222,
+        "shifted": 0.08585858585858586
+      },
+      "reset": 64,
+      "learned": {
+        "correct": {
+          "single": 6,
+          "seen": 335,
+          "novel": 64
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.9027777777777778,
+            "action": 0.9027777777777778,
+            "share": 0.5332207212435942
+          },
+          "after": {
+            "destination": 0.9444444444444444,
+            "action": 0.20833333333333334,
+            "share": 0.8023045177720289
+          },
+          "intact": 0.8888888888888888,
+          "redirect": 0.7840909090909091,
+          "shifted": 0.01893939393939394
+        },
+        "parameters": 1083148,
+        "trainable": 1083148,
+        "seconds": 11.682999500000733,
+        "score_seconds": 0.013819799998600502,
+        "diagnostic_seconds": 0.08275270000012824,
+        "bytes": 13019248,
+        "sha256": "24c340a96577b01e30a4a1f4a76b320eb477c7579ff8f4baa30a44432dd3616d"
+      }
+    },
+    {
+      "seed": 208,
+      "staged": {
+        "correct": {
+          "single": 16,
+          "seen": 308,
+          "novel": 32
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.8472222222222222,
+            "action": 1.0,
+            "share": 0.37059965761536057
+          },
+          "after": {
+            "destination": 0.8472222222222222,
+            "action": 1.0,
+            "share": 0.37059965761536057
+          },
+          "intact": 0.4444444444444444,
+          "redirect": 0.6717171717171717,
+          "shifted": 0.05176767676767677
+        },
+        "parameters": 1066764,
+        "trainable": 1066764,
+        "seconds": 12.965977300002123,
+        "score_seconds": 0.017852000000857515,
+        "diagnostic_seconds": 0.03482439999788767,
+        "bytes": 12820341,
+        "sha256": "98d6083b1dec2ef5969f1e9afc0e37d6284430a2124d27838a981b20ff9565ce"
+      },
+      "norm": {
+        "correct": {
+          "single": 18,
+          "seen": 339,
+          "novel": 56
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 1.0,
+            "action": 0.9305555555555556,
+            "share": 0.5958599174247614
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.9583333333333334,
+            "share": 0.596922123855156
+          },
+          "intact": 0.7777777777777778,
+          "redirect": 0.9116161616161617,
+          "shifted": 0.021464646464646464
+        },
+        "parameters": 1066764,
+        "trainable": 1066764,
+        "seconds": 12.317529899995861,
+        "score_seconds": 0.013468000001012115,
+        "diagnostic_seconds": 0.034570400002849055,
+        "bytes": 12820239,
+        "sha256": "fe14b9e41eca509a39b2f908953c0ada8933a4ef2a85bcd656a45a3186166a4a"
+      },
+      "fixed": {
+        "correct": {
+          "single": 17,
+          "seen": 355,
+          "novel": 70
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.9861111111111112,
+            "action": 1.0,
+            "share": 0.46836917668249006
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.25,
+            "share": 0.896556351703934
+          },
+          "intact": 0.9722222222222222,
+          "redirect": 0.9835858585858586,
+          "shifted": 0.0012626262626262627
+        },
+        "parameters": 1083148,
+        "trainable": 1066764,
+        "seconds": 12.516311100000166,
+        "score_seconds": 0.012360500000795582,
+        "diagnostic_seconds": 0.04932080000071437,
+        "bytes": 12886400,
+        "sha256": "ffd66690184aa8c73d04d011259198a75cc52b850d88ab974b1f7a850c88916e"
+      },
+      "initial": {
+        "before": {
+          "destination": 0.1388888888888889,
+          "action": 1.0,
+          "share": 0.0858434818880541
+        },
+        "after": {
+          "destination": 0.06944444444444445,
+          "action": 1.0,
+          "share": 0.0809248370639743
+        },
+        "intact": 0.08333333333333333,
+        "redirect": 0.09090909090909091,
+        "shifted": 0.09343434343434344
+      },
+      "reset": 71,
+      "learned": {
+        "correct": {
+          "single": 9,
+          "seen": 355,
+          "novel": 71
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 1.0,
+            "action": 1.0,
+            "share": 0.6240551676902096
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.2222222222222222,
+            "share": 0.9260077780038577
+          },
+          "intact": 0.9861111111111112,
+          "redirect": 0.9848484848484849,
+          "shifted": 0.003787878787878788
+        },
+        "parameters": 1083148,
+        "trainable": 1083148,
+        "seconds": 13.534635899999557,
+        "score_seconds": 0.021001900000555906,
+        "diagnostic_seconds": 0.1031803999976546,
+        "bytes": 13019248,
+        "sha256": "54b9cdbafe2fe1f0c542f5753e6a64efc2b7d0317762f4f47396676d56202768"
+      }
+    },
+    {
+      "seed": 209,
+      "staged": {
+        "correct": {
+          "single": 11,
+          "seen": 342,
+          "novel": 47
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 1.0,
+            "action": 0.9861111111111112,
+            "share": 0.5046311188972662
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.9861111111111112,
+            "share": 0.5046311188972662
+          },
+          "intact": 0.6527777777777778,
+          "redirect": 0.8257575757575758,
+          "shifted": 0.03535353535353535
+        },
+        "parameters": 1066764,
+        "trainable": 1066764,
+        "seconds": 11.761747800002922,
+        "score_seconds": 0.013582499999756692,
+        "diagnostic_seconds": 0.03600879999794415,
+        "bytes": 12820341,
+        "sha256": "82d9c5d14bd47535c8d5fd78de30bbc5aec341dd88f75b18c6b8ed41f03327c5"
+      },
+      "norm": {
+        "correct": {
+          "single": 10,
+          "seen": 330,
+          "novel": 58
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 1.0,
+            "action": 0.9861111111111112,
+            "share": 0.5838131779764955
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.9861111111111112,
+            "share": 0.5838965315436292
+          },
+          "intact": 0.8055555555555556,
+          "redirect": 0.8888888888888888,
+          "shifted": 0.021464646464646464
+        },
+        "parameters": 1066764,
+        "trainable": 1066764,
+        "seconds": 12.057259199998953,
+        "score_seconds": 0.013722100000450155,
+        "diagnostic_seconds": 0.04224679999970249,
+        "bytes": 12820239,
+        "sha256": "10c98ba5e36a60b9c0c0b4b72d8fd114d7ea6b45e47f7bce4758e9e726e6362d"
+      },
+      "fixed": {
+        "correct": {
+          "single": 16,
+          "seen": 350,
+          "novel": 70
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 1.0,
+            "action": 1.0,
+            "share": 0.48001721421020793
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.19444444444444445,
+            "share": 0.9168524913395514
+          },
+          "intact": 0.9722222222222222,
+          "redirect": 0.9722222222222222,
+          "shifted": 0.003787878787878788
+        },
+        "parameters": 1083148,
+        "trainable": 1066764,
+        "seconds": 11.538811699992948,
+        "score_seconds": 0.01347150000219699,
+        "diagnostic_seconds": 0.041376799999852665,
+        "bytes": 12886400,
+        "sha256": "c5be3c7cdd5f45bd29b29f83b3d47ebeb10adeee27b063883420f6a8e00e55f0"
+      },
+      "initial": {
+        "before": {
+          "destination": 0.05555555555555555,
+          "action": 1.0,
+          "share": 0.08116657376134416
+        },
+        "after": {
+          "destination": 0.06944444444444445,
+          "action": 0.9027777777777778,
+          "share": 0.09651926613448701
+        },
+        "intact": 0.125,
+        "redirect": 0.09217171717171717,
+        "shifted": 0.09722222222222222
+      },
+      "reset": 65,
+      "learned": {
+        "correct": {
+          "single": 22,
+          "seen": 331,
+          "novel": 65
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.9861111111111112,
+            "action": 0.9305555555555556,
+            "share": 0.5822685986787152
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.16666666666666666,
+            "share": 0.8655379912039488
+          },
+          "intact": 0.9027777777777778,
+          "redirect": 0.8977272727272727,
+          "shifted": 0.012626262626262626
+        },
+        "parameters": 1083148,
+        "trainable": 1083148,
+        "seconds": 11.760138399997231,
+        "score_seconds": 0.022260000001551816,
+        "diagnostic_seconds": 0.07881129999805125,
+        "bytes": 13019248,
+        "sha256": "f462f5a21f229dc600af4c44044e2d49c2781949a5f0733850bb3f9f7cf97337"
+      }
+    },
+    {
+      "seed": 210,
+      "staged": {
+        "correct": {
+          "single": 8,
+          "seen": 312,
+          "novel": 34
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.9722222222222222,
+            "action": 0.9861111111111112,
+            "share": 0.453738028535468
+          },
+          "after": {
+            "destination": 0.9722222222222222,
+            "action": 0.9861111111111112,
+            "share": 0.453738028535468
+          },
+          "intact": 0.4722222222222222,
+          "redirect": 0.7146464646464646,
+          "shifted": 0.05808080808080808
+        },
+        "parameters": 1066764,
+        "trainable": 1066764,
+        "seconds": 11.520895599995129,
+        "score_seconds": 0.019035499997698935,
+        "diagnostic_seconds": 0.03654339999775402,
+        "bytes": 12820341,
+        "sha256": "bcdca6c1be0453313009a3e2ece181a3c053941f73bac24de9670694b9ec1fd9"
+      },
+      "norm": {
+        "correct": {
+          "single": 3,
+          "seen": 348,
+          "novel": 63
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 1.0,
+            "action": 0.8611111111111112,
+            "share": 0.5998887927647407
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.8472222222222222,
+            "share": 0.5999438971150967
+          },
+          "intact": 0.875,
+          "redirect": 0.9482323232323232,
+          "shifted": 0.017676767676767676
+        },
+        "parameters": 1066764,
+        "trainable": 1066764,
+        "seconds": 11.925183200000902,
+        "score_seconds": 0.013639699998748256,
+        "diagnostic_seconds": 0.0340790999980527,
+        "bytes": 12820239,
+        "sha256": "ce2d09641f50871b838b072ed90466667e9b543658bb33e896cc50b6f65a90eb"
+      },
+      "fixed": {
+        "correct": {
+          "single": 4,
+          "seen": 344,
+          "novel": 69
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 0.9722222222222222,
+            "action": 0.9722222222222222,
+            "share": 0.4843517789281948
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.2638888888888889,
+            "share": 0.9017871517615884
+          },
+          "intact": 0.9583333333333334,
+          "redirect": 0.9595959595959596,
+          "shifted": 0.013888888888888888
+        },
+        "parameters": 1083148,
+        "trainable": 1066764,
+        "seconds": 11.952574800005095,
+        "score_seconds": 0.015397900002426468,
+        "diagnostic_seconds": 0.042303300000639865,
+        "bytes": 12886400,
+        "sha256": "6d1f676ae98f2f02d0c4df45dd69f8b007c50a164c38dea8eb2e87962e537422"
+      },
+      "initial": {
+        "before": {
+          "destination": 0.09722222222222222,
+          "action": 1.0,
+          "share": 0.07255455961378558
+        },
+        "after": {
+          "destination": 0.06944444444444445,
+          "action": 0.9861111111111112,
+          "share": 0.07384674939868754
+        },
+        "intact": 0.1111111111111111,
+        "redirect": 0.0845959595959596,
+        "shifted": 0.07196969696969698
+      },
+      "reset": 71,
+      "learned": {
+        "correct": {
+          "single": 20,
+          "seen": 355,
+          "novel": 71
+        },
+        "diagnostics": {
+          "before": {
+            "destination": 1.0,
+            "action": 0.9305555555555556,
+            "share": 0.6178117388704351
+          },
+          "after": {
+            "destination": 1.0,
+            "action": 0.2361111111111111,
+            "share": 0.9023910240196359
+          },
+          "intact": 0.9861111111111112,
+          "redirect": 0.9772727272727273,
+          "shifted": 0.005050505050505051
+        },
+        "parameters": 1083148,
+        "trainable": 1083148,
+        "seconds": 12.346805199995288,
+        "score_seconds": 0.014580499999283347,
+        "diagnostic_seconds": 0.08852219999971567,
+        "bytes": 13019248,
+        "sha256": "9376ce9b4082d98f632d00e7d515554146b02b553cdade6488b19a0b9c28f846"
+      }
+    }
+  ]
+}
