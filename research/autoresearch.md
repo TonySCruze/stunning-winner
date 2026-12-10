@@ -1,0 +1,35 @@
+# AutoResearch v0.1
+
+GPT-6.2 Astra High leads scientific design, reviews decisions, interprets results and approves the research record. Local Python handles repetitive work. The runner does not select a Codex model, call an API, modify Git history, promote a checkpoint or start another study.
+
+## Everyday use
+
+Run from the EvoMind root in the original Python environment.
+
+~~~powershell
+python -m autoresearch check
+python -m autoresearch verify H4-P03
+~~~
+
+The first command runs the full verbose unittest suite and returns a compact result. The second includes that suite, refits the selector, compares the entire rescored archive, audits all records and parent hashes, replays all selected actions, and independently recomputes the paired comparisons and decision gates from episode counts. It requires [the original local evidence](H4-P03-replay.md). H4-P03 is closed to development and evaluation. Verification reproduces earlier work.
+
+Each invocation prints a unique local folder under runs/autoresearch. Read the short output first. For a verified study, report.md contains tables with legends and review flags. summary.json gives machine-readable decisions, results.json holds full evidence, and manifest.json records the stage commands, durations, execution status and study inputs. Stage logs retain details. The original study files stay in place. The generated review report does not replace the signed-off scientific interpretation.
+
+A nonzero exit means stop and inspect the failed stage. An interrupted process may leave a running manifest. Check that the process has exited before retrying. Use the same phase to resume with intact underlying checkpoints and episode records. The runner rechecks earlier stages and the study package owns checkpoint validation. Keep failed attempts. A verified run can have scientific_pass set to false. Record that outcome without tuning on the test set.
+
+## Registering the next study
+
+Only H4-P03 has a real adapter today. The two live phases are tested on temporary fixtures. A new scientific question needs its own reviewed adapter. Never repurpose an archived ID or use the H4-P03 thresholds by default.
+
+1. Astra writes a new research/<ID>-protocol.md with hypothesis, controls, allowed data, failure criteria, seeds, resource limits, stopping rule and evaluation design. Implement the study in a separate package and register a Study in autoresearch/profiles.py with archived=False, a fresh runs subfolder and a study-specific summary callback. Commit the protocol, code, tests and configuration before development.
+2. Run `python -m autoresearch develop ID` with the registered ID. This runs tests, prepares parents, evaluates development arms and generates research/<ID>-choices.json. The process ends there. Astra reviews the protocol, split protections and decision file and commits the choices before proceeding.
+3. Run `python -m autoresearch evaluate ID`. The runner checks the committed inputs and receipt, refits choices before test adaptation, runs the locked evaluation, scores, audits, replays and generates the review package. A changed receipt, code, configuration, runtime or decision file blocks evaluation. Review any mismatch before restarting. Avoid concurrent runs on the same study.
+4. Astra reviews anomalies and negative findings, checks resources and independent evidence, and records the approved archive, interpretation, ledger and handoff. Mark the profile archived and commit. Use verify for later reproductions.
+
+## Adapter contract
+
+Follow the existing combined package command signatures. Each module receives the run folder first. prepare creates or validates parent checkpoints. study accepts dev, test or verify as the second argument. choose receives a destination for deterministic JSON decisions. It may read development outcomes and permitted diagnostic features only. score writes complete JSON evidence to its second argument. audit reads that evidence as its second argument. Return a nonzero exit on integrity failure. All modules must run locally and respect the protocol's resource budget. Keep timing out of decision files.
+
+The summary callback receives the evidence and the committed decisions. Return a JSON-compatible dictionary containing passed and brief plus a Markdown report string. Independently check the decision rule, capacity, roster, controls and uncertainty. Put a legend immediately below each table. The runner cannot establish scientific validity merely by checking filenames or hashes. The study code and tests must enforce split isolation, resource accounting, checkpoint recovery and independent evaluation. Git checks cover the protocol, choices, tracked Python sources, configs and requirements. Include any additional dependencies or data fingerprints in the study audit.
+
+For efficient chats, refer to the latest handoff and the short report. Bring in detailed logs for discrepancies and source code for scientific changes. No usage reduction is assumed until measured.

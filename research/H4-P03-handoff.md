@@ -10,4 +10,6 @@ For the next study, consider a matched genuine versus sham context cue for confl
 
 ## Reporting and local checks
 
-Include a plain-language legend directly below every table in reports and chat recaps. Define all columns and give the score formula. Run `python check_lab.py` for concise unit checks. Use `python check_lab.py --p03 --replay` when revalidating the original archive. For future studies reuse the local stage runner and keep test decisions locked before evaluation. Hindsight uses final scores to choose the best arm per episode and cannot guide test-time decisions.
+Include a plain-language legend directly below every table in reports and chat recaps. Define all columns and give the score formula. [AutoResearch v0.1](autoresearch.md) is ready. GPT-6.2 Astra High remains the scientific lead. Use `python -m autoresearch check` for compact checks. The full `python -m autoresearch verify H4-P03` already passed 36 tests, archive comparison, audit, replay and independent decision checks. Repeat only when revalidation is needed. Hindsight uses final scores and cannot guide test-time choices.
+
+Register the next study separately and keep the review pause between develop and evaluate. Both live phases were exercised with fixtures. No new scientific experiment has started.

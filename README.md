@@ -2,6 +2,12 @@
 
 A local CPU laboratory for studying how much a finite neural network can learn and reuse. The first study asks whether a network can apply two familiar actions together when it has never seen that ordered pair.
 
+## AutoResearch v0.1
+
+Run `python -m autoresearch check` for routine testing. Run `python -m autoresearch verify H4-P03` to reproduce the archived analysis, replay decisions and generate a compact report. GPT-6.2 Astra High remains the research lead. The local runner pauses between development and held-out evaluation for review.
+
+[Workflow, recovery and registration for new studies](research/autoresearch.md)
+
 ## Combined disruptions · H4-P03
 
 On unseen combinations, the selector retained 97.1% of original answers and solved 39.8% of changed cases. Its advantage over channel updates came from avoiding damage when both inputs and dynamics changed with the channel intact.
