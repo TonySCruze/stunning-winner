@@ -28,3 +28,5 @@ class Study:
 
 
 STUDIES = {"H4-P03": Study("H4-P03", "combined", Path("runs/P03"), summarize, True)}
+from .p04 import summarize as summarize_p04
+STUDIES["H4-P04"] = Study("H4-P04", "contextual", Path("runs/P04"), summarize_p04)
