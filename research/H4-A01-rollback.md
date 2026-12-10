@@ -1,0 +1,5 @@
+# H4-A01 | Supplementary rollback analysis
+
+Specified during fitting before opening scores. Use the all-weights adaptation condition. For each of the seven native groups independently restore its pre-adaptation state (including the replacement interface, not the intact interface). Measure paired primary score loss versus all-weights adaptation. Also substitute the unadapted block at just one call at a time, keeping the other call adapted. These hybrid evaluations are offline interventions using stored weights. They are not new deployable networks or training arms. No optimizer, labels or external memory enter the predictions. Compare all six first actions on withheld pairs as a secondary check.
+
+A large drop means the final solution depends on that change in the context of all other updates. Changes may interact or compensate. Do not sum losses, infer unique storage or rank underlying learning ability by these conditional effects. All ten worlds, descriptive paired intervals, no adjustment or promotion decision.
