@@ -1,0 +1,803 @@
+{
+  "config": {
+    "protocol": "H4-R01",
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110
+    ],
+    "threads": 2,
+    "capacity": 1100000,
+    "primitive_steps": 60,
+    "mixed_steps": 160,
+    "checkpoint_interval": 55,
+    "learning_rate": 0.001,
+    "batch": 96
+  },
+  "pilot": "4a68e4775cf1913d6ca81b6fdd06df16d7ae454ff87812595759d81cf29ce437",
+  "torch": "2.10.0+cu126",
+  "python": "3.13.2",
+  "device": "cpu",
+  "fit": "6d7c5c152277ab420aeea29ddce71a2c2fa7284b4bc1df8c7a700dca24ff6c80",
+  "scorer": "6f1470455c7c0b65be8572e70292a1786b68c2f8e7bfb623586ffd759ae8fe69",
+  "summary": {
+    "behavior": {
+      "mean": 0.34444444444444444,
+      "low": 0.2564716722222222,
+      "high": 0.43241721666666666
+    },
+    "sign_flip_p": 0.001953125,
+    "acquired": true,
+    "decode_gain": {
+      "mean": 0.8708333333333333,
+      "low": 0.8146198340551548,
+      "high": 0.9270468326115119
+    },
+    "redirect_gain": {
+      "mean": 0.8121212121212121,
+      "low": 0.7430902950779761,
+      "high": 0.8811521291644482
+    },
+    "removal_loss": {
+      "mean": 0.5347222222222222,
+      "low": 0.4269729307845632,
+      "high": 0.6424715136598812
+    },
+    "redirect_interaction": {
+      "mean": 0.8064393939393939,
+      "low": 0.739466299152848,
+      "high": 0.8734124887259398
+    },
+    "replicated": true,
+    "reuse_gates": true
+  },
+  "runs": [
+    {
+      "seed": 101,
+      "lookup": {
+        "correct": {
+          "single": 72,
+          "seen": 360,
+          "novel": 6
+        },
+        "build_and_score_seconds": 0.00032169999940379057,
+        "packed_bytes": 1728,
+        "entries": 432
+      },
+      "joint": {
+        "correct": {
+          "single": 71,
+          "seen": 352,
+          "novel": 20
+        },
+        "score_seconds": 0.01565380000101868,
+        "train_seconds": 3.6214967999967485,
+        "parameters": 1066764,
+        "checkpoint_bytes": 12820354,
+        "sha256": "f54b37a97daf351f606a6aab50e54c277014478209ef565f3218f87af23669b0"
+      },
+      "staged": {
+        "correct": {
+          "single": 71,
+          "seen": 357,
+          "novel": 42
+        },
+        "score_seconds": 0.014772200000152225,
+        "train_seconds": 3.557362600002307,
+        "parameters": 1066764,
+        "checkpoint_bytes": 12820405,
+        "sha256": "6cb7a913ea29f6dc3d79afe9febf05a15d6df3a691eb10e33efb30fefb6c628f"
+      },
+      "trained": {
+        "decode": 0.9722222222222222,
+        "intact": 0.5833333333333334,
+        "unedited_counter": 0.03787878787878788,
+        "redirect": 0.8712121212121212,
+        "redirect_control": 0.041666666666666664,
+        "removed": 0.06944444444444445,
+        "removed_control": 0.5972222222222222,
+        "same_swap": 0.9916666666666667,
+        "different_swap_original": 0.0007575757575757576,
+        "different_swap_donor": 0.9916666666666667
+      },
+      "random": {
+        "decode": 0.06944444444444445,
+        "intact": 0.1111111111111111,
+        "unedited_counter": 0.0808080808080808,
+        "redirect": 0.09848484848484848,
+        "redirect_control": 0.0808080808080808,
+        "removed": 0.08333333333333333,
+        "removed_control": 0.125,
+        "same_swap": 0.09166666666666667,
+        "different_swap_original": 0.08257575757575758,
+        "different_swap_donor": 0.09166666666666667
+      },
+      "diagnostic_seconds": 0.09969610000007378,
+      "untied": {
+        "correct": {
+          "single": 71,
+          "seen": 347,
+          "novel": 18
+        },
+        "score_seconds": 0.008417699998972239,
+        "train_seconds": 2.992008999999598,
+        "parameters": 1066250,
+        "checkpoint_bytes": 12820661,
+        "sha256": "d093f91510e45bc20026f4ada92c0a19eb15f87e37acedaaea020b2c00468c9b"
+      }
+    },
+    {
+      "seed": 102,
+      "lookup": {
+        "correct": {
+          "single": 72,
+          "seen": 360,
+          "novel": 6
+        },
+        "build_and_score_seconds": 0.00021879999985685572,
+        "packed_bytes": 1728,
+        "entries": 432
+      },
+      "joint": {
+        "correct": {
+          "single": 70,
+          "seen": 352,
+          "novel": 22
+        },
+        "score_seconds": 0.014687900000353693,
+        "train_seconds": 3.2971165999988443,
+        "parameters": 1066764,
+        "checkpoint_bytes": 12820354,
+        "sha256": "1f148648210b46d351d6560f29ddb3b1fa74bd1de3ee7862cf07533a9aa3e892"
+      },
+      "staged": {
+        "correct": {
+          "single": 72,
+          "seen": 355,
+          "novel": 46
+        },
+        "score_seconds": 0.014730199998666649,
+        "train_seconds": 3.341973300000973,
+        "parameters": 1066764,
+        "checkpoint_bytes": 12820405,
+        "sha256": "145598ff8580359264f826249ed7cefb81f2d070f37f7f8dda3e11198b10418b"
+      },
+      "trained": {
+        "decode": 0.9861111111111112,
+        "intact": 0.638888888888889,
+        "unedited_counter": 0.03282828282828283,
+        "redirect": 0.8939393939393939,
+        "redirect_control": 0.039141414141414144,
+        "removed": 0.06944444444444445,
+        "removed_control": 0.6666666666666667,
+        "same_swap": 0.986111111111111,
+        "different_swap_original": 0.0012626262626262625,
+        "different_swap_donor": 0.986111111111111
+      },
+      "random": {
+        "decode": 0.15277777777777776,
+        "intact": 0.06944444444444445,
+        "unedited_counter": 0.0845959595959596,
+        "redirect": 0.09090909090909091,
+        "redirect_control": 0.07575757575757576,
+        "removed": 0.08333333333333333,
+        "removed_control": 0.06944444444444445,
+        "same_swap": 0.07777777777777778,
+        "different_swap_original": 0.08383838383838384,
+        "different_swap_donor": 0.07777777777777778
+      },
+      "diagnostic_seconds": 0.10662880000018049,
+      "untied": {
+        "correct": {
+          "single": 68,
+          "seen": 347,
+          "novel": 24
+        },
+        "score_seconds": 0.01350310000088939,
+        "train_seconds": 2.8121275000012247,
+        "parameters": 1066250,
+        "checkpoint_bytes": 12820661,
+        "sha256": "2446e2e06d49a251dfadc0bed0575d1fff8b542469867f9d46d3a89fc305968e"
+      }
+    },
+    {
+      "seed": 103,
+      "lookup": {
+        "correct": {
+          "single": 72,
+          "seen": 360,
+          "novel": 6
+        },
+        "build_and_score_seconds": 0.0003237000000808621,
+        "packed_bytes": 1728,
+        "entries": 432
+      },
+      "joint": {
+        "correct": {
+          "single": 71,
+          "seen": 339,
+          "novel": 14
+        },
+        "score_seconds": 0.013133100001141429,
+        "train_seconds": 3.208776700003,
+        "parameters": 1066764,
+        "checkpoint_bytes": 12820354,
+        "sha256": "594538ed9c84f512fd957e444c18d7686f0fa98c3cd69c7cd1cb5c74aeeb803b"
+      },
+      "staged": {
+        "correct": {
+          "single": 68,
+          "seen": 322,
+          "novel": 22
+        },
+        "score_seconds": 0.013734299998759525,
+        "train_seconds": 3.3344763000004605,
+        "parameters": 1066764,
+        "checkpoint_bytes": 12820405,
+        "sha256": "e773898ca029727d62a78e1f5791cea4c10c4d3ccdad737a0b8ce1f50a27afc0"
+      },
+      "trained": {
+        "decode": 0.861111111111111,
+        "intact": 0.3055555555555556,
+        "unedited_counter": 0.06313131313131314,
+        "redirect": 0.6628787878787878,
+        "redirect_control": 0.05808080808080808,
+        "removed": 0.05555555555555555,
+        "removed_control": 0.3055555555555556,
+        "same_swap": 0.8944444444444445,
+        "different_swap_original": 0.009595959595959595,
+        "different_swap_donor": 0.8944444444444445
+      },
+      "random": {
+        "decode": 0.09722222222222221,
+        "intact": 0.05555555555555555,
+        "unedited_counter": 0.08585858585858586,
+        "redirect": 0.09090909090909091,
+        "redirect_control": 0.08207070707070707,
+        "removed": 0.09722222222222221,
+        "removed_control": 0.05555555555555555,
+        "same_swap": 0.08611111111111111,
+        "different_swap_original": 0.08308080808080807,
+        "different_swap_donor": 0.08611111111111111
+      },
+      "diagnostic_seconds": 0.10508200000003853,
+      "untied": {
+        "correct": {
+          "single": 71,
+          "seen": 347,
+          "novel": 14
+        },
+        "score_seconds": 0.009289800000260584,
+        "train_seconds": 2.541071399997236,
+        "parameters": 1066250,
+        "checkpoint_bytes": 12820661,
+        "sha256": "ca38e4d4f81fa850f685c7d5cc26c87e94498ac58fd208b03719eaa54a78caa4"
+      }
+    },
+    {
+      "seed": 104,
+      "lookup": {
+        "correct": {
+          "single": 72,
+          "seen": 360,
+          "novel": 6
+        },
+        "build_and_score_seconds": 0.00021700000070268288,
+        "packed_bytes": 1728,
+        "entries": 432
+      },
+      "joint": {
+        "correct": {
+          "single": 71,
+          "seen": 352,
+          "novel": 17
+        },
+        "score_seconds": 0.014243100000385311,
+        "train_seconds": 3.268350800000917,
+        "parameters": 1066764,
+        "checkpoint_bytes": 12820354,
+        "sha256": "8cd4b1eefe4ec2719647c2ea10de2aa70eb26948f8e45d19ed91479a6e9c7660"
+      },
+      "staged": {
+        "correct": {
+          "single": 71,
+          "seen": 359,
+          "novel": 58
+        },
+        "score_seconds": 0.013630999999804772,
+        "train_seconds": 3.283718399998179,
+        "parameters": 1066764,
+        "checkpoint_bytes": 12820405,
+        "sha256": "e2a185626437f792ae57db874b237be9de18923a7b0a3f80874bd14a04ffdb76"
+      },
+      "trained": {
+        "decode": 1.0,
+        "intact": 0.8055555555555556,
+        "unedited_counter": 0.017676767676767676,
+        "redirect": 0.9545454545454546,
+        "redirect_control": 0.039141414141414144,
+        "removed": 0.041666666666666664,
+        "removed_control": 0.8055555555555556,
+        "same_swap": 0.9972222222222222,
+        "different_swap_original": 0.0002525252525252525,
+        "different_swap_donor": 0.9972222222222222
+      },
+      "random": {
+        "decode": 0.05555555555555555,
+        "intact": 0.05555555555555555,
+        "unedited_counter": 0.08585858585858586,
+        "redirect": 0.08207070707070707,
+        "redirect_control": 0.0808080808080808,
+        "removed": 0.08333333333333333,
+        "removed_control": 0.05555555555555555,
+        "same_swap": 0.08888888888888889,
+        "different_swap_original": 0.08282828282828283,
+        "different_swap_donor": 0.08888888888888889
+      },
+      "diagnostic_seconds": 0.10871210000004794,
+      "untied": {
+        "correct": {
+          "single": 71,
+          "seen": 355,
+          "novel": 16
+        },
+        "score_seconds": 0.008974100001069019,
+        "train_seconds": 2.545664299997952,
+        "parameters": 1066250,
+        "checkpoint_bytes": 12820661,
+        "sha256": "22c3bb24c0643abe7fd2d20a6d64583caf483851c68265c5d3d894290b9c72c0"
+      }
+    },
+    {
+      "seed": 105,
+      "lookup": {
+        "correct": {
+          "single": 72,
+          "seen": 360,
+          "novel": 6
+        },
+        "build_and_score_seconds": 0.00022229999922274146,
+        "packed_bytes": 1728,
+        "entries": 432
+      },
+      "joint": {
+        "correct": {
+          "single": 71,
+          "seen": 350,
+          "novel": 22
+        },
+        "score_seconds": 0.01426270000047225,
+        "train_seconds": 3.2761130000017147,
+        "parameters": 1066764,
+        "checkpoint_bytes": 12820354,
+        "sha256": "e32829c3f12cea698862fef7d27412fff487fe0ab9f45e004b17f3331c59755d"
+      },
+      "staged": {
+        "correct": {
+          "single": 71,
+          "seen": 350,
+          "novel": 42
+        },
+        "score_seconds": 0.01838589999897522,
+        "train_seconds": 3.772477999998955,
+        "parameters": 1066764,
+        "checkpoint_bytes": 12820405,
+        "sha256": "5c442b474b513f98381bd40586cba570cd5e9c8238f87287e3832265d3fa28bf"
+      },
+      "trained": {
+        "decode": 1.0,
+        "intact": 0.5833333333333334,
+        "unedited_counter": 0.03787878787878788,
+        "redirect": 0.8926767676767676,
+        "redirect_control": 0.03282828282828283,
+        "removed": 0.05555555555555555,
+        "removed_control": 0.5972222222222222,
+        "same_swap": 0.9722222222222222,
+        "different_swap_original": 0.002525252525252525,
+        "different_swap_donor": 0.9722222222222222
+      },
+      "random": {
+        "decode": 0.16666666666666666,
+        "intact": 0.1111111111111111,
+        "unedited_counter": 0.08080808080808081,
+        "redirect": 0.08585858585858586,
+        "redirect_control": 0.06944444444444445,
+        "removed": 0.05555555555555555,
+        "removed_control": 0.09722222222222221,
+        "same_swap": 0.09166666666666667,
+        "different_swap_original": 0.08257575757575758,
+        "different_swap_donor": 0.09166666666666667
+      },
+      "diagnostic_seconds": 0.11396670000067388,
+      "untied": {
+        "correct": {
+          "single": 71,
+          "seen": 353,
+          "novel": 15
+        },
+        "score_seconds": 0.009648400000514812,
+        "train_seconds": 2.588509700000941,
+        "parameters": 1066250,
+        "checkpoint_bytes": 12820661,
+        "sha256": "6034eb2c01989fd3bac5bfcdc4af61128ddfcf35e7cf45e41c1efe2160d44598"
+      }
+    },
+    {
+      "seed": 106,
+      "lookup": {
+        "correct": {
+          "single": 72,
+          "seen": 360,
+          "novel": 6
+        },
+        "build_and_score_seconds": 0.00021750000087195076,
+        "packed_bytes": 1728,
+        "entries": 432
+      },
+      "joint": {
+        "correct": {
+          "single": 72,
+          "seen": 344,
+          "novel": 25
+        },
+        "score_seconds": 0.012815699999919161,
+        "train_seconds": 3.252828700000464,
+        "parameters": 1066764,
+        "checkpoint_bytes": 12820354,
+        "sha256": "24d20374e572e015b7ae98e9a08b3cb09beef3b72724dfae399fac9eadd5f6c9"
+      },
+      "staged": {
+        "correct": {
+          "single": 72,
+          "seen": 356,
+          "novel": 52
+        },
+        "score_seconds": 0.013283899999805726,
+        "train_seconds": 3.3786323000022094,
+        "parameters": 1066764,
+        "checkpoint_bytes": 12820405,
+        "sha256": "bd66e2e85421ddcf9767c57d8ddf264df231618938a96fde41a288de77877544"
+      },
+      "trained": {
+        "decode": 1.0,
+        "intact": 0.7222222222222222,
+        "unedited_counter": 0.025252525252525252,
+        "redirect": 0.9267676767676768,
+        "redirect_control": 0.026515151515151516,
+        "removed": 0.05555555555555555,
+        "removed_control": 0.7361111111111112,
+        "same_swap": 0.9888888888888889,
+        "different_swap_original": 0.00101010101010101,
+        "different_swap_donor": 0.9888888888888889
+      },
+      "random": {
+        "decode": 0.2222222222222222,
+        "intact": 0.06944444444444445,
+        "unedited_counter": 0.0845959595959596,
+        "redirect": 0.07575757575757576,
+        "redirect_control": 0.05808080808080808,
+        "removed": 0.1111111111111111,
+        "removed_control": 0.05555555555555555,
+        "same_swap": 0.06944444444444445,
+        "different_swap_original": 0.0845959595959596,
+        "different_swap_donor": 0.06944444444444445
+      },
+      "diagnostic_seconds": 0.11284440000054019,
+      "untied": {
+        "correct": {
+          "single": 72,
+          "seen": 347,
+          "novel": 26
+        },
+        "score_seconds": 0.014663800000562333,
+        "train_seconds": 2.6986531000002287,
+        "parameters": 1066250,
+        "checkpoint_bytes": 12820661,
+        "sha256": "3d61d17f010982087197b8c4a6e18dcfc223cea2b98e580d433351dff94b642e"
+      }
+    },
+    {
+      "seed": 107,
+      "lookup": {
+        "correct": {
+          "single": 72,
+          "seen": 360,
+          "novel": 6
+        },
+        "build_and_score_seconds": 0.0002268999996886123,
+        "packed_bytes": 1728,
+        "entries": 432
+      },
+      "joint": {
+        "correct": {
+          "single": 70,
+          "seen": 354,
+          "novel": 13
+        },
+        "score_seconds": 0.013613200000690995,
+        "train_seconds": 3.200768100001369,
+        "parameters": 1066764,
+        "checkpoint_bytes": 12820354,
+        "sha256": "c3f7fdcbdd487c6792391ffc914045cb417c1d9fff55a7b963425e9070a08a0e"
+      },
+      "staged": {
+        "correct": {
+          "single": 71,
+          "seen": 353,
+          "novel": 44
+        },
+        "score_seconds": 0.012446799999452196,
+        "train_seconds": 3.1973497999988467,
+        "parameters": 1066764,
+        "checkpoint_bytes": 12820405,
+        "sha256": "6eaa7ff5efc8d8527a0cd6fe30d7bd005aa7033bb32a8868fed1e488ebe98205"
+      },
+      "trained": {
+        "decode": 0.9722222222222222,
+        "intact": 0.611111111111111,
+        "unedited_counter": 0.03535353535353535,
+        "redirect": 0.8497474747474747,
+        "redirect_control": 0.0404040404040404,
+        "removed": 0.041666666666666664,
+        "removed_control": 0.611111111111111,
+        "same_swap": 0.9805555555555555,
+        "different_swap_original": 0.0017676767676767678,
+        "different_swap_donor": 0.9805555555555555
+      },
+      "random": {
+        "decode": 0.16666666666666666,
+        "intact": 0.05555555555555555,
+        "unedited_counter": 0.08585858585858586,
+        "redirect": 0.07575757575757576,
+        "redirect_control": 0.09217171717171717,
+        "removed": 0.05555555555555555,
+        "removed_control": 0.041666666666666664,
+        "same_swap": 0.07777777777777778,
+        "different_swap_original": 0.08383838383838384,
+        "different_swap_donor": 0.07777777777777778
+      },
+      "diagnostic_seconds": 0.10712510000121256,
+      "untied": {
+        "correct": {
+          "single": 69,
+          "seen": 352,
+          "novel": 16
+        },
+        "score_seconds": 0.00893510000059905,
+        "train_seconds": 2.5257539999984147,
+        "parameters": 1066250,
+        "checkpoint_bytes": 12820661,
+        "sha256": "36bae930bbc61ab999fb038cecf3f8d82030c6c82b991b630324e3dff943d631"
+      }
+    },
+    {
+      "seed": 108,
+      "lookup": {
+        "correct": {
+          "single": 72,
+          "seen": 360,
+          "novel": 6
+        },
+        "build_and_score_seconds": 0.0003195999997842591,
+        "packed_bytes": 1728,
+        "entries": 432
+      },
+      "joint": {
+        "correct": {
+          "single": 72,
+          "seen": 343,
+          "novel": 18
+        },
+        "score_seconds": 0.013144700000339071,
+        "train_seconds": 4.103314299998601,
+        "parameters": 1066764,
+        "checkpoint_bytes": 12820354,
+        "sha256": "7b31428333f80e0a5b72871b379641b0c12dca64c688089f8d99ce0ba9fb8b7b"
+      },
+      "staged": {
+        "correct": {
+          "single": 71,
+          "seen": 354,
+          "novel": 49
+        },
+        "score_seconds": 0.013821300000927295,
+        "train_seconds": 4.012897900000098,
+        "parameters": 1066764,
+        "checkpoint_bytes": 12820405,
+        "sha256": "db3114e599fcc3e463c3a316ccc0b549507ec2d4820a09a5a1130801929fc15b"
+      },
+      "trained": {
+        "decode": 1.0,
+        "intact": 0.6805555555555556,
+        "unedited_counter": 0.02904040404040404,
+        "redirect": 0.8876262626262627,
+        "redirect_control": 0.03156565656565657,
+        "removed": 0.05555555555555555,
+        "removed_control": 0.6666666666666666,
+        "same_swap": 0.9833333333333333,
+        "different_swap_original": 0.0015151515151515152,
+        "different_swap_donor": 0.9833333333333333
+      },
+      "random": {
+        "decode": 0.041666666666666664,
+        "intact": 0.1111111111111111,
+        "unedited_counter": 0.0808080808080808,
+        "redirect": 0.09595959595959597,
+        "redirect_control": 0.08838383838383838,
+        "removed": 0.06944444444444445,
+        "removed_control": 0.1388888888888889,
+        "same_swap": 0.08333333333333333,
+        "different_swap_original": 0.08333333333333334,
+        "different_swap_donor": 0.08333333333333333
+      },
+      "diagnostic_seconds": 0.13056030000007013,
+      "untied": {
+        "correct": {
+          "single": 72,
+          "seen": 352,
+          "novel": 19
+        },
+        "score_seconds": 0.009427200000573066,
+        "train_seconds": 3.405933500000174,
+        "parameters": 1066250,
+        "checkpoint_bytes": 12820661,
+        "sha256": "ce2e8fd08fbb60cea16fc9059338c22065c9aba14be29872327731062092856b"
+      }
+    },
+    {
+      "seed": 109,
+      "lookup": {
+        "correct": {
+          "single": 72,
+          "seen": 360,
+          "novel": 6
+        },
+        "build_and_score_seconds": 0.0002167999991797842,
+        "packed_bytes": 1728,
+        "entries": 432
+      },
+      "joint": {
+        "correct": {
+          "single": 72,
+          "seen": 348,
+          "novel": 11
+        },
+        "score_seconds": 0.014028900000994327,
+        "train_seconds": 3.8657300000013493,
+        "parameters": 1066764,
+        "checkpoint_bytes": 12820354,
+        "sha256": "fe0ac57f34677c51d54d557ddff092460bc020e6c79ad4821b1b052a0db6a400"
+      },
+      "staged": {
+        "correct": {
+          "single": 70,
+          "seen": 335,
+          "novel": 29
+        },
+        "score_seconds": 0.012640599999940605,
+        "train_seconds": 4.159512000001996,
+        "parameters": 1066764,
+        "checkpoint_bytes": 12820405,
+        "sha256": "81558e6bbc36071a0ffee1cac9fb80b7b06e17228364d5ac444064667f314c5a"
+      },
+      "trained": {
+        "decode": 0.9583333333333333,
+        "intact": 0.4027777777777778,
+        "unedited_counter": 0.054292929292929296,
+        "redirect": 0.7462121212121212,
+        "redirect_control": 0.06060606060606061,
+        "removed": 0.041666666666666664,
+        "removed_control": 0.4027777777777778,
+        "same_swap": 0.9305555555555556,
+        "different_swap_original": 0.006313131313131313,
+        "different_swap_donor": 0.9305555555555556
+      },
+      "random": {
+        "decode": 0.05555555555555555,
+        "intact": 0.1111111111111111,
+        "unedited_counter": 0.0808080808080808,
+        "redirect": 0.07954545454545454,
+        "redirect_control": 0.08838383838383838,
+        "removed": 0.09722222222222221,
+        "removed_control": 0.08333333333333333,
+        "same_swap": 0.07777777777777778,
+        "different_swap_original": 0.08383838383838384,
+        "different_swap_donor": 0.07777777777777778
+      },
+      "diagnostic_seconds": 0.10641109999960463,
+      "untied": {
+        "correct": {
+          "single": 72,
+          "seen": 340,
+          "novel": 13
+        },
+        "score_seconds": 0.009326100000180304,
+        "train_seconds": 2.737851799996861,
+        "parameters": 1066250,
+        "checkpoint_bytes": 12820661,
+        "sha256": "5842378fefb2fa6a3d2a2335a987817af945865a457e79e633ef63f4370322b7"
+      }
+    },
+    {
+      "seed": 110,
+      "lookup": {
+        "correct": {
+          "single": 72,
+          "seen": 360,
+          "novel": 6
+        },
+        "build_and_score_seconds": 0.00022389999867300503,
+        "packed_bytes": 1728,
+        "entries": 432
+      },
+      "joint": {
+        "correct": {
+          "single": 68,
+          "seen": 336,
+          "novel": 9
+        },
+        "score_seconds": 0.018241400000988506,
+        "train_seconds": 3.4553408000010677,
+        "parameters": 1066764,
+        "checkpoint_bytes": 12820354,
+        "sha256": "b912684c3bfc09bdbea29869b09dca25733ef6ef92c97686530188e8d3a462dc"
+      },
+      "staged": {
+        "correct": {
+          "single": 68,
+          "seen": 355,
+          "novel": 35
+        },
+        "score_seconds": 0.013918700000431272,
+        "train_seconds": 3.4880666000008205,
+        "parameters": 1066764,
+        "checkpoint_bytes": 12820405,
+        "sha256": "5cde5fce2df2a04f08cb7d5fde928e67b3d1f24ad84c5366baa8213cae731701"
+      },
+      "trained": {
+        "decode": 1.0,
+        "intact": 0.4861111111111111,
+        "unedited_counter": 0.04671717171717172,
+        "redirect": 0.8497474747474747,
+        "redirect_control": 0.04419191919191919,
+        "removed": 0.041666666666666664,
+        "removed_control": 0.4861111111111111,
+        "same_swap": 0.9861111111111112,
+        "different_swap_original": 0.0012626262626262625,
+        "different_swap_donor": 0.9861111111111112
+      },
+      "random": {
+        "decode": 0.013888888888888888,
+        "intact": 0.041666666666666664,
+        "unedited_counter": 0.08712121212121213,
+        "redirect": 0.07196969696969696,
+        "redirect_control": 0.07449494949494949,
+        "removed": 0.06944444444444445,
+        "removed_control": 0.041666666666666664,
+        "same_swap": 0.06111111111111111,
+        "different_swap_original": 0.08535353535353535,
+        "different_swap_donor": 0.06111111111111111
+      },
+      "diagnostic_seconds": 0.10855369999990216,
+      "untied": {
+        "correct": {
+          "single": 71,
+          "seen": 353,
+          "novel": 11
+        },
+        "score_seconds": 0.01381509999919217,
+        "train_seconds": 2.7315895999981876,
+        "parameters": 1066250,
+        "checkpoint_bytes": 12820661,
+        "sha256": "edcb13f9ccbdeebbd99eeac76a83f5b3f6b7f81de069eec697f4637f90473a21"
+      }
+    }
+  ]
+}
