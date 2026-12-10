@@ -1,0 +1,30 @@
+"""Reviewed study adapters. New studies must specify their own evidence checks."""
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Callable
+
+from .p03 import summarize
+
+
+@dataclass(frozen=True)
+class Study:
+    name: str
+    package: str
+    folder: Path
+    summary: Callable
+    archived: bool = False
+
+    @property
+    def protocol(self):
+        return Path("research") / f"{self.name}-protocol.md"
+
+    @property
+    def choices(self):
+        return Path("research") / f"{self.name}-choices.json"
+
+    @property
+    def archive(self):
+        return Path("research") / f"{self.name}.json"
+
+
+STUDIES = {"H4-P03": Study("H4-P03", "combined", Path("runs/P03"), summarize, True)}
