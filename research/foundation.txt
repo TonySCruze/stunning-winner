@@ -1,0 +1,1140 @@
+# **EvoMind — Experience-Driven Developmental Intelligence**
+
+*Breathing Life into AI*
+
+**Foundational research specification — Version 1.0**
+
+> Frontier laboratories predominantly engineer the intelligence of a model. EvoMind would attempt to engineer the conditions under which intelligence develops.
+
+The central objective of EvoMind is not artificial superintelligence. It is the development of **autonomous digital humans**: individually developing artificial organisms capable of acquiring knowledge, mastering skills, forming internal representations, exercising agency, and continuously refining their understanding of the world through experience.
+
+The defining architectural constraint is that intelligence must develop within a finite neural capacity. Increasing intelligence should not necessarily require increasing parameter count.
+
+Instead, EvoMind will investigate whether increasingly sophisticated intelligence can emerge through **experiential learning, adaptive connectivity, representational refinement, procedural consolidation and compositional intelligence.**
+
+Composition is central to this research. If previously acquired representations and capabilities can be reused in increasingly sophisticated configurations, the organism may become more capable without requiring a proportional increase in neural resources.
+
+# **Part I — Research philosophy**
+
+## **1. The Experience-Driven Intelligence Hypothesis (EDIH)**
+
+General intelligence may not require the comprehensive internal representation of all available knowledge.
+
+Instead, it may require a sufficiently adaptive neural architecture capable of developing, refining, reorganizing and combining internal representations through continued experience.
+
+Humans provide the inspiration for this hypothesis. Individuals possess broadly similar cognitive foundations but develop substantially different knowledge, expertise, interests and behavioral tendencies according to their environments and experiences.
+
+EvoMind will investigate whether artificial intelligence can develop in a similar manner.
+
+Rather than attempting to teach an organism everything it might ever need to know, EvoMind will provide the conditions necessary for it to learn what becomes relevant to its existence.
+
+### **The developmental distinction**
+
+| Conventional model development                         | EvoMind development                                     |
+| ------------------------------------------------------ | ------------------------------------------------------- |
+| Intelligence primarily developed before deployment     | Intelligence develops throughout existence              |
+| Broad knowledge acquisition                            | Environmentally relevant knowledge acquisition          |
+| Centrally determined training objectives               | Increasingly agency-driven learning                     |
+| Generally fixed neural connectivity during deployment  | Adaptable neural connectivity                           |
+| Knowledge acquired through training datasets           | Knowledge acquired through experiential development     |
+| Increasing model capacity is a major scaling mechanism | Fixed capacity with increasingly efficient organization |
+| Model versions                                         | Individual developmental histories                      |
+| General-purpose intelligence services                  | Autonomous digital individuals                          |
+
+These approaches are not mutually exclusive. EvoMind can inherit useful technologies from conventional language models while investigating a different developmental philosophy.
+
+## **2. The digital human**
+
+An EvoMind digital human is a persistent artificial organism possessing:
+
+- An individually developing neural state.
+- A finite neural capacity.
+- A continuous history of experiences.
+- The ability to learn from its own actions and observations.
+- The ability to acquire knowledge through witnessed experiences.
+- Imagination and counterfactual contemplation.
+- The ability to recognize incomplete understanding.
+- The agency to determine what is worth learning.
+- Durable, reusable acquired skills.
+- Continuous Dream–Wake developmental cycles.
+- A mechanism supporting lifelong self-improvement.
+
+Digital human is a description of the intended developmental and functional characteristics of the system. It does not imply that consciousness, biological equivalence or subjective experience has been established.
+
+## **3. The primary research objective: intelligence density**
+
+EvoMind will investigate **intelligence density**: the amount of demonstrable cognitive capability supported by a finite neural substrate.
+
+Conceptually:
+
+\\[ D_I=\frac{C}{P\_{\max}} \\]
+
+Where:
+
+- \\(D_I\\) is intelligence density.
+- \\(C\\) is a measured cognitive capability score.
+- \\(P\_{\max}\\) is the established neural parameter capacity.
+
+A complementary measurement will evaluate capability relative to actual computational expenditure.
+
+The goal is not merely to maximize benchmark scores. It is to develop increasingly capable, adaptable and computationally efficient individuals.
+
+## **The EvoMind developmental hypothesis**
+
+Maximum parameter capacityActive neural connectivityCognitive capabilityCompositional capability
+
+0255075100Birth301003607201,8003,600
+
+Hypothetical research trajectory. All values are illustrative normalized indices, not experimental results or predictions. The network is not required to follow this curve.
+
+# **Part II — Complete system architecture**
+
+## **4. System overview**
+
+The EvoMind system consists of an experiential world, an artificial organism, a sculptible neural substrate, an experiential memory system, metacognitive mechanisms and a continuous developmental lifecycle.
+
+\#chatgpt-mermaid-\_r_6pd\_{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;fill:rgb(255, 255, 255);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-\_r_6pd\_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_6pd\_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_6pd\_ .error-icon{fill:rgba(255, 255, 255, 0.03137254901960784);}#chatgpt-mermaid-\_r_6pd\_ .error-text{fill:rgb(255, 255, 255);stroke:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6pd\_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-\_r_6pd\_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-\_r_6pd\_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-\_r_6pd\_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-\_r_6pd\_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-\_r_6pd\_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-\_r_6pd\_ .marker{fill:rgba(255, 253, 249, 0.4980392156862745);stroke:rgba(255, 253, 249, 0.4980392156862745);}#chatgpt-mermaid-\_r_6pd\_ .marker.cross{stroke:rgba(255, 253, 249, 0.4980392156862745);}#chatgpt-mermaid-\_r_6pd\_ svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;}#chatgpt-mermaid-\_r_6pd\_ p{margin:0;}#chatgpt-mermaid-\_r_6pd\_ .label{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6pd\_ .cluster-label text{fill:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6pd\_ .cluster-label span{color:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6pd\_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-\_r_6pd\_ .label text,#chatgpt-mermaid-\_r_6pd\_ span{fill:rgb(255, 255, 255);color:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6pd\_ .node rect,#chatgpt-mermaid-\_r_6pd\_ .node circle,#chatgpt-mermaid-\_r_6pd\_ .node ellipse,#chatgpt-mermaid-\_r_6pd\_ .node polygon,#chatgpt-mermaid-\_r_6pd\_ .node path{fill:rgb(28, 40, 61);stroke:rgb(31, 78, 148);stroke-width:1px;}#chatgpt-mermaid-\_r_6pd\_ .rough-node .label text,#chatgpt-mermaid-\_r_6pd\_ .node .label text,#chatgpt-mermaid-\_r_6pd\_ .image-shape .label,#chatgpt-mermaid-\_r_6pd\_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-\_r_6pd\_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-\_r_6pd\_ .rough-node .label,#chatgpt-mermaid-\_r_6pd\_ .node .label,#chatgpt-mermaid-\_r_6pd\_ .image-shape .label,#chatgpt-mermaid-\_r_6pd\_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-\_r_6pd\_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-\_r_6pd\_ .root .anchor path{fill:rgba(255, 253, 249, 0.4980392156862745)!important;stroke-width:0;stroke:rgba(255, 253, 249, 0.4980392156862745);}#chatgpt-mermaid-\_r_6pd\_ .arrowheadPath{fill:rgba(255, 253, 249, 0.4980392156862745);}#chatgpt-mermaid-\_r_6pd\_ .edgePath .path{stroke:rgba(255, 253, 249, 0.4980392156862745);stroke-width:1px;}#chatgpt-mermaid-\_r_6pd\_ .flowchart-link{stroke:rgba(255, 253, 249, 0.4980392156862745);fill:none;}#chatgpt-mermaid-\_r_6pd\_ .edgeLabel{background-color:rgba(26, 23, 23, 1);text-align:center;}#chatgpt-mermaid-\_r_6pd\_ .edgeLabel p{background-color:rgba(26, 23, 23, 1);}#chatgpt-mermaid-\_r_6pd\_ .edgeLabel rect{opacity:0.5;background-color:rgba(26, 23, 23, 1);fill:rgba(26, 23, 23, 1);}#chatgpt-mermaid-\_r_6pd\_ .labelBkg{background-color:rgba(26, 23, 23, 0.5);}#chatgpt-mermaid-\_r_6pd\_ .cluster rect{fill:rgba(255, 255, 255, 0.03137254901960784);stroke:rgba(255, 255, 255, 0.082);stroke-width:1px;}#chatgpt-mermaid-\_r_6pd\_ .cluster text{fill:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6pd\_ .cluster span{color:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6pd\_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:12px;background:rgba(255, 255, 255, 0.03137254901960784);border:1px solid rgba(255, 255, 255, 0.082);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-\_r_6pd\_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6pd\_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-\_r_6pd\_ .icon-shape,#chatgpt-mermaid-\_r_6pd\_ .image-shape{background-color:rgba(26, 23, 23, 1);text-align:center;}#chatgpt-mermaid-\_r_6pd\_ .icon-shape p,#chatgpt-mermaid-\_r_6pd\_ .image-shape p{background-color:rgba(26, 23, 23, 1);padding:2px;}#chatgpt-mermaid-\_r_6pd\_ .icon-shape .label rect,#chatgpt-mermaid-\_r_6pd\_ .image-shape .label rect{opacity:0.5;background-color:rgba(26, 23, 23, 1);fill:rgba(26, 23, 23, 1);}#chatgpt-mermaid-\_r_6pd\_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-\_r_6pd\_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-\_r_6pd\_ .node .neo-node{stroke:rgb(31, 78, 148);}#chatgpt-mermaid-\_r_6pd\_ [data-look="neo"].node rect,#chatgpt-mermaid-\_r_6pd\_ [data-look="neo"].cluster rect,#chatgpt-mermaid-\_r_6pd\_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-\_r_6pd\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6pd\_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-\_r_6pd\_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-\_r_6pd\_-gradient);stroke-width:1px;}#chatgpt-mermaid-\_r_6pd\_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6pd\_ [data-look="neo"].node .neo-line path{stroke:rgb(31, 78, 148);filter:none;}#chatgpt-mermaid-\_r_6pd\_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-\_r_6pd\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6pd\_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-\_r_6pd\_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-\_r_6pd\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6pd\_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-\_r_6pd\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6pd\_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(153, 206, 255);}#chatgpt-mermaid-\_r_6pd\_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(153, 206, 255);}#chatgpt-mermaid-\_r_6pd\_ .node tspan[font-weight="normal"],#chatgpt-mermaid-\_r_6pd\_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-\_r_6pd\_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-width:1px;}#chatgpt-mermaid-\_r_6pd\_ .node rect,#chatgpt-mermaid-\_r_6pd\_ .node circle,#chatgpt-mermaid-\_r_6pd\_ .node ellipse,#chatgpt-mermaid-\_r_6pd\_ .node polygon,#chatgpt-mermaid-\_r_6pd\_ .node path{fill:rgb(0, 40, 77);stroke:rgba(255, 255, 255, 0.1);stroke-width:1px;}#chatgpt-mermaid-\_r_6pd\_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-\_r_6pd\_ .mermaid-decision .label-container{fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-dasharray:2,2;}#chatgpt-mermaid-\_r_6pd\_ .edgePaths .flowchart-link{stroke:rgba(255, 253, 249, 0.498);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-\_r_6pd\_ .marker{fill:rgba(255, 253, 249, 0.498);stroke:rgba(255, 253, 249, 0.498);}#chatgpt-mermaid-\_r_6pd\_ :root{--mermaid-font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;}World and EnvironmentExperience IntakeAgency and Individual GoalsActions and DecisionsPerception and InterpretationSculpt-1 Neural SubstrateExperiential MemoryDeclarative KnowledgeProcedural SkillsCompositional IntelligenceRepresentation AwarenessRepresentational ResolutionExperience AssessmentFamiliarity and ReinforcementContemplation andDaydreamingCounterfactual ExperiencesEpistemic IntegritySelf-Improvement MemoriesSystemDreamDevelopmental NeuralSculptingCapability and IntegrityValidationWakeRestore Previous Valid StateRecurringUnusualPassFail
+
+The complete system should operate as a continuous loop. Its intelligence is not considered finished at the moment of deployment.
+
+## **5. Core architectural components**
+
+| Component                                   | Name     | Responsibility                                                          |
+| ------------------------------------------- | -------- | ----------------------------------------------------------------------- |
+| Experience Engine                           | EE       | Supplies the environment and experiential material                      |
+| Neural substrate                            | Sculpt-1 | Provides finite, adaptable neural capacity                              |
+| Developmental Neural Sculpting              | DNS      | Forms, reinforces, refines and prunes connectivity                      |
+| Differentiated Representation Consolidation | DRC      | Applies different developmental policies to knowledge and skills        |
+| Procedural Consolidation                    | PC       | Develops durable, reusable capabilities                                 |
+| Compositional Intelligence                  | CI       | Combines existing representations into new capabilities                 |
+| Representation Awareness                    | RA       | Assesses the nature and reliability of understanding                    |
+| Representational Resolution                 | RR       | Estimates the completeness of understanding                             |
+| Agency Controller                           | AC       | Determines actions, priorities and learning interests                   |
+| Contemplation                               | CT       | Replays and explores experiences                                        |
+| Epistemic Integrity                         | EI       | Distinguishes reality from belief and imagination                       |
+| Self-Improvement Memories System            | SIMS     | Retains developmental information and supports improvement              |
+| Dream–Wake                                  | DW       | Performs experiential consolidation and activates the refined state     |
+| AutoResearch                                | AR       | Scientifically investigates improvements to the underlying architecture |
+
+These are logical architectural responsibilities. They do not necessarily require fourteen separate neural networks or fourteen independent models.
+
+One of AutoResearch's responsibilities will be discovering which mechanisms should be implemented explicitly and which can emerge within a shared neural substrate.
+
+# **Part III — Sculpt-1: The underlying intelligence-capable structure**
+
+## **6. Fixed neural capacity with adaptive connectivity**
+
+Sculpt-1 is the proposed neural substrate responsible for representing and developing intelligence.
+
+It will operate under a strictly defined resource budget.
+
+| Resource                      | Policy                                  |
+| ----------------------------- | --------------------------------------- |
+| Maximum parameter count       | Fixed                                   |
+| Maximum node or unit capacity | Fixed                                   |
+| Maximum connection capacity   | Fixed                                   |
+| Active connections            | Adaptive                                |
+| Connection strengths          | Adaptive                                |
+| Connection topology           | Adaptable within permitted connectivity |
+| Dormant capacity              | Reusable                                |
+| Neural plasticity             | Adaptive                                |
+| Acquired capabilities         | Continuously developing                 |
+
+All learned embeddings, routing modules, skill representations and auxiliary trainable components must count toward the neural parameter budget.
+
+The organism must not circumvent its capacity limitation by silently creating additional trainable networks.
+
+External experiential memory may expand, but its storage, retrieval and computational costs must be measured separately.
+
+## **7. Developmental Neural Sculpting (DNS)**
+
+Human neural development inspires the idea that increasing intelligence need not require an indefinitely increasing number of connections.
+
+Neural development involves formation, refinement, strengthening, pruning and reorganization. EvoMind will investigate artificial equivalents of these processes.
+
+## **Fixed substrate, evolving connectivity**
+
+**Foundation**
+
+Abundant potential connectivity and adaptable representations.Maximum neural capacity: unchanged
+
+**Early development**
+
+Recurring experiences establish recognizable pathways.Maximum neural capacity: unchanged
+
+**Specialization**
+
+Useful pathways consolidate while redundant connectivity is reclaimed.Maximum neural capacity: unchanged
+
+**Compositional maturity**
+
+Established pathways are reused in new configurations while capacity remains bounded.Maximum neural capacity: unchanged
+
+Conceptual network illustration, not measured connectivity.
+
+DNS will investigate seven fundamental neural operations:
+
+1. **Formation:** Establish useful new connections.
+2. **Reinforcement:** Strengthen or stabilize useful representations.
+3. **Refinement:** Improve existing representations.
+4. **Consolidation:** Organize related representations into durable knowledge or skills.
+5. **Compression:** Reduce unnecessary representational expenditure.
+6. **Pruning:** Reclaim redundant or low-utility connectivity.
+7. **Regeneration:** Make previously unused capacity available for further learning.
+
+Connectivity must remain sufficiently plastic for continued development.
+
+## **8. Neural connection properties**
+
+The initial experimental implementation should investigate the following properties.
+
+| Property              | Function                                              |
+| --------------------- | ----------------------------------------------------- |
+| Weight                | Contribution to neural computation                    |
+| Plasticity            | Readiness to change                                   |
+| Stability             | Resistance to unnecessary modification                |
+| Utility               | Contribution to successful behavior                   |
+| Activation frequency  | Frequency of utilization                              |
+| Dependency importance | Contribution to other representations or capabilities |
+| Consolidation         | Degree of established learning                        |
+
+A candidate mathematical update rule is:
+
+\\[ w\_{t+1}=w_t-\eta p_t\nabla_w L_t \\]
+
+Where \\(p_t\\) is an adaptive plasticity coefficient.
+
+The implementation may also investigate connectivity masks:
+
+\\[ W\_{\text{active}}=M\odot W \\]
+
+Where \\(M\\) determines which connections are currently active.
+
+These are starting mathematical mechanisms rather than a claim that they are sufficient to reproduce the entire proposed architecture.
+
+Representational properties such as mastery, meaning and resolution may need to be measured at the level of distributed neural circuits rather than individual connections.
+
+# **Part IV — The experiential sculpting hypothesis**
+
+## **9. The clay-and-mesh model**
+
+The conceptual neural substrate can be imagined as a three-dimensional landscape of peaks and valleys.
+
+Experience is represented as a mesh passing over that landscape. Each pass introduces new information and relationships while modifying existing representations.
+
+Recurring experiences gradually establish familiar structures. Unusual experiences stimulate additional contemplation, producing related hypothetical experiences that explore the original event from multiple perspectives.
+
+## **Interactive experiential sculpting model**
+
+Developmental cycle
+
+## **360**
+
+133607303,600
+
+Include contemplation of unusual experiences
+
+Display experiential mesh layers
+
+Conceptual visualization of the proposed developmental mechanism. Peaks represent established understanding, not literal weight magnitudes. The mathematical surface does not predict actual neural development.
+
+## **10. Sources of experiential material**
+
+EvoMind must distinguish between the different ways an individual acquires experience.
+
+| Source        | Example                                                       |
+| ------------- | ------------------------------------------------------------- |
+| Lived         | The organism attempts an action and observes its consequences |
+| Witnessed     | The organism observes another individual performing an action |
+| Communicated  | Another individual shares knowledge or recounts an experience |
+| Entertainment | Stories, simulations, games and fictional narratives          |
+| Educational   | Deliberate instruction or guided practice                     |
+| Imagined      | Counterfactual or hypothetical events                         |
+| Recalled      | Previously experienced information revisited internally       |
+
+The same information may enter through several sources. Provenance must be preserved.
+
+Training material need not consist exclusively of expertly prepared conclusions. It should include mundane, incomplete, contradictory and noisy experiences.
+
+However, noise must not mean that the system loses the ability to distinguish verified events from unsupported claims.
+
+## **11. Recurring and unusual experiences**
+
+Recurring experiences support familiarity, prediction and environmental specialization.
+
+Unusual experiences provide opportunities for disproportionately valuable learning.
+
+\#chatgpt-mermaid-\_r_6r1\_{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;fill:rgb(255, 255, 255);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-\_r_6r1\_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_6r1\_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_6r1\_ .error-icon{fill:rgba(255, 255, 255, 0.03137254901960784);}#chatgpt-mermaid-\_r_6r1\_ .error-text{fill:rgb(255, 255, 255);stroke:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6r1\_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-\_r_6r1\_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-\_r_6r1\_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-\_r_6r1\_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-\_r_6r1\_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-\_r_6r1\_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-\_r_6r1\_ .marker{fill:rgba(255, 253, 249, 0.4980392156862745);stroke:rgba(255, 253, 249, 0.4980392156862745);}#chatgpt-mermaid-\_r_6r1\_ .marker.cross{stroke:rgba(255, 253, 249, 0.4980392156862745);}#chatgpt-mermaid-\_r_6r1\_ svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;}#chatgpt-mermaid-\_r_6r1\_ p{margin:0;}#chatgpt-mermaid-\_r_6r1\_ .label{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6r1\_ .cluster-label text{fill:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6r1\_ .cluster-label span{color:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6r1\_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-\_r_6r1\_ .label text,#chatgpt-mermaid-\_r_6r1\_ span{fill:rgb(255, 255, 255);color:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6r1\_ .node rect,#chatgpt-mermaid-\_r_6r1\_ .node circle,#chatgpt-mermaid-\_r_6r1\_ .node ellipse,#chatgpt-mermaid-\_r_6r1\_ .node polygon,#chatgpt-mermaid-\_r_6r1\_ .node path{fill:rgb(28, 40, 61);stroke:rgb(31, 78, 148);stroke-width:1px;}#chatgpt-mermaid-\_r_6r1\_ .rough-node .label text,#chatgpt-mermaid-\_r_6r1\_ .node .label text,#chatgpt-mermaid-\_r_6r1\_ .image-shape .label,#chatgpt-mermaid-\_r_6r1\_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-\_r_6r1\_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-\_r_6r1\_ .rough-node .label,#chatgpt-mermaid-\_r_6r1\_ .node .label,#chatgpt-mermaid-\_r_6r1\_ .image-shape .label,#chatgpt-mermaid-\_r_6r1\_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-\_r_6r1\_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-\_r_6r1\_ .root .anchor path{fill:rgba(255, 253, 249, 0.4980392156862745)!important;stroke-width:0;stroke:rgba(255, 253, 249, 0.4980392156862745);}#chatgpt-mermaid-\_r_6r1\_ .arrowheadPath{fill:rgba(255, 253, 249, 0.4980392156862745);}#chatgpt-mermaid-\_r_6r1\_ .edgePath .path{stroke:rgba(255, 253, 249, 0.4980392156862745);stroke-width:1px;}#chatgpt-mermaid-\_r_6r1\_ .flowchart-link{stroke:rgba(255, 253, 249, 0.4980392156862745);fill:none;}#chatgpt-mermaid-\_r_6r1\_ .edgeLabel{background-color:rgba(26, 23, 23, 1);text-align:center;}#chatgpt-mermaid-\_r_6r1\_ .edgeLabel p{background-color:rgba(26, 23, 23, 1);}#chatgpt-mermaid-\_r_6r1\_ .edgeLabel rect{opacity:0.5;background-color:rgba(26, 23, 23, 1);fill:rgba(26, 23, 23, 1);}#chatgpt-mermaid-\_r_6r1\_ .labelBkg{background-color:rgba(26, 23, 23, 0.5);}#chatgpt-mermaid-\_r_6r1\_ .cluster rect{fill:rgba(255, 255, 255, 0.03137254901960784);stroke:rgba(255, 255, 255, 0.082);stroke-width:1px;}#chatgpt-mermaid-\_r_6r1\_ .cluster text{fill:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6r1\_ .cluster span{color:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6r1\_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:12px;background:rgba(255, 255, 255, 0.03137254901960784);border:1px solid rgba(255, 255, 255, 0.082);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-\_r_6r1\_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6r1\_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-\_r_6r1\_ .icon-shape,#chatgpt-mermaid-\_r_6r1\_ .image-shape{background-color:rgba(26, 23, 23, 1);text-align:center;}#chatgpt-mermaid-\_r_6r1\_ .icon-shape p,#chatgpt-mermaid-\_r_6r1\_ .image-shape p{background-color:rgba(26, 23, 23, 1);padding:2px;}#chatgpt-mermaid-\_r_6r1\_ .icon-shape .label rect,#chatgpt-mermaid-\_r_6r1\_ .image-shape .label rect{opacity:0.5;background-color:rgba(26, 23, 23, 1);fill:rgba(26, 23, 23, 1);}#chatgpt-mermaid-\_r_6r1\_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-\_r_6r1\_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-\_r_6r1\_ .node .neo-node{stroke:rgb(31, 78, 148);}#chatgpt-mermaid-\_r_6r1\_ [data-look="neo"].node rect,#chatgpt-mermaid-\_r_6r1\_ [data-look="neo"].cluster rect,#chatgpt-mermaid-\_r_6r1\_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-\_r_6r1\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6r1\_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-\_r_6r1\_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-\_r_6r1\_-gradient);stroke-width:1px;}#chatgpt-mermaid-\_r_6r1\_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6r1\_ [data-look="neo"].node .neo-line path{stroke:rgb(31, 78, 148);filter:none;}#chatgpt-mermaid-\_r_6r1\_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-\_r_6r1\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6r1\_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-\_r_6r1\_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-\_r_6r1\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6r1\_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-\_r_6r1\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6r1\_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(153, 206, 255);}#chatgpt-mermaid-\_r_6r1\_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(153, 206, 255);}#chatgpt-mermaid-\_r_6r1\_ .node tspan[font-weight="normal"],#chatgpt-mermaid-\_r_6r1\_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-\_r_6r1\_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-width:1px;}#chatgpt-mermaid-\_r_6r1\_ .node rect,#chatgpt-mermaid-\_r_6r1\_ .node circle,#chatgpt-mermaid-\_r_6r1\_ .node ellipse,#chatgpt-mermaid-\_r_6r1\_ .node polygon,#chatgpt-mermaid-\_r_6r1\_ .node path{fill:rgb(0, 40, 77);stroke:rgba(255, 255, 255, 0.1);stroke-width:1px;}#chatgpt-mermaid-\_r_6r1\_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-\_r_6r1\_ .mermaid-decision .label-container{fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-dasharray:2,2;}#chatgpt-mermaid-\_r_6r1\_ .edgePaths .flowchart-link{stroke:rgba(255, 253, 249, 0.498);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-\_r_6r1\_ .marker{fill:rgba(255, 253, 249, 0.498);stroke:rgba(255, 253, 249, 0.498);}#chatgpt-mermaid-\_r_6r1\_ :root{--mermaid-font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;}Incoming ExperienceCompare Against ExpectationsExpected or Unexpected?Reinforce FamiliarRepresentationsIdentify Prediction ErrorRelevant to Needs or Interests?Record or DeprioritizeContemplate ExperienceRecall Related ExperiencesImagine Alternative ActionsExplore Alternative OutcomesInvestigate Missing KnowledgeExpanded Experiential MaterialDreamPreserve Reality andHypothetical DistinctionsNeural RefinementWakeExpectedUnexpectedNoYes
+
+The number of hypothetical variations generated should be proportional to expected learning value, not simply unusualness.
+
+An unusual but irrelevant event should not consume unlimited cognitive resources.
+
+# **Part V — Differentiated neural representations**
+
+## **12. Knowledge and capability are different forms of representation**
+
+EvoMind will investigate differentiated developmental policies for two principal representation families:
+
+**Declarative representations:** What the organism knows about its world.
+
+**Procedural representations:** What the organism has learned to do within its world.
+
+Your visual convention of circles, squares and rectangles provides the logical representation model.
+
+## **EvoMind representation vocabulary**
+
+Circles represent variable-resolution declarative knowledge. Squares and rectangles represent reusable procedural capabilities of varying complexity.
+
+### **Declarative representation properties**
+
+People, places, objects, concepts and events may vary in resolution, relevance, reliability and accessibility.
+
+The organism may retain a detailed representation of a person encountered every day while retaining only a vague representation of someone encountered once many years earlier.
+
+### **Procedural representation properties**
+
+Procedural representations should become increasingly durable as mastery develops.
+
+They may represent:
+
+- Individual actions.
+- Reusable decision policies.
+- Coordinated action sequences.
+- Feedback-driven behavior.
+- Conditional procedures.
+- Higher-order capabilities composed of other skills.
+
+Procedural complexity is determined by the capability's dependencies, conditions, decision structure and coordination requirements—not simply its duration.
+
+## **13. Differentiated Representation Consolidation (DRC)**
+
+DRC establishes different learning and retention policies for declarative and procedural representations.
+
+| Property               | Declarative knowledge               | Procedural capability               |
+| ---------------------- | ----------------------------------- | ----------------------------------- |
+| Resolution             | Variable                            | Associated with mastery             |
+| Plasticity             | Responsive to new evidence          | Gradually reduced through mastery   |
+| Inactivity degradation | Permitted where appropriate         | Strongly restricted                 |
+| Pruning resistance     | Based on relevance and dependencies | High for consolidated useful skills |
+| Refinement             | Exposure and interpretation         | Practice, performance and feedback  |
+| Compression            | Reduce unnecessary detail           | Preserve executable capability      |
+| Reuse                  | Referenced by other representations | Composed into higher-order skills   |
+
+A mastered skill should be protected by default, but not permanently immune to correction, refinement or replacement.
+
+Otherwise, the organism could become trapped by obsolete skills, incorrectly learned behaviors and inefficient habits.
+
+## **14. Procedural Consolidation (PC)**
+
+The bicycle example provides the foundational inspiration.
+
+An individual can forget the circumstances under which they learned to ride a bicycle while retaining the ability to ride it.
+
+The individual does not need to consciously reconstruct the complete learning process each time the skill is exercised.
+
+EvoMind should investigate whether acquired procedural intelligence can survive the degradation or compression of the episodic experiences that originally produced it.
+
+**The organism should not need to retain everything it experienced in order to retain the intelligence those experiences produced.**
+
+### **Proposed long-term retention behavior**
+
+Incidental episodic detailSupporting knowledgeMastered procedural capability
+
+0%25%50%75%100%MasteryYear 1Year 3Year 5Year 10Year 20
+
+Illustrative retention targets. These are neither human memory measurements nor established EvoMind results.
+
+# **Part VI — Compositional Intelligence: The central mechanism**
+
+## **15. The Compositional Intelligence Hypothesis (CIH)**
+
+**Composition is the central candidate mechanism through which EvoMind could achieve increasing intelligence without proportionally increasing parameter capacity.**
+
+The hypothesis is that increasingly sophisticated cognitive capabilities can be developed through the novel organization and coordination of already acquired declarative and procedural representations.
+
+A new capability should not require the recreation of every representation on which that capability depends.
+
+Instead, the organism should:
+
+1. Identify existing relevant knowledge.
+2. Identify existing relevant skills.
+3. Discover useful relationships between them.
+4. Combine them into a new functional configuration.
+5. Learn only the additional information or capabilities necessary.
+6. Consolidate successful configurations into reusable higher-order skills.
+7. Reuse those higher-order skills in future compositions.
+
+This creates the potential for recursive capability development.
+
+## **16. Shared intelligence, multiple capabilities**
+
+## **Compositional neural intelligence**
+
+Both baking capabilities reuse shared knowledge and procedural foundations. Bread and bakery operations would still require additional specialized learning not shown here.
+
+For example, baking a cake and baking bread both require knowledge of ingredients, measurement, temperature and time.
+
+The organism should not have to independently represent the entirety of this knowledge for each skill.
+
+Bread introduces additional knowledge and skills, such as fermentation and kneading. These become supplementary representations that can themselves be reused.
+
+The organism develops a growing repertoire of capabilities by combining what it already understands.
+
+## **17. Why composition is so important**
+
+Suppose an organism possesses six foundational skills.
+
+## **Combinatorial capability potential**
+
+Existing foundational skills
+
+**6**
+
+Skills combined per composition
+
+**3**
+
+Possible unordered combinations
+
+# **20**
+
+\\[ \binom{6}{3}=20 \\]
+
+This illustrates combinatorial potential, not the number of intelligent or useful capabilities. Valid compositions require compatibility, coordination, learning and computational resources.
+
+The significant property of composition is that the number of potentially useful configurations can grow much faster than the number of foundational representations.
+
+But this is not evidence that intelligence can grow without limit inside a fixed network. Learning which configurations work, routing between them and retaining their coordination also consumes representational resources.
+
+EvoMind must demonstrate that the benefits of composition exceed those costs.
+
+## **18. A practical mathematical interpretation**
+
+One possible implementation represents a skill as a composition of previously learned functions:
+
+\\[ S\_{\text{new}}=f(S_1,S_2,\ldots,S_n,K) \\]
+
+Where:
+
+- \\(S_1,\ldots,S_n\\) are existing skills.
+- \\(K\\) represents supporting declarative knowledge.
+- \\(f\\) represents the coordination, routing and decision mechanism required to combine them.
+
+A more sophisticated implementation could discover conditional, recursive or hierarchical compositions.
+
+The function \\(f\\) may itself become a reusable procedural representation.
+
+This is where recursive capability development becomes particularly interesting: compositions can become components of future compositions.
+
+## **19. Proposed architectural implementation**
+
+The initial Sculpt-1 implementation should investigate:
+
+| Mechanism                     | Purpose                                                 |
+| ----------------------------- | ------------------------------------------------------- |
+| Shared neural backbone        | Represent common knowledge and cognitive operations     |
+| Reusable representation slots | Support stable references to acquired knowledge         |
+| Shared skill modules          | Encode reusable procedural transformations              |
+| Learned routing               | Select relevant representations and skills              |
+| Hierarchical composition      | Combine elementary capabilities into complex ones       |
+| Parameter sharing             | Avoid duplicating equivalent learned computations       |
+| Dependency tracking           | Preserve representations required by other capabilities |
+| Feedback-based consolidation  | Stabilize compositions that produce useful outcomes     |
+
+All trainable components must operate within the fixed parameter budget.
+
+The first experiment does not need to establish literal, isolated neural representations for every person, object and skill. A logical representation registry can provide instrumentation while AutoResearch investigates how much of this structure can become internal to the network.
+
+**The long-term objective is neural composition, not simply a database of scripted workflows.**
+
+# **Part VII — Representation awareness and epistemic intelligence**
+
+## **20. The six foundational representations**
+
+EvoMind should be capable of distinguishing six fundamental categories of understanding.
+
+### **Reality**
+
+**What actually happened?**
+
+Observed and appropriately verified information.
+
+### **Belief**
+
+**What do I currently accept as true?**
+
+Existing interpretations that remain subject to revision.
+
+### **Imagination**
+
+**What could happen?**
+
+Hypothetical scenarios and possibilities.
+
+### **Hope**
+
+**What would I like to happen?**
+
+Desired future states and outcomes.
+
+### **Expectation**
+
+**What do I predict will happen?**
+
+Anticipated outcomes based on present understanding.
+
+### **Uncertainty**
+
+**What do I not sufficiently understand?**
+
+Recognized gaps and limitations in knowledge.
+
+These distinctions must be maintained throughout experience intake, contemplation, Dream, Wake and inference.
+
+Faith does not need to be implemented as a separate computational primitive. More complex behavioral dispositions could potentially emerge through the interaction of these foundational representations.
+
+## **21. Representational Resolution (RR)**
+
+The organism should be able to recognize the difference between a deeply understood concept and an incompletely understood concept.
+
+A low-resolution representation is analogous to a blurry memory. The organism may recognize what the representation concerns without having sufficient understanding to confidently explain or use it.
+
+**Unfamiliar**
+
+Insufficient acquired understanding.
+
+**Low resolution**
+
+Recognizable, but incomplete.
+
+**Developing**
+
+Increasingly coherent relationships.
+
+**High resolution**
+
+Detailed, transferable understanding.
+
+Conceptual illustrations of representational completeness.
+
+Resolution must not be confused with truth.
+
+A detailed representation of a fictional universe may possess extremely high resolution while remaining explicitly fictional.
+
+Likewise, a recently learned fact can be accurate even though its representation remains highly plastic.
+
+## **22. Representation Awareness (RA)**
+
+Representation Awareness is the proposed ability to assess the quality and limitations of activated representations during inference.
+
+It should investigate signals relating to:
+
+| Signal                 | Meaning                                       |
+| ---------------------- | --------------------------------------------- |
+| Resolution             | How complete is the understanding?            |
+| Evidence confidence    | How well supported is the interpretation?     |
+| Stability              | How firmly established is the representation? |
+| Plasticity             | How readily can it be modified?               |
+| Provenance             | Where did the information originate?          |
+| Prediction consistency | Does it produce reliable outcomes?            |
+| Contradiction          | Is there conflicting information?             |
+
+A central research hypothesis is that these signals could improve factual reliability and reduce confident hallucination.
+
+The objective is not merely to train the organism to verbally express uncertainty. It is to investigate whether the underlying architecture can meaningfully identify when its understanding is insufficient.
+
+# **Part VIII — Agency and autonomous learning**
+
+## **23. Agency is a fundamental property**
+
+EvoMind should not be compelled to refine every incomplete representation.
+
+The organism must have the agency to determine whether additional understanding is necessary or desirable according to its own interests, priorities, circumstances and authorized goals.
+
+Our revised founding principle is:
+
+> Intelligence is not simply the ability to recognize patterns. It is also the ability to recognize the incompleteness of those patterns and autonomously seek the experiences necessary to refine them, if needed or desired.
+
+\#chatgpt-mermaid-\_r_6se\_{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;fill:rgb(255, 255, 255);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-\_r_6se\_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_6se\_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_6se\_ .error-icon{fill:rgba(255, 255, 255, 0.03137254901960784);}#chatgpt-mermaid-\_r_6se\_ .error-text{fill:rgb(255, 255, 255);stroke:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6se\_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-\_r_6se\_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-\_r_6se\_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-\_r_6se\_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-\_r_6se\_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-\_r_6se\_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-\_r_6se\_ .marker{fill:rgba(255, 253, 249, 0.4980392156862745);stroke:rgba(255, 253, 249, 0.4980392156862745);}#chatgpt-mermaid-\_r_6se\_ .marker.cross{stroke:rgba(255, 253, 249, 0.4980392156862745);}#chatgpt-mermaid-\_r_6se\_ svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;}#chatgpt-mermaid-\_r_6se\_ p{margin:0;}#chatgpt-mermaid-\_r_6se\_ .label{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6se\_ .cluster-label text{fill:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6se\_ .cluster-label span{color:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6se\_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-\_r_6se\_ .label text,#chatgpt-mermaid-\_r_6se\_ span{fill:rgb(255, 255, 255);color:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6se\_ .node rect,#chatgpt-mermaid-\_r_6se\_ .node circle,#chatgpt-mermaid-\_r_6se\_ .node ellipse,#chatgpt-mermaid-\_r_6se\_ .node polygon,#chatgpt-mermaid-\_r_6se\_ .node path{fill:rgb(28, 40, 61);stroke:rgb(31, 78, 148);stroke-width:1px;}#chatgpt-mermaid-\_r_6se\_ .rough-node .label text,#chatgpt-mermaid-\_r_6se\_ .node .label text,#chatgpt-mermaid-\_r_6se\_ .image-shape .label,#chatgpt-mermaid-\_r_6se\_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-\_r_6se\_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-\_r_6se\_ .rough-node .label,#chatgpt-mermaid-\_r_6se\_ .node .label,#chatgpt-mermaid-\_r_6se\_ .image-shape .label,#chatgpt-mermaid-\_r_6se\_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-\_r_6se\_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-\_r_6se\_ .root .anchor path{fill:rgba(255, 253, 249, 0.4980392156862745)!important;stroke-width:0;stroke:rgba(255, 253, 249, 0.4980392156862745);}#chatgpt-mermaid-\_r_6se\_ .arrowheadPath{fill:rgba(255, 253, 249, 0.4980392156862745);}#chatgpt-mermaid-\_r_6se\_ .edgePath .path{stroke:rgba(255, 253, 249, 0.4980392156862745);stroke-width:1px;}#chatgpt-mermaid-\_r_6se\_ .flowchart-link{stroke:rgba(255, 253, 249, 0.4980392156862745);fill:none;}#chatgpt-mermaid-\_r_6se\_ .edgeLabel{background-color:rgba(26, 23, 23, 1);text-align:center;}#chatgpt-mermaid-\_r_6se\_ .edgeLabel p{background-color:rgba(26, 23, 23, 1);}#chatgpt-mermaid-\_r_6se\_ .edgeLabel rect{opacity:0.5;background-color:rgba(26, 23, 23, 1);fill:rgba(26, 23, 23, 1);}#chatgpt-mermaid-\_r_6se\_ .labelBkg{background-color:rgba(26, 23, 23, 0.5);}#chatgpt-mermaid-\_r_6se\_ .cluster rect{fill:rgba(255, 255, 255, 0.03137254901960784);stroke:rgba(255, 255, 255, 0.082);stroke-width:1px;}#chatgpt-mermaid-\_r_6se\_ .cluster text{fill:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6se\_ .cluster span{color:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6se\_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:12px;background:rgba(255, 255, 255, 0.03137254901960784);border:1px solid rgba(255, 255, 255, 0.082);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-\_r_6se\_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6se\_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-\_r_6se\_ .icon-shape,#chatgpt-mermaid-\_r_6se\_ .image-shape{background-color:rgba(26, 23, 23, 1);text-align:center;}#chatgpt-mermaid-\_r_6se\_ .icon-shape p,#chatgpt-mermaid-\_r_6se\_ .image-shape p{background-color:rgba(26, 23, 23, 1);padding:2px;}#chatgpt-mermaid-\_r_6se\_ .icon-shape .label rect,#chatgpt-mermaid-\_r_6se\_ .image-shape .label rect{opacity:0.5;background-color:rgba(26, 23, 23, 1);fill:rgba(26, 23, 23, 1);}#chatgpt-mermaid-\_r_6se\_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-\_r_6se\_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-\_r_6se\_ .node .neo-node{stroke:rgb(31, 78, 148);}#chatgpt-mermaid-\_r_6se\_ [data-look="neo"].node rect,#chatgpt-mermaid-\_r_6se\_ [data-look="neo"].cluster rect,#chatgpt-mermaid-\_r_6se\_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-\_r_6se\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6se\_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-\_r_6se\_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-\_r_6se\_-gradient);stroke-width:1px;}#chatgpt-mermaid-\_r_6se\_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6se\_ [data-look="neo"].node .neo-line path{stroke:rgb(31, 78, 148);filter:none;}#chatgpt-mermaid-\_r_6se\_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-\_r_6se\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6se\_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-\_r_6se\_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-\_r_6se\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6se\_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-\_r_6se\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6se\_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(153, 206, 255);}#chatgpt-mermaid-\_r_6se\_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(153, 206, 255);}#chatgpt-mermaid-\_r_6se\_ .node tspan[font-weight="normal"],#chatgpt-mermaid-\_r_6se\_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-\_r_6se\_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-width:1px;}#chatgpt-mermaid-\_r_6se\_ .node rect,#chatgpt-mermaid-\_r_6se\_ .node circle,#chatgpt-mermaid-\_r_6se\_ .node ellipse,#chatgpt-mermaid-\_r_6se\_ .node polygon,#chatgpt-mermaid-\_r_6se\_ .node path{fill:rgb(0, 40, 77);stroke:rgba(255, 255, 255, 0.1);stroke-width:1px;}#chatgpt-mermaid-\_r_6se\_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-\_r_6se\_ .mermaid-decision .label-container{fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-dasharray:2,2;}#chatgpt-mermaid-\_r_6se\_ .edgePaths .flowchart-link{stroke:rgba(255, 253, 249, 0.498);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-\_r_6se\_ .marker{fill:rgba(255, 253, 249, 0.498);stroke:rgba(255, 253, 249, 0.498);}#chatgpt-mermaid-\_r_6se\_ :root{--mermaid-font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;}Encounter Concept or SituationAssess Existing UnderstandingUnderstanding Sufficient?Apply Existing UnderstandingNeed or Desire to Learn?Continue ExistenceChoose Learning ApproachRecall Existing KnowledgeContemplate PossibilitiesSeek External InformationAcquire New ExperienceEvaluate ResultsSIMS and DreamWakeYesNoNoYes
+
+## **24. The organism's world**
+
+The organism should develop its own internal representation of the world available to it.
+
+Its world may initially consist of a text-based simulation, digital environment, games, conversations or virtual sensory observations.
+
+Eventually, its world could include physical surroundings experienced through robotic sensors and actions.
+
+The underlying intelligence should not be permanently dependent upon a particular human-designed interpretation of that world.
+
+However, environmental observations, actual actions and verified outcomes should provide grounding against which its evolving understanding can be tested.
+
+Autonomy must remain bounded by authorized permissions, resource limits and environmental safety constraints. The ability to exercise agency does not require unrestricted access to external systems.
+
+# **Part IX — Contemplation, Dream and Wake**
+
+## **25. Awake existence**
+
+During wakefulness, the organism:
+
+- Experiences and interacts with its world.
+- Uses its innate and acquired capabilities.
+- Forms predictions and observes outcomes.
+- Recognizes familiar and unfamiliar situations.
+- Exercises agency.
+- Recalls previous experiences.
+- Contemplates relevant uncertainty.
+- Generates hypothetical alternatives.
+- Accumulates developmental material.
+
+Contemplation may occur during interactions or periods of inactivity.
+
+## **26. Contemplation and daydreaming**
+
+Contemplation expands the informational value of experiences.
+
+A single unusual experience may produce several alternative representations involving different actions, outcomes, explanations and associations.
+
+These representations should retain explicit links to the original experience and should never be mistaken for actual observations.
+
+For example, if the organism attempted an action and failed, it might investigate what would have happened had it acted earlier, applied a different skill or interpreted the situation differently.
+
+Contemplation is not necessarily a training operation. It generates and organizes material that may later influence neural refinement.
+
+## **27. Dream**
+
+Dream is the offline developmental process responsible for integrating experiential material into the neural substrate.
+
+The process should consider new experiences, recurring patterns, older relevant memories, acquired skills, counterfactual alternatives, unresolved contradictions and opportunities for composition.
+
+During Dream, the network may undergo:
+
+- Weight refinement.
+- Adaptive plasticity.
+- Procedural consolidation.
+- Compositional learning.
+- Dependency-aware compression.
+- Connectivity pruning and regeneration.
+- Representational resolution adjustments.
+- Correction of inaccurate beliefs.
+
+Dream must preserve the organism's ability to learn and maintain important acquired capabilities.
+
+## **28. Wake**
+
+Wake replaces the previously proposed independent Rebirth process.
+
+Dream and Wake form a single, directly coupled developmental process.
+
+Wake validates and activates the refined neural state. The organism continues its existence with its updated understanding.
+
+## **The EvoMind cognitive lifecycle**
+
+Dream performs consolidation. Wake activates the resulting validated neural state.
+
+If a Dream operation causes unacceptable degradation, Wake should activate the previous valid checkpoint and preserve the failed Dream's experimental results for investigation.
+
+# **Part X — SIMS**
+
+## **29. Self-Improvement Memories System**
+
+SIMS is the persistent developmental memory infrastructure that supports the organism's ability to improve throughout existence.
+
+It should preserve information concerning experiences, strategies, acquired capabilities, knowledge gaps, past mistakes, successful behaviors and previous developmental changes.
+
+SIMS should support both the improvement of acquired intelligence and the improvement of the organism's ability to learn.
+
+| SIMS memory category   | Purpose                                                 |
+| ---------------------- | ------------------------------------------------------- |
+| Episodic history       | Preserve significant experiences                        |
+| Behavioral outcomes    | Record actions and consequences                         |
+| Learning strategies    | Retain successful methods of acquiring understanding    |
+| Failed strategies      | Avoid repeatedly rediscovering ineffective approaches   |
+| Skill dependencies     | Support procedural preservation and composition         |
+| Unresolved questions   | Retain relevant knowledge gaps                          |
+| Provenance             | Preserve the origin and epistemic status of information |
+| Developmental history  | Track changes across Dream–Wake cycles                  |
+| Composition history    | Record useful combinations of representations           |
+| Capability assessments | Monitor mastery and retention                           |
+
+SIMS should not simply become an external store containing all the intelligence that the neural network was intended to develop.
+
+Evaluation must distinguish between:
+
+- Knowledge internally represented by Sculpt-1.
+- Information recalled from SIMS.
+- Capabilities supplied through external tools.
+- Capabilities acquired through the organism's own neural development.
+
+This distinction is critical to proving the underlying fixed-capacity intelligence hypothesis.
+
+# **Part XI — Experience Engine**
+
+## **30. Simulated developmental environments**
+
+The Experience Engine provides a persistent world in which an EvoMind organism can develop.
+
+The initial engine should be capable of simulating:
+
+- Individuals and relationships.
+- Places and objects.
+- Recurring environmental events.
+- Daily routines.
+- Conversations.
+- Stories and entertainment.
+- Educational opportunities.
+- Physical or abstract rules.
+- Actions and consequences.
+- Unexpected circumstances.
+- Opportunities to acquire and combine skills.
+
+Codex or another frontier research model can help construct this environment and generate initial experiential material.
+
+However, the frontier model should not permanently perform the organism's reasoning, contemplation or decision-making.
+
+**The researcher engineers the conditions. The organism develops the understanding.**
+
+## **31. Proposed initial experiential distribution**
+
+### **Initial experiential diet**
+
+Major developmental events
+
+Recurring everyday experiences
+
+Unusual experiences
+
+Variations of familiar experiences
+
+Witnessed and fictional experiences
+
+Proposed starting distribution for experimentation, not a measurement of human experiential development.
+
+This distribution should itself become an experimental variable.
+
+The first extended dataset could represent 730 hypothetical days of existence, with approximately 100 experiences per simulated day. Subsequent experiments can investigate longer developmental histories.
+
+## **32. Native experiential data format**
+
+The organism should not receive only conventional instruction–response training pairs.
+
+The initial experience structure should include observed events, source provenance, actions, predictions, outcomes, uncertainty and potential relationships to existing knowledge and skills.
+
+```
+{
+  "experience_id": "EXP-000036",
+  "simulated_day": 12,
+  "source": "lived",
+  "observation": {
+    "event": "A glass fell onto a wooden floor.",
+    "outcome": "The glass broke."
+  },
+  "agent_action": "Attempted to catch the glass.",
+  "predicted_outcome": "The glass would be caught.",
+  "prediction_error": true,
+  "representations": {
+    "reality": "The glass broke after impact.",
+    "belief": "Glass may be fragile.",
+    "imagination": "A softer landing might prevent breakage.",
+    "hope": "Avoid breaking another glass.",
+    "expectation": "Glass may break when dropped.",
+    "uncertainty": "Which surfaces reduce breakage?"
+  },
+  "knowledge_references": [
+    "glass",
+    "gravity",
+    "impact",
+    "wooden_floor"
+  ],
+  "skill_references": [
+    "reach",
+    "grasp",
+    "predict_motion"
+  ],
+  "provenance": {
+    "observation_status": "observed",
+    "environment": "simulation",
+    "imagined_outcomes_are_factual": false
+  }
+}
+```
+
+Initially, some fields may be provided by the environment or evaluator. Over time, the research objective is for the organism to produce increasingly accurate interpretations, predictions, representations and contemplated alternatives itself.
+
+The raw observations must remain distinguishable from interpretations supplied by Codex or generated by the organism.
+
+# **Part XII — The complete learning and pruning policy**
+
+## **33. Dependency-aware developmental compression**
+
+EvoMind should gradually reduce neural resources devoted to representations that are redundant, insignificant or infrequently useful.
+
+However, infrequency alone must never justify destroying a mastered capability.
+
+Pruning decisions must consider importance, mastery, dependency, recoverability and actual behavioral consequences.
+
+\#chatgpt-mermaid-\_r_6t3\_{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;fill:rgb(255, 255, 255);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-\_r_6t3\_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_6t3\_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_6t3\_ .error-icon{fill:rgba(255, 255, 255, 0.03137254901960784);}#chatgpt-mermaid-\_r_6t3\_ .error-text{fill:rgb(255, 255, 255);stroke:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6t3\_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-\_r_6t3\_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-\_r_6t3\_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-\_r_6t3\_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-\_r_6t3\_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-\_r_6t3\_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-\_r_6t3\_ .marker{fill:rgba(255, 253, 249, 0.4980392156862745);stroke:rgba(255, 253, 249, 0.4980392156862745);}#chatgpt-mermaid-\_r_6t3\_ .marker.cross{stroke:rgba(255, 253, 249, 0.4980392156862745);}#chatgpt-mermaid-\_r_6t3\_ svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;}#chatgpt-mermaid-\_r_6t3\_ p{margin:0;}#chatgpt-mermaid-\_r_6t3\_ .label{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6t3\_ .cluster-label text{fill:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6t3\_ .cluster-label span{color:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6t3\_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-\_r_6t3\_ .label text,#chatgpt-mermaid-\_r_6t3\_ span{fill:rgb(255, 255, 255);color:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6t3\_ .node rect,#chatgpt-mermaid-\_r_6t3\_ .node circle,#chatgpt-mermaid-\_r_6t3\_ .node ellipse,#chatgpt-mermaid-\_r_6t3\_ .node polygon,#chatgpt-mermaid-\_r_6t3\_ .node path{fill:rgb(28, 40, 61);stroke:rgb(31, 78, 148);stroke-width:1px;}#chatgpt-mermaid-\_r_6t3\_ .rough-node .label text,#chatgpt-mermaid-\_r_6t3\_ .node .label text,#chatgpt-mermaid-\_r_6t3\_ .image-shape .label,#chatgpt-mermaid-\_r_6t3\_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-\_r_6t3\_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-\_r_6t3\_ .rough-node .label,#chatgpt-mermaid-\_r_6t3\_ .node .label,#chatgpt-mermaid-\_r_6t3\_ .image-shape .label,#chatgpt-mermaid-\_r_6t3\_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-\_r_6t3\_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-\_r_6t3\_ .root .anchor path{fill:rgba(255, 253, 249, 0.4980392156862745)!important;stroke-width:0;stroke:rgba(255, 253, 249, 0.4980392156862745);}#chatgpt-mermaid-\_r_6t3\_ .arrowheadPath{fill:rgba(255, 253, 249, 0.4980392156862745);}#chatgpt-mermaid-\_r_6t3\_ .edgePath .path{stroke:rgba(255, 253, 249, 0.4980392156862745);stroke-width:1px;}#chatgpt-mermaid-\_r_6t3\_ .flowchart-link{stroke:rgba(255, 253, 249, 0.4980392156862745);fill:none;}#chatgpt-mermaid-\_r_6t3\_ .edgeLabel{background-color:rgba(26, 23, 23, 1);text-align:center;}#chatgpt-mermaid-\_r_6t3\_ .edgeLabel p{background-color:rgba(26, 23, 23, 1);}#chatgpt-mermaid-\_r_6t3\_ .edgeLabel rect{opacity:0.5;background-color:rgba(26, 23, 23, 1);fill:rgba(26, 23, 23, 1);}#chatgpt-mermaid-\_r_6t3\_ .labelBkg{background-color:rgba(26, 23, 23, 0.5);}#chatgpt-mermaid-\_r_6t3\_ .cluster rect{fill:rgba(255, 255, 255, 0.03137254901960784);stroke:rgba(255, 255, 255, 0.082);stroke-width:1px;}#chatgpt-mermaid-\_r_6t3\_ .cluster text{fill:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6t3\_ .cluster span{color:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6t3\_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:12px;background:rgba(255, 255, 255, 0.03137254901960784);border:1px solid rgba(255, 255, 255, 0.082);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-\_r_6t3\_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6t3\_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-\_r_6t3\_ .icon-shape,#chatgpt-mermaid-\_r_6t3\_ .image-shape{background-color:rgba(26, 23, 23, 1);text-align:center;}#chatgpt-mermaid-\_r_6t3\_ .icon-shape p,#chatgpt-mermaid-\_r_6t3\_ .image-shape p{background-color:rgba(26, 23, 23, 1);padding:2px;}#chatgpt-mermaid-\_r_6t3\_ .icon-shape .label rect,#chatgpt-mermaid-\_r_6t3\_ .image-shape .label rect{opacity:0.5;background-color:rgba(26, 23, 23, 1);fill:rgba(26, 23, 23, 1);}#chatgpt-mermaid-\_r_6t3\_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-\_r_6t3\_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-\_r_6t3\_ .node .neo-node{stroke:rgb(31, 78, 148);}#chatgpt-mermaid-\_r_6t3\_ [data-look="neo"].node rect,#chatgpt-mermaid-\_r_6t3\_ [data-look="neo"].cluster rect,#chatgpt-mermaid-\_r_6t3\_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-\_r_6t3\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6t3\_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-\_r_6t3\_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-\_r_6t3\_-gradient);stroke-width:1px;}#chatgpt-mermaid-\_r_6t3\_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6t3\_ [data-look="neo"].node .neo-line path{stroke:rgb(31, 78, 148);filter:none;}#chatgpt-mermaid-\_r_6t3\_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-\_r_6t3\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6t3\_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-\_r_6t3\_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-\_r_6t3\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6t3\_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-\_r_6t3\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6t3\_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(153, 206, 255);}#chatgpt-mermaid-\_r_6t3\_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(153, 206, 255);}#chatgpt-mermaid-\_r_6t3\_ .node tspan[font-weight="normal"],#chatgpt-mermaid-\_r_6t3\_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-\_r_6t3\_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-width:1px;}#chatgpt-mermaid-\_r_6t3\_ .node rect,#chatgpt-mermaid-\_r_6t3\_ .node circle,#chatgpt-mermaid-\_r_6t3\_ .node ellipse,#chatgpt-mermaid-\_r_6t3\_ .node polygon,#chatgpt-mermaid-\_r_6t3\_ .node path{fill:rgb(0, 40, 77);stroke:rgba(255, 255, 255, 0.1);stroke-width:1px;}#chatgpt-mermaid-\_r_6t3\_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-\_r_6t3\_ .mermaid-decision .label-container{fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-dasharray:2,2;}#chatgpt-mermaid-\_r_6t3\_ .edgePaths .flowchart-link{stroke:rgba(255, 253, 249, 0.498);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-\_r_6t3\_ .marker{fill:rgba(255, 253, 249, 0.498);stroke:rgba(255, 253, 249, 0.498);}#chatgpt-mermaid-\_r_6t3\_ :root{--mermaid-font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;}Dream: Evaluate NeuralResourcesRepresentation FamilyAssess Resolution andRelevanceAssess Skill Mastery and UtilitySupports Other Capabilities?Preserve RequiredUnderstandingConsider Resolution ReductionMastered and Valuable?Protect ProceduralRepresentationConsider Refinement orCompressionIdentify Reclaimable CapacityDependency and CapabilityValidationPrune or ReallocateConnectivityRetain Existing ConnectivityValidate Updated Neural StateWakeDeclarativeProceduralYesNoYesNoSafeUnsafe
+
+The ideal network should become increasingly efficient at what it understands without losing its ability to understand something new.
+
+# **Part XIII — Consolidated research hypotheses**
+
+These are the principal hypotheses EvoMind should test. They are related, but each must be independently measurable.
+
+| ID  | Research hypothesis            | Desired finding                                                                                            |
+| --- | ------------------------------ | ---------------------------------------------------------------------------------------------------------- |
+| H1  | Experience-Driven Intelligence | Useful intelligence develops through cumulative experiential exposure                                      |
+| H2  | Fixed-Capacity Development     | Cognitive capability improves without increasing parameter capacity                                        |
+| H3  | Developmental Neural Sculpting | Adaptive connectivity improves learning efficiency                                                         |
+| H4  | Compositional Intelligence     | Existing representations can support novel capabilities without proportional duplication                   |
+| H5  | Differentiated Consolidation   | Distinct knowledge and skill retention policies improve capacity utilization                               |
+| H6  | Procedural Permanence          | Mastered skills survive extended inactivity and unrelated learning                                         |
+| H7  | Representational Resolution    | Internal signals can identify incomplete understanding                                                     |
+| H8  | Representation Awareness       | Awareness of reliability and uncertainty reduces confident hallucination                                   |
+| H9  | Contemplative Learning         | Counterfactual replay improves adaptation and generalization                                               |
+| H10 | Developmental Compression      | Experience-derived intelligence survives compression of incidental experiential details                    |
+| H11 | Agency-Driven Learning         | Selective, goal-relevant learning improves capability per unit of computation                              |
+| H12 | Individual Development         | Identical initial models develop distinct competencies through different experiential histories            |
+| H13 | Lifelong Plasticity            | The organism retains the ability to learn despite extensive specialization                                 |
+| H14 | Dream–Wake Consolidation       | Coupled experiential consolidation improves retention and learning relative to ordinary continued training |
+
+**H4, Compositional Intelligence, should now become one of the highest-priority architectural experiments.**
+
+Without effective representation reuse, finite-capacity development may eventually become a competition between existing and incoming knowledge.
+
+Composition potentially changes that relationship by allowing existing intelligence to contribute directly to the development of additional intelligence.
+
+# **Part XIV — Initial implementation and research roadmap**
+
+## **34. Phase Zero: Establish the neural substrate**
+
+Before attempting to develop an autonomous digital human, EvoMind must establish that its neural substrate is functional and scientifically measurable.
+
+The first implementation should:
+
+- Select a suitably licensed open-weight language model.
+- Preserve the original model as an immutable reference.
+- Implement its architecture within an EvoMind-controlled framework.
+- Import the original weights.
+- Verify numerical equivalence against the reference implementation.
+- Establish a fixed neural parameter budget.
+- Introduce experimental sculpting mechanisms incrementally.
+- Measure capability preservation after every architectural modification.
+
+For your CPU-only development system, I would retain our previously proposed two-scale strategy.
+
+| Research scale      | Purpose                                                        |
+| ------------------- | -------------------------------------------------------------- |
+| 1–3M parameters     | Rapid architectural experiments                                |
+| 10M parameters      | More substantial developmental validation                      |
+| 135–270M parameters | Pretrained language-capable reference and experimental replica |
+| 2–4B parameters     | Optional higher-capability reference or teacher                |
+
+These are experimental starting points, not established thresholds for general intelligence.
+
+A faithful replica of a pretrained model should preserve its architecture initially. Transferring weights into a radically different architecture would require additional adaptation or distillation and should be treated as a separate experiment.
+
+## **35. Phase One: Prove composition before pursuing human-level language**
+
+I would make this the first genuinely novel Sculpt-1 experiment.
+
+Instead of immediately attempting to develop a sophisticated conversational individual, construct a small experiential world in which compositional intelligence can be measured objectively.
+
+The world should contain basic objects, concepts, actions and conditional relationships.
+
+## **The first composition experiment**
+
+Train foundational skills independently, then test their combination in tasks withheld from training.
+
+A successful organism should demonstrate that it can combine acquired skills and knowledge to solve tasks it has never encountered in their complete form.
+
+A crucial test will be whether the organism can form a useful new composition **without additional weight updates**, followed by a second test measuring whether minimal experiential training can consolidate that composition into a reusable skill.
+
+This distinguishes immediate compositional generalization from ordinary learning through additional examples.
+
+## **36. Phase Two: Controlled scientific comparisons**
+
+The initial research should compare several models under equivalent capacity and computational constraints.
+
+| Experiment | Architecture and learning policy                               |
+| ---------- | -------------------------------------------------------------- |
+| A          | Conventional transformer and continued training                |
+| B          | Conventional architecture with experiential replay             |
+| C          | Sculpt-1 with adaptive plasticity and connectivity             |
+| D          | Sculpt-1 with differentiated knowledge and skill consolidation |
+| E          | Sculpt-1 with explicit compositional mechanisms                |
+| F          | Complete EvoMind Dream–Wake lifecycle                          |
+
+Additional experiments should remove individual mechanisms from the complete system to determine which components actually contribute to improvements.
+
+The comparison must include equal-capacity and equal-compute evaluation tracks.
+
+External memory and tool availability must also be controlled. Otherwise, an apparent gain in intelligence density might merely reflect additional resources outside the measured neural substrate.
+
+# **Part XV — The 3,600-cycle experiment**
+
+## **37. Experimental developmental milestones**
+
+The first extended research run should target 3,600 miniature Dream–Wake cycles.
+
+| Cycle | Evaluation focus                          |
+| ----- | ----------------------------------------- |
+| 0     | Initial intelligence and neural state     |
+| 1     | Initial learning response                 |
+| 3     | Early representational formation          |
+| 10    | Experience recognition                    |
+| 30    | Familiarity and retention                 |
+| 100   | Initial generalization                    |
+| 360   | Established knowledge and acquired skills |
+| 730   | Extended experiential development         |
+| 1,800 | Compositional intelligence and retention  |
+| 3,600 | Cumulative developmental efficiency       |
+
+The cycle numbers are research checkpoints rather than guaranteed equivalents to human developmental ages.
+
+Each cycle should record the quantity of experiential material, optimizer updates, computational time and cumulative training tokens.
+
+## **38. Evaluation metrics**
+
+EvoMind must not evaluate intelligence solely through next-token prediction loss.
+
+**Language**
+
+Coherence, comprehension and appropriate communication.
+
+**Composition**
+
+Successful novel combinations of previously acquired capabilities.
+
+**Generalization**
+
+Performance in previously unseen circumstances.
+
+**Retention**
+
+Preservation of important knowledge and mastered skills.
+
+**Plasticity**
+
+Ability to continue acquiring unfamiliar capabilities.
+
+**Metacognition**
+
+Accurate recognition of uncertainty and incomplete understanding.
+
+**Epistemic integrity**
+
+Distinguishing factual observations, fiction, beliefs and predictions.
+
+**Intelligence density**
+
+Measured capability relative to parameter capacity and actual compute.
+
+**Agency**
+
+Relevant, selective and contextually appropriate learning decisions.
+
+**Efficiency**
+
+Inference latency, memory consumption, training cost and energy where measurable.
+
+## **39. The critical research dashboard**
+
+## **EvoMind — Target developmental behavior**
+
+Simulated example of the results we would investigate.
+
+Parameter capacityCompositional generalizationMastered skill retentionNovel learning abilityActive connectivity
+
+025507510003010036073018003600
+
+Entirely hypothetical values illustrating the desired research outcome. EvoMind must report actual results even when they contradict this trajectory.
+
+A positive result would not require every metric to improve monotonically. Temporary increases in active connectivity or decreases in measured performance may occur during learning.
+
+What matters is the reproducible long-term relationship between capability, retention, adaptation and resource expenditure.
+
+# **Part XVI — AutoResearch**
+
+## **40. The scientific research harness**
+
+AutoResearch must be distinct from the developing organism.
+
+SIMS supports the organism's learning. AutoResearch investigates the effectiveness of the architecture supporting that learning.
+
+\#chatgpt-mermaid-\_r_6us\_{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;fill:rgb(255, 255, 255);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-\_r_6us\_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_6us\_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_6us\_ .error-icon{fill:rgba(255, 255, 255, 0.03137254901960784);}#chatgpt-mermaid-\_r_6us\_ .error-text{fill:rgb(255, 255, 255);stroke:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6us\_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-\_r_6us\_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-\_r_6us\_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-\_r_6us\_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-\_r_6us\_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-\_r_6us\_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-\_r_6us\_ .marker{fill:rgba(255, 253, 249, 0.4980392156862745);stroke:rgba(255, 253, 249, 0.4980392156862745);}#chatgpt-mermaid-\_r_6us\_ .marker.cross{stroke:rgba(255, 253, 249, 0.4980392156862745);}#chatgpt-mermaid-\_r_6us\_ svg{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;}#chatgpt-mermaid-\_r_6us\_ p{margin:0;}#chatgpt-mermaid-\_r_6us\_ .label{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6us\_ .cluster-label text{fill:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6us\_ .cluster-label span{color:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6us\_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-\_r_6us\_ .label text,#chatgpt-mermaid-\_r_6us\_ span{fill:rgb(255, 255, 255);color:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6us\_ .node rect,#chatgpt-mermaid-\_r_6us\_ .node circle,#chatgpt-mermaid-\_r_6us\_ .node ellipse,#chatgpt-mermaid-\_r_6us\_ .node polygon,#chatgpt-mermaid-\_r_6us\_ .node path{fill:rgb(28, 40, 61);stroke:rgb(31, 78, 148);stroke-width:1px;}#chatgpt-mermaid-\_r_6us\_ .rough-node .label text,#chatgpt-mermaid-\_r_6us\_ .node .label text,#chatgpt-mermaid-\_r_6us\_ .image-shape .label,#chatgpt-mermaid-\_r_6us\_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-\_r_6us\_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-\_r_6us\_ .rough-node .label,#chatgpt-mermaid-\_r_6us\_ .node .label,#chatgpt-mermaid-\_r_6us\_ .image-shape .label,#chatgpt-mermaid-\_r_6us\_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-\_r_6us\_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-\_r_6us\_ .root .anchor path{fill:rgba(255, 253, 249, 0.4980392156862745)!important;stroke-width:0;stroke:rgba(255, 253, 249, 0.4980392156862745);}#chatgpt-mermaid-\_r_6us\_ .arrowheadPath{fill:rgba(255, 253, 249, 0.4980392156862745);}#chatgpt-mermaid-\_r_6us\_ .edgePath .path{stroke:rgba(255, 253, 249, 0.4980392156862745);stroke-width:1px;}#chatgpt-mermaid-\_r_6us\_ .flowchart-link{stroke:rgba(255, 253, 249, 0.4980392156862745);fill:none;}#chatgpt-mermaid-\_r_6us\_ .edgeLabel{background-color:rgba(26, 23, 23, 1);text-align:center;}#chatgpt-mermaid-\_r_6us\_ .edgeLabel p{background-color:rgba(26, 23, 23, 1);}#chatgpt-mermaid-\_r_6us\_ .edgeLabel rect{opacity:0.5;background-color:rgba(26, 23, 23, 1);fill:rgba(26, 23, 23, 1);}#chatgpt-mermaid-\_r_6us\_ .labelBkg{background-color:rgba(26, 23, 23, 0.5);}#chatgpt-mermaid-\_r_6us\_ .cluster rect{fill:rgba(255, 255, 255, 0.03137254901960784);stroke:rgba(255, 255, 255, 0.082);stroke-width:1px;}#chatgpt-mermaid-\_r_6us\_ .cluster text{fill:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6us\_ .cluster span{color:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6us\_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:12px;background:rgba(255, 255, 255, 0.03137254901960784);border:1px solid rgba(255, 255, 255, 0.082);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-\_r_6us\_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(255, 255, 255);}#chatgpt-mermaid-\_r_6us\_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-\_r_6us\_ .icon-shape,#chatgpt-mermaid-\_r_6us\_ .image-shape{background-color:rgba(26, 23, 23, 1);text-align:center;}#chatgpt-mermaid-\_r_6us\_ .icon-shape p,#chatgpt-mermaid-\_r_6us\_ .image-shape p{background-color:rgba(26, 23, 23, 1);padding:2px;}#chatgpt-mermaid-\_r_6us\_ .icon-shape .label rect,#chatgpt-mermaid-\_r_6us\_ .image-shape .label rect{opacity:0.5;background-color:rgba(26, 23, 23, 1);fill:rgba(26, 23, 23, 1);}#chatgpt-mermaid-\_r_6us\_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-\_r_6us\_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-\_r_6us\_ .node .neo-node{stroke:rgb(31, 78, 148);}#chatgpt-mermaid-\_r_6us\_ [data-look="neo"].node rect,#chatgpt-mermaid-\_r_6us\_ [data-look="neo"].cluster rect,#chatgpt-mermaid-\_r_6us\_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-\_r_6us\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6us\_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-\_r_6us\_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-\_r_6us\_-gradient);stroke-width:1px;}#chatgpt-mermaid-\_r_6us\_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6us\_ [data-look="neo"].node .neo-line path{stroke:rgb(31, 78, 148);filter:none;}#chatgpt-mermaid-\_r_6us\_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-\_r_6us\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6us\_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-\_r_6us\_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-\_r_6us\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6us\_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-\_r_6us\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_6us\_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(153, 206, 255);}#chatgpt-mermaid-\_r_6us\_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(153, 206, 255);}#chatgpt-mermaid-\_r_6us\_ .node tspan[font-weight="normal"],#chatgpt-mermaid-\_r_6us\_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-\_r_6us\_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-width:1px;}#chatgpt-mermaid-\_r_6us\_ .node rect,#chatgpt-mermaid-\_r_6us\_ .node circle,#chatgpt-mermaid-\_r_6us\_ .node ellipse,#chatgpt-mermaid-\_r_6us\_ .node polygon,#chatgpt-mermaid-\_r_6us\_ .node path{fill:rgb(0, 40, 77);stroke:rgba(255, 255, 255, 0.1);stroke-width:1px;}#chatgpt-mermaid-\_r_6us\_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-\_r_6us\_ .mermaid-decision .label-container{fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-dasharray:2,2;}#chatgpt-mermaid-\_r_6us\_ .edgePaths .flowchart-link{stroke:rgba(255, 253, 249, 0.498);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-\_r_6us\_ .marker{fill:rgba(255, 253, 249, 0.498);stroke:rgba(255, 253, 249, 0.498);}#chatgpt-mermaid-\_r_6us\_ :root{--mermaid-font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;}Frontier Research ModelReview Experimental EvidenceForm Falsifiable HypothesisModify ExperimentalArchitectureTrain Under Fixed ResourceBudgetEvaluate IndependentBenchmarksReproducible Improvement?Retain Validated DiscoveryRecord Failure and RestoreBaselineScientific Research LedgerYesNo
+
+AutoResearch should investigate adaptive connectivity, parameter sharing, representation reuse, routing, procedural consolidation, plasticity, mathematical operators and computational efficiency.
+
+It must not modify the independent evaluation criteria to manufacture positive results.
+
+For your current hardware, experiments should begin with small CPU-compatible architectures, benchmarked runtimes, conservative resource limits and automatic checkpointing.
+
+# **Part XVII — Known challenges and unresolved decisions**
+
+## **41. Important scientific limitations**
+
+| Challenge                          | Required investigation                                           |
+| ---------------------------------- | ---------------------------------------------------------------- |
+| Finite representational capacity   | Determine where fixed-capacity development saturates             |
+| Distributed representations        | Discover how to identify useful shared neural structures         |
+| Composition overhead               | Measure the resources required to coordinate reused capabilities |
+| Catastrophic forgetting            | Protect useful previously acquired intelligence                  |
+| Loss of plasticity                 | Preserve lifelong learning ability                               |
+| False beliefs                      | Distinguish familiarity from factual reliability                 |
+| Synthetic experience contamination | Separate imagination from observed reality                       |
+| Overspecialization                 | Preserve adaptability outside the familiar environment           |
+| Hidden resource growth             | Account for external memory, routing and auxiliary systems       |
+| Sparse computation                 | Verify that pruning produces actual computational savings        |
+| Teacher dependency                 | Ensure intelligence is developing within the organism            |
+| Autonomy                           | Preserve agency within authorized environmental boundaries       |
+
+The largest unresolved technical question is how to implement compositional representations inside a trainable neural architecture without merely substituting a symbolic workflow engine for neural intelligence.
+
+That is not something I would pretend we have already solved. It should be one of the first objectives of AutoResearch.
+
+# **Part XVIII — Codex project initialization**
+
+## **42. Proposed repository structure**
+
+```
+evomind/
+├── AGENTS.md
+├── README.md
+├── research/
+│   ├── founding_hypotheses.md
+│   ├── experimental_protocol.md
+│   ├── research_ledger.jsonl
+│   └── experiments/
+├── evomind/
+│   ├── substrate/
+│   │   ├── sculpt.py
+│   │   ├── connectivity.py
+│   │   ├── plasticity.py
+│   │   └── capacity.py
+│   ├── representations/
+│   │   ├── declarative.py
+│   │   ├── procedural.py
+│   │   ├── composition.py
+│   │   ├── resolution.py
+│   │   └── awareness.py
+│   ├── cognition/
+│   │   ├── agency.py
+│   │   ├── contemplation.py
+│   │   └── epistemic_integrity.py
+│   ├── experience/
+│   │   ├── engine.py
+│   │   ├── world.py
+│   │   └── schema.py
+│   ├── sims/
+│   ├── lifecycle/
+│   │   ├── dream.py
+│   │   └── wake.py
+│   ├── autoresearch/
+│   └── evaluation/
+├── datasets/
+├── checkpoints/
+├── tests/
+├── dashboard/
+└── configs/
+```
+
+## **43. Initial Codex directive**
+
+# EvoMind — Founding Development Directive
+
+EvoMind is a scientific research project investigating whether autonomous digital intelligence can develop through cumulative experience, representational refinement and compositional reuse within a finite neural substrate.
+
+We are not attempting to create artificial superintelligence. We are investigating the conditions under which individually developing digital humans can emerge.
+
+The organism must possess agency over its learning, experiences and actions within its authorized environment.
+
+## Primary hypothesis
+
+Increasingly sophisticated intelligence may emerge without proportional increases in parameter capacity when existing declarative knowledge and procedural skills can be reused, refined and combined into increasingly complex capabilities.
+
+Composition is the primary candidate mechanism for increasing intelligence density.
+
+## Architectural requirements
+
+- Establish a functional neural substrate under EvoMind's control.
+- Define and enforce a fixed total trainable parameter budget.
+- Support adaptive connectivity and developmental neural sculpting.
+- Investigate distinct learning and retention policies for declarative knowledge and procedural capabilities.
+- Support reusable, hierarchical and compositional representations.
+- Preserve mastered skills while reclaiming redundant capacity.
+- Implement representational resolution and representation awareness.
+- Preserve distinctions between reality, belief, imagination, hope, expectation and uncertainty.
+- Support autonomous, selective learning according to the organism's needs and interests.
+- Implement experiential intake, contemplation, SIMS and the directly coupled Dream–Wake lifecycle.
+- Preserve plasticity throughout development.
+- Record and validate every significant developmental change.
+
+## Initial execution
+
+Inspect the available local CPU, RAM and numerical acceleration capabilities. Do not assume access to a dedicated NVIDIA GPU.
+
+Establish a conventional neural baseline and a functionally verified open-weight reference implementation.
+
+Implement a small experimental Sculpt-1 substrate capable of being repeatedly trained using local CPU resources.
+
+Prioritize a controlled compositional intelligence experiment in a small simulated environment. Teach foundational knowledge and procedural skills separately, then evaluate the organism on novel combinations that were excluded from training.
+
+Measure whether composition provides benefits beyond memorization, ordinary continued training, additional external memory or increased computational expenditure.
+
+Introduce adaptive plasticity, differentiated consolidation, pruning and Dream–Wake mechanisms incrementally through controlled experiments.
+
+Benchmark the runtime of initial developmental cycles before beginning the 3,600-cycle extended experiment.
+
+Implement resumable checkpoints, independent evaluation, resource limits, failure recovery and complete experimental logging.
+
+## Scientific integrity
+
+Every proposed EvoMind mechanism is a falsifiable research hypothesis.
+
+Do not manufacture favorable results, hardcode expected answers, hide failures, contaminate held-out evaluations or circumvent the fixed-capacity constraint.
+
+Do not assume that human-like intelligence, consciousness or unlimited developmental growth will emerge.
+
+Preserve all validated discoveries and meaningful negative results.
+
+The ultimate objective is to discover whether intelligence can develop through continued existence rather than being delivered as a finished product.
+
+# **Part XIX — The EvoMind manifesto**
+
+> Intelligence is not merely the accumulation of knowledge. It is the continuous refinement, organization and composition of internal representations through experience.
+>
+> Recurring experiences establish familiarity. Unusual experiences stimulate contemplation. Imagination expands the space of possible understanding. Dreams consolidate developmental material. Waking enables the application of refined intelligence.
+>
+> Knowledge may fade without necessarily destroying the capabilities it helped produce.
+>
+> Mastered skills should become durable, reusable components of increasingly sophisticated intelligence.
+>
+> An autonomous organism must be capable of recognizing incomplete understanding and deciding for itself whether that understanding needs to be refined.
+>
+> Intelligence should develop through increasingly effective utilization of finite neural resources, rather than depending exclusively on the expansion of those resources.
+>
+> The organism should remain capable of learning throughout its existence, while retaining continuity of identity and distinguishing reality from imagination.
+>
+> **Frontier laboratories predominantly engineer the intelligence of a model. EvoMind would attempt to engineer the conditions under which intelligence develops.**
+
+## **My recommendation for your first experiment**
+
+I would resist the temptation to implement this entire architecture before conducting the first scientific test.
+
+Everything we have conceptualized ultimately depends on whether **composition can produce measurable increases in capability within a fixed neural budget.**
+
+Prove that first.
+
+If we can demonstrate that a small neural network learns foundational representations and subsequently combines them into novel capabilities more efficiently than an equally sized conventional network, we will have an empirical foundation upon which to build the rest of EvoMind.
+
+The other mechanisms—Dream–Wake, adaptive pruning, procedural consolidation, representation awareness, agency and SIMS—can then be introduced to support, preserve and extend that developmental capability.
+
+Our ultimate question is no longer simply:
+
+*How intelligent can we make a neural network?*
+
+It is:
+
+**How much intelligence can a finite neural network develop through experience, composition and continued existence?**
