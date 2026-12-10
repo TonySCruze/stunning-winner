@@ -2,11 +2,11 @@
 
 A local CPU laboratory for studying how much a finite neural network can learn and reuse. The first study asks whether a network can apply two familiar actions together when it has never seen that ordered pair.
 
-## Combined disruptions · H4-P03
+## Combined disruptions Â· H4-P03
 
 On unseen combinations, the selector retained 97.1% of original answers and solved 39.8% of changed cases. Its advantage over channel updates came from avoiding damage when both inputs and dynamics changed with the channel intact.
 
-[Study and limitations](research/H4-P03-report.md) · [Handoff](research/H4-P03-handoff.md)
+[Study and limitations](research/H4-P03-report.md) Â· [Handoff](research/H4-P03-handoff.md)
 
 ## Learned update choices Â· H4-P02
 
