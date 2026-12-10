@@ -10,7 +10,7 @@ Probe whether the first hidden state represents the intermediate destination. Fi
 
 ## Learned plasticity
 
-[H4-P02](H4-P02-report.md) evaluated a learned selector under reduced channel capacity and other changes. Next, hold output names fixed and test combined disruptions against channel-only updates and a threshold policy. Record retention and the cost of unnecessary updates.
+[H4-P02](H4-P02-report.md) evaluated a learned selector under reduced channel capacity and other changes. [H4-P03](H4-P03-report.md) passed the combined test with fixed output names. Avoiding harmful updates accounted for the advantage. Next, separate incompatible mappings with a context cue, include a sham cue and test against freezing and a channel-loss rule on fresh worlds.
 
 ## 02 · Separate immediate transfer from consolidation
 
