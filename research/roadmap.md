@@ -8,6 +8,10 @@ Freeze a new protocol with ten unused worlds, a second evaluator written from th
 
 Probe whether the first hidden state represents the intermediate destination. Fit probes only on training pairs. Compare against a random network and intervene by swapping hidden states between examples sharing a destination. Test mismatched swaps as a negative control. A decodable state alone cannot establish causal use.
 
+## Learned plasticity
+
+[H4-P02](H4-P02-report.md) evaluated a learned selector under reduced channel capacity and other changes. Next, hold output names fixed and test combined disruptions against channel-only updates and a threshold policy. Record retention and the cost of unnecessary updates.
+
 ## 02 · Separate immediate transfer from consolidation
 
 Reserve disjoint adaptation and final test cases. Clone each frozen checkpoint. Compare zero updates, a small fixed dose of new examples and equal-cost replay of earlier examples. Measure new transfer and old-skill loss. Keep those updates out of the original zero-shot result.

@@ -2,6 +2,12 @@
 
 A local CPU laboratory for studying how much a finite neural network can learn and reuse. The first study asks whether a network can apply two familiar actions together when it has never seen that ordered pair.
 
+## Learned update choices · H4-P02
+
+A 326-parameter selector learned to switch between six update strategies. It beat a fixed channel-only strategy on a weighted adaptation and retention score, largely through output renaming. It lost access to the old names and did not beat channel-only updates on reduced widths.
+
+[Read the decision study, retention results and replay instructions](research/H4-P02-report.md)
+
 ## Selective adaptation · H4-A01
 
 After replacing the communication channel, updating both channel matrices alone restored 95.4% accuracy on the hardest held-out cases. Unrestricted updates reached 80.0%. When only one side could change, the output side transferred better.
