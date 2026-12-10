@@ -1,0 +1,17 @@
+# H4-A01 | Where can Sculpt-1 recover from a changed channel?
+
+## Frozen design
+
+Use fresh worlds 301–310. For each, train a fixed-projection I01 backbone from scratch with its unchanged 480-step recipe. The explicit seed in each job overrides the old study's batch roster. Replace both 16-dimensional channel matrices with a new orthogonal pair drawn at seed + 1000. Preserve every other tensor. Measure intact and changed-without-training controls. Never use scores for model selection.
+
+Adapt for 80 AdamW steps, learning rate .001, batch 96, clip 1, two CPU threads per fit and at most two simultaneous fits. Start each condition from the same changed weights and fresh optimizer. Use identical, independently sampled binary group questions within a world. Exclude first actions 5 and 6 from adaptation. Also exclude every reverse pair as during pretraining. Inputs for the two excluded first actions can still occur as second actions. Never supply intermediate or final destination IDs to training.
+
+Train one native group at a time: location embedding, shared action embedding, second-action projection, shared residual block, final readout, channel input matrix, channel output matrix. Also test both channel matrices, all non-channel backbone weights, and all weights together. The backbone condition keeps the replacement fixed. The all-weights condition allows the interface itself to change. Check frozen tensors exactly.
+
+To separate roles despite tied blocks, freeze every native tensor. Train a zero-initialized residual low-rank change h + hAB immediately before compression or immediately after expansion before length normalization, or both. Each side has rank 8 and 8,192 scalars. The two sides start with matched random A and zero B. These are controlled additions, not independently untied copies of the shared block. Count frozen weights too. Maximum 1,099,532. All arms get the same feedback budget but have different trainable sizes and compute.
+
+## Decisions and readouts
+
+Primary endpoint: unaided final-location accuracy for the 24 reverse-pair cases starting with actions 5 and 6 per world, absent from both pretraining and adaptation. Primary contrast: channel output matrix only minus channel input matrix only, each 8,192 parameters. Predict an output-side advantage because a new projection may preserve usable differences that the old decoder cannot read. Require a positive lower paired 95% t bound across the ten worlds and a positive lower bound over changed-without-training for the output arm. An interval spanning zero is inconclusive. Test the same direction for the paired residual adapters as a secondary contrast. Require both for a general claim about side preference.
+
+Report all arms, signed gains over the damaged state, and which arms reach 90% of mean intact primary accuracy. Report accuracy on all 72 withheld pairs and separately on the other 48, the 240 adaptation-eligible cases, and the 120 formerly trained cases with excluded first actions. For each adapted model, reinsert both original channel matrices to measure compatibility of the remaining weights with the old channel. Reinsertion discards channel updates by construction. Measure cross-action destination decodability before and after transmission, module weight displacement and runtime. Treat component comparisons besides the primary one as descriptive. Intervention success tests sufficient routes to recovery, not necessity or unique localization. Claims require complete results, all seeds, and frozen-tensor checks.
