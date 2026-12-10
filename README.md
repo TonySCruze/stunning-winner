@@ -2,6 +2,12 @@
 
 A local CPU laboratory for studying how much a finite neural network can learn and reuse. The first study asks whether a network can apply two familiar actions together when it has never seen that ordered pair.
 
+## Internal filtering · H4-I01
+
+With binary outcome feedback and no single-move training, a learned 16-value channel solved 94.4% of unseen cases. A fixed random channel reached 96.5%. The network learned to use the narrow channel, but the experiment found no clear benefit from training the filter itself.
+
+[Read the internal filtering study and replacement checks](research/H4-I01-report.md)
+
 ## Replication · H4-R01
 
 Across ten new worlds, staged input solved 58.2% of withheld pairs versus 23.8% for joint input. Interventions found that the network used a shared signal for the first move's destination. An exploratory external filter raised performance to 76.9%. That figure measures assisted performance.

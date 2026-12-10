@@ -1,0 +1,240 @@
+{
+  "learned": {
+    "runs": [
+      {
+        "seed": 201,
+        "trained": 70,
+        "original": 71,
+        "other": 18,
+        "original_flips": 1,
+        "other_flips": 54,
+        "down_distance": 0.3038015067577362,
+        "up_distance": 0.25801125168800354,
+        "seconds": 0.05927960000190069
+      },
+      {
+        "seed": 202,
+        "trained": 69,
+        "original": 69,
+        "other": 18,
+        "original_flips": 0,
+        "other_flips": 53,
+        "down_distance": 0.31960663199424744,
+        "up_distance": 0.2600456178188324,
+        "seconds": 0.05011989999911748
+      },
+      {
+        "seed": 203,
+        "trained": 62,
+        "original": 62,
+        "other": 13,
+        "original_flips": 4,
+        "other_flips": 55,
+        "down_distance": 0.29789355397224426,
+        "up_distance": 0.24551056325435638,
+        "seconds": 0.04868380000334582
+      },
+      {
+        "seed": 204,
+        "trained": 68,
+        "original": 68,
+        "other": 14,
+        "original_flips": 1,
+        "other_flips": 57,
+        "down_distance": 0.30570584535598755,
+        "up_distance": 0.26862677931785583,
+        "seconds": 0.04211159999977099
+      },
+      {
+        "seed": 205,
+        "trained": 72,
+        "original": 72,
+        "other": 13,
+        "original_flips": 0,
+        "other_flips": 59,
+        "down_distance": 0.30078423023223877,
+        "up_distance": 0.25138935446739197,
+        "seconds": 0.04232359999878099
+      },
+      {
+        "seed": 206,
+        "trained": 68,
+        "original": 68,
+        "other": 18,
+        "original_flips": 1,
+        "other_flips": 51,
+        "down_distance": 0.30725353956222534,
+        "up_distance": 0.25780701637268066,
+        "seconds": 0.042308000000048196
+      },
+      {
+        "seed": 207,
+        "trained": 64,
+        "original": 64,
+        "other": 10,
+        "original_flips": 2,
+        "other_flips": 57,
+        "down_distance": 0.3067113161087036,
+        "up_distance": 0.2949383556842804,
+        "seconds": 0.04200239999772748
+      },
+      {
+        "seed": 208,
+        "trained": 71,
+        "original": 71,
+        "other": 14,
+        "original_flips": 0,
+        "other_flips": 57,
+        "down_distance": 0.3030647039413452,
+        "up_distance": 0.24803654849529266,
+        "seconds": 0.04327769999872544
+      },
+      {
+        "seed": 209,
+        "trained": 65,
+        "original": 65,
+        "other": 11,
+        "original_flips": 3,
+        "other_flips": 57,
+        "down_distance": 0.3258768320083618,
+        "up_distance": 0.2532895505428314,
+        "seconds": 0.04223170000113896
+      },
+      {
+        "seed": 210,
+        "trained": 71,
+        "original": 71,
+        "other": 14,
+        "original_flips": 0,
+        "other_flips": 57,
+        "down_distance": 0.3084941506385803,
+        "up_distance": 0.2641269266605377,
+        "seconds": 0.04148150000037276
+      }
+    ],
+    "contrast": {
+      "mean": 0.7472222222222222,
+      "low": 0.7151811592060819,
+      "high": 0.7792632852383625
+    }
+  },
+  "fixed": {
+    "runs": [
+      {
+        "seed": 201,
+        "trained": 71,
+        "original": 71,
+        "other": 11,
+        "original_flips": 0,
+        "other_flips": 60,
+        "down_distance": 0.0,
+        "up_distance": 0.0,
+        "seconds": 0.04201699999975972
+      },
+      {
+        "seed": 202,
+        "trained": 71,
+        "original": 71,
+        "other": 22,
+        "original_flips": 0,
+        "other_flips": 49,
+        "down_distance": 0.0,
+        "up_distance": 0.0,
+        "seconds": 0.04128549999950337
+      },
+      {
+        "seed": 203,
+        "trained": 66,
+        "original": 66,
+        "other": 15,
+        "original_flips": 0,
+        "other_flips": 56,
+        "down_distance": 0.0,
+        "up_distance": 0.0,
+        "seconds": 0.042516499997873325
+      },
+      {
+        "seed": 204,
+        "trained": 68,
+        "original": 68,
+        "other": 12,
+        "original_flips": 0,
+        "other_flips": 59,
+        "down_distance": 0.0,
+        "up_distance": 0.0,
+        "seconds": 0.05040030000236584
+      },
+      {
+        "seed": 205,
+        "trained": 69,
+        "original": 69,
+        "other": 13,
+        "original_flips": 0,
+        "other_flips": 57,
+        "down_distance": 0.0,
+        "up_distance": 0.0,
+        "seconds": 0.04321229999914067
+      },
+      {
+        "seed": 206,
+        "trained": 70,
+        "original": 70,
+        "other": 16,
+        "original_flips": 0,
+        "other_flips": 55,
+        "down_distance": 0.0,
+        "up_distance": 0.0,
+        "seconds": 0.04999060000045574
+      },
+      {
+        "seed": 207,
+        "trained": 71,
+        "original": 71,
+        "other": 12,
+        "original_flips": 0,
+        "other_flips": 59,
+        "down_distance": 0.0,
+        "up_distance": 0.0,
+        "seconds": 0.04279550000137533
+      },
+      {
+        "seed": 208,
+        "trained": 70,
+        "original": 70,
+        "other": 26,
+        "original_flips": 0,
+        "other_flips": 46,
+        "down_distance": 0.0,
+        "up_distance": 0.0,
+        "seconds": 0.040539800000260584
+      },
+      {
+        "seed": 209,
+        "trained": 70,
+        "original": 70,
+        "other": 21,
+        "original_flips": 0,
+        "other_flips": 50,
+        "down_distance": 0.0,
+        "up_distance": 0.0,
+        "seconds": 0.041209799997886876
+      },
+      {
+        "seed": 210,
+        "trained": 69,
+        "original": 69,
+        "other": 19,
+        "original_flips": 0,
+        "other_flips": 53,
+        "down_distance": 0.0,
+        "up_distance": 0.0,
+        "seconds": 0.050198000000818865
+      }
+    ],
+    "contrast": {
+      "mean": 0.7333333333333334,
+      "low": 0.6831505282443878,
+      "high": 0.783516138422279
+    }
+  }
+}
