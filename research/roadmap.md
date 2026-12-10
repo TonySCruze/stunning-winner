@@ -2,6 +2,8 @@
 
 ## 01 · Replicate H4 before changing the model
 
+Completed in [H4-R01](H4-R01-report.md). The next architecture test should compare an internally learned bottleneck with norm-matched controls on new worlds. The original plan follows.
+
 Freeze a new protocol with ten unused worlds, a second evaluator written from the task definition and a different held-out pairing rule. Lock model and optimizer choices before opening the results. Use paired world-level differences and report uncertainty, acquisition and runtime. Compare against a lookup table with stated fallback and a conventional feed-forward network under matched capacity. Track the storage and computation of each control separately.
 
 Probe whether the first hidden state represents the intermediate destination. Fit probes only on training pairs. Compare against a random network and intervene by swapping hidden states between examples sharing a destination. Test mismatched swaps as a negative control. A decodable state alone cannot establish causal use.

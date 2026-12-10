@@ -1,0 +1,107 @@
+{
+  "runs": [
+    {
+      "seed": 101,
+      "intact": 42,
+      "projected": 61,
+      "shifted": 7,
+      "rescued": 19,
+      "lost": 0,
+      "seconds": 0.03604029999951308
+    },
+    {
+      "seed": 102,
+      "intact": 46,
+      "projected": 60,
+      "shifted": 6,
+      "rescued": 15,
+      "lost": 1,
+      "seconds": 0.024798600001304294
+    },
+    {
+      "seed": 103,
+      "intact": 22,
+      "projected": 33,
+      "shifted": 7,
+      "rescued": 17,
+      "lost": 6,
+      "seconds": 0.027981700000964338
+    },
+    {
+      "seed": 104,
+      "intact": 58,
+      "projected": 65,
+      "shifted": 9,
+      "rescued": 9,
+      "lost": 2,
+      "seconds": 0.03046329999961017
+    },
+    {
+      "seed": 105,
+      "intact": 42,
+      "projected": 59,
+      "shifted": 7,
+      "rescued": 19,
+      "lost": 2,
+      "seconds": 0.03296559999944293
+    },
+    {
+      "seed": 106,
+      "intact": 52,
+      "projected": 65,
+      "shifted": 7,
+      "rescued": 15,
+      "lost": 2,
+      "seconds": 0.030126000001473585
+    },
+    {
+      "seed": 107,
+      "intact": 44,
+      "projected": 54,
+      "shifted": 8,
+      "rescued": 10,
+      "lost": 0,
+      "seconds": 0.023892900000646478
+    },
+    {
+      "seed": 108,
+      "intact": 49,
+      "projected": 57,
+      "shifted": 7,
+      "rescued": 11,
+      "lost": 3,
+      "seconds": 0.023416200001520338
+    },
+    {
+      "seed": 109,
+      "intact": 29,
+      "projected": 43,
+      "shifted": 7,
+      "rescued": 16,
+      "lost": 2,
+      "seconds": 0.022925900000700494
+    },
+    {
+      "seed": 110,
+      "intact": 35,
+      "projected": 57,
+      "shifted": 6,
+      "rescued": 23,
+      "lost": 1,
+      "seconds": 0.03246190000027127
+    }
+  ],
+  "totals": {
+    "intact": 419,
+    "projected": 554,
+    "shifted": 71,
+    "rescued": 154,
+    "lost": 19
+  },
+  "projected_minus_shifted": {
+    "mean": 0.6708333333333333,
+    "low": 0.5716937177932615,
+    "high": 0.7699729488734051
+  },
+  "passed": true
+}

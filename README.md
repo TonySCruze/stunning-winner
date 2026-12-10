@@ -2,6 +2,12 @@
 
 A local CPU laboratory for studying how much a finite neural network can learn and reuse. The first study asks whether a network can apply two familiar actions together when it has never seen that ordered pair.
 
+## Replication · H4-R01
+
+Across ten new worlds, staged input solved 58.2% of withheld pairs versus 23.8% for joint input. Interventions found that the network used a shared signal for the first move's destination. An exploratory external filter raised performance to 76.9%. That figure measures assisted performance.
+
+[Read the evidence, limitations and reproduction steps](research/H4-R01-report.md)
+
 ## First result · H4-P01
 
 Each world has twelve locations and six actions. Each action consistently rearranges the locations. The network sees a starting location and two action IDs and predicts the destination. The simulator keeps the intermediate location hidden.
