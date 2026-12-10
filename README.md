@@ -2,6 +2,12 @@
 
 A local CPU laboratory for studying how much a finite neural network can learn and reuse. The first study asks whether a network can apply two familiar actions together when it has never seen that ordered pair.
 
+## Selective adaptation · H4-A01
+
+After replacing the communication channel, updating both channel matrices alone restored 95.4% accuracy on the hardest held-out cases. Unrestricted updates reached 80.0%. When only one side could change, the output side transferred better.
+
+[Read the component comparisons and rollback evidence](research/H4-A01-report.md)
+
 ## Internal filtering · H4-I01
 
 With binary outcome feedback and no single-move training, a learned 16-value channel solved 94.4% of unseen cases. A fixed random channel reached 96.5%. The network learned to use the narrow channel, but the experiment found no clear benefit from training the filter itself.

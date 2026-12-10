@@ -2,7 +2,7 @@
 
 ## 01 · Replicate H4 before changing the model
 
-Completed in [H4-R01](H4-R01-report.md). [H4-I01 and H4-I02](H4-I01-report.md) tested the internal bottleneck and controls. Next, separate upstream and downstream adaptation to the channel, accounting for the shared block weights. The original plan follows.
+Completed in [H4-R01](H4-R01-report.md). [H4-I01 and H4-I02](H4-I01-report.md) tested the internal bottleneck and controls. [H4-A01](H4-A01-report.md) isolated channel adaptation and tested the shared block at each call. Next, test first-call protection prospectively and compare channel replacement with reduced width. The original plan follows.
 
 Freeze a new protocol with ten unused worlds, a second evaluator written from the task definition and a different held-out pairing rule. Lock model and optimizer choices before opening the results. Use paired world-level differences and report uncertainty, acquisition and runtime. Compare against a lookup table with stated fallback and a conventional feed-forward network under matched capacity. Track the storage and computation of each control separately.
 

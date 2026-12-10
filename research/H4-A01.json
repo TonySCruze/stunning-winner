@@ -1,0 +1,4400 @@
+{
+  "spec": {
+    "id": "H4-A01",
+    "worlds": [
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310
+    ],
+    "steps": 80,
+    "batch": 96,
+    "rate": 0.001,
+    "cap": 1100000,
+    "rank": 8,
+    "threads": 2,
+    "first_actions": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "torch": "2.10.0+cu126",
+  "scorer": "d23cb789b3bfb960b6520fd4f4d7cf651dd4918c3f1851942f116cf40f869016",
+  "fit": "9f0f313c94e801ee7c3363d10fef13bb82ecf2e62c4af26aee42c787f3d33cce",
+  "summary": {
+    "arms": {
+      "intact": {
+        "primary": 0.9791666666666667,
+        "other": 0.9645833333333333,
+        "novel": 0.9694444444444444,
+        "eligible": 0.9741666666666666,
+        "retained": 0.975,
+        "pre": 0.9777777777777779,
+        "post": 0.9930555555555556,
+        "reinserted": 0.9791666666666667,
+        "gain": {
+          "mean": 0.7583333333333333,
+          "low": 0.6883602381792974,
+          "high": 0.8283064284873692
+        },
+        "recovered": true
+      },
+      "damaged": {
+        "primary": 0.22083333333333333,
+        "other": 0.24791666666666667,
+        "novel": 0.2388888888888889,
+        "eligible": 0.22041666666666665,
+        "retained": 0.23083333333333333,
+        "pre": 0.9777777777777779,
+        "post": 0.7138888888888889,
+        "reinserted": 0.9791666666666667,
+        "gain": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "recovered": false
+      },
+      "location": {
+        "primary": 0.225,
+        "other": 0.25416666666666665,
+        "novel": 0.24444444444444446,
+        "eligible": 0.24333333333333335,
+        "retained": 0.23666666666666666,
+        "pre": 0.9805555555555556,
+        "post": 0.7527777777777778,
+        "reinserted": 0.9791666666666667,
+        "gain": {
+          "mean": 0.004166666666666667,
+          "low": -0.01275290036751801,
+          "high": 0.02108623370085134
+        },
+        "recovered": false
+      },
+      "action": {
+        "primary": 0.25416666666666665,
+        "other": 0.27708333333333335,
+        "novel": 0.26944444444444443,
+        "eligible": 0.26458333333333334,
+        "retained": 0.25916666666666666,
+        "pre": 0.9791666666666667,
+        "post": 0.7319444444444444,
+        "reinserted": 0.9791666666666667,
+        "gain": {
+          "mean": 0.03333333333333333,
+          "low": 0.005943017340491279,
+          "high": 0.06072364932617538
+        },
+        "recovered": false
+      },
+      "position": {
+        "primary": 0.32083333333333336,
+        "other": 0.26875,
+        "novel": 0.2861111111111111,
+        "eligible": 0.32375,
+        "retained": 0.2683333333333333,
+        "pre": 0.9777777777777779,
+        "post": 0.7138888888888889,
+        "reinserted": 0.85,
+        "gain": {
+          "mean": 0.1,
+          "low": 0.017829052021473835,
+          "high": 0.18217094797852618
+        },
+        "recovered": false
+      },
+      "block": {
+        "primary": 0.7625,
+        "other": 0.95625,
+        "novel": 0.8916666666666666,
+        "eligible": 0.9591666666666666,
+        "retained": 0.7941666666666667,
+        "pre": 0.9847222222222223,
+        "post": 0.9458333333333333,
+        "reinserted": 0.9625,
+        "gain": {
+          "mean": 0.5416666666666666,
+          "low": 0.4393743112133024,
+          "high": 0.6439590221200309
+        },
+        "recovered": false
+      },
+      "readout": {
+        "primary": 0.4666666666666667,
+        "other": 0.43333333333333335,
+        "novel": 0.4444444444444444,
+        "eligible": 0.61375,
+        "retained": 0.44083333333333335,
+        "pre": 0.9777777777777779,
+        "post": 0.7138888888888889,
+        "reinserted": 0.9708333333333333,
+        "gain": {
+          "mean": 0.24583333333333335,
+          "low": 0.15984665839940929,
+          "high": 0.33182000826725744
+        },
+        "recovered": false
+      },
+      "down": {
+        "primary": 0.35,
+        "other": 0.3645833333333333,
+        "novel": 0.3597222222222222,
+        "eligible": 0.4554166666666667,
+        "retained": 0.3775,
+        "pre": 0.9777777777777779,
+        "post": 0.9902777777777778,
+        "reinserted": 0.9791666666666667,
+        "gain": {
+          "mean": 0.12916666666666668,
+          "low": 0.06562598049187812,
+          "high": 0.19270735284145524
+        },
+        "recovered": false
+      },
+      "up": {
+        "primary": 0.6208333333333333,
+        "other": 0.81875,
+        "novel": 0.7527777777777778,
+        "eligible": 0.9104166666666667,
+        "retained": 0.6191666666666666,
+        "pre": 0.9777777777777779,
+        "post": 0.7986111111111112,
+        "reinserted": 0.9791666666666667,
+        "gain": {
+          "mean": 0.4,
+          "low": 0.33843188479927594,
+          "high": 0.4615681152007241
+        },
+        "recovered": false
+      },
+      "before": {
+        "primary": 0.31666666666666665,
+        "other": 0.32916666666666666,
+        "novel": 0.325,
+        "eligible": 0.3883333333333333,
+        "retained": 0.33416666666666667,
+        "pre": 0.9777777777777779,
+        "post": 0.9444444444444444,
+        "reinserted": 0.9791666666666667,
+        "gain": {
+          "mean": 0.09583333333333333,
+          "low": 0.04132367068598467,
+          "high": 0.150342995980682
+        },
+        "recovered": false
+      },
+      "after": {
+        "primary": 0.5583333333333333,
+        "other": 0.6541666666666667,
+        "novel": 0.6222222222222222,
+        "eligible": 0.72875,
+        "retained": 0.5283333333333333,
+        "pre": 0.9777777777777779,
+        "post": 0.7527777777777778,
+        "reinserted": 0.9791666666666667,
+        "gain": {
+          "mean": 0.3375,
+          "low": 0.27714636535175674,
+          "high": 0.3978536346482433
+        },
+        "recovered": false
+      },
+      "channel": {
+        "primary": 0.9541666666666666,
+        "other": 0.9645833333333333,
+        "novel": 0.9611111111111111,
+        "eligible": 0.9741666666666666,
+        "retained": 0.9583333333333334,
+        "pre": 0.9777777777777779,
+        "post": 0.9930555555555556,
+        "reinserted": 0.9791666666666667,
+        "gain": {
+          "mean": 0.7333333333333333,
+          "low": 0.6587177053539237,
+          "high": 0.8079489613127429
+        },
+        "recovered": true
+      },
+      "backbone": {
+        "primary": 0.6833333333333333,
+        "other": 0.89375,
+        "novel": 0.8236111111111111,
+        "eligible": 0.91875,
+        "retained": 0.6416666666666666,
+        "pre": 0.9847222222222223,
+        "post": 0.9333333333333333,
+        "reinserted": 0.875,
+        "gain": {
+          "mean": 0.4625,
+          "low": 0.34045081987956777,
+          "high": 0.5845491801204322
+        },
+        "recovered": false
+      },
+      "full": {
+        "primary": 0.8,
+        "other": 0.9354166666666667,
+        "novel": 0.8902777777777777,
+        "eligible": 0.9520833333333333,
+        "retained": 0.8066666666666666,
+        "pre": 0.9888888888888889,
+        "post": 0.9722222222222222,
+        "reinserted": 0.8958333333333334,
+        "gain": {
+          "mean": 0.5791666666666666,
+          "low": 0.495507532784687,
+          "high": 0.6628258005486463
+        },
+        "recovered": false
+      },
+      "both": {
+        "primary": 0.8458333333333333,
+        "other": 0.9125,
+        "novel": 0.8902777777777777,
+        "eligible": 0.9483333333333334,
+        "retained": 0.8341666666666667,
+        "pre": 0.9777777777777779,
+        "post": 0.9791666666666667,
+        "reinserted": 0.9791666666666667,
+        "gain": {
+          "mean": 0.625,
+          "low": 0.5467677013197572,
+          "high": 0.7032322986802428
+        },
+        "recovered": false
+      }
+    },
+    "output_minus_input": {
+      "mean": 0.2708333333333333,
+      "low": 0.2016404998189389,
+      "high": 0.34002616684772774
+    },
+    "after_minus_before": {
+      "mean": 0.24166666666666667,
+      "low": 0.1649634854666075,
+      "high": 0.31836984786672584
+    },
+    "primary_supported": true,
+    "general_supported": true
+  },
+  "runs": [
+    {
+      "seed": 301,
+      "parent_sha256": "04f0fab600f16d18c2603c791e349d73ecea4b4f6d586abf6e1774511ddc9396",
+      "pretrain_seconds": 11.467289800002618,
+      "parent_bytes": 12886400,
+      "intact": {
+        "total": 1083148,
+        "trainable": 0,
+        "correct": {
+          "primary": 24,
+          "other": 48,
+          "novel": 72,
+          "eligible": 240,
+          "retained": 120
+        },
+        "pre": 0.9861111111111112,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 24,
+          "other": 48,
+          "novel": 72,
+          "eligible": 240,
+          "retained": 120
+        },
+        "score_seconds": 0.03510689999893657
+      },
+      "damaged": {
+        "total": 1083148,
+        "trainable": 0,
+        "correct": {
+          "primary": 9,
+          "other": 11,
+          "novel": 20,
+          "eligible": 48,
+          "retained": 27
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.5555555555555556,
+        "original_channel": {
+          "primary": 24,
+          "other": 48,
+          "novel": 72,
+          "eligible": 240,
+          "retained": 120
+        },
+        "score_seconds": 0.03177349999896251
+      },
+      "location": {
+        "total": 1083148,
+        "trainable": 6144,
+        "displacement": {
+          "location": 2.2951468788021376
+        },
+        "seconds": 0.6275120000027528,
+        "sha256": "cd7187e1c2ef21582c5a3f3510e3762f887c41a4ba35d5c6a7e78b41c1dd42b1",
+        "bytes": 27126,
+        "correct": {
+          "primary": 9,
+          "other": 12,
+          "novel": 21,
+          "eligible": 54,
+          "retained": 26
+        },
+        "pre": 1.0,
+        "post": 0.6388888888888888,
+        "original_channel": {
+          "primary": 24,
+          "other": 48,
+          "novel": 72,
+          "eligible": 240,
+          "retained": 120
+        },
+        "score_seconds": 0.032574799999565585
+      },
+      "action": {
+        "total": 1083148,
+        "trainable": 3584,
+        "displacement": {
+          "action": 2.139870981030757
+        },
+        "seconds": 0.6984726000009687,
+        "sha256": "ba3cab5214f5ba74a63c0209f24f1c824c0fbd6bb44594f48717f133c665874d",
+        "bytes": 16808,
+        "correct": {
+          "primary": 9,
+          "other": 11,
+          "novel": 20,
+          "eligible": 60,
+          "retained": 27
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.5833333333333334,
+        "original_channel": {
+          "primary": 24,
+          "other": 48,
+          "novel": 72,
+          "eligible": 240,
+          "retained": 120
+        },
+        "score_seconds": 0.035618699999758974
+      },
+      "position": {
+        "total": 1083148,
+        "trainable": 262144,
+        "displacement": {
+          "position": 2.383094552017139
+        },
+        "seconds": 0.7708978000009665,
+        "sha256": "9ff6dae6b71ad7c846d251e3aae42c819c24b3a5bea14882ef572437277f3289",
+        "bytes": 1051126,
+        "correct": {
+          "primary": 7,
+          "other": 10,
+          "novel": 17,
+          "eligible": 67,
+          "retained": 29
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.5555555555555556,
+        "original_channel": {
+          "primary": 24,
+          "other": 42,
+          "novel": 66,
+          "eligible": 228,
+          "retained": 109
+        },
+        "score_seconds": 0.051620700000057695
+      },
+      "block": {
+        "total": 1083148,
+        "trainable": 788736,
+        "displacement": {
+          "block": 7.047983927946735
+        },
+        "seconds": 1.2827206999972987,
+        "sha256": "3c9baaa4cd367d5a3820bcdb2147ba931163a3300c337432d2eaf476a76c62e8",
+        "bytes": 3158773,
+        "correct": {
+          "primary": 18,
+          "other": 48,
+          "novel": 66,
+          "eligible": 232,
+          "retained": 94
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.9305555555555556,
+        "original_channel": {
+          "primary": 22,
+          "other": 48,
+          "novel": 70,
+          "eligible": 238,
+          "retained": 119
+        },
+        "score_seconds": 0.04221010000037495
+      },
+      "readout": {
+        "total": 1083148,
+        "trainable": 6156,
+        "displacement": {
+          "readout": 0.8755482254834475
+        },
+        "seconds": 0.5371840999978303,
+        "sha256": "e9e3225e49fa37771b63a73624155e7222af3850dc67817bf711bb19c8235409",
+        "bytes": 27381,
+        "correct": {
+          "primary": 12,
+          "other": 14,
+          "novel": 26,
+          "eligible": 133,
+          "retained": 53
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.5555555555555556,
+        "original_channel": {
+          "primary": 24,
+          "other": 48,
+          "novel": 72,
+          "eligible": 240,
+          "retained": 120
+        },
+        "score_seconds": 0.043569199999183184
+      },
+      "down": {
+        "total": 1083148,
+        "trainable": 8192,
+        "displacement": {
+          "down": 1.1064282581808844
+        },
+        "seconds": 0.5951944999978878,
+        "sha256": "55c64e4bae566dbe001008c0becaadfebce18ec0c91f2b1f0ed3a69e19093f7e",
+        "bytes": 35226,
+        "correct": {
+          "primary": 9,
+          "other": 14,
+          "novel": 23,
+          "eligible": 112,
+          "retained": 43
+        },
+        "pre": 0.9861111111111112,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 24,
+          "other": 48,
+          "novel": 72,
+          "eligible": 240,
+          "retained": 120
+        },
+        "score_seconds": 0.04590520000056131
+      },
+      "up": {
+        "total": 1083148,
+        "trainable": 8192,
+        "displacement": {
+          "up": 1.8725358834028867
+        },
+        "seconds": 0.565686400001141,
+        "sha256": "6be3fd386f83bb5a8da8ced7e2b85ae26a7691f27299cc19029aa9de6b276f97",
+        "bytes": 35212,
+        "correct": {
+          "primary": 14,
+          "other": 33,
+          "novel": 47,
+          "eligible": 212,
+          "retained": 75
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.6805555555555556,
+        "original_channel": {
+          "primary": 24,
+          "other": 48,
+          "novel": 72,
+          "eligible": 240,
+          "retained": 120
+        },
+        "score_seconds": 0.03614200000083656
+      },
+      "before": {
+        "total": 1091340,
+        "trainable": 8192,
+        "displacement": {
+          "before": 1.8825246805236378
+        },
+        "seconds": 0.5625106000006781,
+        "sha256": "c5a1a90ba80ae3999b9bed70e07a3be62717ff6e8cac059cebae9de6c88f83ad",
+        "bytes": 35565,
+        "correct": {
+          "primary": 10,
+          "other": 16,
+          "novel": 26,
+          "eligible": 98,
+          "retained": 45
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.9027777777777778,
+        "original_channel": {
+          "primary": 24,
+          "other": 48,
+          "novel": 72,
+          "eligible": 240,
+          "retained": 120
+        },
+        "score_seconds": 0.035175299999536946
+      },
+      "after": {
+        "total": 1091340,
+        "trainable": 8192,
+        "displacement": {
+          "after": 2.5977043280386485
+        },
+        "seconds": 0.5529705000008107,
+        "sha256": "1c1250e393b658495a7987df19ba1e6b7b1776fe50c719f1f3f60a6592d4cebf",
+        "bytes": 35557,
+        "correct": {
+          "primary": 14,
+          "other": 26,
+          "novel": 40,
+          "eligible": 179,
+          "retained": 66
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.6111111111111112,
+        "original_channel": {
+          "primary": 24,
+          "other": 48,
+          "novel": 72,
+          "eligible": 240,
+          "retained": 120
+        },
+        "score_seconds": 0.034002399999735644
+      },
+      "channel": {
+        "total": 1083148,
+        "trainable": 16384,
+        "displacement": {
+          "down": 1.0727972092682885,
+          "up": 1.6663407842298203
+        },
+        "seconds": 0.6524802000021737,
+        "sha256": "b903a886d785a860c4331e99ac2d247c2ef1259874c2dbead35997fbe42cf2e4",
+        "bytes": 68277,
+        "correct": {
+          "primary": 24,
+          "other": 48,
+          "novel": 72,
+          "eligible": 240,
+          "retained": 120
+        },
+        "pre": 0.9861111111111112,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 24,
+          "other": 48,
+          "novel": 72,
+          "eligible": 240,
+          "retained": 120
+        },
+        "score_seconds": 0.04456700000082492
+      },
+      "backbone": {
+        "total": 1083148,
+        "trainable": 1066764,
+        "displacement": {
+          "location": 0.6694483209409966,
+          "action": 0.6344793488889401,
+          "position": 1.9112799617238443,
+          "block": 7.995962188180932,
+          "readout": 0.5334476499127079
+        },
+        "seconds": 1.609726700000465,
+        "sha256": "ec209edbc94f867ae3669000cdff43c9b4e7110a0d201c00fb9474b2fb4624c9",
+        "bytes": 4272253,
+        "correct": {
+          "primary": 16,
+          "other": 43,
+          "novel": 59,
+          "eligible": 224,
+          "retained": 71
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.8888888888888888,
+        "original_channel": {
+          "primary": 22,
+          "other": 43,
+          "novel": 65,
+          "eligible": 225,
+          "retained": 112
+        },
+        "score_seconds": 0.031607100001565414
+      },
+      "full": {
+        "total": 1083148,
+        "trainable": 1083148,
+        "displacement": {
+          "down": 0.867430748346942,
+          "up": 1.1908342888843648,
+          "location": 0.5913373217822163,
+          "action": 0.5577914121012439,
+          "position": 1.838343616949211,
+          "block": 7.201255115877614,
+          "readout": 0.4930112581038241
+        },
+        "seconds": 1.6332617000007303,
+        "sha256": "1b09c5233b5203b9d2b66a782277a80ce96e2020cd757dc8933f0b5577bd9650",
+        "bytes": 4338241,
+        "correct": {
+          "primary": 19,
+          "other": 44,
+          "novel": 63,
+          "eligible": 232,
+          "retained": 83
+        },
+        "pre": 1.0,
+        "post": 0.9444444444444444,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 233,
+          "retained": 116
+        },
+        "score_seconds": 0.032204600000113714
+      },
+      "both": {
+        "total": 1099532,
+        "trainable": 16384,
+        "displacement": {
+          "before": 1.7904478812266644,
+          "after": 2.7823525696029456
+        },
+        "seconds": 0.5736345999976038,
+        "sha256": "efd62480ad194387137a238596d60cea73c96a5cff43c3731a856d51ccc75252",
+        "bytes": 68835,
+        "correct": {
+          "primary": 22,
+          "other": 47,
+          "novel": 69,
+          "eligible": 240,
+          "retained": 107
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.9861111111111112,
+        "original_channel": {
+          "primary": 24,
+          "other": 48,
+          "novel": 72,
+          "eligible": 240,
+          "retained": 120
+        },
+        "score_seconds": 0.0319880999995803
+      }
+    },
+    {
+      "seed": 302,
+      "parent_sha256": "1414bea46958634776fd8f200d2d98c26ffa5341ddaee28f1bd5613a4db13503",
+      "pretrain_seconds": 11.459559000002628,
+      "parent_bytes": 12886400,
+      "intact": {
+        "total": 1083148,
+        "trainable": 0,
+        "correct": {
+          "primary": 23,
+          "other": 46,
+          "novel": 69,
+          "eligible": 230,
+          "retained": 117
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9861111111111112,
+        "original_channel": {
+          "primary": 23,
+          "other": 46,
+          "novel": 69,
+          "eligible": 230,
+          "retained": 117
+        },
+        "score_seconds": 0.036891399999149144
+      },
+      "damaged": {
+        "total": 1083148,
+        "trainable": 0,
+        "correct": {
+          "primary": 3,
+          "other": 16,
+          "novel": 19,
+          "eligible": 58,
+          "retained": 22
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.8333333333333334,
+        "original_channel": {
+          "primary": 23,
+          "other": 46,
+          "novel": 69,
+          "eligible": 230,
+          "retained": 117
+        },
+        "score_seconds": 0.03225839999868185
+      },
+      "location": {
+        "total": 1083148,
+        "trainable": 6144,
+        "displacement": {
+          "location": 2.861638386290243
+        },
+        "seconds": 0.6371972000015376,
+        "sha256": "0ab3adf6599631c0b11f636f40d949774a75fe901e7ee6d249a98de010dfbb09",
+        "bytes": 27126,
+        "correct": {
+          "primary": 3,
+          "other": 17,
+          "novel": 20,
+          "eligible": 61,
+          "retained": 27
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.8472222222222222,
+        "original_channel": {
+          "primary": 23,
+          "other": 46,
+          "novel": 69,
+          "eligible": 230,
+          "retained": 117
+        },
+        "score_seconds": 0.031106799997360213
+      },
+      "action": {
+        "total": 1083148,
+        "trainable": 3584,
+        "displacement": {
+          "action": 2.6015896421973386
+        },
+        "seconds": 0.6746603999999934,
+        "sha256": "4c5182553039506a9d8812f4790ae4b0d79d9c0d311c283a4267342ae3ea1382",
+        "bytes": 16808,
+        "correct": {
+          "primary": 4,
+          "other": 17,
+          "novel": 21,
+          "eligible": 69,
+          "retained": 31
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.8333333333333334,
+        "original_channel": {
+          "primary": 23,
+          "other": 46,
+          "novel": 69,
+          "eligible": 230,
+          "retained": 117
+        },
+        "score_seconds": 0.03175079999709851
+      },
+      "position": {
+        "total": 1083148,
+        "trainable": 262144,
+        "displacement": {
+          "position": 2.27772527313726
+        },
+        "seconds": 0.6000246000003244,
+        "sha256": "51579ed820b7bf6b92cbf256d5308e6b5871f44f6f30fe2f20dacc07b64d5364",
+        "bytes": 1051126,
+        "correct": {
+          "primary": 10,
+          "other": 15,
+          "novel": 25,
+          "eligible": 88,
+          "retained": 32
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.8333333333333334,
+        "original_channel": {
+          "primary": 21,
+          "other": 45,
+          "novel": 66,
+          "eligible": 221,
+          "retained": 109
+        },
+        "score_seconds": 0.03246220000073663
+      },
+      "block": {
+        "total": 1083148,
+        "trainable": 788736,
+        "displacement": {
+          "block": 6.61634748898254
+        },
+        "seconds": 1.370161900002131,
+        "sha256": "f5b0436942fe2c9c2933eb7b4467014a779d5c9d61d3205c896b77434d0df27d",
+        "bytes": 3158773,
+        "correct": {
+          "primary": 20,
+          "other": 47,
+          "novel": 67,
+          "eligible": 233,
+          "retained": 100
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9722222222222222,
+        "original_channel": {
+          "primary": 23,
+          "other": 46,
+          "novel": 69,
+          "eligible": 230,
+          "retained": 117
+        },
+        "score_seconds": 0.046615299997938564
+      },
+      "readout": {
+        "total": 1083148,
+        "trainable": 6156,
+        "displacement": {
+          "readout": 1.0550992926607663
+        },
+        "seconds": 0.4530570000024454,
+        "sha256": "b77380a39dda4f4b24b7439deeba6a31e1108a17f5ef50d90e3678a72a8ff026",
+        "bytes": 27381,
+        "correct": {
+          "primary": 9,
+          "other": 24,
+          "novel": 33,
+          "eligible": 170,
+          "retained": 58
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.8333333333333334,
+        "original_channel": {
+          "primary": 21,
+          "other": 45,
+          "novel": 66,
+          "eligible": 221,
+          "retained": 113
+        },
+        "score_seconds": 0.03852489999917452
+      },
+      "down": {
+        "total": 1083148,
+        "trainable": 8192,
+        "displacement": {
+          "down": 1.051388664461498
+        },
+        "seconds": 0.6913630999988527,
+        "sha256": "db4dbf9dd8db9e29f414e5f3f8a4f6d1a3ed8d03e945a1db2c323d5a80a0c3e9",
+        "bytes": 35226,
+        "correct": {
+          "primary": 4,
+          "other": 15,
+          "novel": 19,
+          "eligible": 80,
+          "retained": 44
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9861111111111112,
+        "original_channel": {
+          "primary": 23,
+          "other": 46,
+          "novel": 69,
+          "eligible": 230,
+          "retained": 117
+        },
+        "score_seconds": 0.038164099998539314
+      },
+      "up": {
+        "total": 1083148,
+        "trainable": 8192,
+        "displacement": {
+          "up": 2.0500796048102288
+        },
+        "seconds": 0.597128999997949,
+        "sha256": "54bd2fcc9d361821188a3f2d915949c9a73dec9b7b5621931f92a652de559d7f",
+        "bytes": 35212,
+        "correct": {
+          "primary": 13,
+          "other": 42,
+          "novel": 55,
+          "eligible": 224,
+          "retained": 82
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.875,
+        "original_channel": {
+          "primary": 23,
+          "other": 46,
+          "novel": 69,
+          "eligible": 230,
+          "retained": 117
+        },
+        "score_seconds": 0.04604500000277767
+      },
+      "before": {
+        "total": 1091340,
+        "trainable": 8192,
+        "displacement": {
+          "before": 1.6237154267296343
+        },
+        "seconds": 0.5865061000004061,
+        "sha256": "b7008abc4179c2340e71fc1b2e4bf99d6595a3ab8b140c312802e338aa6f18bb",
+        "bytes": 35565,
+        "correct": {
+          "primary": 4,
+          "other": 12,
+          "novel": 16,
+          "eligible": 62,
+          "retained": 28
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9027777777777778,
+        "original_channel": {
+          "primary": 23,
+          "other": 46,
+          "novel": 69,
+          "eligible": 230,
+          "retained": 117
+        },
+        "score_seconds": 0.039153399997303495
+      },
+      "after": {
+        "total": 1091340,
+        "trainable": 8192,
+        "displacement": {
+          "after": 2.454338382340552
+        },
+        "seconds": 0.5350281999999424,
+        "sha256": "227bb88e78570f88631845cc26b71d544a0030fe4fbb7a7f7f5a3af4fbed6873",
+        "bytes": 35557,
+        "correct": {
+          "primary": 12,
+          "other": 31,
+          "novel": 43,
+          "eligible": 168,
+          "retained": 70
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.8611111111111112,
+        "original_channel": {
+          "primary": 23,
+          "other": 46,
+          "novel": 69,
+          "eligible": 230,
+          "retained": 117
+        },
+        "score_seconds": 0.04177269999854616
+      },
+      "channel": {
+        "total": 1083148,
+        "trainable": 16384,
+        "displacement": {
+          "down": 0.9166955136629584,
+          "up": 1.7126343114296327
+        },
+        "seconds": 0.5414114000013797,
+        "sha256": "304547fa0b2911cb22a123c420adcf4cab5741dc8ca3eabd626f94c4aa4f6adf",
+        "bytes": 68277,
+        "correct": {
+          "primary": 22,
+          "other": 46,
+          "novel": 68,
+          "eligible": 230,
+          "retained": 117
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9861111111111112,
+        "original_channel": {
+          "primary": 23,
+          "other": 46,
+          "novel": 69,
+          "eligible": 230,
+          "retained": 117
+        },
+        "score_seconds": 0.03555440000127419
+      },
+      "backbone": {
+        "total": 1083148,
+        "trainable": 1066764,
+        "displacement": {
+          "location": 0.591264310728033,
+          "action": 0.5735119261193182,
+          "position": 1.8326787351698295,
+          "block": 7.8091309504956286,
+          "readout": 0.506665818160597
+        },
+        "seconds": 1.6032312999996066,
+        "sha256": "3ae41324a495b5711bbba47abc4c0f3e6fd21d904f9b3941d5bc664062c9fff2",
+        "bytes": 4272253,
+        "correct": {
+          "primary": 18,
+          "other": 43,
+          "novel": 61,
+          "eligible": 215,
+          "retained": 85
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9583333333333334,
+        "original_channel": {
+          "primary": 21,
+          "other": 43,
+          "novel": 64,
+          "eligible": 216,
+          "retained": 106
+        },
+        "score_seconds": 0.04877959999794257
+      },
+      "full": {
+        "total": 1083148,
+        "trainable": 1083148,
+        "displacement": {
+          "down": 0.8780985967985478,
+          "up": 1.1550502310242918,
+          "location": 0.5441741594712094,
+          "action": 0.5716041819747288,
+          "position": 1.8872450232693094,
+          "block": 7.166012622431381,
+          "readout": 0.45665623933068095
+        },
+        "seconds": 1.721457100000407,
+        "sha256": "cf961dfe5ad297009bdff9946957a1d4fc26feb9e191499180afff094179b628",
+        "bytes": 4338241,
+        "correct": {
+          "primary": 20,
+          "other": 46,
+          "novel": 66,
+          "eligible": 227,
+          "retained": 104
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9722222222222222,
+        "original_channel": {
+          "primary": 22,
+          "other": 45,
+          "novel": 67,
+          "eligible": 224,
+          "retained": 112
+        },
+        "score_seconds": 0.05098530000032042
+      },
+      "both": {
+        "total": 1099532,
+        "trainable": 16384,
+        "displacement": {
+          "before": 1.486776827263892,
+          "after": 2.5300674800528307
+        },
+        "seconds": 0.6774298000018462,
+        "sha256": "236006e821454b214346dbeb4e86fd735f2b830a1fedf1ab776de0fa944a6a9d",
+        "bytes": 68835,
+        "correct": {
+          "primary": 15,
+          "other": 43,
+          "novel": 58,
+          "eligible": 222,
+          "retained": 91
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9722222222222222,
+        "original_channel": {
+          "primary": 23,
+          "other": 46,
+          "novel": 69,
+          "eligible": 230,
+          "retained": 117
+        },
+        "score_seconds": 0.04649920000156271
+      }
+    },
+    {
+      "seed": 303,
+      "parent_sha256": "6e8062b3b42c06d715e7e8f5f45f33473468ad70b41fb214e95819e19dc5a45f",
+      "pretrain_seconds": 11.470536100001482,
+      "parent_bytes": 12886400,
+      "intact": {
+        "total": 1083148,
+        "trainable": 0,
+        "correct": {
+          "primary": 24,
+          "other": 46,
+          "novel": 70,
+          "eligible": 234,
+          "retained": 116
+        },
+        "pre": 0.9861111111111112,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 24,
+          "other": 46,
+          "novel": 70,
+          "eligible": 234,
+          "retained": 116
+        },
+        "score_seconds": 0.04552890000195475
+      },
+      "damaged": {
+        "total": 1083148,
+        "trainable": 0,
+        "correct": {
+          "primary": 8,
+          "other": 12,
+          "novel": 20,
+          "eligible": 57,
+          "retained": 30
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.7083333333333334,
+        "original_channel": {
+          "primary": 24,
+          "other": 46,
+          "novel": 70,
+          "eligible": 234,
+          "retained": 116
+        },
+        "score_seconds": 0.04054230000110692
+      },
+      "location": {
+        "total": 1083148,
+        "trainable": 6144,
+        "displacement": {
+          "location": 2.9473164482028915
+        },
+        "seconds": 0.6217574999973294,
+        "sha256": "0e9e2f54d4739a9781c92e36a02e26cce7966ad09e66fd938ba5c961a2f57758",
+        "bytes": 27126,
+        "correct": {
+          "primary": 7,
+          "other": 12,
+          "novel": 19,
+          "eligible": 61,
+          "retained": 30
+        },
+        "pre": 1.0,
+        "post": 0.7222222222222222,
+        "original_channel": {
+          "primary": 24,
+          "other": 46,
+          "novel": 70,
+          "eligible": 234,
+          "retained": 116
+        },
+        "score_seconds": 0.0340293000008387
+      },
+      "action": {
+        "total": 1083148,
+        "trainable": 3584,
+        "displacement": {
+          "action": 2.5617121193815118
+        },
+        "seconds": 0.6702948999991349,
+        "sha256": "6bbcb66236eb0a42e3fdf0b2d84dde60acab4008843ce39201a7bfb88d3fdf2a",
+        "bytes": 16808,
+        "correct": {
+          "primary": 9,
+          "other": 13,
+          "novel": 22,
+          "eligible": 69,
+          "retained": 34
+        },
+        "pre": 1.0,
+        "post": 0.7222222222222222,
+        "original_channel": {
+          "primary": 24,
+          "other": 46,
+          "novel": 70,
+          "eligible": 234,
+          "retained": 116
+        },
+        "score_seconds": 0.030786299997998867
+      },
+      "position": {
+        "total": 1083148,
+        "trainable": 262144,
+        "displacement": {
+          "position": 2.202679798257075
+        },
+        "seconds": 0.6760767999985546,
+        "sha256": "accd87501efdfbfca60abfd92674346e957b8ab250f00b89cc1a078a3e1aeafa",
+        "bytes": 1051126,
+        "correct": {
+          "primary": 13,
+          "other": 21,
+          "novel": 34,
+          "eligible": 110,
+          "retained": 48
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.7083333333333334,
+        "original_channel": {
+          "primary": 23,
+          "other": 42,
+          "novel": 65,
+          "eligible": 228,
+          "retained": 111
+        },
+        "score_seconds": 0.030870899998262757
+      },
+      "block": {
+        "total": 1083148,
+        "trainable": 788736,
+        "displacement": {
+          "block": 6.686311379682041
+        },
+        "seconds": 1.358601500000077,
+        "sha256": "01d51d8483bd158b90d6e698b114379205c623317221ba8823dbfaf0829fde3b",
+        "bytes": 3158773,
+        "correct": {
+          "primary": 14,
+          "other": 45,
+          "novel": 59,
+          "eligible": 226,
+          "retained": 98
+        },
+        "pre": 1.0,
+        "post": 0.9583333333333334,
+        "original_channel": {
+          "primary": 23,
+          "other": 46,
+          "novel": 69,
+          "eligible": 229,
+          "retained": 115
+        },
+        "score_seconds": 0.03493230000094627
+      },
+      "readout": {
+        "total": 1083148,
+        "trainable": 6156,
+        "displacement": {
+          "readout": 1.0291263962397148
+        },
+        "seconds": 0.4155413000007684,
+        "sha256": "48b6c60327924ac882f93f0d19a4dc7a8c1ff7af5ae5abac05494169d0fedca3",
+        "bytes": 27381,
+        "correct": {
+          "primary": 17,
+          "other": 22,
+          "novel": 39,
+          "eligible": 177,
+          "retained": 60
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.7083333333333334,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 234,
+          "retained": 116
+        },
+        "score_seconds": 0.030701200001203688
+      },
+      "down": {
+        "total": 1083148,
+        "trainable": 8192,
+        "displacement": {
+          "down": 1.088145049788317
+        },
+        "seconds": 0.561446600000636,
+        "sha256": "df9ef05c17ad1837ee99064dd513bfe635b2da8f1fd6f337b65cc4f09953aaaf",
+        "bytes": 35226,
+        "correct": {
+          "primary": 8,
+          "other": 22,
+          "novel": 30,
+          "eligible": 127,
+          "retained": 53
+        },
+        "pre": 0.9861111111111112,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 24,
+          "other": 46,
+          "novel": 70,
+          "eligible": 234,
+          "retained": 116
+        },
+        "score_seconds": 0.037471999999979744
+      },
+      "up": {
+        "total": 1083148,
+        "trainable": 8192,
+        "displacement": {
+          "up": 1.9359766929633255
+        },
+        "seconds": 0.5488044000012451,
+        "sha256": "47a4a1c34991accbf5d8652bdfea3c6e262d9f48c19840597ccd197aef0ede96",
+        "bytes": 35212,
+        "correct": {
+          "primary": 18,
+          "other": 40,
+          "novel": 58,
+          "eligible": 230,
+          "retained": 88
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.8472222222222222,
+        "original_channel": {
+          "primary": 24,
+          "other": 46,
+          "novel": 70,
+          "eligible": 234,
+          "retained": 116
+        },
+        "score_seconds": 0.03221940000003087
+      },
+      "before": {
+        "total": 1091340,
+        "trainable": 8192,
+        "displacement": {
+          "before": 1.7615890972711652
+        },
+        "seconds": 0.5552902000017639,
+        "sha256": "a04852532f761c395b2a6b5113377fd521bf84b3146e5f587d0ee779dfb00106",
+        "bytes": 35565,
+        "correct": {
+          "primary": 7,
+          "other": 22,
+          "novel": 29,
+          "eligible": 105,
+          "retained": 52
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.9861111111111112,
+        "original_channel": {
+          "primary": 24,
+          "other": 46,
+          "novel": 70,
+          "eligible": 234,
+          "retained": 116
+        },
+        "score_seconds": 0.032952300000033574
+      },
+      "after": {
+        "total": 1091340,
+        "trainable": 8192,
+        "displacement": {
+          "after": 2.7842366687594056
+        },
+        "seconds": 0.5440742999999202,
+        "sha256": "879acc9488772e34b90879a4b43ba62d78a703e8a559d4375bf080336a044cb2",
+        "bytes": 35557,
+        "correct": {
+          "primary": 17,
+          "other": 40,
+          "novel": 57,
+          "eligible": 215,
+          "retained": 73
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.7777777777777778,
+        "original_channel": {
+          "primary": 24,
+          "other": 46,
+          "novel": 70,
+          "eligible": 234,
+          "retained": 116
+        },
+        "score_seconds": 0.03451630000199657
+      },
+      "channel": {
+        "total": 1083148,
+        "trainable": 16384,
+        "displacement": {
+          "down": 0.9798369882121775,
+          "up": 1.5073950673695928
+        },
+        "seconds": 0.6227149000005738,
+        "sha256": "ccfb765e0275110cdfedd9a7fca4ccd3994c586123c9e4154737b76d66c64d62",
+        "bytes": 68277,
+        "correct": {
+          "primary": 24,
+          "other": 46,
+          "novel": 70,
+          "eligible": 234,
+          "retained": 116
+        },
+        "pre": 0.9861111111111112,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 24,
+          "other": 46,
+          "novel": 70,
+          "eligible": 234,
+          "retained": 116
+        },
+        "score_seconds": 0.03282290000061039
+      },
+      "backbone": {
+        "total": 1083148,
+        "trainable": 1066764,
+        "displacement": {
+          "location": 0.5809911773077381,
+          "action": 0.5687615766176043,
+          "position": 1.7996932712858182,
+          "block": 7.502768897409214,
+          "readout": 0.5117548172255441
+        },
+        "seconds": 1.5895941999988281,
+        "sha256": "a4d8955c9c510ad27779ab17288dd3ffb000d22e3945a48e66b6844a07815182",
+        "bytes": 4272253,
+        "correct": {
+          "primary": 13,
+          "other": 44,
+          "novel": 57,
+          "eligible": 227,
+          "retained": 76
+        },
+        "pre": 1.0,
+        "post": 0.9027777777777778,
+        "original_channel": {
+          "primary": 22,
+          "other": 45,
+          "novel": 67,
+          "eligible": 227,
+          "retained": 112
+        },
+        "score_seconds": 0.032332800001313444
+      },
+      "full": {
+        "total": 1083148,
+        "trainable": 1083148,
+        "displacement": {
+          "down": 0.8290232683305344,
+          "up": 1.1680334415443534,
+          "location": 0.5287955339370745,
+          "action": 0.5002801298947903,
+          "position": 1.948664288412779,
+          "block": 6.894939657091848,
+          "readout": 0.43323482447549466
+        },
+        "seconds": 1.579312600002595,
+        "sha256": "0998bb221b712a7b2ada4428f6de83923a122fca130751f1c9722bb3c413be04",
+        "bytes": 4338241,
+        "correct": {
+          "primary": 18,
+          "other": 46,
+          "novel": 64,
+          "eligible": 228,
+          "retained": 93
+        },
+        "pre": 1.0,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 22,
+          "other": 46,
+          "novel": 68,
+          "eligible": 226,
+          "retained": 113
+        },
+        "score_seconds": 0.03241669999988517
+      },
+      "both": {
+        "total": 1099532,
+        "trainable": 16384,
+        "displacement": {
+          "before": 1.7069074013153454,
+          "after": 2.664553028878045
+        },
+        "seconds": 0.6504917999991449,
+        "sha256": "85fd25a0d23638c1e1384e73dc8cef1de7f6cc349e8a2ca08b14cb510b18ffdf",
+        "bytes": 68835,
+        "correct": {
+          "primary": 21,
+          "other": 46,
+          "novel": 67,
+          "eligible": 234,
+          "retained": 110
+        },
+        "pre": 0.9861111111111112,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 24,
+          "other": 46,
+          "novel": 70,
+          "eligible": 234,
+          "retained": 116
+        },
+        "score_seconds": 0.03367529999741237
+      }
+    },
+    {
+      "seed": 304,
+      "parent_sha256": "c76bfea961798810103221be6dba023262da20b4c3ea799e4c6e0ef00a667c08",
+      "pretrain_seconds": 11.431546800002252,
+      "parent_bytes": 12886400,
+      "intact": {
+        "total": 1083148,
+        "trainable": 0,
+        "correct": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 117
+        },
+        "pre": 1.0,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 117
+        },
+        "score_seconds": 0.036837600000581006
+      },
+      "damaged": {
+        "total": 1083148,
+        "trainable": 0,
+        "correct": {
+          "primary": 7,
+          "other": 8,
+          "novel": 15,
+          "eligible": 59,
+          "retained": 28
+        },
+        "pre": 1.0,
+        "post": 0.7916666666666666,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 117
+        },
+        "score_seconds": 0.038913500000489876
+      },
+      "location": {
+        "total": 1083148,
+        "trainable": 6144,
+        "displacement": {
+          "location": 2.370655314144289
+        },
+        "seconds": 0.6329298999989987,
+        "sha256": "8b96a4eaa092505915c264097ac2dfb0c13be5d8bf7ff94944aa0a945ca65753",
+        "bytes": 27126,
+        "correct": {
+          "primary": 7,
+          "other": 9,
+          "novel": 16,
+          "eligible": 60,
+          "retained": 27
+        },
+        "pre": 1.0,
+        "post": 0.8055555555555556,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 117
+        },
+        "score_seconds": 0.03252450000218232
+      },
+      "action": {
+        "total": 1083148,
+        "trainable": 3584,
+        "displacement": {
+          "action": 2.2870941471033377
+        },
+        "seconds": 0.6871630999994522,
+        "sha256": "8224e9240e17e76e9e0927006274c98d51e010b27bb81abc0fbaed9efa6b3ee9",
+        "bytes": 16808,
+        "correct": {
+          "primary": 7,
+          "other": 12,
+          "novel": 19,
+          "eligible": 66,
+          "retained": 27
+        },
+        "pre": 1.0,
+        "post": 0.7916666666666666,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 117
+        },
+        "score_seconds": 0.03241310000157682
+      },
+      "position": {
+        "total": 1083148,
+        "trainable": 262144,
+        "displacement": {
+          "position": 2.5297350014007303
+        },
+        "seconds": 0.6339183999989473,
+        "sha256": "e08937261dd4cfabd260da44f5780f0c521955774a964be1ce8260d12d9470cf",
+        "bytes": 1051126,
+        "correct": {
+          "primary": 11,
+          "other": 13,
+          "novel": 24,
+          "eligible": 88,
+          "retained": 35
+        },
+        "pre": 1.0,
+        "post": 0.7916666666666666,
+        "original_channel": {
+          "primary": 23,
+          "other": 34,
+          "novel": 57,
+          "eligible": 196,
+          "retained": 92
+        },
+        "score_seconds": 0.032020999999076594
+      },
+      "block": {
+        "total": 1083148,
+        "trainable": 788736,
+        "displacement": {
+          "block": 6.986171327188394
+        },
+        "seconds": 1.3235428999978467,
+        "sha256": "0410056f9e5b935953b30ee39098614525d3a3a511560ccd4e6bcf0404b9de9e",
+        "bytes": 3158773,
+        "correct": {
+          "primary": 19,
+          "other": 47,
+          "novel": 66,
+          "eligible": 233,
+          "retained": 102
+        },
+        "pre": 1.0,
+        "post": 0.9444444444444444,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 232,
+          "retained": 117
+        },
+        "score_seconds": 0.031662699999287724
+      },
+      "readout": {
+        "total": 1083148,
+        "trainable": 6156,
+        "displacement": {
+          "readout": 0.9100983535728623
+        },
+        "seconds": 0.4367550000024494,
+        "sha256": "d4f8750acea2c069f9f9e11baae9c7d931a7dd3b0283c4ca32363440f6e62d64",
+        "bytes": 27381,
+        "correct": {
+          "primary": 14,
+          "other": 17,
+          "novel": 31,
+          "eligible": 153,
+          "retained": 49
+        },
+        "pre": 1.0,
+        "post": 0.7916666666666666,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 116
+        },
+        "score_seconds": 0.03166870000131894
+      },
+      "down": {
+        "total": 1083148,
+        "trainable": 8192,
+        "displacement": {
+          "down": 1.1134340339708413
+        },
+        "seconds": 0.5616470999993908,
+        "sha256": "4cfb4e44660736e08c10d83ec5b18901fefc2ff47225213f20dd3065d46201b7",
+        "bytes": 35226,
+        "correct": {
+          "primary": 10,
+          "other": 20,
+          "novel": 30,
+          "eligible": 121,
+          "retained": 54
+        },
+        "pre": 1.0,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 117
+        },
+        "score_seconds": 0.03303529999902821
+      },
+      "up": {
+        "total": 1083148,
+        "trainable": 8192,
+        "displacement": {
+          "up": 1.9087774798239383
+        },
+        "seconds": 0.5705699999998615,
+        "sha256": "3051665dff5976c02ab7a9c79e45c0a09cd2b88cdd98c40a49d395162ee42116",
+        "bytes": 35212,
+        "correct": {
+          "primary": 16,
+          "other": 40,
+          "novel": 56,
+          "eligible": 220,
+          "retained": 76
+        },
+        "pre": 1.0,
+        "post": 0.8333333333333334,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 117
+        },
+        "score_seconds": 0.03238499999861233
+      },
+      "before": {
+        "total": 1091340,
+        "trainable": 8192,
+        "displacement": {
+          "before": 1.7994386790245753
+        },
+        "seconds": 0.5940986000023258,
+        "sha256": "a47f5b041919a40a72e8847a192fe4ec6afb921c6c16ce2ea379a83dee8b12c6",
+        "bytes": 35565,
+        "correct": {
+          "primary": 8,
+          "other": 16,
+          "novel": 24,
+          "eligible": 114,
+          "retained": 49
+        },
+        "pre": 1.0,
+        "post": 0.9861111111111112,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 117
+        },
+        "score_seconds": 0.03214479999951436
+      },
+      "after": {
+        "total": 1091340,
+        "trainable": 8192,
+        "displacement": {
+          "after": 2.5612138983990316
+        },
+        "seconds": 0.528636799997912,
+        "sha256": "f1b6caa221e1c78f2620d16a70dd46d83f85e3bd76878d42b2aff831027c6867",
+        "bytes": 35557,
+        "correct": {
+          "primary": 16,
+          "other": 31,
+          "novel": 47,
+          "eligible": 188,
+          "retained": 66
+        },
+        "pre": 1.0,
+        "post": 0.7777777777777778,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 116
+        },
+        "score_seconds": 0.035059800000453833
+      },
+      "channel": {
+        "total": 1083148,
+        "trainable": 16384,
+        "displacement": {
+          "down": 1.0028679931172564,
+          "up": 1.629970683128893
+        },
+        "seconds": 0.5494906999992963,
+        "sha256": "7fc5fabcd0d64ea2feca2576c6ed2034b8186a9ed522808e38b6794ac5e51398",
+        "bytes": 68277,
+        "correct": {
+          "primary": 22,
+          "other": 47,
+          "novel": 69,
+          "eligible": 233,
+          "retained": 115
+        },
+        "pre": 1.0,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 117
+        },
+        "score_seconds": 0.03146959999867249
+      },
+      "backbone": {
+        "total": 1083148,
+        "trainable": 1066764,
+        "displacement": {
+          "location": 0.6006272497470793,
+          "action": 0.6130046013907517,
+          "position": 1.94822893715119,
+          "block": 7.8104371520311044,
+          "readout": 0.5068928832261463
+        },
+        "seconds": 1.6355962999987241,
+        "sha256": "6960eba3a74f75110bfd3b39f36a6bc52154a82a53679e7a5adc759728a94530",
+        "bytes": 4272253,
+        "correct": {
+          "primary": 19,
+          "other": 38,
+          "novel": 57,
+          "eligible": 207,
+          "retained": 64
+        },
+        "pre": 1.0,
+        "post": 0.9861111111111112,
+        "original_channel": {
+          "primary": 23,
+          "other": 37,
+          "novel": 60,
+          "eligible": 209,
+          "retained": 101
+        },
+        "score_seconds": 0.03780010000264156
+      },
+      "full": {
+        "total": 1083148,
+        "trainable": 1083148,
+        "displacement": {
+          "down": 0.8806447796017287,
+          "up": 1.1612481979049827,
+          "location": 0.5608262446156341,
+          "action": 0.5578914995802127,
+          "position": 1.7719992840031358,
+          "block": 7.039148150019235,
+          "readout": 0.4901770346574521
+        },
+        "seconds": 1.6736806000008073,
+        "sha256": "ce98e368d402af4038f11be8424105ca70bfad4d3167f7564d9e70dba94ed2cb",
+        "bytes": 4338241,
+        "correct": {
+          "primary": 20,
+          "other": 43,
+          "novel": 63,
+          "eligible": 228,
+          "retained": 101
+        },
+        "pre": 1.0,
+        "post": 0.9722222222222222,
+        "original_channel": {
+          "primary": 23,
+          "other": 45,
+          "novel": 68,
+          "eligible": 231,
+          "retained": 114
+        },
+        "score_seconds": 0.032804100002977066
+      },
+      "both": {
+        "total": 1099532,
+        "trainable": 16384,
+        "displacement": {
+          "before": 1.668792379836245,
+          "after": 2.6077013731447667
+        },
+        "seconds": 0.7101407000009203,
+        "sha256": "05804d52eac5f634b82bb620b2530d300e3df809478c24a8aba1d9d5600900aa",
+        "bytes": 68835,
+        "correct": {
+          "primary": 23,
+          "other": 42,
+          "novel": 65,
+          "eligible": 229,
+          "retained": 107
+        },
+        "pre": 1.0,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 116
+        },
+        "score_seconds": 0.03281389999756357
+      }
+    },
+    {
+      "seed": 305,
+      "parent_sha256": "fd16693be8ac3027f98f99487f67578069392ddd170f96a363918917c65f28b6",
+      "pretrain_seconds": 12.2046173000017,
+      "parent_bytes": 12886400,
+      "intact": {
+        "total": 1083148,
+        "trainable": 0,
+        "correct": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 231,
+          "retained": 116
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9861111111111112,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 231,
+          "retained": 116
+        },
+        "score_seconds": 0.04496799999833456
+      },
+      "damaged": {
+        "total": 1083148,
+        "trainable": 0,
+        "correct": {
+          "primary": 7,
+          "other": 15,
+          "novel": 22,
+          "eligible": 69,
+          "retained": 35
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.6944444444444444,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 231,
+          "retained": 116
+        },
+        "score_seconds": 0.03094569999666419
+      },
+      "location": {
+        "total": 1083148,
+        "trainable": 6144,
+        "displacement": {
+          "location": 2.1582639178566585
+        },
+        "seconds": 0.9932175000030838,
+        "sha256": "b02e84de7c1771f6629c88c2fdf7eb12058d59126ac6c0e4d906fae5b458e031",
+        "bytes": 27126,
+        "correct": {
+          "primary": 7,
+          "other": 15,
+          "novel": 22,
+          "eligible": 75,
+          "retained": 37
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.75,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 231,
+          "retained": 116
+        },
+        "score_seconds": 0.03232009999919683
+      },
+      "action": {
+        "total": 1083148,
+        "trainable": 3584,
+        "displacement": {
+          "action": 1.9697561410041577
+        },
+        "seconds": 0.835447400000703,
+        "sha256": "888cf489b435610083c43748c84266ff568c0a5695e16d5625871a83bdaece86",
+        "bytes": 16808,
+        "correct": {
+          "primary": 7,
+          "other": 17,
+          "novel": 24,
+          "eligible": 79,
+          "retained": 39
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.6944444444444444,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 231,
+          "retained": 116
+        },
+        "score_seconds": 0.03261799999745563
+      },
+      "position": {
+        "total": 1083148,
+        "trainable": 262144,
+        "displacement": {
+          "position": 2.1913573466171887
+        },
+        "seconds": 0.8288694000002579,
+        "sha256": "972fd0f8b37f433cfd9bf1df9091938cb37b93efb8f46195ad778466ddea2da5",
+        "bytes": 1051126,
+        "correct": {
+          "primary": 7,
+          "other": 13,
+          "novel": 20,
+          "eligible": 83,
+          "retained": 34
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.6944444444444444,
+        "original_channel": {
+          "primary": 23,
+          "other": 40,
+          "novel": 63,
+          "eligible": 213,
+          "retained": 104
+        },
+        "score_seconds": 0.034139800001867115
+      },
+      "block": {
+        "total": 1083148,
+        "trainable": 788736,
+        "displacement": {
+          "block": 6.858701454781621
+        },
+        "seconds": 1.580310900000768,
+        "sha256": "df36bdf1045e9b1478c1cf57dcb1fe95120af11f3c29c4e70ac7479ff2a599b4",
+        "bytes": 3158773,
+        "correct": {
+          "primary": 22,
+          "other": 45,
+          "novel": 67,
+          "eligible": 230,
+          "retained": 105
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.9722222222222222,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 231,
+          "retained": 116
+        },
+        "score_seconds": 0.030836600002658088
+      },
+      "readout": {
+        "total": 1083148,
+        "trainable": 6156,
+        "displacement": {
+          "readout": 0.9738744815335381
+        },
+        "seconds": 0.4370221999997739,
+        "sha256": "3a97be6115e8f137bd78af8c6567ebb76de1b45b0f57f44c1eeef3763003a48d",
+        "bytes": 27381,
+        "correct": {
+          "primary": 8,
+          "other": 19,
+          "novel": 27,
+          "eligible": 158,
+          "retained": 58
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.6944444444444444,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 231,
+          "retained": 116
+        },
+        "score_seconds": 0.033900300000823336
+      },
+      "down": {
+        "total": 1083148,
+        "trainable": 8192,
+        "displacement": {
+          "down": 1.0750679098309164
+        },
+        "seconds": 0.5755057000023953,
+        "sha256": "5f51567724af8c968efc040cb3c5667ad4bc7fdd0bf4be67e3a9c8db637fd6e4",
+        "bytes": 35226,
+        "correct": {
+          "primary": 12,
+          "other": 21,
+          "novel": 33,
+          "eligible": 127,
+          "retained": 52
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9861111111111112,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 231,
+          "retained": 116
+        },
+        "score_seconds": 0.032782400001451606
+      },
+      "up": {
+        "total": 1083148,
+        "trainable": 8192,
+        "displacement": {
+          "up": 1.8791840127075556
+        },
+        "seconds": 0.5099888000004285,
+        "sha256": "20ae4891d14e37b9362b6ed6bbeca4a9dadfc7949c86388d16ba722b67c37ecd",
+        "bytes": 35212,
+        "correct": {
+          "primary": 15,
+          "other": 41,
+          "novel": 56,
+          "eligible": 219,
+          "retained": 78
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.7916666666666666,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 231,
+          "retained": 116
+        },
+        "score_seconds": 0.03391670000200975
+      },
+      "before": {
+        "total": 1091340,
+        "trainable": 8192,
+        "displacement": {
+          "before": 1.793595419362108
+        },
+        "seconds": 0.6232305000012275,
+        "sha256": "657d6f7f97824e30e5799c54c12acd68163124fc68c02ab979e2e3375e87dd88",
+        "bytes": 35565,
+        "correct": {
+          "primary": 10,
+          "other": 16,
+          "novel": 26,
+          "eligible": 105,
+          "retained": 45
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9305555555555556,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 231,
+          "retained": 116
+        },
+        "score_seconds": 0.03282560000297963
+      },
+      "after": {
+        "total": 1091340,
+        "trainable": 8192,
+        "displacement": {
+          "after": 2.7362226370798215
+        },
+        "seconds": 0.5987958000005165,
+        "sha256": "88d34314d6d98c87b2f55cb8600da283c01e498debcb35dbd513195ebe717b3e",
+        "bytes": 35557,
+        "correct": {
+          "primary": 11,
+          "other": 36,
+          "novel": 47,
+          "eligible": 195,
+          "retained": 64
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.7638888888888888,
+        "original_channel": {
+          "primary": 24,
+          "other": 44,
+          "novel": 68,
+          "eligible": 231,
+          "retained": 116
+        },
+        "score_seconds": 0.035356799999135546
+      },
+      "channel": {
+        "total": 1083148,
+        "trainable": 16384,
+        "displacement": {
+          "down": 1.0087945522270838,
+          "up": 1.5998694445598614
+        },
+        "seconds": 0.5678417000017362,
+        "sha256": "19ea85f773c1e4abda534b3813af252d757ad0d3a83b51e67a99862c5aa9cc31",
+        "bytes": 68277,
+        "correct": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 231,
+          "retained": 116
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9861111111111112,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 231,
+          "retained": 116
+        },
+        "score_seconds": 0.032020700000430224
+      },
+      "backbone": {
+        "total": 1083148,
+        "trainable": 1066764,
+        "displacement": {
+          "location": 0.629207629117202,
+          "action": 0.5731275399259885,
+          "position": 1.863462013311533,
+          "block": 7.976636803314487,
+          "readout": 0.5677389685416877
+        },
+        "seconds": 1.498745400000189,
+        "sha256": "84bf760f6605b11c6d3f72ab8f473894178acf4fa17ada8a6e6c12cd8352889b",
+        "bytes": 4272253,
+        "correct": {
+          "primary": 16,
+          "other": 43,
+          "novel": 59,
+          "eligible": 217,
+          "retained": 82
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.9444444444444444,
+        "original_channel": {
+          "primary": 22,
+          "other": 39,
+          "novel": 61,
+          "eligible": 209,
+          "retained": 106
+        },
+        "score_seconds": 0.0343083999978262
+      },
+      "full": {
+        "total": 1083148,
+        "trainable": 1083148,
+        "displacement": {
+          "down": 0.9131354731779352,
+          "up": 1.1963232778869615,
+          "location": 0.580143549510056,
+          "action": 0.5703525697210169,
+          "position": 1.8525023575098059,
+          "block": 7.21828006401645,
+          "readout": 0.5292762458131992
+        },
+        "seconds": 1.6998633000002883,
+        "sha256": "7cccc58cce8fd148a994eebc814f4a190a783c953e54e9b401f40052a64c9568",
+        "bytes": 4338241,
+        "correct": {
+          "primary": 20,
+          "other": 42,
+          "novel": 62,
+          "eligible": 229,
+          "retained": 96
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9583333333333334,
+        "original_channel": {
+          "primary": 22,
+          "other": 45,
+          "novel": 67,
+          "eligible": 225,
+          "retained": 110
+        },
+        "score_seconds": 0.031226200000673998
+      },
+      "both": {
+        "total": 1099532,
+        "trainable": 16384,
+        "displacement": {
+          "before": 1.6858455605930867,
+          "after": 2.5748636949584474
+        },
+        "seconds": 0.872773999999481,
+        "sha256": "10c89598ba34790057c06ba7806fbc88a2773d99526caaeb654c8a6f90e40004",
+        "bytes": 68835,
+        "correct": {
+          "primary": 19,
+          "other": 42,
+          "novel": 61,
+          "eligible": 225,
+          "retained": 95
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9861111111111112,
+        "original_channel": {
+          "primary": 24,
+          "other": 44,
+          "novel": 68,
+          "eligible": 231,
+          "retained": 116
+        },
+        "score_seconds": 0.03625810000085039
+      }
+    },
+    {
+      "seed": 306,
+      "parent_sha256": "a93c792b6fc94420fb90c2b023c95722fd461b1c0c5caf385d8ada2b5bb07fd9",
+      "pretrain_seconds": 12.395427399995242,
+      "parent_bytes": 12886400,
+      "intact": {
+        "total": 1083148,
+        "trainable": 0,
+        "correct": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 117
+        },
+        "pre": 0.9861111111111112,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 117
+        },
+        "score_seconds": 0.036441000000195345
+      },
+      "damaged": {
+        "total": 1083148,
+        "trainable": 0,
+        "correct": {
+          "primary": 4,
+          "other": 10,
+          "novel": 14,
+          "eligible": 44,
+          "retained": 27
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.7083333333333334,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 117
+        },
+        "score_seconds": 0.03257780000058119
+      },
+      "location": {
+        "total": 1083148,
+        "trainable": 6144,
+        "displacement": {
+          "location": 2.0726935948409575
+        },
+        "seconds": 0.9395922000003338,
+        "sha256": "51c47f7dc30e675f0545531b57110d06efd58252bf72ffebb00b43edd29b9769",
+        "bytes": 27126,
+        "correct": {
+          "primary": 5,
+          "other": 9,
+          "novel": 14,
+          "eligible": 48,
+          "retained": 27
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.75,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 117
+        },
+        "score_seconds": 0.03153279999969527
+      },
+      "action": {
+        "total": 1083148,
+        "trainable": 3584,
+        "displacement": {
+          "action": 1.8474518013587196
+        },
+        "seconds": 0.9929959000000963,
+        "sha256": "c22a5b4f29025e26116573052e419377e257f25061077d01a717fb8bb6076960",
+        "bytes": 16808,
+        "correct": {
+          "primary": 5,
+          "other": 9,
+          "novel": 14,
+          "eligible": 58,
+          "retained": 28
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.7222222222222222,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 117
+        },
+        "score_seconds": 0.03192290000151843
+      },
+      "position": {
+        "total": 1083148,
+        "trainable": 262144,
+        "displacement": {
+          "position": 2.723844516139155
+        },
+        "seconds": 0.6628391000012925,
+        "sha256": "14587d26a1ae3be99cba40d673567fa129c53045c205a74b925b66f84efd6b6f",
+        "bytes": 1051126,
+        "correct": {
+          "primary": 3,
+          "other": 6,
+          "novel": 9,
+          "eligible": 43,
+          "retained": 22
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.7083333333333334,
+        "original_channel": {
+          "primary": 6,
+          "other": 35,
+          "novel": 41,
+          "eligible": 147,
+          "retained": 87
+        },
+        "score_seconds": 0.03139300000111689
+      },
+      "block": {
+        "total": 1083148,
+        "trainable": 788736,
+        "displacement": {
+          "block": 7.1618295585204015
+        },
+        "seconds": 1.6892265999995288,
+        "sha256": "8b58389474da502fe40100a2c7069fc436f4b771855d7d2b692402138c7284d1",
+        "bytes": 3158773,
+        "correct": {
+          "primary": 18,
+          "other": 46,
+          "novel": 64,
+          "eligible": 226,
+          "retained": 88
+        },
+        "pre": 1.0,
+        "post": 0.9166666666666666,
+        "original_channel": {
+          "primary": 22,
+          "other": 46,
+          "novel": 68,
+          "eligible": 229,
+          "retained": 115
+        },
+        "score_seconds": 0.03405650000058813
+      },
+      "readout": {
+        "total": 1083148,
+        "trainable": 6156,
+        "displacement": {
+          "readout": 0.8043078680169822
+        },
+        "seconds": 0.4200360000031651,
+        "sha256": "e39facc6ba275a377f86f39ed0adf2e1b9083242042ed40815d09e9099078aba",
+        "bytes": 27381,
+        "correct": {
+          "primary": 10,
+          "other": 22,
+          "novel": 32,
+          "eligible": 127,
+          "retained": 50
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.7083333333333334,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 231,
+          "retained": 116
+        },
+        "score_seconds": 0.030123300002742326
+      },
+      "down": {
+        "total": 1083148,
+        "trainable": 8192,
+        "displacement": {
+          "down": 1.0699448615163616
+        },
+        "seconds": 0.5813472999980149,
+        "sha256": "d0c3916f04ee29e2cd9981599c9f6c11b059b59ea7d7bd72403d9ad93665e3eb",
+        "bytes": 35226,
+        "correct": {
+          "primary": 8,
+          "other": 15,
+          "novel": 23,
+          "eligible": 100,
+          "retained": 39
+        },
+        "pre": 0.9861111111111112,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 117
+        },
+        "score_seconds": 0.03110039999955916
+      },
+      "up": {
+        "total": 1083148,
+        "trainable": 8192,
+        "displacement": {
+          "up": 1.9330185121675163
+        },
+        "seconds": 0.5580112999996345,
+        "sha256": "27d22f6324302f2a39907972b54c1fc8bb211973aafd69f836a5f8d0358ae3c2",
+        "bytes": 35212,
+        "correct": {
+          "primary": 15,
+          "other": 36,
+          "novel": 51,
+          "eligible": 211,
+          "retained": 61
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.7916666666666666,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 117
+        },
+        "score_seconds": 0.03539439999804017
+      },
+      "before": {
+        "total": 1091340,
+        "trainable": 8192,
+        "displacement": {
+          "before": 1.8750064552946093
+        },
+        "seconds": 0.5654768999993394,
+        "sha256": "f2d0b9a31a5e12d5b4aeed8da3d4ba1db82f038f6a5332da379bf7ccfe6a51a7",
+        "bytes": 35565,
+        "correct": {
+          "primary": 8,
+          "other": 15,
+          "novel": 23,
+          "eligible": 87,
+          "retained": 34
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.9861111111111112,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 117
+        },
+        "score_seconds": 0.03200029999788967
+      },
+      "after": {
+        "total": 1091340,
+        "trainable": 8192,
+        "displacement": {
+          "after": 2.3847335498810738
+        },
+        "seconds": 0.6161363999999594,
+        "sha256": "5cf24924f90fe00e86db40f7eb3983116ef39e96944d49cdead052a2d5266f4f",
+        "bytes": 35557,
+        "correct": {
+          "primary": 13,
+          "other": 28,
+          "novel": 41,
+          "eligible": 145,
+          "retained": 63
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.75,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 116
+        },
+        "score_seconds": 0.03315239999938058
+      },
+      "channel": {
+        "total": 1083148,
+        "trainable": 16384,
+        "displacement": {
+          "down": 1.0539251755410752,
+          "up": 1.743698013608854
+        },
+        "seconds": 0.5994013999988965,
+        "sha256": "7db11e22ae5944d7d842dffd950ce99a1b4bb5eee8e83970bb80282d20e4c256",
+        "bytes": 68277,
+        "correct": {
+          "primary": 20,
+          "other": 47,
+          "novel": 67,
+          "eligible": 233,
+          "retained": 113
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.9861111111111112,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 117
+        },
+        "score_seconds": 0.03180480000082753
+      },
+      "backbone": {
+        "total": 1083148,
+        "trainable": 1066764,
+        "displacement": {
+          "location": 0.6476557118969966,
+          "action": 0.6137620086174846,
+          "position": 2.3825984034812078,
+          "block": 8.100106699492507,
+          "readout": 0.5955180276213298
+        },
+        "seconds": 1.482353300001705,
+        "sha256": "392aeb8e34a471044d0fde2fd559d6e7ad2988688f38a02443946afbec132097",
+        "bytes": 4272253,
+        "correct": {
+          "primary": 13,
+          "other": 43,
+          "novel": 56,
+          "eligible": 206,
+          "retained": 72
+        },
+        "pre": 1.0,
+        "post": 0.9305555555555556,
+        "original_channel": {
+          "primary": 13,
+          "other": 42,
+          "novel": 55,
+          "eligible": 176,
+          "retained": 96
+        },
+        "score_seconds": 0.03347149999899557
+      },
+      "full": {
+        "total": 1083148,
+        "trainable": 1083148,
+        "displacement": {
+          "down": 0.908082433909216,
+          "up": 1.200899959208025,
+          "location": 0.6008142740173655,
+          "action": 0.5676990825907934,
+          "position": 2.227819063215328,
+          "block": 7.459352640840103,
+          "readout": 0.49897383463227013
+        },
+        "seconds": 1.646312000000762,
+        "sha256": "5d06cc7b7d96db31ff86cc809a5924c81d6c326167ef5f3d35bab70a7ee30bae",
+        "bytes": 4338241,
+        "correct": {
+          "primary": 18,
+          "other": 46,
+          "novel": 64,
+          "eligible": 223,
+          "retained": 102
+        },
+        "pre": 1.0,
+        "post": 0.9861111111111112,
+        "original_channel": {
+          "primary": 15,
+          "other": 47,
+          "novel": 62,
+          "eligible": 211,
+          "retained": 111
+        },
+        "score_seconds": 0.042191999997157836
+      },
+      "both": {
+        "total": 1099532,
+        "trainable": 16384,
+        "displacement": {
+          "before": 1.744905889159368,
+          "after": 2.646835878645359
+        },
+        "seconds": 0.8126377000007778,
+        "sha256": "1354cc2cd2970e10fa586f7a39aded3c0595c4cd034348784176bab5b3bf4004",
+        "bytes": 68835,
+        "correct": {
+          "primary": 20,
+          "other": 45,
+          "novel": 65,
+          "eligible": 223,
+          "retained": 100
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.9583333333333334,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 116
+        },
+        "score_seconds": 0.034094199996616226
+      }
+    },
+    {
+      "seed": 307,
+      "parent_sha256": "036027043de3e866187c46f8bda719ad73b7a22bfee764bec65d8c21640189e7",
+      "pretrain_seconds": 11.729190600006405,
+      "parent_bytes": 12886400,
+      "intact": {
+        "total": 1083148,
+        "trainable": 0,
+        "correct": {
+          "primary": 24,
+          "other": 47,
+          "novel": 71,
+          "eligible": 237,
+          "retained": 118
+        },
+        "pre": 0.9861111111111112,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 24,
+          "other": 47,
+          "novel": 71,
+          "eligible": 237,
+          "retained": 118
+        },
+        "score_seconds": 0.03387759999895934
+      },
+      "damaged": {
+        "total": 1083148,
+        "trainable": 0,
+        "correct": {
+          "primary": 3,
+          "other": 14,
+          "novel": 17,
+          "eligible": 59,
+          "retained": 38
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.7222222222222222,
+        "original_channel": {
+          "primary": 24,
+          "other": 47,
+          "novel": 71,
+          "eligible": 237,
+          "retained": 118
+        },
+        "score_seconds": 0.03874100000030012
+      },
+      "location": {
+        "total": 1083148,
+        "trainable": 6144,
+        "displacement": {
+          "location": 2.4711526229408847
+        },
+        "seconds": 0.6741196999973909,
+        "sha256": "413079de2d8f416c6b510e9c6ea6ab5238ed70d5d847adbc818785ed26530a11",
+        "bytes": 27126,
+        "correct": {
+          "primary": 4,
+          "other": 14,
+          "novel": 18,
+          "eligible": 70,
+          "retained": 38
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.7638888888888888,
+        "original_channel": {
+          "primary": 24,
+          "other": 47,
+          "novel": 71,
+          "eligible": 237,
+          "retained": 118
+        },
+        "score_seconds": 0.03297469999961322
+      },
+      "action": {
+        "total": 1083148,
+        "trainable": 3584,
+        "displacement": {
+          "action": 2.1159724051958744
+        },
+        "seconds": 0.7364248000012594,
+        "sha256": "88e09482196e01f16c5dca1b911f39461fb0b9199b9bfba757a645eb7da397eb",
+        "bytes": 16808,
+        "correct": {
+          "primary": 4,
+          "other": 15,
+          "novel": 19,
+          "eligible": 70,
+          "retained": 40
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.75,
+        "original_channel": {
+          "primary": 24,
+          "other": 47,
+          "novel": 71,
+          "eligible": 237,
+          "retained": 118
+        },
+        "score_seconds": 0.03138510000280803
+      },
+      "position": {
+        "total": 1083148,
+        "trainable": 262144,
+        "displacement": {
+          "position": 2.1748293964004786
+        },
+        "seconds": 0.7238771999982418,
+        "sha256": "9491a97985621939e1381996cda51c055997e93d15d6606abbeef29922d9b178",
+        "bytes": 1051126,
+        "correct": {
+          "primary": 6,
+          "other": 14,
+          "novel": 20,
+          "eligible": 65,
+          "retained": 31
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.7222222222222222,
+        "original_channel": {
+          "primary": 22,
+          "other": 45,
+          "novel": 67,
+          "eligible": 215,
+          "retained": 110
+        },
+        "score_seconds": 0.03259539999999106
+      },
+      "block": {
+        "total": 1083148,
+        "trainable": 788736,
+        "displacement": {
+          "block": 7.16502082946448
+        },
+        "seconds": 1.3109315000001516,
+        "sha256": "81b28f8475b9e7e92e8dcfe9c8f6708ce0e87c5bcbe823136eca56fd3a0f8599",
+        "bytes": 3158773,
+        "correct": {
+          "primary": 19,
+          "other": 46,
+          "novel": 65,
+          "eligible": 233,
+          "retained": 101
+        },
+        "pre": 1.0,
+        "post": 0.9722222222222222,
+        "original_channel": {
+          "primary": 24,
+          "other": 47,
+          "novel": 71,
+          "eligible": 237,
+          "retained": 118
+        },
+        "score_seconds": 0.032967199997074204
+      },
+      "readout": {
+        "total": 1083148,
+        "trainable": 6156,
+        "displacement": {
+          "readout": 0.8694646779404962
+        },
+        "seconds": 0.41419459999815444,
+        "sha256": "9cb38fc70941d9cb618b350dcf3e3bf9103efad7975e820fab627da33f452105",
+        "bytes": 27381,
+        "correct": {
+          "primary": 10,
+          "other": 21,
+          "novel": 31,
+          "eligible": 135,
+          "retained": 55
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.7222222222222222,
+        "original_channel": {
+          "primary": 24,
+          "other": 47,
+          "novel": 71,
+          "eligible": 237,
+          "retained": 118
+        },
+        "score_seconds": 0.032462499999383
+      },
+      "down": {
+        "total": 1083148,
+        "trainable": 8192,
+        "displacement": {
+          "down": 1.1945377436006985
+        },
+        "seconds": 0.5860222000010253,
+        "sha256": "732fe29a205e82fceec546ac99343b6dc0869c42bbcd58ec85a80029e820bf0f",
+        "bytes": 35226,
+        "correct": {
+          "primary": 7,
+          "other": 26,
+          "novel": 33,
+          "eligible": 143,
+          "retained": 59
+        },
+        "pre": 0.9861111111111112,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 24,
+          "other": 47,
+          "novel": 71,
+          "eligible": 237,
+          "retained": 118
+        },
+        "score_seconds": 0.031691600001067854
+      },
+      "up": {
+        "total": 1083148,
+        "trainable": 8192,
+        "displacement": {
+          "up": 1.8674867558895838
+        },
+        "seconds": 0.558738199997606,
+        "sha256": "1e274eae4b79d88994d14bc1ad00713982c48bae2c75520e4a82d4a51bb25fca",
+        "bytes": 35212,
+        "correct": {
+          "primary": 16,
+          "other": 41,
+          "novel": 57,
+          "eligible": 213,
+          "retained": 73
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.8472222222222222,
+        "original_channel": {
+          "primary": 24,
+          "other": 47,
+          "novel": 71,
+          "eligible": 237,
+          "retained": 118
+        },
+        "score_seconds": 0.030385600002773572
+      },
+      "before": {
+        "total": 1091340,
+        "trainable": 8192,
+        "displacement": {
+          "before": 2.0339975799221666
+        },
+        "seconds": 0.5687734999992244,
+        "sha256": "7b1037593d08581ea07975bf1fbc77ea2cc25e02015271d53e2ccf0cbffd8131",
+        "bytes": 35565,
+        "correct": {
+          "primary": 7,
+          "other": 23,
+          "novel": 30,
+          "eligible": 126,
+          "retained": 53
+        },
+        "pre": 0.9861111111111112,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 24,
+          "other": 47,
+          "novel": 71,
+          "eligible": 237,
+          "retained": 118
+        },
+        "score_seconds": 0.033757400000467896
+      },
+      "after": {
+        "total": 1091340,
+        "trainable": 8192,
+        "displacement": {
+          "after": 2.6697363159450243
+        },
+        "seconds": 0.6254074999997101,
+        "sha256": "54c07b8d0093b791f1fecebf2fa46405f4c34348ba274c6f9df0738e69a6356a",
+        "bytes": 35557,
+        "correct": {
+          "primary": 11,
+          "other": 36,
+          "novel": 47,
+          "eligible": 183,
+          "retained": 57
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.75,
+        "original_channel": {
+          "primary": 24,
+          "other": 47,
+          "novel": 71,
+          "eligible": 237,
+          "retained": 118
+        },
+        "score_seconds": 0.0316473999992013
+      },
+      "channel": {
+        "total": 1083148,
+        "trainable": 16384,
+        "displacement": {
+          "down": 1.0379031724154328,
+          "up": 1.5965440273007174
+        },
+        "seconds": 0.6306421000008413,
+        "sha256": "eaded25ae0d4301d239e084952cb54ffd20035f5a88327d182076155611edf7f",
+        "bytes": 68277,
+        "correct": {
+          "primary": 24,
+          "other": 46,
+          "novel": 70,
+          "eligible": 237,
+          "retained": 118
+        },
+        "pre": 0.9861111111111112,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 24,
+          "other": 47,
+          "novel": 71,
+          "eligible": 237,
+          "retained": 118
+        },
+        "score_seconds": 0.048460699999850476
+      },
+      "backbone": {
+        "total": 1083148,
+        "trainable": 1066764,
+        "displacement": {
+          "location": 0.6060795051822064,
+          "action": 0.624771323511305,
+          "position": 1.8529544688700432,
+          "block": 7.927289071080449,
+          "readout": 0.5700134257287627
+        },
+        "seconds": 1.5397510999973747,
+        "sha256": "b2373dc3242ae2fe1f82ca5a08bc3395bd6fab3463b4f91eed9c04ec239952d9",
+        "bytes": 4272253,
+        "correct": {
+          "primary": 22,
+          "other": 43,
+          "novel": 65,
+          "eligible": 228,
+          "retained": 94
+        },
+        "pre": 1.0,
+        "post": 0.9722222222222222,
+        "original_channel": {
+          "primary": 24,
+          "other": 39,
+          "novel": 63,
+          "eligible": 220,
+          "retained": 103
+        },
+        "score_seconds": 0.03887869999743998
+      },
+      "full": {
+        "total": 1083148,
+        "trainable": 1083148,
+        "displacement": {
+          "down": 0.8825335674699741,
+          "up": 1.2081105128887595,
+          "location": 0.5411050467961194,
+          "action": 0.567559768012215,
+          "position": 1.7028087407077954,
+          "block": 7.086757099981034,
+          "readout": 0.4825015494539374
+        },
+        "seconds": 1.6667950000010023,
+        "sha256": "b54071fc3a1a58b4e1aec96b3a44f2cafa017b7dfe9ec8695e08227e760c2643",
+        "bytes": 4338241,
+        "correct": {
+          "primary": 21,
+          "other": 46,
+          "novel": 67,
+          "eligible": 234,
+          "retained": 103
+        },
+        "pre": 1.0,
+        "post": 0.9722222222222222,
+        "original_channel": {
+          "primary": 24,
+          "other": 46,
+          "novel": 70,
+          "eligible": 232,
+          "retained": 115
+        },
+        "score_seconds": 0.031713399999716785
+      },
+      "both": {
+        "total": 1099532,
+        "trainable": 16384,
+        "displacement": {
+          "before": 1.834865463371059,
+          "after": 2.667286462092113
+        },
+        "seconds": 0.6081787000002805,
+        "sha256": "f5d268bc458a2be2d2b274460a5bcc646fcb4ea50788fd2e22b1688cfd243c4d",
+        "bytes": 68835,
+        "correct": {
+          "primary": 21,
+          "other": 43,
+          "novel": 64,
+          "eligible": 226,
+          "retained": 109
+        },
+        "pre": 0.9861111111111112,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 24,
+          "other": 47,
+          "novel": 71,
+          "eligible": 237,
+          "retained": 118
+        },
+        "score_seconds": 0.04376160000174423
+      }
+    },
+    {
+      "seed": 308,
+      "parent_sha256": "a2dd4272701e52cf6f85f181ef139764ecc0f60e34db0cfeb609522f8ba3012b",
+      "pretrain_seconds": 11.534009099996183,
+      "parent_bytes": 12886400,
+      "intact": {
+        "total": 1083148,
+        "trainable": 0,
+        "correct": {
+          "primary": 23,
+          "other": 44,
+          "novel": 67,
+          "eligible": 231,
+          "retained": 115
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9861111111111112,
+        "original_channel": {
+          "primary": 23,
+          "other": 44,
+          "novel": 67,
+          "eligible": 231,
+          "retained": 115
+        },
+        "score_seconds": 0.032207100000960054
+      },
+      "damaged": {
+        "total": 1083148,
+        "trainable": 0,
+        "correct": {
+          "primary": 4,
+          "other": 10,
+          "novel": 14,
+          "eligible": 45,
+          "retained": 22
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.7222222222222222,
+        "original_channel": {
+          "primary": 23,
+          "other": 44,
+          "novel": 67,
+          "eligible": 231,
+          "retained": 115
+        },
+        "score_seconds": 0.031468900000618305
+      },
+      "location": {
+        "total": 1083148,
+        "trainable": 6144,
+        "displacement": {
+          "location": 2.5782859730216874
+        },
+        "seconds": 0.6412753000004159,
+        "sha256": "bf8a34a8bcc57360eac5848e129c9e5759d8c8d8736d44aa091fd147cac0c7cd",
+        "bytes": 27126,
+        "correct": {
+          "primary": 4,
+          "other": 10,
+          "novel": 14,
+          "eligible": 57,
+          "retained": 22
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.7638888888888888,
+        "original_channel": {
+          "primary": 23,
+          "other": 44,
+          "novel": 67,
+          "eligible": 231,
+          "retained": 115
+        },
+        "score_seconds": 0.030711899999005254
+      },
+      "action": {
+        "total": 1083148,
+        "trainable": 3584,
+        "displacement": {
+          "action": 2.364902529704255
+        },
+        "seconds": 0.6846992000027967,
+        "sha256": "d0167495f6291099fbf9dd34aefdad6e33c85e13585cc9cfbcf6e9dd7938f64a",
+        "bytes": 16808,
+        "correct": {
+          "primary": 4,
+          "other": 10,
+          "novel": 14,
+          "eligible": 61,
+          "retained": 24
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.75,
+        "original_channel": {
+          "primary": 23,
+          "other": 44,
+          "novel": 67,
+          "eligible": 231,
+          "retained": 115
+        },
+        "score_seconds": 0.03196120000211522
+      },
+      "position": {
+        "total": 1083148,
+        "trainable": 262144,
+        "displacement": {
+          "position": 2.514472322411726
+        },
+        "seconds": 0.6551763999996183,
+        "sha256": "e784ab81e8ea96c51d212112db3f074e32b01d452b009f1826268cfcf7967894",
+        "bytes": 1051126,
+        "correct": {
+          "primary": 6,
+          "other": 8,
+          "novel": 14,
+          "eligible": 69,
+          "retained": 21
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.7222222222222222,
+        "original_channel": {
+          "primary": 21,
+          "other": 39,
+          "novel": 60,
+          "eligible": 208,
+          "retained": 103
+        },
+        "score_seconds": 0.03578090000155498
+      },
+      "block": {
+        "total": 1083148,
+        "trainable": 788736,
+        "displacement": {
+          "block": 7.159842106642023
+        },
+        "seconds": 1.4066182000024128,
+        "sha256": "4ce0da4bb5fea5b61e4f41164b9432c2daabf82796c29667b121384b0f2ac7ae",
+        "bytes": 3158773,
+        "correct": {
+          "primary": 17,
+          "other": 44,
+          "novel": 61,
+          "eligible": 228,
+          "retained": 80
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9027777777777778,
+        "original_channel": {
+          "primary": 23,
+          "other": 44,
+          "novel": 67,
+          "eligible": 230,
+          "retained": 112
+        },
+        "score_seconds": 0.0324094999996305
+      },
+      "readout": {
+        "total": 1083148,
+        "trainable": 6156,
+        "displacement": {
+          "readout": 0.8927963910542518
+        },
+        "seconds": 0.4287164000015764,
+        "sha256": "49c2e27d4c52c8ce860c6220023dd1972411eff893b89b5ad5628ad02a2d9705",
+        "bytes": 27381,
+        "correct": {
+          "primary": 8,
+          "other": 19,
+          "novel": 27,
+          "eligible": 128,
+          "retained": 37
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.7222222222222222,
+        "original_channel": {
+          "primary": 23,
+          "other": 42,
+          "novel": 65,
+          "eligible": 221,
+          "retained": 111
+        },
+        "score_seconds": 0.034657300002436386
+      },
+      "down": {
+        "total": 1083148,
+        "trainable": 8192,
+        "displacement": {
+          "down": 1.0637710932398043
+        },
+        "seconds": 0.5257001999998465,
+        "sha256": "5bdcbcb39ebd36b9978f8cd47c934f0f120bdbe45b7649fa61d6adb8e49481b1",
+        "bytes": 35226,
+        "correct": {
+          "primary": 7,
+          "other": 16,
+          "novel": 23,
+          "eligible": 95,
+          "retained": 38
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9861111111111112,
+        "original_channel": {
+          "primary": 23,
+          "other": 44,
+          "novel": 67,
+          "eligible": 231,
+          "retained": 115
+        },
+        "score_seconds": 0.032388600000558654
+      },
+      "up": {
+        "total": 1083148,
+        "trainable": 8192,
+        "displacement": {
+          "up": 2.019025063743947
+        },
+        "seconds": 0.5821858999988763,
+        "sha256": "9435588be5905bb5e0ffe5a54f063ca6141bcf6485099b9ea825aa7315a96287",
+        "bytes": 35212,
+        "correct": {
+          "primary": 14,
+          "other": 36,
+          "novel": 50,
+          "eligible": 210,
+          "retained": 62
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.7638888888888888,
+        "original_channel": {
+          "primary": 23,
+          "other": 44,
+          "novel": 67,
+          "eligible": 231,
+          "retained": 115
+        },
+        "score_seconds": 0.03523970000242116
+      },
+      "before": {
+        "total": 1091340,
+        "trainable": 8192,
+        "displacement": {
+          "before": 1.651790961207247
+        },
+        "seconds": 0.5528133000007074,
+        "sha256": "70048bddf19cd633325c4f374dc2a5098738c083eae82773346f3690a70f18a2",
+        "bytes": 35565,
+        "correct": {
+          "primary": 6,
+          "other": 14,
+          "novel": 20,
+          "eligible": 81,
+          "retained": 34
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9444444444444444,
+        "original_channel": {
+          "primary": 23,
+          "other": 44,
+          "novel": 67,
+          "eligible": 231,
+          "retained": 115
+        },
+        "score_seconds": 0.033124099998531165
+      },
+      "after": {
+        "total": 1091340,
+        "trainable": 8192,
+        "displacement": {
+          "after": 2.603382883399049
+        },
+        "seconds": 0.5280639999982668,
+        "sha256": "00b502b4beff2b714616fa581fa908f918620c74c52fe4dd411b997dcbfa96e7",
+        "bytes": 35557,
+        "correct": {
+          "primary": 12,
+          "other": 27,
+          "novel": 39,
+          "eligible": 156,
+          "retained": 49
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.7638888888888888,
+        "original_channel": {
+          "primary": 23,
+          "other": 44,
+          "novel": 67,
+          "eligible": 231,
+          "retained": 115
+        },
+        "score_seconds": 0.04072459999952116
+      },
+      "channel": {
+        "total": 1083148,
+        "trainable": 16384,
+        "displacement": {
+          "down": 1.0252042242524582,
+          "up": 1.7881205522755619
+        },
+        "seconds": 0.6168290000023262,
+        "sha256": "4cc0b2cfa2b9221571028123a603d91a762107d08d83d89bdc25864738e4ee9f",
+        "bytes": 68277,
+        "correct": {
+          "primary": 23,
+          "other": 45,
+          "novel": 68,
+          "eligible": 231,
+          "retained": 109
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9861111111111112,
+        "original_channel": {
+          "primary": 23,
+          "other": 44,
+          "novel": 67,
+          "eligible": 231,
+          "retained": 115
+        },
+        "score_seconds": 0.0325226000022667
+      },
+      "backbone": {
+        "total": 1083148,
+        "trainable": 1066764,
+        "displacement": {
+          "location": 0.6258990955846342,
+          "action": 0.5790754235264972,
+          "position": 1.8675173659094737,
+          "block": 7.893204270665664,
+          "readout": 0.5700459550595791
+        },
+        "seconds": 1.5607557000002998,
+        "sha256": "60d4df0d0bead7cae36289e6c6920c5611e06dedd2061b447a74abb5f06a4930",
+        "bytes": 4272253,
+        "correct": {
+          "primary": 15,
+          "other": 43,
+          "novel": 58,
+          "eligible": 222,
+          "retained": 72
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9305555555555556,
+        "original_channel": {
+          "primary": 20,
+          "other": 43,
+          "novel": 63,
+          "eligible": 216,
+          "retained": 104
+        },
+        "score_seconds": 0.031270399998902576
+      },
+      "full": {
+        "total": 1083148,
+        "trainable": 1083148,
+        "displacement": {
+          "down": 0.9251124612465029,
+          "up": 1.2236804301349857,
+          "location": 0.5766630800558336,
+          "action": 0.5372254475784101,
+          "position": 1.7618507340641953,
+          "block": 7.274728108179957,
+          "readout": 0.5024305947279086
+        },
+        "seconds": 1.7286808999997447,
+        "sha256": "41018026233b2486d86854a5f9124090ad5b978b77d33ed7bdd8351925c1bd6a",
+        "bytes": 4338241,
+        "correct": {
+          "primary": 20,
+          "other": 45,
+          "novel": 65,
+          "eligible": 230,
+          "retained": 100
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9861111111111112,
+        "original_channel": {
+          "primary": 23,
+          "other": 45,
+          "novel": 68,
+          "eligible": 231,
+          "retained": 111
+        },
+        "score_seconds": 0.03198329999941052
+      },
+      "both": {
+        "total": 1099532,
+        "trainable": 16384,
+        "displacement": {
+          "before": 1.6816706271393609,
+          "after": 2.690038440071414
+        },
+        "seconds": 0.723567599998205,
+        "sha256": "20436f29f5f59ae6546555aecf750adbe3ab30a44c1fa6f45501737008b503d4",
+        "bytes": 68835,
+        "correct": {
+          "primary": 19,
+          "other": 41,
+          "novel": 60,
+          "eligible": 220,
+          "retained": 89
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9583333333333334,
+        "original_channel": {
+          "primary": 23,
+          "other": 44,
+          "novel": 67,
+          "eligible": 231,
+          "retained": 115
+        },
+        "score_seconds": 0.03555219999907422
+      }
+    },
+    {
+      "seed": 309,
+      "parent_sha256": "2bb8f34ac58f0f2e81d93c784f6f5495fceb5e7e35928acfdeb0e1f856a4157e",
+      "pretrain_seconds": 12.05865249999988,
+      "parent_bytes": 12886400,
+      "intact": {
+        "total": 1083148,
+        "trainable": 0,
+        "correct": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 233,
+          "retained": 115
+        },
+        "pre": 0.9305555555555556,
+        "post": 0.9722222222222222,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 233,
+          "retained": 115
+        },
+        "score_seconds": 0.03150379999715369
+      },
+      "damaged": {
+        "total": 1083148,
+        "trainable": 0,
+        "correct": {
+          "primary": 2,
+          "other": 13,
+          "novel": 15,
+          "eligible": 34,
+          "retained": 24
+        },
+        "pre": 0.9305555555555556,
+        "post": 0.6388888888888888,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 233,
+          "retained": 115
+        },
+        "score_seconds": 0.03171039999870118
+      },
+      "location": {
+        "total": 1083148,
+        "trainable": 6144,
+        "displacement": {
+          "location": 2.4043280598048526
+        },
+        "seconds": 0.6746792000012647,
+        "sha256": "72a5d6896cb8c0ec0554c6a7a3a6de33cf7a08a228aa06dbc047d20cc5794688",
+        "bytes": 27126,
+        "correct": {
+          "primary": 2,
+          "other": 13,
+          "novel": 15,
+          "eligible": 40,
+          "retained": 24
+        },
+        "pre": 0.9305555555555556,
+        "post": 0.6666666666666666,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 233,
+          "retained": 115
+        },
+        "score_seconds": 0.031541500000457745
+      },
+      "action": {
+        "total": 1083148,
+        "trainable": 3584,
+        "displacement": {
+          "action": 2.290245989033501
+        },
+        "seconds": 0.8792708999972092,
+        "sha256": "0c283cbbfabff482163aa1861f903f3e76c8db8f11840c60e5ac5312ec554902",
+        "bytes": 16808,
+        "correct": {
+          "primary": 3,
+          "other": 13,
+          "novel": 16,
+          "eligible": 39,
+          "retained": 28
+        },
+        "pre": 0.9305555555555556,
+        "post": 0.6666666666666666,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 233,
+          "retained": 115
+        },
+        "score_seconds": 0.031009299997094786
+      },
+      "position": {
+        "total": 1083148,
+        "trainable": 262144,
+        "displacement": {
+          "position": 2.4925373529399693
+        },
+        "seconds": 1.157154399999854,
+        "sha256": "04f2dfe1677dae10ee24bf018cf2a7478b79fc3ecf1e4b488fca63f9637d68c7",
+        "bytes": 1051126,
+        "correct": {
+          "primary": 5,
+          "other": 12,
+          "novel": 17,
+          "eligible": 62,
+          "retained": 25
+        },
+        "pre": 0.9305555555555556,
+        "post": 0.6388888888888888,
+        "original_channel": {
+          "primary": 18,
+          "other": 39,
+          "novel": 57,
+          "eligible": 207,
+          "retained": 103
+        },
+        "score_seconds": 0.031250899999577086
+      },
+      "block": {
+        "total": 1083148,
+        "trainable": 788736,
+        "displacement": {
+          "block": 6.936944017922686
+        },
+        "seconds": 1.896234199997707,
+        "sha256": "7c45def617a208b83dddf47bfe798b33ef446d667c4dadf42210499f0f0493b3",
+        "bytes": 3158773,
+        "correct": {
+          "primary": 18,
+          "other": 43,
+          "novel": 61,
+          "eligible": 225,
+          "retained": 84
+        },
+        "pre": 0.9444444444444444,
+        "post": 0.9305555555555556,
+        "original_channel": {
+          "primary": 24,
+          "other": 44,
+          "novel": 68,
+          "eligible": 232,
+          "retained": 114
+        },
+        "score_seconds": 0.031013600000733277
+      },
+      "readout": {
+        "total": 1083148,
+        "trainable": 6156,
+        "displacement": {
+          "readout": 0.9265669529333065
+        },
+        "seconds": 0.6884838999976637,
+        "sha256": "043cc3a69df9b7b215c2e1be931de350cdbd6a7f8a2e576f85c859941dd6a762",
+        "bytes": 27381,
+        "correct": {
+          "primary": 7,
+          "other": 21,
+          "novel": 28,
+          "eligible": 128,
+          "retained": 45
+        },
+        "pre": 0.9305555555555556,
+        "post": 0.6388888888888888,
+        "original_channel": {
+          "primary": 24,
+          "other": 44,
+          "novel": 68,
+          "eligible": 233,
+          "retained": 113
+        },
+        "score_seconds": 0.031098299998120638
+      },
+      "down": {
+        "total": 1083148,
+        "trainable": 8192,
+        "displacement": {
+          "down": 1.0855620400275439
+        },
+        "seconds": 0.8361630999970657,
+        "sha256": "bc2444b57dd510250395098f8afeffe71fa8e48cda6f0f3c3df39a376ec47a92",
+        "bytes": 35226,
+        "correct": {
+          "primary": 7,
+          "other": 12,
+          "novel": 19,
+          "eligible": 81,
+          "retained": 32
+        },
+        "pre": 0.9305555555555556,
+        "post": 0.9444444444444444,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 233,
+          "retained": 115
+        },
+        "score_seconds": 0.031555600002320716
+      },
+      "up": {
+        "total": 1083148,
+        "trainable": 8192,
+        "displacement": {
+          "up": 2.0063352794404907
+        },
+        "seconds": 0.6190373000026739,
+        "sha256": "3c70f39bc0c6acf317c423d5e77eb5fc87e01e74c94fc76aeadb67945c9ae632",
+        "bytes": 35212,
+        "correct": {
+          "primary": 12,
+          "other": 42,
+          "novel": 54,
+          "eligible": 218,
+          "retained": 66
+        },
+        "pre": 0.9305555555555556,
+        "post": 0.7083333333333334,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 233,
+          "retained": 115
+        },
+        "score_seconds": 0.033293100001174025
+      },
+      "before": {
+        "total": 1091340,
+        "trainable": 8192,
+        "displacement": {
+          "before": 1.740604972591129
+        },
+        "seconds": 0.7465556999995897,
+        "sha256": "727ca6b5d728ef34939bac5048cee7c5da4af3a0f275f232357b6689b5a4f592",
+        "bytes": 35565,
+        "correct": {
+          "primary": 5,
+          "other": 11,
+          "novel": 16,
+          "eligible": 66,
+          "retained": 23
+        },
+        "pre": 0.9305555555555556,
+        "post": 0.8333333333333334,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 233,
+          "retained": 115
+        },
+        "score_seconds": 0.03351029999976163
+      },
+      "after": {
+        "total": 1091340,
+        "trainable": 8192,
+        "displacement": {
+          "after": 2.357387250908861
+        },
+        "seconds": 0.7294743999991624,
+        "sha256": "2b6e0ff40adfd262461372af8469a3e7ee21869abb0e4aebc18425cc64e081b7",
+        "bytes": 35557,
+        "correct": {
+          "primary": 12,
+          "other": 28,
+          "novel": 40,
+          "eligible": 142,
+          "retained": 55
+        },
+        "pre": 0.9305555555555556,
+        "post": 0.6527777777777778,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 233,
+          "retained": 115
+        },
+        "score_seconds": 0.034933499999169726
+      },
+      "channel": {
+        "total": 1083148,
+        "trainable": 16384,
+        "displacement": {
+          "down": 1.018379680592258,
+          "up": 1.7883380215093883
+        },
+        "seconds": 0.6762147000008554,
+        "sha256": "41d87ed41cd4f184a5181135fcfdc929889b5a712646348ca83665af50f34e5d",
+        "bytes": 68277,
+        "correct": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 233,
+          "retained": 113
+        },
+        "pre": 0.9305555555555556,
+        "post": 0.9861111111111112,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 233,
+          "retained": 115
+        },
+        "score_seconds": 0.030881200000294484
+      },
+      "backbone": {
+        "total": 1083148,
+        "trainable": 1066764,
+        "displacement": {
+          "location": 0.6308751025370004,
+          "action": 0.6038812581536447,
+          "position": 1.953653321926603,
+          "block": 8.232946637672843,
+          "readout": 0.6086792769288351
+        },
+        "seconds": 1.6157822000022861,
+        "sha256": "87888c1218f6af228017c4bf339c3bac111cfd04bc231aa540e76b35c4debe33",
+        "bytes": 4272253,
+        "correct": {
+          "primary": 16,
+          "other": 45,
+          "novel": 61,
+          "eligible": 233,
+          "retained": 83
+        },
+        "pre": 0.9583333333333334,
+        "post": 0.9444444444444444,
+        "original_channel": {
+          "primary": 21,
+          "other": 43,
+          "novel": 64,
+          "eligible": 219,
+          "retained": 110
+        },
+        "score_seconds": 0.032049900000856724
+      },
+      "full": {
+        "total": 1083148,
+        "trainable": 1083148,
+        "displacement": {
+          "down": 0.8984734018665759,
+          "up": 1.1768363231909267,
+          "location": 0.5785498519608969,
+          "action": 0.545441106625751,
+          "position": 2.0088147476766087,
+          "block": 7.290498514419324,
+          "readout": 0.5526381435244975
+        },
+        "seconds": 1.4554220999998506,
+        "sha256": "489fd34b4b5f94427bbdf7ec9bee36e741129ff9d3d0203d4ff5d4e9cbf5b171",
+        "bytes": 4338241,
+        "correct": {
+          "primary": 18,
+          "other": 44,
+          "novel": 62,
+          "eligible": 221,
+          "retained": 88
+        },
+        "pre": 0.9722222222222222,
+        "post": 0.9583333333333334,
+        "original_channel": {
+          "primary": 17,
+          "other": 41,
+          "novel": 58,
+          "eligible": 213,
+          "retained": 106
+        },
+        "score_seconds": 0.03282810000018799
+      },
+      "both": {
+        "total": 1099532,
+        "trainable": 16384,
+        "displacement": {
+          "before": 1.6683782612608582,
+          "after": 2.589677180222649
+        },
+        "seconds": 0.6290367000001424,
+        "sha256": "ec0276ec4bafc56c423ff49564628b411ca283df77ae337b817688e8f51cf418",
+        "bytes": 68835,
+        "correct": {
+          "primary": 22,
+          "other": 42,
+          "novel": 64,
+          "eligible": 225,
+          "retained": 91
+        },
+        "pre": 0.9305555555555556,
+        "post": 0.9583333333333334,
+        "original_channel": {
+          "primary": 24,
+          "other": 45,
+          "novel": 69,
+          "eligible": 233,
+          "retained": 115
+        },
+        "score_seconds": 0.04136570000264328
+      }
+    },
+    {
+      "seed": 310,
+      "parent_sha256": "bfbf13ef266f6b8f88cf7838867e77d5444f61564a25d2a648e52fc0c6bee3b8",
+      "pretrain_seconds": 11.992101399999228,
+      "parent_bytes": 12886400,
+      "intact": {
+        "total": 1083148,
+        "trainable": 0,
+        "correct": {
+          "primary": 23,
+          "other": 48,
+          "novel": 71,
+          "eligible": 236,
+          "retained": 119
+        },
+        "pre": 0.9861111111111112,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 23,
+          "other": 48,
+          "novel": 71,
+          "eligible": 236,
+          "retained": 119
+        },
+        "score_seconds": 0.034945300001709256
+      },
+      "damaged": {
+        "total": 1083148,
+        "trainable": 0,
+        "correct": {
+          "primary": 6,
+          "other": 10,
+          "novel": 16,
+          "eligible": 56,
+          "retained": 24
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.7638888888888888,
+        "original_channel": {
+          "primary": 23,
+          "other": 48,
+          "novel": 71,
+          "eligible": 236,
+          "retained": 119
+        },
+        "score_seconds": 0.03095509999911883
+      },
+      "location": {
+        "total": 1083148,
+        "trainable": 6144,
+        "displacement": {
+          "location": 2.343433737849506
+        },
+        "seconds": 0.7038715000016964,
+        "sha256": "68691fc6c6df502538f7161c2ac9caff6d4d2f07ea75b2ecdacf2c59e342eba5",
+        "bytes": 27126,
+        "correct": {
+          "primary": 6,
+          "other": 11,
+          "novel": 17,
+          "eligible": 58,
+          "retained": 26
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.8194444444444444,
+        "original_channel": {
+          "primary": 23,
+          "other": 48,
+          "novel": 71,
+          "eligible": 236,
+          "retained": 119
+        },
+        "score_seconds": 0.03274059999966994
+      },
+      "action": {
+        "total": 1083148,
+        "trainable": 3584,
+        "displacement": {
+          "action": 2.457741542147168
+        },
+        "seconds": 0.725896100000682,
+        "sha256": "4d3893003cd891cd630488e2682c13e116f041581b790d2f488b4f467dae0c64",
+        "bytes": 16808,
+        "correct": {
+          "primary": 9,
+          "other": 16,
+          "novel": 25,
+          "eligible": 64,
+          "retained": 33
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.8055555555555556,
+        "original_channel": {
+          "primary": 23,
+          "other": 48,
+          "novel": 71,
+          "eligible": 236,
+          "retained": 119
+        },
+        "score_seconds": 0.031621199999790406
+      },
+      "position": {
+        "total": 1083148,
+        "trainable": 262144,
+        "displacement": {
+          "position": 2.3410891407171666
+        },
+        "seconds": 0.6271191999985604,
+        "sha256": "9ff983a58519834cdc4f5d8e948c3b9033a5c5ac94a0e47793ec0ac0eacfea31",
+        "bytes": 1051126,
+        "correct": {
+          "primary": 9,
+          "other": 17,
+          "novel": 26,
+          "eligible": 102,
+          "retained": 45
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.7638888888888888,
+        "original_channel": {
+          "primary": 23,
+          "other": 41,
+          "novel": 64,
+          "eligible": 215,
+          "retained": 105
+        },
+        "score_seconds": 0.03205099999831873
+      },
+      "block": {
+        "total": 1083148,
+        "trainable": 788736,
+        "displacement": {
+          "block": 6.659207175140542
+        },
+        "seconds": 1.8197738000017125,
+        "sha256": "95ebc90cbbf2e8d7908c9200f696e2ab047f323a524f50ae26b05f0588ce1d7d",
+        "bytes": 3158773,
+        "correct": {
+          "primary": 18,
+          "other": 48,
+          "novel": 66,
+          "eligible": 236,
+          "retained": 101
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.9583333333333334,
+        "original_channel": {
+          "primary": 23,
+          "other": 48,
+          "novel": 71,
+          "eligible": 236,
+          "retained": 119
+        },
+        "score_seconds": 0.03795400000308291
+      },
+      "readout": {
+        "total": 1083148,
+        "trainable": 6156,
+        "displacement": {
+          "readout": 1.0131793687639261
+        },
+        "seconds": 0.7049489000019094,
+        "sha256": "bc5bcb555fe76274a82f3446fa05e70508f96f41072e7bdb62b51e68f1a03224",
+        "bytes": 27381,
+        "correct": {
+          "primary": 17,
+          "other": 29,
+          "novel": 46,
+          "eligible": 164,
+          "retained": 64
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.7638888888888888,
+        "original_channel": {
+          "primary": 23,
+          "other": 46,
+          "novel": 69,
+          "eligible": 233,
+          "retained": 116
+        },
+        "score_seconds": 0.03340070000194828
+      },
+      "down": {
+        "total": 1083148,
+        "trainable": 8192,
+        "displacement": {
+          "down": 1.0917382227359438
+        },
+        "seconds": 1.013091799999529,
+        "sha256": "e8f70d65f320927710aa619ddd6e47bc85ab6be6090475ea4ea65c7a010abc4d",
+        "bytes": 35226,
+        "correct": {
+          "primary": 12,
+          "other": 14,
+          "novel": 26,
+          "eligible": 107,
+          "retained": 39
+        },
+        "pre": 0.9861111111111112,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 23,
+          "other": 48,
+          "novel": 71,
+          "eligible": 236,
+          "retained": 119
+        },
+        "score_seconds": 0.03431369999816525
+      },
+      "up": {
+        "total": 1083148,
+        "trainable": 8192,
+        "displacement": {
+          "up": 1.9604915336077862
+        },
+        "seconds": 0.9604374999980791,
+        "sha256": "9b28ffff6f6316faeb304d0b69256479abc230fbf5346255c27e9f29fbf323e8",
+        "bytes": 35212,
+        "correct": {
+          "primary": 16,
+          "other": 42,
+          "novel": 58,
+          "eligible": 228,
+          "retained": 82
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.8472222222222222,
+        "original_channel": {
+          "primary": 23,
+          "other": 48,
+          "novel": 71,
+          "eligible": 236,
+          "retained": 119
+        },
+        "score_seconds": 0.032408099999884143
+      },
+      "before": {
+        "total": 1091340,
+        "trainable": 8192,
+        "displacement": {
+          "before": 1.867992588360832
+        },
+        "seconds": 0.8700702000023739,
+        "sha256": "339c5c0ca19a1f34a28149e3f0f994e495f28edab44822079a861f358a428e7b",
+        "bytes": 35565,
+        "correct": {
+          "primary": 11,
+          "other": 13,
+          "novel": 24,
+          "eligible": 88,
+          "retained": 38
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.9722222222222222,
+        "original_channel": {
+          "primary": 23,
+          "other": 48,
+          "novel": 71,
+          "eligible": 236,
+          "retained": 119
+        },
+        "score_seconds": 0.03721699999732664
+      },
+      "after": {
+        "total": 1091340,
+        "trainable": 8192,
+        "displacement": {
+          "after": 2.512031321958526
+        },
+        "seconds": 0.6711485999985598,
+        "sha256": "b7f8ccca5ab3315b8c26f1fb1deb517ca49452e4c9e69c5d491c3838724fa50e",
+        "bytes": 35557,
+        "correct": {
+          "primary": 16,
+          "other": 31,
+          "novel": 47,
+          "eligible": 178,
+          "retained": 71
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.8194444444444444,
+        "original_channel": {
+          "primary": 23,
+          "other": 48,
+          "novel": 71,
+          "eligible": 236,
+          "retained": 119
+        },
+        "score_seconds": 0.031621599999198224
+      },
+      "channel": {
+        "total": 1083148,
+        "trainable": 16384,
+        "displacement": {
+          "down": 0.9881307210981066,
+          "up": 1.58744546293193
+        },
+        "seconds": 0.7661028999973496,
+        "sha256": "e62d84089b50378283653ad1558698e553962a33cc6c94fbfdb9b2429f861b06",
+        "bytes": 68277,
+        "correct": {
+          "primary": 22,
+          "other": 48,
+          "novel": 70,
+          "eligible": 236,
+          "retained": 113
+        },
+        "pre": 0.9861111111111112,
+        "post": 1.0,
+        "original_channel": {
+          "primary": 23,
+          "other": 48,
+          "novel": 71,
+          "eligible": 236,
+          "retained": 119
+        },
+        "score_seconds": 0.0314602999969793
+      },
+      "backbone": {
+        "total": 1083148,
+        "trainable": 1066764,
+        "displacement": {
+          "location": 0.6045168978586203,
+          "action": 0.6176213585801631,
+          "position": 1.7077065534144877,
+          "block": 7.925658828323354,
+          "readout": 0.5106233898770073
+        },
+        "seconds": 1.651983100000507,
+        "sha256": "d596e3ff8e51486c76d150c4d435b7d49bae6437bfd9c4655672897a8d73260b",
+        "bytes": 4272253,
+        "correct": {
+          "primary": 16,
+          "other": 44,
+          "novel": 60,
+          "eligible": 226,
+          "retained": 71
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.875,
+        "original_channel": {
+          "primary": 22,
+          "other": 44,
+          "novel": 66,
+          "eligible": 228,
+          "retained": 113
+        },
+        "score_seconds": 0.030873200001224177
+      },
+      "full": {
+        "total": 1083148,
+        "trainable": 1083148,
+        "displacement": {
+          "down": 0.8176270527866478,
+          "up": 1.1295519030168364,
+          "location": 0.5775127030385718,
+          "action": 0.5292067739689774,
+          "position": 1.7574682308868308,
+          "block": 7.1823250977713275,
+          "readout": 0.4686886342434148
+        },
+        "seconds": 1.6139726999972481,
+        "sha256": "9dad3938d20e9e12eedcb001d688fd2e2ed2eb6261111b3f66a19ffd495457eb",
+        "bytes": 4338241,
+        "correct": {
+          "primary": 18,
+          "other": 47,
+          "novel": 65,
+          "eligible": 233,
+          "retained": 98
+        },
+        "pre": 1.0,
+        "post": 0.9722222222222222,
+        "original_channel": {
+          "primary": 23,
+          "other": 47,
+          "novel": 70,
+          "eligible": 233,
+          "retained": 117
+        },
+        "score_seconds": 0.041722499998286366
+      },
+      "both": {
+        "total": 1099532,
+        "trainable": 16384,
+        "displacement": {
+          "before": 1.7101716290248563,
+          "after": 2.596811717471473
+        },
+        "seconds": 0.7012254999972356,
+        "sha256": "758a0d9b1fc51161b475e79279521f152af1fc674e3225005e16bb990f2974be",
+        "bytes": 68835,
+        "correct": {
+          "primary": 21,
+          "other": 47,
+          "novel": 68,
+          "eligible": 232,
+          "retained": 102
+        },
+        "pre": 0.9861111111111112,
+        "post": 0.9722222222222222,
+        "original_channel": {
+          "primary": 23,
+          "other": 48,
+          "novel": 71,
+          "eligible": 236,
+          "retained": 119
+        },
+        "score_seconds": 0.03416389999983949
+      }
+    }
+  ]
+}

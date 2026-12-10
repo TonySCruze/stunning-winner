@@ -1,0 +1,554 @@
+{
+  "summary": {
+    "location": {
+      "primary": {
+        "mean": -0.004166666666666667,
+        "low": -0.013592320833333334,
+        "high": 0.0052589875
+      },
+      "novel": {
+        "mean": -0.0013888888888888887,
+        "low": -0.004530773611111111,
+        "high": 0.0017529958333333331
+      }
+    },
+    "action": {
+      "primary": {
+        "mean": -0.004166666666666667,
+        "low": -0.013592320833333334,
+        "high": 0.0052589875
+      },
+      "novel": {
+        "mean": -0.0013888888888888887,
+        "low": -0.004530773611111111,
+        "high": 0.0017529958333333331
+      }
+    },
+    "position": {
+      "primary": {
+        "mean": 0.025,
+        "low": -0.026049584292544642,
+        "high": 0.07604958429254464
+      },
+      "novel": {
+        "mean": 0.041666666666666664,
+        "low": 0.019698423356018097,
+        "high": 0.06363490997731523
+      }
+    },
+    "block": {
+      "primary": {
+        "mean": 0.041666666666666664,
+        "low": -0.01957994181852782,
+        "high": 0.10291327515186115
+      },
+      "novel": {
+        "mean": 0.11666666666666667,
+        "low": 0.0774245390637141,
+        "high": 0.15590879426961923
+      }
+    },
+    "readout": {
+      "primary": {
+        "mean": 0.029166666666666664,
+        "low": -0.00539406527777778,
+        "high": 0.06372739861111111
+      },
+      "novel": {
+        "mean": 0.005555555555555555,
+        "low": -0.008650643747811765,
+        "high": 0.019761754858922877
+      }
+    },
+    "down": {
+      "primary": {
+        "mean": 0.15833333333333333,
+        "low": 0.13094301734049127,
+        "high": 0.18572364932617538
+      },
+      "novel": {
+        "mean": 0.05694444444444444,
+        "low": 0.04416058091110124,
+        "high": 0.06972830797778765
+      }
+    },
+    "up": {
+      "primary": {
+        "mean": 0.09583333333333333,
+        "low": 0.049125859056628064,
+        "high": 0.1425408076100386
+      },
+      "novel": {
+        "mean": 0.075,
+        "low": 0.04760968400715794,
+        "high": 0.10239031599284205
+      }
+    },
+    "first_block": {
+      "primary": {
+        "mean": -0.08333333333333333,
+        "low": -0.12776629318912824,
+        "high": -0.038900373477538414
+      },
+      "novel": {
+        "mean": -0.020833333333333332,
+        "low": -0.03654275694444444,
+        "high": -0.005123909722222222
+      }
+    },
+    "second_block": {
+      "primary": {
+        "mean": 0.09583333333333333,
+        "low": 0.058525519343628554,
+        "high": 0.1331411473230381
+      },
+      "novel": {
+        "mean": 0.07916666666666666,
+        "low": 0.06099677911755045,
+        "high": 0.09733655421578288
+      }
+    }
+  },
+  "runs": [
+    {
+      "seed": 301,
+      "full": {
+        "primary": 19,
+        "novel": 63
+      },
+      "location": {
+        "primary": 20,
+        "novel": 64
+      },
+      "action": {
+        "primary": 20,
+        "novel": 64
+      },
+      "position": {
+        "primary": 17,
+        "novel": 60
+      },
+      "block": {
+        "primary": 18,
+        "novel": 54
+      },
+      "readout": {
+        "primary": 18,
+        "novel": 64
+      },
+      "down": {
+        "primary": 15,
+        "novel": 59
+      },
+      "up": {
+        "primary": 19,
+        "novel": 61
+      },
+      "first_block": {
+        "primary": 23,
+        "novel": 66
+      },
+      "second_block": {
+        "primary": 16,
+        "novel": 55
+      },
+      "seconds": 0.1522938999987673
+    },
+    {
+      "seed": 302,
+      "full": {
+        "primary": 20,
+        "novel": 66
+      },
+      "location": {
+        "primary": 20,
+        "novel": 66
+      },
+      "action": {
+        "primary": 20,
+        "novel": 66
+      },
+      "position": {
+        "primary": 18,
+        "novel": 59
+      },
+      "block": {
+        "primary": 18,
+        "novel": 61
+      },
+      "readout": {
+        "primary": 20,
+        "novel": 65
+      },
+      "down": {
+        "primary": 17,
+        "novel": 63
+      },
+      "up": {
+        "primary": 16,
+        "novel": 60
+      },
+      "first_block": {
+        "primary": 22,
+        "novel": 68
+      },
+      "second_block": {
+        "primary": 18,
+        "novel": 63
+      },
+      "seconds": 0.1470638000027975
+    },
+    {
+      "seed": 303,
+      "full": {
+        "primary": 18,
+        "novel": 64
+      },
+      "location": {
+        "primary": 18,
+        "novel": 64
+      },
+      "action": {
+        "primary": 18,
+        "novel": 64
+      },
+      "position": {
+        "primary": 19,
+        "novel": 64
+      },
+      "block": {
+        "primary": 17,
+        "novel": 59
+      },
+      "readout": {
+        "primary": 17,
+        "novel": 63
+      },
+      "down": {
+        "primary": 14,
+        "novel": 59
+      },
+      "up": {
+        "primary": 13,
+        "novel": 53
+      },
+      "first_block": {
+        "primary": 21,
+        "novel": 66
+      },
+      "second_block": {
+        "primary": 15,
+        "novel": 59
+      },
+      "seconds": 0.13382990000172867
+    },
+    {
+      "seed": 304,
+      "full": {
+        "primary": 20,
+        "novel": 63
+      },
+      "location": {
+        "primary": 20,
+        "novel": 63
+      },
+      "action": {
+        "primary": 20,
+        "novel": 63
+      },
+      "position": {
+        "primary": 21,
+        "novel": 62
+      },
+      "block": {
+        "primary": 20,
+        "novel": 53
+      },
+      "readout": {
+        "primary": 21,
+        "novel": 65
+      },
+      "down": {
+        "primary": 17,
+        "novel": 60
+      },
+      "up": {
+        "primary": 17,
+        "novel": 55
+      },
+      "first_block": {
+        "primary": 20,
+        "novel": 64
+      },
+      "second_block": {
+        "primary": 19,
+        "novel": 59
+      },
+      "seconds": 0.13403629999811528
+    },
+    {
+      "seed": 305,
+      "full": {
+        "primary": 20,
+        "novel": 62
+      },
+      "location": {
+        "primary": 20,
+        "novel": 62
+      },
+      "action": {
+        "primary": 20,
+        "novel": 62
+      },
+      "position": {
+        "primary": 17,
+        "novel": 57
+      },
+      "block": {
+        "primary": 18,
+        "novel": 56
+      },
+      "readout": {
+        "primary": 18,
+        "novel": 62
+      },
+      "down": {
+        "primary": 16,
+        "novel": 58
+      },
+      "up": {
+        "primary": 18,
+        "novel": 56
+      },
+      "first_block": {
+        "primary": 22,
+        "novel": 65
+      },
+      "second_block": {
+        "primary": 17,
+        "novel": 54
+      },
+      "seconds": 0.13225429999874905
+    },
+    {
+      "seed": 306,
+      "full": {
+        "primary": 18,
+        "novel": 64
+      },
+      "location": {
+        "primary": 18,
+        "novel": 64
+      },
+      "action": {
+        "primary": 18,
+        "novel": 64
+      },
+      "position": {
+        "primary": 18,
+        "novel": 62
+      },
+      "block": {
+        "primary": 13,
+        "novel": 51
+      },
+      "readout": {
+        "primary": 16,
+        "novel": 62
+      },
+      "down": {
+        "primary": 14,
+        "novel": 59
+      },
+      "up": {
+        "primary": 15,
+        "novel": 57
+      },
+      "first_block": {
+        "primary": 19,
+        "novel": 64
+      },
+      "second_block": {
+        "primary": 13,
+        "novel": 58
+      },
+      "seconds": 0.12760829999751877
+    },
+    {
+      "seed": 307,
+      "full": {
+        "primary": 21,
+        "novel": 67
+      },
+      "location": {
+        "primary": 21,
+        "novel": 67
+      },
+      "action": {
+        "primary": 21,
+        "novel": 67
+      },
+      "position": {
+        "primary": 22,
+        "novel": 63
+      },
+      "block": {
+        "primary": 23,
+        "novel": 65
+      },
+      "readout": {
+        "primary": 19,
+        "novel": 65
+      },
+      "down": {
+        "primary": 18,
+        "novel": 64
+      },
+      "up": {
+        "primary": 20,
+        "novel": 64
+      },
+      "first_block": {
+        "primary": 22,
+        "novel": 68
+      },
+      "second_block": {
+        "primary": 20,
+        "novel": 61
+      },
+      "seconds": 0.12965940000140108
+    },
+    {
+      "seed": 308,
+      "full": {
+        "primary": 20,
+        "novel": 65
+      },
+      "location": {
+        "primary": 20,
+        "novel": 65
+      },
+      "action": {
+        "primary": 20,
+        "novel": 65
+      },
+      "position": {
+        "primary": 21,
+        "novel": 63
+      },
+      "block": {
+        "primary": 18,
+        "novel": 50
+      },
+      "readout": {
+        "primary": 21,
+        "novel": 66
+      },
+      "down": {
+        "primary": 16,
+        "novel": 61
+      },
+      "up": {
+        "primary": 19,
+        "novel": 62
+      },
+      "first_block": {
+        "primary": 23,
+        "novel": 67
+      },
+      "second_block": {
+        "primary": 18,
+        "novel": 60
+      },
+      "seconds": 0.1429654000021401
+    },
+    {
+      "seed": 309,
+      "full": {
+        "primary": 18,
+        "novel": 62
+      },
+      "location": {
+        "primary": 18,
+        "novel": 62
+      },
+      "action": {
+        "primary": 18,
+        "novel": 62
+      },
+      "position": {
+        "primary": 15,
+        "novel": 57
+      },
+      "block": {
+        "primary": 17,
+        "novel": 53
+      },
+      "readout": {
+        "primary": 17,
+        "novel": 60
+      },
+      "down": {
+        "primary": 12,
+        "novel": 55
+      },
+      "up": {
+        "primary": 17,
+        "novel": 58
+      },
+      "first_block": {
+        "primary": 18,
+        "novel": 60
+      },
+      "second_block": {
+        "primary": 17,
+        "novel": 58
+      },
+      "seconds": 0.15564369999992778
+    },
+    {
+      "seed": 310,
+      "full": {
+        "primary": 18,
+        "novel": 65
+      },
+      "location": {
+        "primary": 18,
+        "novel": 65
+      },
+      "action": {
+        "primary": 18,
+        "novel": 65
+      },
+      "position": {
+        "primary": 18,
+        "novel": 64
+      },
+      "block": {
+        "primary": 20,
+        "novel": 55
+      },
+      "readout": {
+        "primary": 18,
+        "novel": 65
+      },
+      "down": {
+        "primary": 15,
+        "novel": 62
+      },
+      "up": {
+        "primary": 15,
+        "novel": 61
+      },
+      "first_block": {
+        "primary": 22,
+        "novel": 68
+      },
+      "second_block": {
+        "primary": 16,
+        "novel": 57
+      },
+      "seconds": 0.13168489999952726
+    }
+  ]
+}
