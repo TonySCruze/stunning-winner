@@ -65,3 +65,9 @@ Repeat the same command to resume from the last complete checkpoint. Completed a
 [Foundation v1.0](research/foundation.txt) is the original supplied file. [Addenda A–C](research/addenda.md) translate the extensions into research questions. [AGENTS.md](AGENTS.md) gives future Codex sessions the research rules.
 
 This repository starts with an isolated composition study. The staged network is an early Sculpt-1 candidate. A pretrained reference replica, adaptive connectivity, SIMS, autonomous research and the full Dream–Wake lifecycle remain open work.
+
+## Compact local checks
+
+Run `python check_lab.py` from this folder for the full unit suite. Add `--p03` to audit the original local files, refit the selector and compare the entire recomputed archive with the published one. Add `--p03 --replay` for the full check including all 80 selected actions. The latter two modes need the [original checkpoints and episode files](research/H4-P03-replay.md).
+
+Each invocation writes separate logs under runs/checks. A failed stage stops the command with a nonzero exit and a short diagnostic. A negative scientific finding is a valid result. The command keeps that decision separate from verification success. It makes no model API calls. New studies need their own frozen scoring and audit steps.

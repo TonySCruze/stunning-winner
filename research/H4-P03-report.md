@@ -20,6 +20,8 @@ Each world contributes four equally weighted combinations, each with 24 withheld
 | Full network | 22.50% | 30.42% | 22.48% |
 | Highest utility among six arms with hindsight | 41.15% | 96.98% | 54.10% |
 
+**Legend.** **Strategy** identifies which weights could change or how that choice was made. **Changed accuracy** is the percentage of correct predictions after the chosen action under disruption. **On return** is accuracy after restoring the original environment while keeping the resulting weights. **Utility** is 0.75 times changed accuracy plus 0.25 times return accuracy, minus 2 percentage points per episode with an update. Entries average four combinations across ten worlds, with 24 held-out cases per episode. Hindsight picks the highest measured utility after seeing all six outcomes.
+
 The learned policy beat channel-only in utility in all ten worlds. Its mean advantage was **3.55 percentage points** (paired 95% t interval 2.59 to 4.51). Changed accuracy improved by 1.25 points (0.10 to 2.40) and return accuracy by 8.65 (6.82 to 10.47). The threshold chose the channel on all 40 combined episodes, so the two prespecified comparisons provide identical evidence. The utility gain includes 0.45 points from skipping nine updates.
 
 Relative to freezing, changed accuracy rose 3.85 points (1.75 to 5.96), passing the remaining accuracy gate. The utility difference of 1.03 points (−0.59 to 2.64) leaves an advantage over freezing uncertain. Intervals use ten paired world means, nine degrees of freedom. The 960 predictions reuse worlds and inputs.
@@ -38,6 +40,8 @@ I swaps four observed start IDs in pairs. D swaps the destinations of six states
 | I + C | 9 channel, 1 block | 45.83% | 54.17% | 54.17% | 96.67% | 97.92% |
 | D + C | 9 channel, 1 block | 36.67% | 42.08% | 41.67% | 95.83% | 97.50% |
 | I + D + C | 10 channel | 27.08% | 28.75% | 28.75% | 97.50% | 97.50% |
+
+**Legend.** **Change** identifies the disruption using the codes above. **Choices** counts how often the selector chose each action across ten worlds. **Frozen**, **Selector** and **Channel** give accuracy under that condition with no updates, the learned choice and channel-only updates respectively. **Selector on return** and **Channel on return** give original-environment accuracy with each strategy's resulting weights. Each accuracy covers 240 held-out predictions per row.
 
 All four mean return scores cleared 90%. Individual worlds could still fail. In world 502 the two block updates retained only 20/24 and 19/24. On clean episodes the selector made three unnecessary updates while the threshold made none.
 
@@ -61,6 +65,8 @@ Fresh parents 501–510 each received 480 pretraining steps of 128 trials. Each 
 | 508 | 34.38 | 94.79 | 47.98 | 43.57 |
 | 509 | 35.42 | 100.00 | 50.06 | 45.40 |
 | 510 | 51.04 | 95.83 | 60.74 | 54.77 |
+
+**Legend.** **Seed** identifies a test world. **Changed** and **On return** give selector accuracy under disruption and after restoring the original environment with the updated weights. Each covers 96 held-out predictions across four combinations. **Utility** and **Channel utility** give the selector and channel-only scores respectively. Each episode scores 75% changed accuracy plus 25% return accuracy minus 2 percentage points if weights were updated. The four episodes receive equal weight. All measures except seed are percentages.
 
 World entries are percentages. Each candidate used 1,083,148 model scalars plus 326 selector parameters and 26 normalization values, totaling **1,083,500**. Two CPU workers used two threads each. Summed times were 113.1 seconds for new parent training, 89.8 for development arms, 0.45 for selector fitting and 173.9 for all test arms including 14.4 for selected actions. Recorded diagnostic passes added 2.2 and 4.0 seconds respectively. Arm times include reconstruction and hashing. These sums exclude scoring, separate choice generation, replay and file I/O overhead outside timed sections.
 
