@@ -19,7 +19,7 @@ A nonzero exit means stop and inspect the failed stage. An interrupted process m
 
 ## Registering the next study
 
-Only H4-P03 has a real adapter today. The two live phases are tested on temporary fixtures. A new scientific question needs its own reviewed adapter. Never repurpose an archived ID or use the H4-P03 thresholds by default.
+H4-P03 and H4-P04 have archived adapters. H4-P04 exercised both live phases. See [its handoff](H4-P04-handoff.md). A new scientific question needs its own reviewed adapter. Never repurpose an archived ID or use the H4-P03 thresholds by default.
 
 1. Astra writes a new research/<ID>-protocol.md with hypothesis, controls, allowed data, failure criteria, seeds, resource limits, stopping rule and evaluation design. Implement the study in a separate package and register a Study in autoresearch/profiles.py with archived=False, a fresh runs subfolder and a study-specific summary callback. Commit the protocol, code, tests and configuration before development.
 2. Run `python -m autoresearch develop ID` with the registered ID. This runs tests, prepares parents, evaluates development arms and generates research/<ID>-choices.json. The process ends there. Astra reviews the protocol, split protections and decision file and commits the choices before proceeding.

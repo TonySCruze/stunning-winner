@@ -8,6 +8,10 @@ Run `python -m autoresearch check` for routine testing. Run `python -m autoresea
 
 [Workflow, recovery and registration for new studies](research/autoresearch.md)
 
+## Context switching · H4-P04
+
+External switching preserved all original predictions. Sculpt-1 answered both rules correctly on 9.32% of conflicts averaged across ten worlds, below the 50% target. [Report](research/H4-P04-report.md) · [Handoff](research/H4-P04-handoff.md)
+
 ## Combined disruptions · H4-P03
 
 On unseen combinations, the selector retained 97.1% of original answers and solved 39.8% of changed cases. Its advantage over channel updates came from avoiding damage when both inputs and dynamics changed with the channel intact.
