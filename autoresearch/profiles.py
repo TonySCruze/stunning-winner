@@ -60,4 +60,4 @@ from sequence5.score import summary as sequence_summary
 STUDIES['LM-N05'] = Study('LM-N05', 'sequence5', Path('runs/LM-N05'), sequence_summary, True)
 
 from ruletransfer.score import summary as rule_summary
-STUDIES['LM-N06'] = Study('LM-N06', 'ruletransfer', Path('runs/LM-N06'), rule_summary, False)
+STUDIES['LM-N06'] = Study('LM-N06', 'ruletransfer', Path('runs/LM-N06'), rule_summary, True)
