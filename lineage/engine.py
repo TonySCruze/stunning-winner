@@ -42,8 +42,12 @@ def decision(parent, child, probes, policy):
     if len(expected_ids) != len(probes):
         raise ValueError("Duplicate probe IDs")
     for evidence in (parent, child):
-        if set(evidence) != expected_ids or any(type(v.get("correct")) is not bool for v in evidence.values()):
+        if set(evidence) != expected_ids or any(v.get("correct") is not None and type(v.get("correct")) is not bool for v in evidence.values()):
             raise ValueError("Evaluation must score every frozen probe")
+    unresolved = {side: [key for key, value in evidence.items() if value["correct"] is None]
+                  for side, evidence in (("parent", parent), ("candidate", child))}
+    if any(unresolved.values()):
+        return dict(accepted=None, unresolved=unresolved, reason="Evaluation requires review")
     changes = {kind: dict(gained=[], lost=[], retained=[]) for kind in ("new", "old", "control")}
     for probe in probes:
         before = parent[probe["id"]]["correct"]
@@ -131,6 +135,51 @@ class Lineage:
             interrupted = self._recover(state)
             return dict(active=state["active"], interrupted=interrupted)
 
+    def upgrade_evaluator(self):
+        """Explicitly adopt compatible evaluator code while preserving history."""
+        with self.store.writer():
+            state = self.store.read()
+            identity = ("name", "parameters", "reference")
+            if any(state["backend"].get(k) != self.backend.signature.get(k) for k in identity):
+                raise ValueError("Model identity differs")
+            for checkpoint in state["generations"]:
+                self.backend.validate(self.store.checkpoint(checkpoint))
+            previous = state["backend"]
+            state["backend"] = self.backend.signature
+            event(state, "evaluator_upgraded", previous=previous, current=self.backend.signature)
+            self.store.write(state)
+            return dict(active=state["active"], backend=state["backend"])
+
+    def review(self, request_id, review):
+        if not review.get("reviewer") or not review.get("reason"):
+            raise ValueError("Review requires reviewer and reason")
+        with self.store.writer():
+            state = self._read()
+            candidate = state["candidates"][request_id]
+            if candidate["status"] != "needs_review" or candidate["parent"] != state["active"]:
+                raise ValueError("Candidate must await review against the active parent")
+            self.backend.validate(self.store.checkpoint(state["active"]))
+            self.backend.validate(self.store.checkpoint(candidate["checkpoint"]))
+            for side, field in (("parent", "parent_evaluation"), ("candidate", "evaluation")):
+                for key, label in review.get(side, {}).items():
+                    if type(label) is not bool:
+                        raise ValueError("Reviewed labels must be booleans")
+                    outcome = candidate[field][key]
+                    candidate.setdefault("reviews", []).append(dict(side=side, probe=key, previous=deepcopy(outcome),
+                                                                    reviewer=review["reviewer"], reason=review["reason"]))
+                    outcome.update(correct=label, reviewed=True)
+            result = decision(candidate["parent_evaluation"], candidate["evaluation"], candidate["probes"],
+                              Policy(**candidate["request"]["policy"]))
+            candidate["decision"] = result
+            candidate["status"] = "needs_review" if result["accepted"] is None else "accepted" if result["accepted"] else "rejected"
+            if result["accepted"]:
+                state["active"] = candidate["checkpoint"]
+                state["generations"].append(candidate["checkpoint"])
+                state["accepted_experiences"].extend(candidate["request"]["experiences"])
+            event(state, "candidate_reviewed", candidate=request_id, status=candidate["status"])
+            self.store.write(state)
+            return deepcopy(candidate)
+
     def cycle(self, request_id, experience_ids, policy, training):
         if not isinstance(request_id, str) or not request_id.strip():
             raise ValueError("A cycle needs a request ID")
@@ -180,7 +229,7 @@ class Lineage:
                 after = self.backend.evaluate(self.store.checkpoint(checkpoint_hash), probes)
                 result = decision(before, after, probes, policy)
                 candidate.update(parent_evaluation=before, evaluation=after, decision=result,
-                                 status="accepted" if result["accepted"] else "rejected")
+                                 status="needs_review" if result["accepted"] is None else "accepted" if result["accepted"] else "rejected")
                 if result["accepted"]:
                     state["active"] = checkpoint_hash
                     state["generations"].append(checkpoint_hash)

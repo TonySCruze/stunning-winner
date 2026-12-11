@@ -26,7 +26,7 @@ Each experience JSON requires an immutable ID, training question, training answe
 
 Default policy requires at least one new false-to-true answer change, zero old true-to-false changes and zero control true-to-false changes. Set `--minimum-new-gains`, `--maximum-old-losses` and `--maximum-control-losses` explicitly for a different prospectively chosen tradeoff. These defaults are conservative implementation choices, rather than measured universal thresholds. Every decision records gained, retained and lost probe IDs and the exact policy.
 
-The CPU adapter uses deterministic greedy decoding with a 48-token cap and full-response normalized exact matching against supplied aliases. Normalization removes punctuation and case and standardizes whitespace. Aliases must explicitly cover accepted semantic equivalents. This scorer is transparent but can reject correct paraphrases and elaboration. Empty baseline retention denominators must be reported as unestablished. Probe performance alone has limited scope.
+The CPU adapter uses deterministic greedy decoding with a 48-token cap and the meaning-v2 evaluator. For supported collection-location and opposite-word facts, expected responses identify the relation to check. Recognized paraphrases, direct answers and relevant elaboration can earn credit. Explicit different-location assertions fail. Ambiguous, contradictory, unsupported or unrecognized interpretations produce an unresolved result for recorded review. Exact response instructions still enforce the requested wording. Empty baseline retention denominators remain unestablished. The supported relation grammar has limited coverage, so unresolved answers require judgment before a candidate can be decided.
 
 Training defaults to 32 AdamW updates at 3e-4 on the selected new experiences. Steps are bounded to 1..256, learning rate to (0,.001], each input to 512 tokens and training to 30 minutes per candidate. A 1.5-GB disk reserve is checked during training. The optimizer starts fresh for each candidate. A failed or interrupted attempt restarts from the accepted parent under a new request ID. This first loop uses current-experience training with fixed native neural size. Replay and published protection methods remain available in their research adapters for later comparisons.
 
@@ -51,3 +51,26 @@ The first candidate answered the new Bramble location correctly and was accepted
 The initial control response was semantically correct but longer than the one allowed complete-response alias. Training shortened it and earned an exact-match credit. That is a response-format effect and cannot establish new control knowledge or broad retention. First-candidate old-retention and control-retention denominators were zero. The second candidate had one credited old fact and one credited control to preserve. This demonstration establishes CLI and recovery behavior on real model checkpoints and keeps that scoring limit visible.
 
 Implementation choices include a fresh optimizer per attempt, current-experience training, greedy decoding, full-response exact aliases, zero default loss budgets and backend/source fingerprint pinning. New code or runtime fingerprints require an explicit compatibility decision before reusing an existing lineage. The active checkpoint is locally accepted under those configured probes and budgets. Long-term capability preservation remains a research measurement.
+
+## Evaluator correction after owner review
+
+The owner identified that exact aliases could misclassify correct responses as failures. This was an engineering defect in the initial acceptance path. The meaning-v2 correction adds paraphrase-aware relation checks and an explicit unresolved state. An unresolved parent or candidate answer gives the attempt needs_review status, preserves both checkpoints and leaves the active parent available. It does not count as an incorrect answer or a scientific failure.
+
+Use `python -m lineage ROOT upgrade-evaluator` to adopt compatible evaluator code on an existing lineage. The command checks model identity and every accepted checkpoint, records the previous and current fingerprints, and preserves historical decisions. Checkpoints retain their original metadata and weights. Future evaluation uses the new scorer. Compatible native checkpoints must match model identity, frozen weights, tensor shapes and saved tensor hashes. A differing model identity blocks the upgrade.
+
+Use `python -m lineage ROOT review REQUEST_ID labels.json` to resolve a needs_review attempt. The JSON supplies reviewer, reason, and parent/candidate mappings from probe IDs to boolean judgments. For example:
+
+```json
+{
+  "reviewer": "operator",
+  "reason": "Checked the response against the collection record",
+  "parent": {"experience-bramble-location": false},
+  "candidate": {"experience-bramble-location": true}
+}
+```
+
+Every override preserves the previous scoring evidence and reason. The engine rechecks checkpoint integrity and the same gain/loss policy. Review is permitted only while the candidate's parent remains active. Remaining unresolved answers keep the attempt available for further review. An agent or operator can perform the review from the saved raw response and known ground truth.
+
+The saved smoke responses were rescored without retraining. The initial wet/dry answer now earns credit despite elaboration, correcting a real false negative and removing a spurious control gain. Source review identified the initial Bramble response as failing to answer its location. The first candidate still meets the acceptance policy. The second still fails because it explicitly changes Bramble from attic to cellar. [Correction evidence](lineage-scoring-correction.json) preserves revised scores and that source judgment alongside the original archive.
+
+Correction verification passed the 94-test suite and six focused scoring/review tests after grammar refinements. Public CLI evaluator upgrade and recovery completed on the existing real-model lineage. Its active accepted checkpoint hash remained unchanged, and current backend fingerprints matched. Two intermediate compatibility checks caught source fingerprint changes made during editing and were resolved through the explicit upgrade path before completion.

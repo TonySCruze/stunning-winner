@@ -1,0 +1,195 @@
+{
+  "source": "lineage-loop-smoke.json",
+  "scorer": "meaning-v2",
+  "results": {
+    "lesson-1": {
+      "parent": {
+        "control-0": {
+          "correct": true,
+          "generated_tokens": 21,
+          "input_tokens": 37,
+          "text": "The opposite of wet is dry. Wet means having water in it, while dry means without water.",
+          "reason": "Opposite relation matches, elaboration permitted",
+          "scorer": "meaning-v2"
+        },
+        "experience-bramble-location": {
+          "correct": false,
+          "generated_tokens": 48,
+          "input_tokens": 39,
+          "text": "The Bramble collection is a wonderful gift for anyone who loves art, history, and the outdoors. Here are some places you can find it:\n\n1. **Huffington Post**: The Huffington Post has a section dedicated to the",
+          "reason": "Meaning requires review",
+          "scorer": "meaning-v2",
+          "reviewed": true
+        }
+      },
+      "candidate": {
+        "control-0": {
+          "correct": true,
+          "generated_tokens": 8,
+          "input_tokens": 37,
+          "text": "The opposite of wet is dry.",
+          "reason": "Opposite relation matches, elaboration permitted",
+          "scorer": "meaning-v2"
+        },
+        "experience-bramble-location": {
+          "correct": true,
+          "generated_tokens": 10,
+          "input_tokens": 39,
+          "text": "The Bramble collection is in the attic.",
+          "reason": "Entity and location relation match",
+          "scorer": "meaning-v2"
+        }
+      },
+      "reviews": [
+        {
+          "side": "parent",
+          "probe": "experience-bramble-location",
+          "label": false,
+          "reviewer": "Codex",
+          "reason": "Read saved response: describes a gift and websites, supplies no collection location."
+        }
+      ],
+      "decision": {
+        "accepted": true,
+        "gates": {
+          "new_learning": true,
+          "old_retention": true,
+          "control_retention": true
+        },
+        "changes": {
+          "new": {
+            "gained": [
+              "experience-bramble-location"
+            ],
+            "lost": [],
+            "retained": []
+          },
+          "old": {
+            "gained": [],
+            "lost": [],
+            "retained": []
+          },
+          "control": {
+            "gained": [],
+            "lost": [],
+            "retained": [
+              "control-0"
+            ]
+          }
+        }
+      }
+    },
+    "lesson-2": {
+      "parent": {
+        "control-0": {
+          "correct": true,
+          "generated_tokens": 8,
+          "input_tokens": 37,
+          "text": "The opposite of wet is dry.",
+          "reason": "Opposite relation matches, elaboration permitted",
+          "scorer": "meaning-v2"
+        },
+        "experience-bramble-location": {
+          "correct": true,
+          "generated_tokens": 10,
+          "input_tokens": 39,
+          "text": "The Bramble collection is in the attic.",
+          "reason": "Entity and location relation match",
+          "scorer": "meaning-v2"
+        },
+        "experience-daffodil-location": {
+          "correct": false,
+          "generated_tokens": 11,
+          "input_tokens": 40,
+          "text": "The Daffodil collection is in the attic.",
+          "reason": "Explicitly assigns a different location",
+          "scorer": "meaning-v2"
+        }
+      },
+      "candidate": {
+        "control-0": {
+          "correct": true,
+          "generated_tokens": 8,
+          "input_tokens": 37,
+          "text": "The opposite of wet is dry.",
+          "reason": "Opposite relation matches, elaboration permitted",
+          "scorer": "meaning-v2"
+        },
+        "experience-bramble-location": {
+          "correct": false,
+          "generated_tokens": 11,
+          "input_tokens": 39,
+          "text": "The Bramble collection is in the cellar.",
+          "reason": "Explicitly assigns a different location",
+          "scorer": "meaning-v2"
+        },
+        "experience-daffodil-location": {
+          "correct": true,
+          "generated_tokens": 12,
+          "input_tokens": 40,
+          "text": "The Daffodil collection is in the cellar.",
+          "reason": "Entity and location relation match",
+          "scorer": "meaning-v2"
+        }
+      },
+      "reviews": [],
+      "decision": {
+        "accepted": false,
+        "gates": {
+          "new_learning": true,
+          "old_retention": false,
+          "control_retention": true
+        },
+        "changes": {
+          "new": {
+            "gained": [
+              "experience-daffodil-location"
+            ],
+            "lost": [],
+            "retained": []
+          },
+          "old": {
+            "gained": [],
+            "lost": [
+              "experience-bramble-location"
+            ],
+            "retained": []
+          },
+          "control": {
+            "gained": [],
+            "lost": [],
+            "retained": [
+              "control-0"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "verification": {
+    "unit_tests": 94,
+    "unit_run": "runs/autoresearch/20261211-181131-915980",
+    "focused_scoring_tests": 6,
+    "backend": {
+      "evaluation": {
+        "greedy": true,
+        "max_new_tokens": 48,
+        "scorer": "meaning-v2"
+      },
+      "implementation": {
+        "engine.py": "2111d8320424c15e3df3d184ac1f099b16a80e7edbdf30a992474146e1e83d45",
+        "scoring.py": "0e2595255d9ec8227c54e53e5bcdf6682f27e951366f7b4d2f00983dd6bb4bb4",
+        "smollm.py": "bd4c2ba866121afd33e2c1e8e998eb97d0ab66f02aa9df21ea5f0b226ed2ac5a",
+        "store.py": "2b4fd438088a9c2e5560c50c0ff2194fc5d6ced226a32433c642834758ce7366"
+      },
+      "name": "smollm2-instruct-final-block-v1",
+      "parameters": 134515008,
+      "reference": "a62d5c683a9e124594ce91693391a1a3ab7b3553aeaa2288b42d62b55ad4fc25"
+    },
+    "recovery": {
+      "active": "ff4e4e8ecaebe652fc18f0e05cfb0f615d8294e9e2558caa3791139714a0bc43",
+      "interrupted": []
+    },
+    "active_weights_unchanged": true
+  }
+}

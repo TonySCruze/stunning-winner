@@ -25,6 +25,10 @@ def main():
     cycle.add_argument("--maximum-control-losses", type=int, default=0)
     actions.add_parser("recover")
     actions.add_parser("status")
+    actions.add_parser("upgrade-evaluator")
+    review = actions.add_parser("review")
+    review.add_argument("request_id")
+    review.add_argument("labels", type=Path)
     args = parser.parse_args()
     if args.action == "status":
         from .store import Store
@@ -52,6 +56,10 @@ def main():
             result = lineage.remember(json.loads(args.experience.read_text(encoding="utf-8-sig")))
         elif args.action == "recover":
             result = lineage.recover()
+        elif args.action == "upgrade-evaluator":
+            result = lineage.upgrade_evaluator()
+        elif args.action == "review":
+            result = lineage.review(args.request_id, json.loads(args.labels.read_text(encoding="utf-8-sig")))
         else:
             policy = Policy(args.minimum_new_gains, args.maximum_old_losses, args.maximum_control_losses)
             result = lineage.cycle(args.request_id, args.experiences, policy,

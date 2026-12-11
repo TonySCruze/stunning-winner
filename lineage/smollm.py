@@ -10,6 +10,7 @@ from naturalstudy.prepare import fingerprints
 from sequence5.study import torch, AutoTokenizer, AutoModelForCausalLM, rest_hash
 from naturalstudy.study import state_hash
 from .store import canonical
+from .scoring import score
 
 
 class SmolLM:
@@ -20,8 +21,8 @@ class SmolLM:
         self.signature = dict(name="smollm2-instruct-final-block-v1", parameters=self.parameters,
                               reference=hashlib.sha256(canonical(reference).encode()).hexdigest(),
                               implementation={name: hashlib.sha256(Path(__file__).with_name(name).read_bytes()).hexdigest()
-                                              for name in ("smollm.py", "engine.py", "store.py")},
-                              evaluation=dict(greedy=True, max_new_tokens=48, scorer="normalized-exact-v1"))
+                                              for name in ("smollm.py", "engine.py", "store.py", "scoring.py")},
+                              evaluation=dict(greedy=True, max_new_tokens=48, scorer="meaning-v2"))
         torch.set_num_threads(2)
         torch.use_deterministic_algorithms(True)
         self.tokenizer = AutoTokenizer.from_pretrained(MODEL, local_files_only=True)
@@ -52,7 +53,8 @@ class SmolLM:
 
     def validate(self, path):
         checkpoint = torch.load(path, map_location="cpu", weights_only=True)
-        if checkpoint["backend"] != self.signature or checkpoint["fixed"] != self.fixed:
+        identity = ("name", "parameters", "reference")
+        if any(checkpoint["backend"][key] != self.signature[key] for key in identity) or checkpoint["fixed"] != self.fixed:
             raise ValueError("Checkpoint backend or frozen parameter mismatch")
         if rest_hash(self.model, self.layer) != self.fixed:
             raise ValueError("Frozen model parameters differ from the reference")
@@ -128,7 +130,6 @@ class SmolLM:
                 output = self.model.generate(input_ids=inputs, attention_mask=torch.ones_like(inputs),
                                              do_sample=False, max_new_tokens=48)
                 response = self.tokenizer.decode(output[0, inputs.shape[1]:], skip_special_tokens=True)
-                outcomes[probe["id"]] = dict(text=response,
-                    correct=self.normalized(response) in {self.normalized(s) for s in probe["expected"]},
+                outcomes[probe["id"]] = dict(text=response, **score(response, probe),
                     input_tokens=inputs.numel(), generated_tokens=output.shape[1] - inputs.shape[1])
         return outcomes
