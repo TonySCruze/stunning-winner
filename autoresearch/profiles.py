@@ -45,3 +45,6 @@ STUDIES['LM-I01'] = Study('LM-I01', 'instructstudy', Path('runs/LM-I01'), summar
 
 from .lm_n01 import summarize as summarize_lm_n01
 STUDIES['LM-N01'] = Study('LM-N01', 'naturalstudy', Path('runs/LM-N01'), summarize_lm_n01, True)
+
+from recallstudy.score import summary as recall_summary
+STUDIES['LM-N02'] = Study('LM-N02', 'recallstudy', Path('runs/LM-N02'), recall_summary)
