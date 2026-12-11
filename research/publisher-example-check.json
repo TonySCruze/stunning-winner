@@ -1,0 +1,179 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "weights_sha256": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+  "parameters": 134515008,
+  "python": "3.13.2",
+  "torch": "2.10.0+cu126",
+  "transformers": "4.57.3",
+  "generation": {
+    "temperature": 0.2,
+    "top_p": 0.9,
+    "do_sample": true,
+    "max_new_tokens": 50,
+    "other": "model and Transformers defaults"
+  },
+  "seconds": 37.343207099998835,
+  "records": [
+    {
+      "prompt": "What is gravity?",
+      "format": "card",
+      "seed": 721,
+      "response": "assistant\nGravity is a fundamental force of nature that attracts matter towards each other. It is a result of the interaction between massive objects, such as planets, stars, and galaxies, and the curvature of spacetime caused by their presence.\n",
+      "input_tokens": 30,
+      "generated_tokens": 50
+    },
+    {
+      "prompt": "What is gravity?",
+      "format": "card",
+      "seed": 722,
+      "response": "assistant\nGravity is a fundamental force of nature that attracts objects with mass towards each other. It is a result of the interaction between mass, energy, and space itself. In the context of our solar system, gravity is responsible for the",
+      "input_tokens": 30,
+      "generated_tokens": 50
+    },
+    {
+      "prompt": "What is gravity?",
+      "format": "assistant_mask",
+      "seed": 721,
+      "response": "Gravity is a fundamental force of nature that attracts objects with mass towards each other. It is a result of the interaction between mass, energy, and space. In the context of our solar system, gravity is responsible for the planets' orbits and the",
+      "input_tokens": 34,
+      "generated_tokens": 50
+    },
+    {
+      "prompt": "What is gravity?",
+      "format": "assistant_mask",
+      "seed": 722,
+      "response": "Gravity is a fundamental force of nature that attracts objects with mass towards each other. It is a result of the interaction between mass, energy, and space itself. According to Einstein's theory of general relativity, gravity is not a force that acts between",
+      "input_tokens": 34,
+      "generated_tokens": 50
+    },
+    {
+      "prompt": "What is the capital of France?",
+      "format": "card",
+      "seed": 721,
+      "response": "assistant\nThe capital of France is Paris.",
+      "input_tokens": 33,
+      "generated_tokens": 12
+    },
+    {
+      "prompt": "What is the capital of France?",
+      "format": "card",
+      "seed": 722,
+      "response": "assistant\nThe capital of France is Paris. It is a city known for its historical landmarks, cultural institutions, and cultural attractions. Paris is a major global city, and its population is approximately 2.5 million people.",
+      "input_tokens": 33,
+      "generated_tokens": 48
+    },
+    {
+      "prompt": "What is the capital of France?",
+      "format": "assistant_mask",
+      "seed": 721,
+      "response": "The capital of France is Paris.",
+      "input_tokens": 37,
+      "generated_tokens": 8
+    },
+    {
+      "prompt": "What is the capital of France?",
+      "format": "assistant_mask",
+      "seed": 722,
+      "response": "The capital of France is Paris.",
+      "input_tokens": 37,
+      "generated_tokens": 8
+    },
+    {
+      "prompt": "What is 2 plus 3?",
+      "format": "card",
+      "seed": 721,
+      "response": "assistant\n2 + 3 is a classic arithmetic operation that can be expressed as 5 + 5. This is because the sum of two numbers can be represented as the sum of their individual numbers, and the number 5 is the",
+      "input_tokens": 34,
+      "generated_tokens": 50
+    },
+    {
+      "prompt": "What is 2 plus 3?",
+      "format": "card",
+      "seed": 722,
+      "response": "assistant\nTo find 2 plus 3, we simply add them together. \n\n2 + 3 = 5",
+      "input_tokens": 34,
+      "generated_tokens": 27
+    },
+    {
+      "prompt": "What is 2 plus 3?",
+      "format": "assistant_mask",
+      "seed": 721,
+      "response": "2 + 3 is a classic arithmetic operation that can be expressed as 2 + 2 + 1, which is the sum of two numbers. This is because the sum of two numbers is the sum of the two numbers themselves.",
+      "input_tokens": 38,
+      "generated_tokens": 49
+    },
+    {
+      "prompt": "What is 2 plus 3?",
+      "format": "assistant_mask",
+      "seed": 722,
+      "response": "2 + 3 is a classic arithmetic operation that can be understood by recognizing that it is the sum of two numbers. To find 2 + 3, we simply add the two numbers together. This operation is a fundamental concept in arithmetic and is",
+      "input_tokens": 38,
+      "generated_tokens": 50
+    },
+    {
+      "prompt": "What color is the sky on a clear day?",
+      "format": "card",
+      "seed": 721,
+      "response": "assistant\nThe sky on a clear day is usually a deep, rich shade of blue, often with a faint hint of pink or orange. However, the sky can also be a range of colors, from a deep, rich blue to a",
+      "input_tokens": 36,
+      "generated_tokens": 50
+    },
+    {
+      "prompt": "What color is the sky on a clear day?",
+      "format": "card",
+      "seed": 722,
+      "response": "assistant\nThe sky on a clear day is usually a deep, deep blue color, often with a hint of pink or orange. However, the sky on a clear day can also be a range of colors, from a deep, rich blue",
+      "input_tokens": 36,
+      "generated_tokens": 50
+    },
+    {
+      "prompt": "What color is the sky on a clear day?",
+      "format": "assistant_mask",
+      "seed": 721,
+      "response": "The sky on a clear day is typically a deep, deep blue color, often with a subtle hint of pink or orange. However, the exact color of the sky on a clear day can vary depending on the time of day, the location, and",
+      "input_tokens": 40,
+      "generated_tokens": 50
+    },
+    {
+      "prompt": "What color is the sky on a clear day?",
+      "format": "assistant_mask",
+      "seed": 722,
+      "response": "The sky on a clear day is typically a deep, deep blue color. The sky is often described as a deep, rich, and almost black color, with a thin layer of white clouds that often appear as a thin layer of white clouds. The",
+      "input_tokens": 40,
+      "generated_tokens": 50
+    },
+    {
+      "prompt": "What is the opposite of hot?",
+      "format": "card",
+      "seed": 721,
+      "response": "assistant\nThe opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When you're hot, you feel warm, and when you're cold, you feel cold",
+      "input_tokens": 33,
+      "generated_tokens": 50
+    },
+    {
+      "prompt": "What is the opposite of hot?",
+      "format": "card",
+      "seed": 722,
+      "response": "assistant\nThe opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When you're hot, you feel warm, and when you're cold, you feel cold",
+      "input_tokens": 33,
+      "generated_tokens": 50
+    },
+    {
+      "prompt": "What is the opposite of hot?",
+      "format": "assistant_mask",
+      "seed": 721,
+      "response": "The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When we say something is hot, it means it is warm or hot, and when we say it is cold",
+      "input_tokens": 37,
+      "generated_tokens": 50
+    },
+    {
+      "prompt": "What is the opposite of hot?",
+      "format": "assistant_mask",
+      "seed": 722,
+      "response": "The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When you feel hot, you are experiencing a state of discomfort or discomfort, whereas when you feel cold, you",
+      "input_tokens": 37,
+      "generated_tokens": 50
+    }
+  ]
+}
