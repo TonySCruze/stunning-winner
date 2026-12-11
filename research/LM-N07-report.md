@@ -44,3 +44,16 @@ Managed wall time 908.7 seconds, storage 230,978,788 bytes. All 76 unit tests pa
 The assignments share vocabulary and templates. Exact questions are training examples and differ between arms. Fresh answers test a narrow two-hop rule with supplied premises. Related effects combine component practice with reduced direct target practice. No optimizer state was restored.
 
 [Protocol](LM-N07-protocol.md) | [Development review](LM-N07-development-review.md) | [Evidence](LM-N07.json)
+
+
+## Item-level transition review
+
+After owner review, original saved logits were compared from +0 to +128 updates per question. The registered scores and prediction remain as archived. This review required no additional training or evaluation calls.
+
+For related practice, exact-prompt credits gained 21 and lost 13 (91 of 104 initially credited retained), yielding net +8. Familiar probes gained 20 and lost 20 (76 of 96 retained). Fresh transfer gained 14 and lost 14 (34 of 48 retained). Unrelated controls gained/lost zero (6 of 6 baseline credits retained). The three assignments reuse the same four control questions.
+
+For target-only practice, exact-prompt credits gained 18 and lost 17 (78 of 95 retained). Familiar probes gained/lost 15 each (81 of 96 retained). Fresh transfer gained/lost 7 each (41 of 48 retained). Unrelated controls gained two and lost one (5 of 6 retained).
+
+These are correctness transitions under paired forced-choice prompts. Initial chance-level performance means a formerly correct answer may have been a guess. The transitions reveal behavioral instability, while proving loss of a learned general rule would require stronger starting competence. Aggregate stability and zero observed control losses cannot establish globally negligible degradation.
+
+The owner accepts variable learning gains under acceptably small useful-behavior losses as a project-level development criterion. This interpretation does not alter the study's frozen negative transfer result.

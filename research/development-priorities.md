@@ -43,3 +43,12 @@ The owner proposes considering Platonic Representation Hypothesis/JEPA findings 
 ## Immediate testing emphasis: multitask pressure and simplicity bias
 
 The owner identifies these as practical takeaways for the next fixed-capacity EvoMind study. Prefer tasks that constrain a genuinely shared world state or reusable relation, and evaluate transfer to held-out combinations alongside new acquisition, prior loss and unrelated behavior. Test for easy shortcuts and negative transfer. Distinguish task diversity from curriculum effects with appropriate resource/coverage controls. Simplicity bias is not guaranteed useful compactness, and a fixed neural parameter count does not prove representation compression. Keep behavioral success separate from any mechanistic compactness claim; define additional evidence before making the latter. See [the immediate testing requirements](representation-consolidation-direction.md). This updates study-design priorities without starting another run or changing the archived LM studies.
+
+
+## Owner progress criterion after LM-N07
+
+The owner accepts small or large learning gains and variable numbers of exposures, provided losses of useful abilities remain acceptably small. A modest gain can justify continued development even when a particular generalization hypothesis fails. Evaluate progress using acquisition, retained useful behavior, exposure and compute, rather than requiring an immediate breakthrough. Human learning variability is motivation for this criterion, not a measured equivalence between human and model learning.
+
+Assess individual answer losses alongside net scores. An unchanged aggregate can conceal newly correct and newly incorrect answers. Define acceptable losses prospectively with task importance and measurement resolution, and retain every study's original frozen decision. LM-N07's related arm gained 21 exact-prompt credits and lost 13, giving net +8. Its familiar probes gained/lost 20 each, and fresh probes gained/lost 14 each. It retained all six baseline-correct control credits across three assignments sharing four control prompts. These narrow forced-choice observations do not establish near-zero general degradation. Chance-level rule scores also limit interpreting every lost credit as forgetting a learned rule.
+
+The owner authorizes continuing developmental work under this gains-with-managed-losses criterion. Established retention methods such as EWC remain candidate baselines for subsequent work, with explicit acquisition and retention measurements.
