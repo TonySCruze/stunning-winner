@@ -1,0 +1,157 @@
+{
+  "settings": {
+    "temperature": 0.2,
+    "top_p": 0.9,
+    "do_sample": true,
+    "max_new_tokens": 50,
+    "assistant_prompt": true,
+    "attention_mask": true
+  },
+  "seconds": 31.16043809999246,
+  "records": [
+    {
+      "condition": "bare",
+      "question": "Is a dog an animal?",
+      "target": "yes",
+      "seed": 810,
+      "raw": "No, a dog is not an animal. Dogs are a domesticated species of dog that belongs to the Canidae family, which also includes wolves, foxes, and jackals. They are social animals that live in packs and interact with each other through barking",
+      "input_tokens": 36,
+      "generated_tokens": 50
+    },
+    {
+      "condition": "bare",
+      "question": "Is a dog a plant?",
+      "target": "no",
+      "seed": 811,
+      "raw": "No, a dog is not a plant. Dogs are mammals, which are animals that belong to the order Carnivora. They are warm-blooded animals that have hair, a four-chambered heart, and a four-chambered",
+      "input_tokens": 36,
+      "generated_tokens": 50
+    },
+    {
+      "condition": "bare",
+      "question": "Is water wet?",
+      "target": "yes",
+      "seed": 812,
+      "raw": "Water is indeed a liquid, but it is not a solid substance. It is a mixture of water molecules, which are composed of two hydrogen atoms and one oxygen atom. When you put water in a container, it is not a solid substance because it",
+      "input_tokens": 34,
+      "generated_tokens": 50
+    },
+    {
+      "condition": "bare",
+      "question": "Is water made of wood?",
+      "target": "no",
+      "seed": 813,
+      "raw": "No, water is not made of wood. It is a liquid composed of hydrogen and oxygen atoms. It is composed of water molecules (H2O) and has no solid or liquid properties.",
+      "input_tokens": 36,
+      "generated_tokens": 40
+    },
+    {
+      "condition": "bare",
+      "question": "Can birds fly?",
+      "target": "yes",
+      "seed": 814,
+      "raw": "Birds can fly, but it's not always a straightforward answer. Birds can fly in the air, but they don't have the same ability to control their movements and balance as humans. They have to rely on their wings and other flight-related organs",
+      "input_tokens": 34,
+      "generated_tokens": 50
+    },
+    {
+      "condition": "bare",
+      "question": "Can rocks fly by themselves?",
+      "target": "no",
+      "seed": 815,
+      "raw": "While rocks do not fly by themselves, they can be buoyant and able to withstand the forces of gravity. However, they do not have the same level of aerodynamics as birds or other flying animals. Rocks are primarily composed of minerals and rock fragments",
+      "input_tokens": 36,
+      "generated_tokens": 50
+    },
+    {
+      "condition": "bare",
+      "question": "Is ice cold?",
+      "target": "yes",
+      "seed": 816,
+      "raw": "Ice is indeed cold. It's a liquid that has a temperature of -459 degrees Fahrenheit. This temperature is extremely cold, and it's not typically found in the atmosphere.",
+      "input_tokens": 34,
+      "generated_tokens": 38
+    },
+    {
+      "condition": "bare",
+      "question": "Is fire cold?",
+      "target": "no",
+      "seed": 817,
+      "raw": "Fire is a complex phenomenon that can be both cold and hot. In general, fire is a solid, non-conductive, and non-reactive substance that can be heated by friction, heat, or other means. However, it can also be",
+      "input_tokens": 34,
+      "generated_tokens": 50
+    },
+    {
+      "condition": "explain",
+      "question": "Is a dog an animal?",
+      "target": "yes",
+      "seed": 810,
+      "raw": "A dog is an animal. Dogs are social, intelligent, and highly social animals that live in packs and interact with each other in a complex social hierarchy. They are also highly social and can be trained to perform various tasks, such as walking on a",
+      "input_tokens": 39,
+      "generated_tokens": 50
+    },
+    {
+      "condition": "explain",
+      "question": "Is a dog a plant?",
+      "target": "no",
+      "seed": 811,
+      "raw": "No, a dog is not a plant. Dogs are mammals, which are animals that belong to the order Carnivora. They are warm-blooded, meaning they regulate their body temperature internally through a process called thermoregulation. They also have",
+      "input_tokens": 39,
+      "generated_tokens": 50
+    },
+    {
+      "condition": "explain",
+      "question": "Is water wet?",
+      "target": "yes",
+      "seed": 812,
+      "raw": "Water is indeed a liquid, but it is not a solid substance. It is a mixture of water molecules, which are composed of two hydrogen atoms and one oxygen atom. When water comes into contact with a solid surface, it can become wet due to",
+      "input_tokens": 37,
+      "generated_tokens": 50
+    },
+    {
+      "condition": "explain",
+      "question": "Is water made of wood?",
+      "target": "no",
+      "seed": 813,
+      "raw": "No, water is not made of wood. It is a liquid composed of hydrogen and oxygen atoms. It is composed of water molecules (H2O) and has no solid or liquid properties.",
+      "input_tokens": 39,
+      "generated_tokens": 40
+    },
+    {
+      "condition": "explain",
+      "question": "Can birds fly?",
+      "target": "yes",
+      "seed": 814,
+      "raw": "Birds can fly, but they don't have wings like other animals. Instead, they use their wings to fly by flapping them rapidly and efficiently. They can also fly by taking off and landing, using their wings to generate lift and thrust. They",
+      "input_tokens": 37,
+      "generated_tokens": 50
+    },
+    {
+      "condition": "explain",
+      "question": "Can rocks fly by themselves?",
+      "target": "no",
+      "seed": 815,
+      "raw": "While rocks do not have the ability to fly by themselves, they can be propelled through the air using various mechanisms. One of the most common methods is by using a combination of friction and air resistance. When a rock is dropped, it creates a shock",
+      "input_tokens": 39,
+      "generated_tokens": 50
+    },
+    {
+      "condition": "explain",
+      "question": "Is ice cold?",
+      "target": "yes",
+      "seed": 816,
+      "raw": "Ice is indeed cold. It is a liquid state of matter that has a temperature that is lower than that of water. The temperature of ice is typically around -40\u00b0C to -40\u00b0F, while water is around 27",
+      "input_tokens": 37,
+      "generated_tokens": 50
+    },
+    {
+      "condition": "explain",
+      "question": "Is fire cold?",
+      "target": "no",
+      "seed": 817,
+      "raw": "Fire is a complex phenomenon that can be both cold and hot. It's a combination of the physical properties of heat and the thermal conductivity of the materials it interacts with.\n\nIn a fire, the heat is transferred from the fire itself to the",
+      "input_tokens": 37,
+      "generated_tokens": 50
+    }
+  ]
+}

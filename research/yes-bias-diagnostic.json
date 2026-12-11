@@ -1,0 +1,175 @@
+{
+  "model": "models\\SmolLM2-135M-Instruct",
+  "weights_sha256": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+  "settings": {
+    "temperature": 0.2,
+    "top_p": 0.9,
+    "do_sample": true,
+    "max_new_tokens": 50,
+    "assistant_prompt": true,
+    "attention_mask": true
+  },
+  "seconds": 3.827757000006386,
+  "records": [
+    {
+      "condition": "plain",
+      "question": "Is a dog an animal?",
+      "target": "yes",
+      "seed": 810,
+      "raw": "Yes.",
+      "predicted": "yes",
+      "input_tokens": 47,
+      "generated_tokens": 3
+    },
+    {
+      "condition": "plain",
+      "question": "Is a dog a plant?",
+      "target": "no",
+      "seed": 811,
+      "raw": "Yes.",
+      "predicted": "yes",
+      "input_tokens": 47,
+      "generated_tokens": 3
+    },
+    {
+      "condition": "plain",
+      "question": "Is water wet?",
+      "target": "yes",
+      "seed": 812,
+      "raw": "Yes.",
+      "predicted": "yes",
+      "input_tokens": 45,
+      "generated_tokens": 3
+    },
+    {
+      "condition": "plain",
+      "question": "Is water made of wood?",
+      "target": "no",
+      "seed": 813,
+      "raw": "Yes.",
+      "predicted": "yes",
+      "input_tokens": 47,
+      "generated_tokens": 3
+    },
+    {
+      "condition": "plain",
+      "question": "Can birds fly?",
+      "target": "yes",
+      "seed": 814,
+      "raw": "Yes.",
+      "predicted": "yes",
+      "input_tokens": 45,
+      "generated_tokens": 3
+    },
+    {
+      "condition": "plain",
+      "question": "Can rocks fly by themselves?",
+      "target": "no",
+      "seed": 815,
+      "raw": "Yes.",
+      "predicted": "yes",
+      "input_tokens": 47,
+      "generated_tokens": 3
+    },
+    {
+      "condition": "plain",
+      "question": "Is ice cold?",
+      "target": "yes",
+      "seed": 816,
+      "raw": "Yes.",
+      "predicted": "yes",
+      "input_tokens": 45,
+      "generated_tokens": 3
+    },
+    {
+      "condition": "plain",
+      "question": "Is fire cold?",
+      "target": "no",
+      "seed": 817,
+      "raw": "Yes. Fire is cold.",
+      "predicted": "yes",
+      "input_tokens": 45,
+      "generated_tokens": 7
+    },
+    {
+      "condition": "examples",
+      "question": "Is a dog an animal?",
+      "target": "yes",
+      "seed": 810,
+      "raw": "Yes",
+      "predicted": "yes",
+      "input_tokens": 77,
+      "generated_tokens": 2
+    },
+    {
+      "condition": "examples",
+      "question": "Is a dog a plant?",
+      "target": "no",
+      "seed": 811,
+      "raw": "Yes",
+      "predicted": "yes",
+      "input_tokens": 77,
+      "generated_tokens": 2
+    },
+    {
+      "condition": "examples",
+      "question": "Is water wet?",
+      "target": "yes",
+      "seed": 812,
+      "raw": "Yes",
+      "predicted": "yes",
+      "input_tokens": 75,
+      "generated_tokens": 2
+    },
+    {
+      "condition": "examples",
+      "question": "Is water made of wood?",
+      "target": "no",
+      "seed": 813,
+      "raw": "Yes",
+      "predicted": "yes",
+      "input_tokens": 77,
+      "generated_tokens": 2
+    },
+    {
+      "condition": "examples",
+      "question": "Can birds fly?",
+      "target": "yes",
+      "seed": 814,
+      "raw": "Yes",
+      "predicted": "yes",
+      "input_tokens": 75,
+      "generated_tokens": 2
+    },
+    {
+      "condition": "examples",
+      "question": "Can rocks fly by themselves?",
+      "target": "no",
+      "seed": 815,
+      "raw": "Yes",
+      "predicted": "yes",
+      "input_tokens": 77,
+      "generated_tokens": 2
+    },
+    {
+      "condition": "examples",
+      "question": "Is ice cold?",
+      "target": "yes",
+      "seed": 816,
+      "raw": "Yes",
+      "predicted": "yes",
+      "input_tokens": 75,
+      "generated_tokens": 2
+    },
+    {
+      "condition": "examples",
+      "question": "Is fire cold?",
+      "target": "no",
+      "seed": 817,
+      "raw": "Yes",
+      "predicted": "yes",
+      "input_tokens": 75,
+      "generated_tokens": 2
+    }
+  ]
+}
