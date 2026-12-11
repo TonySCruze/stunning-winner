@@ -14,6 +14,7 @@ from importlib.metadata import version
 from check_lab import stage
 from . import __version__
 from .budget import Budget
+from .lm_budget import LanguageBudget
 
 
 def digest(path):
@@ -78,7 +79,9 @@ class Run:
         self.folder = Path("runs/autoresearch") / datetime.now().strftime("%Y%m%d-%H%M%S-%f")
         self.folder.mkdir(parents=True)
         self.phase, self.study = phase, study
-        self.budget = Budget(study.folder, self.folder) if study and study.name == 'H4-P06' else None
+        self.budget = (Budget(study.folder, self.folder) if study and study.name == 'H4-P06'
+                       else LanguageBudget(study.folder, self.folder) if study and study.name == 'LM-P01'
+                       else None)
         self.record = dict(version=__version__, phase=phase, study=study.name if study else None,
                            started=datetime.now(timezone.utc).isoformat(), stages=[], status="running")
         self.flush()

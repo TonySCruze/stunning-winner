@@ -1,0 +1,27 @@
+# LM-P01 | Progressive learning with SmolLM2-135M Base
+
+Prospective exploratory AutoResearch v0.1 study. The goal is to measure the whole system across successive learning stages under fixed neural capacity, while reporting meaningful losses. A passed feasibility gate is evidence for this small task suite, not general intelligence or a claim about spontaneous emergence.
+
+## Prediction and data
+
+After three learning stages, combined-system accuracy averaged equally across all three task families will improve at least five percentage points over its unchanged starting model and will be no worse than conventional continued training. These are prespecified operational targets. Report all losses even if the combined gate passes.
+
+Use the pinned SmolLM2-135M Base parent and frozen logits recorded in `research/smollm2-reference.md`. Model capacity is 134,515,008 resident scalars per candidate. Train only the final transformer layer (3,540,096 scalars). Pretrained capabilities and knowledge are inherited. Use CPU, two threads and one fit at a time.
+
+Use `progressive.data` with split seed 812 to partition integers 1–100 into 60 experience, 20 development and 20 test numbers. The partitions are disjoint across task families. Three task families ask whether a number is even, divisible by three, or greater than fifty. Each stage introduces one family in that order. Exact yes/no labels are supplied by the task environment. SmolLM2 may already know the rules and may have seen similar examples in pretraining. These narrow tasks cannot measure general language competence.
+
+Do not expose development or test examples or labels to training, replay, memory or teachers. Development uses only development examples for scores and seeds 101–103 for training. Freeze all decisions before scoring test numbers using training seeds 201–203. These are seeds on the same split and same task families, not independent worlds or generality replications. A development receipt binds all development records. No scientific choice is selected from test data.
+
+## Arms and procedure
+
+Each arm starts from the same verified parent per seed. The combined arm alternates a current-task example with a random earlier-task experience, or repeats current experience in stage one. It can use two stored examples from each already introduced task during inference. The continued-training comparator repeats each current experience, without inference memory. Current-example draws match between arms. Both take eight paired updates per stage (16 optimizer steps), with AdamW learning rate 0.00001 and gradient norm clipping at one. The optimizer is reset at each stage. The unchanged parent at stage zero is the frozen baseline. Both arms have equal parameter capacity, experience access and update counts, although replay and inference context differ. Memory benefits are legitimate; separately report unassisted scores and external memory bytes and inference tokens. No final evaluation answer enters memory.
+
+After every stage evaluate all three task families using yes/no continuation likelihoods, and record performance for each task and condition. Also report loss on each of six fixed sentence completions, a small language-stability diagnostic. The diagnostic is not a comprehensive assessment of existing language ability. Keep learned-task trajectories, combined and unassisted results, score vectors, per-example predictions, and training histories. Calculate each previously learned task's final change from its best score after introduction. Flag drops greater than ten percentage points, and report language losses without automatic disqualification. An external-memory result remains a valid system outcome.
+
+## Gates, safeguards and resources
+
+The primary gate requires both a mean final combined gain of at least 0.05 over the unchanged parent and a nonnegative mean difference versus continued training, each averaged equally over three tasks and three test seeds. The trial has no confirmatory statistical power claim. Describe per-seed and per-task variation and flag any threshold-sensitive or negative findings. Do not imply the tiny language probe establishes overall retention. Improvement and individual losses must both be reported.
+
+Register as LM-P01. Commit protocol, source, tests and configuration before development. AutoResearch validates the parent, creates development records and stops for decision review. Commit the choice and receipt-bound decision before test adaptation. After locked evaluation, independently audit labels, splits, predictions, resource records and decisions, and replay every test fit. Preserve all failures and checkpoints. Resume only from complete stage checkpoints and verify tensor, metadata and history consistency during replay. A scientific revision needs a new ID.
+
+Use at most 30 cumulative minutes and 4 GB of new study artifacts and logs, retaining at least 1.5 GB free disk before checkpointing. Each completed stage stores a layer-plus-optimizer checkpoint; the original model and frozen reference are separate input storage. The experiment makes at most 864 optimizer steps across development, test and test replay, excluding unit tests and reference verification. Track actual timings, checkpoint bytes, inference tokens and memory payload bytes. Stop on integrity or budget failure and retain partial evidence. The design does not require perfect retention, neural emergence or unassisted performance as a condition for progress.

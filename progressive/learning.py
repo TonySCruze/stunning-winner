@@ -42,12 +42,12 @@ def train_stage(model, tokenizer, experience, task_index, arm, seed, steps=20):
     current_rng = random.Random(seed)
     replay_rng = random.Random(seed + 100000)
     task = TASKS[task_index]
-    prior = [row for name in TASKS[:task_index] for row in experience[name]]
+    prior = [(name, row) for name in TASKS[:task_index] for row in experience[name]]
     history = []
     model.train()
     for _ in range(steps):
         current = current_rng.choice(experience[task])
-        earlier = replay_rng.choice(prior) if prior and arm == 'combined' else current
+        earlier_task, earlier = replay_rng.choice(prior) if prior and arm == 'combined' else (task, current)
         for row in (current, earlier):
             ids, labels = tensors(tokenizer, row['prompt'], row['target'])
             optimizer.zero_grad(set_to_none=True)
@@ -57,7 +57,7 @@ def train_stage(model, tokenizer, experience, task_index, arm, seed, steps=20):
             loss.backward()
             torch.nn.utils.clip_grad_norm_(layer.parameters(), 1., error_if_nonfinite=True)
             optimizer.step()
-        history.append((current['number'], earlier['number']))
+        history.append([task, current['number'], earlier_task, earlier['number']])
     return optimizer, history
 
 

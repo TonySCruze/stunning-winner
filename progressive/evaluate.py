@@ -32,7 +32,7 @@ def language_loss(model, tokenizer):
 def accuracy(model, tokenizer, rows, memory=None):
     output = {}
     for task in TASKS:
-        examples = memory[task] if memory is not None else ()
+        examples = memory.get(task, ()) if memory is not None else ()
         answers = []
         for row in rows[task]:
             prediction, scores = predict(model, tokenizer, row['prompt'], examples)
