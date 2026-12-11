@@ -81,7 +81,7 @@ class Run:
         self.phase, self.study = phase, study
         self.replay, self.checks = replay, checks
         self.budget = (Budget(study.folder, self.folder) if study and study.name == 'H4-P06'
-                       else LanguageBudget(study.folder, self.folder, study.name) if study and study.name in ('LM-P01', 'LM-P02', 'LM-I01', 'LM-N01', 'LM-N02', 'LM-N03', 'LM-N04')
+                       else LanguageBudget(study.folder, self.folder, study.name) if study and study.name in ('LM-P01', 'LM-P02', 'LM-I01', 'LM-N01', 'LM-N02', 'LM-N03', 'LM-N04', 'LM-N05')
                        else None)
         self.record = dict(version=__version__, phase=phase, study=study.name if study else None,
                            started=datetime.now(timezone.utc).isoformat(), stages=[], status="running")
