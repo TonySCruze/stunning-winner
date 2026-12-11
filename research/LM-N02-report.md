@@ -1,0 +1,9 @@
+# LM-N02 | Retrieval supported cumulative recall across two lessons
+
+The protected system score progressed from 0/4 to 2/4 to 4/4. After learning club schedules it still answered both earlier location questions. With lookup disconnected, the same weights scored 0/4 at every stage, as did update-matched continued training. The locked prediction passed. All four final assisted responses named the correct location or weekday in a single sentence. An external controller selected the right prior conversation by entity. The result supports assisted recall under rewording. The contribution of weight updates to assisted performance remains unresolved because an unchanged model with the same retrieval was not evaluated.
+
+One of two inherited answers earned credit initially and throughout. The evaluator credited honey despite errors in the explanation about bees, and missed “wakefulness” as a paraphrase of “awake.” Interpret this as stability on a narrow fact measure. Four taught facts, one protected library, one training schedule and two lessons provide little information about long-term retention or acquisition of transferable skills.
+
+Both candidates used 134,515,008 neural parameters with 3,540,096 trainable. Across both worlds and arms there were 64 optimizer steps. Two-thread CPU development and evaluation took 421.7 seconds and used 113,596,091 bytes of study and log storage. Per-response seeds, prompts, token counts, training histories and serialized retrieval sizes are in the evidence. Development passed 61 tests and the final audit checked saved checkpoint chains, response credits and parent fingerprints. The original checkpoints and logs are under runs/LM-N02 and runs/autoresearch. No fits were replayed.
+
+[Protocol](LM-N02-protocol.md) · [Decisions](LM-N02-choices.json) · [Full evidence](LM-N02.json)
