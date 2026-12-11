@@ -9,3 +9,7 @@ Native pinned SmolLM2-135M-Instruct, 134,515,008 parameters, ordinary supervised
 Unrelated label credits do not certify behavior preservation: final inherited credits 2/2,2/2,1/2 but all trained final single-word hello replies failed compliance. Numeral 7 misses the scorer's seven. Bark replies were already wrong at baseline and later showed wolf/rabbit intrusion; tall/short persisted. Some mascot replies were label-only, including world-3 lion/lion, also a baseline-correct mascot. Preserve raw-quality caveats and development control losses. Do not tune or rescore against these protected examples.
 
 Archive is closed to development/evaluation. Use python -m autoresearch verify LM-N05 only for requested archive checks; no extra fits under this ID. Next question is behavior preservation and longer sequences with fresh worlds and stronger semantic/instruction endpoints. Keep current-only as a comparator. No claim of Sculpt validation, capacity saturation, general reasoning growth or indefinite retention follows.
+
+## Owner review
+
+2026-12-11: the owner recognizes this as a small win and requested preservation of the complete research record. The next discussion is the owner's proposed parameter-pruning system; its details have not yet been supplied. No pruning experiment has been started. The current empirical archive and its limitations remain unchanged.

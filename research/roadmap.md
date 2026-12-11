@@ -1,6 +1,6 @@
 # Research queue
 
-This is a historical research queue, not the current order of work. Several items below have since been studied. For the current goal, selected model and measurement priorities, see [development priorities](development-priorities.md); for the latest protected language study see [LM-I01](LM-I01-report.md). Preserve the original plans as context, not as automatic next tasks.
+This is a historical research queue, not the current order of work. Several items below have since been studied. For the current goal, selected model and measurement priorities, see [development priorities](development-priorities.md); for the latest protected language study see [LM-N05](LM-N05-report.md). Preserve the original plans as context, not as automatic next tasks.
 
 ## 01 · Replicate H4 before changing the model
 
