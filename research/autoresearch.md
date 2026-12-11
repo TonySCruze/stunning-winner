@@ -11,7 +11,7 @@ python -m autoresearch check
 python -m autoresearch verify H4-P03
 ~~~
 
-The first command runs the full verbose unittest suite and returns a compact result. The second includes that suite, refits the selector, compares the entire rescored archive, audits all records and parent hashes, replays all selected actions, and independently recomputes the paired comparisons and decision gates from episode counts. It requires [the original local evidence](H4-P03-replay.md). H4-P03 is closed to development and evaluation. Verification reproduces earlier work.
+The first command runs the full verbose unittest suite and returns a compact result. The second refits the selector, compares the rescored archive and audits records and parent hashes. It requires [the original local evidence](H4-P03-replay.md). H4-P03 is closed to development and evaluation. Routine evaluation and verification do not rerun fits or the unit suite automatically. Add `--replay` only when a particular concern or request warrants repeating fits, and `--checks` when a fresh unit-suite run is warranted. Development and `check` still run the suite.
 
 Each invocation prints a unique local folder under runs/autoresearch. Read the short output first. For a verified study, report.md contains tables with legends and review flags. summary.json gives machine-readable decisions, results.json holds full evidence, and manifest.json records the stage commands, durations, execution status and study inputs. Stage logs retain details. The original study files stay in place. The generated review report does not replace the signed-off scientific interpretation.
 
@@ -23,7 +23,7 @@ H4-P03 and H4-P04 have archived adapters. H4-P04 exercised both live phases. See
 
 1. The researcher writes a new research/<ID>-protocol.md with hypothesis, controls, allowed data, failure criteria, seeds, resource limits, stopping rule and evaluation design. Implement the study in a separate package and register a Study in autoresearch/profiles.py with archived=False, a fresh runs subfolder and a study-specific summary callback. Commit the protocol, code, tests and configuration before development.
 2. Run `python -m autoresearch develop ID` with the registered ID. This runs tests, prepares parents, evaluates development arms and generates research/<ID>-choices.json. The process ends there. Review the protocol, split protections and decision file and commit the choices before proceeding.
-3. Run `python -m autoresearch evaluate ID`. The runner checks the committed inputs and receipt, refits choices before test adaptation, runs the locked evaluation, scores, audits, replays and generates the review package. A changed receipt, code, configuration, runtime or decision file blocks evaluation. Review any mismatch before restarting. Avoid concurrent runs on the same study.
+3. Run `python -m autoresearch evaluate ID`. The runner checks the committed inputs and receipt, refits choices before test adaptation, runs the locked evaluation, scores, audits and generates the review package. Replay is opt-in using `--replay` when warranted. A changed receipt, code, configuration, runtime or decision file blocks evaluation. Review any mismatch before restarting. Avoid concurrent runs on the same study.
 4. Review anomalies and negative findings, check resources and independent evidence, and record the approved archive, interpretation, ledger and handoff. Mark the profile archived and commit. Use verify for later reproductions.
 
 ## Adapter contract

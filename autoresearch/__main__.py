@@ -10,8 +10,12 @@ def main():
     for phase in ("develop", "evaluate", "verify"):
         sub = subs.add_parser(phase)
         sub.add_argument("study", choices=STUDIES)
+        if phase in ('evaluate', 'verify'):
+            sub.add_argument('--replay', action='store_true', help='repeat fits when specifically warranted')
+            sub.add_argument('--checks', action='store_true', help='rerun the unit suite explicitly')
     args = parser.parse_args()
-    run = Run(args.phase, STUDIES.get(getattr(args, "study", None)))
+    run = Run(args.phase, STUDIES.get(getattr(args, "study", None)),
+              replay=getattr(args, 'replay', False), checks=getattr(args, 'checks', False))
     print("Evidence", run.folder, flush=True)
     try:
         run.execute()

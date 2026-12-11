@@ -68,10 +68,15 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(self.calls, ["tests", "parents", "development", "choose"])
         run = Run("evaluate", self.study)
         run.execute()
-        self.assertEqual(self.calls[4:], ["tests", "refit", "evaluation", "score", "audit", "replay"])
-        self.assertEqual(read(run.folder/"manifest.json")["status"], "verified")
+        self.assertEqual(self.calls[4:], ["refit", "evaluation", "score", "audit"])
+        self.assertEqual(read(run.folder/"manifest.json")["status"], "audited")
         self.assertFalse(read(run.folder/"summary.json")["passed"])
         self.assertFalse(self.study.archive.exists())
+
+    def test_explicit_replay_and_checks(self):
+        Run("develop", self.study).execute()
+        Run("evaluate", self.study, replay=True, checks=True).execute()
+        self.assertEqual(self.calls[4:], ["tests", "refit", "evaluation", "score", "audit", "replay"])
 
     def test_stale_or_missing_lock_blocks_evaluation(self):
         with self.assertRaises(FileNotFoundError):

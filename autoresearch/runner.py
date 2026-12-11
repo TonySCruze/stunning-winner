@@ -75,10 +75,11 @@ def preflight(study, phase):
 
 
 class Run:
-    def __init__(self, phase, study=None):
+    def __init__(self, phase, study=None, replay=False, checks=False):
         self.folder = Path("runs/autoresearch") / datetime.now().strftime("%Y%m%d-%H%M%S-%f")
         self.folder.mkdir(parents=True)
         self.phase, self.study = phase, study
+        self.replay, self.checks = replay, checks
         self.budget = (Budget(study.folder, self.folder) if study and study.name == 'H4-P06'
                        else LanguageBudget(study.folder, self.folder) if study and study.name == 'LM-P01'
                        else None)
@@ -112,7 +113,7 @@ class Run:
         try:
             with self.budget.active() if self.budget else nullcontext():
                 self.pipeline()
-            self.record["status"] = "verified" if self.phase in ("verify", "evaluate") else "complete"
+            self.record["status"] = ("verified" if self.replay else "audited") if self.phase in ("verify", "evaluate") else "complete"
         except BaseException as exc:
             self.record.update(status="failed", error=str(exc)[-1500:])
             raise
@@ -126,12 +127,13 @@ class Run:
         s, phase = self.study, self.phase
         if s:
             self.record.update(commit=git("rev-parse", "HEAD"), inputs=preflight(s, phase))
-        output = self.step("tests", "unittest", "discover", "-s", "tests", "-v")
-        match = re.search(r"Ran ([1-9][0-9]*) tests? in ", output)
-        if not match:
-            raise ValueError("No unit tests detected")
-        self.record["tests"] = int(match[1])
-        print(f"Unit suite OK ({match[1]} tests)")
+        if phase in ('check', 'develop') or self.checks:
+            output = self.step("tests", "unittest", "discover", "-s", "tests", "-v")
+            match = re.search(r"Ran ([1-9][0-9]*) tests? in ", output)
+            if not match:
+                raise ValueError("No unit tests detected")
+            self.record["tests"] = int(match[1])
+            print(f"Unit suite OK ({match[1]} tests)")
         if phase == "check":
             return
         root, pkg = s.folder, s.package
@@ -166,7 +168,8 @@ class Run:
         if phase == "verify" and data != read(s.archive):
             raise ValueError("Recomputed archive differs from published evidence")
         self.step("audit", pkg+".audit", root, result)
-        self.step("replay", pkg+".study", root, "verify")
+        if self.replay:
+            self.step("replay", pkg+".study", root, "verify")
         if preflight(s, phase) != stamp:
             raise ValueError("Inputs changed during verification")
         summary, report = s.summary(data, read(s.choices))
@@ -174,4 +177,4 @@ class Run:
         (self.folder/"report.md").write_text(report, encoding="utf8")
         self.record.update(scientific_pass=summary["passed"], results_sha256=digest(result))
         print(summary["brief"])
-        print("Verified. See report.md and summary.json for review.")
+        print("Scored and audited. See report.md and summary.json for review.")

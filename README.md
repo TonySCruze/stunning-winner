@@ -6,7 +6,7 @@ The selected first language-model baseline is SmolLM2-135M Base, with inherited 
 
 ## AutoResearch v0.1
 
-Run `python -m autoresearch check` for routine testing. Run `python -m autoresearch verify H4-P03` to reproduce the archived analysis, replay decisions and generate a compact report. Prefer lower-cost available research models under the user's current preference. The local runner pauses between development and held-out evaluation for review.
+Run `python -m autoresearch check` for routine testing. Run `python -m autoresearch verify H4-P03` to reproduce the archived analysis and generate a compact report. Repeating fits requires the explicit `--replay` option. Prefer lower-cost available research models under the user's current preference. The local runner pauses between development and held-out evaluation for review.
 
 [Workflow, recovery and registration for new studies](research/autoresearch.md)
 
