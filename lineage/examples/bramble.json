@@ -1,0 +1,11 @@
+{
+  "id": "bramble-location",
+  "question": "Where is the Bramble collection?",
+  "answer": "The Bramble collection is in the attic.",
+  "source": "Controlled synthetic lineage demonstration, defined by the operator",
+  "verified": true,
+  "probe": {
+    "question": "Where can I find the Bramble collection?",
+    "expected": ["The Bramble collection is in the attic."]
+  }
+}

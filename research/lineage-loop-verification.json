@@ -1,0 +1,20 @@
+{
+  "kind": "engineering_verification",
+  "tests": 88,
+  "unit_run": "runs/autoresearch/20261211-175651-604551",
+  "smoke_root": "runs\\lineage-implementation-smoke",
+  "parameters": 134515008,
+  "attempts": {
+    "lesson-1": "accepted",
+    "lesson-2": "rejected"
+  },
+  "accepted_generations": 1,
+  "active_checkpoint": "ff4e4e8ecaebe652fc18f0e05cfb0f615d8294e9e2558caa3791139714a0bc43",
+  "recovery": {
+    "active": "ff4e4e8ecaebe652fc18f0e05cfb0f615d8294e9e2558caa3791139714a0bc43",
+    "interrupted": []
+  },
+  "source_manifest_sha256": "4a3e10220914682622b0d89adc17b5d411f116e5a2beab3b331f9d17d38da2de",
+  "training_steps": 64,
+  "training_tokens": 3168
+}

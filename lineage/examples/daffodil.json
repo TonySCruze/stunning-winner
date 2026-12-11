@@ -1,0 +1,11 @@
+{
+  "id": "daffodil-location",
+  "question": "Where is the Daffodil collection?",
+  "answer": "The Daffodil collection is in the cellar.",
+  "source": "Controlled synthetic lineage demonstration, defined by the operator",
+  "verified": true,
+  "probe": {
+    "question": "Where can I find the Daffodil collection?",
+    "expected": ["The Daffodil collection is in the cellar."]
+  }
+}

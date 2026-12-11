@@ -1,0 +1,200 @@
+"""Candidate acceptance and crash recovery, independent of the neural backend."""
+from copy import deepcopy
+from dataclasses import asdict, dataclass
+from datetime import datetime, timezone
+import hashlib
+import traceback
+import uuid
+
+from .store import Store, canonical
+
+
+@dataclass(frozen=True)
+class Policy:
+    minimum_new_gains: int = 1
+    maximum_old_losses: int = 0
+    maximum_control_losses: int = 0
+
+    def __post_init__(self):
+        for value in asdict(self).values():
+            if type(value) is not int or value < 0:
+                raise ValueError("Acceptance limits must be nonnegative integers")
+
+
+def event(state, kind, **details):
+    state["events"].append(dict(sequence=len(state["events"]),
+                                time=datetime.now(timezone.utc).isoformat(),
+                                kind=kind, **details))
+
+
+def validate_probe(probe):
+    if not isinstance(probe.get("question"), str) or not probe["question"].strip():
+        raise ValueError("A probe needs a question")
+    expected = probe.get("expected")
+    if not isinstance(expected, list) or not expected or any(
+        not isinstance(answer, str) or not answer.strip() for answer in expected
+    ):
+        raise ValueError("A probe needs a nonempty list of expected responses")
+
+
+def decision(parent, child, probes, policy):
+    expected_ids = {p["id"] for p in probes}
+    if len(expected_ids) != len(probes):
+        raise ValueError("Duplicate probe IDs")
+    for evidence in (parent, child):
+        if set(evidence) != expected_ids or any(type(v.get("correct")) is not bool for v in evidence.values()):
+            raise ValueError("Evaluation must score every frozen probe")
+    changes = {kind: dict(gained=[], lost=[], retained=[]) for kind in ("new", "old", "control")}
+    for probe in probes:
+        before = parent[probe["id"]]["correct"]
+        after = child[probe["id"]]["correct"]
+        change = "retained" if before and after else "lost" if before else "gained" if after else None
+        if change:
+            changes[probe["kind"]][change].append(probe["id"])
+    gates = dict(new_learning=len(changes["new"]["gained"]) >= policy.minimum_new_gains,
+                 old_retention=len(changes["old"]["lost"]) <= policy.maximum_old_losses,
+                 control_retention=len(changes["control"]["lost"]) <= policy.maximum_control_losses)
+    return dict(accepted=all(gates.values()), gates=gates, changes=changes)
+
+
+class Lineage:
+    def __init__(self, root, backend):
+        self.store = Store(root)
+        self.backend = backend
+
+    def _read(self):
+        state = self.store.read()
+        if state["schema"] != 1 or state["backend"] != self.backend.signature:
+            raise ValueError("Lineage schema or backend fingerprint differs")
+        return state
+
+    def create(self, checkpoint, controls):
+        controls = deepcopy(controls)
+        for index, probe in enumerate(controls):
+            validate_probe(probe)
+            probe.update(id=f"control-{index}", kind="control")
+        with self.store.writer():
+            if self.store.manifest.exists():
+                raise FileExistsError("A lineage already exists here")
+            self.backend.validate(checkpoint)
+            checkpoint_hash = self.store.keep_checkpoint(checkpoint)
+            state = dict(schema=1, id=uuid.uuid4().hex, backend=self.backend.signature,
+                         parameters=self.backend.parameters, controls=controls,
+                         active=checkpoint_hash, generations=[checkpoint_hash],
+                         accepted_experiences=[], experiences={}, candidates={}, events=[])
+            event(state, "created", checkpoint=checkpoint_hash)
+            self.store.write(state)
+        return state
+
+    def remember(self, experience):
+        row = deepcopy(experience)
+        if row.get("verified") is not True or not isinstance(row.get("source"), str) or not row["source"].strip():
+            raise ValueError("Experience requires verification and source provenance")
+        for key in ("id", "question", "answer"):
+            if not isinstance(row.get(key), str) or not row[key].strip():
+                raise ValueError(f"Missing experience {key}")
+        validate_probe(row.get("probe", {}))
+        if row["question"] == row["probe"]["question"]:
+            raise ValueError("Evaluation wording must differ from the training question")
+        with self.store.writer():
+            state = self._read()
+            existing = state["experiences"].get(row["id"])
+            if existing is not None:
+                if existing != row:
+                    raise ValueError("Experience IDs are immutable")
+                return existing
+            evaluation_questions = {p["question"] for p in state["controls"]}
+            evaluation_questions.update(e["probe"]["question"] for e in state["experiences"].values())
+            training_questions = {e["question"] for e in state["experiences"].values()}
+            if row["question"] in evaluation_questions or row["probe"]["question"] in training_questions:
+                raise ValueError("Training and evaluation questions overlap")
+            state["experiences"][row["id"]] = row
+            event(state, "experience", experience=row["id"])
+            self.store.write(state)
+        return row
+
+    def _recover(self, state):
+        self.backend.validate(self.store.checkpoint(state["active"]))
+        interrupted = []
+        for request_id, candidate in state["candidates"].items():
+            if candidate["status"] == "running":
+                candidate.update(status="failed", error="Interrupted before durable decision")
+                interrupted.append(request_id)
+                event(state, "interrupted", candidate=request_id)
+        if interrupted:
+            self.store.write(state)
+        return interrupted
+
+    def recover(self):
+        with self.store.writer():
+            state = self._read()
+            interrupted = self._recover(state)
+            return dict(active=state["active"], interrupted=interrupted)
+
+    def cycle(self, request_id, experience_ids, policy, training):
+        if not isinstance(request_id, str) or not request_id.strip():
+            raise ValueError("A cycle needs a request ID")
+        experience_ids = list(experience_ids)
+        if not experience_ids or len(set(experience_ids)) != len(experience_ids):
+            raise ValueError("Select unique experience IDs")
+        self.backend.validate_training(training)
+        request = dict(experiences=experience_ids, policy=asdict(policy), training=training)
+        request = deepcopy(request)
+        with self.store.writer():
+            state = self._read()
+            self._recover(state)
+            if request_id in state["candidates"]:
+                existing = state["candidates"][request_id]
+                if existing["request"] != request:
+                    raise ValueError("Request ID was used with different inputs")
+                return existing
+            if set(experience_ids) & set(state["accepted_experiences"]):
+                raise ValueError("Select new experiences for the new-learning gate")
+            experiences = [state["experiences"][key] for key in experience_ids]
+            probes = deepcopy(state["controls"])
+            for kind, ids in (("old", state["accepted_experiences"]), ("new", experience_ids)):
+                for key in ids:
+                    probes.append(dict(state["experiences"][key]["probe"], id=f"experience-{key}", kind=kind))
+            parent = state["active"]
+            candidate = dict(status="running", parent=parent, request=request, probes=probes)
+            candidate["inputs_sha256"] = hashlib.sha256(canonical(dict(request=request, probes=probes,
+                                                                       experiences=experiences)).encode()).hexdigest()
+            state["candidates"][request_id] = candidate
+            event(state, "candidate_started", candidate=request_id, parent=parent)
+            self.store.write(state)
+            work = self.store.root / "attempts" / uuid.uuid4().hex
+            work.mkdir(parents=True)
+            try:
+                parent_path = self.store.checkpoint(parent)
+                before = self.backend.evaluate(parent_path, probes)
+                candidate["parent_evaluation"] = before
+                self.store.write(state)
+                training_rows = [{key: row[key] for key in ("id", "question", "answer", "source", "verified")}
+                                 for row in experiences]
+                path, costs = self.backend.train(parent_path, training_rows, training, work)
+                self.store.checkpoint(parent)
+                self.backend.validate(path)
+                checkpoint_hash = self.store.keep_checkpoint(path)
+                candidate.update(checkpoint=checkpoint_hash, costs=costs)
+                self.store.write(state)
+                after = self.backend.evaluate(self.store.checkpoint(checkpoint_hash), probes)
+                result = decision(before, after, probes, policy)
+                candidate.update(parent_evaluation=before, evaluation=after, decision=result,
+                                 status="accepted" if result["accepted"] else "rejected")
+                if result["accepted"]:
+                    state["active"] = checkpoint_hash
+                    state["generations"].append(checkpoint_hash)
+                    state["accepted_experiences"].extend(experience_ids)
+                event(state, "candidate_decided", candidate=request_id, status=candidate["status"],
+                      checkpoint=checkpoint_hash)
+                self.store.write(state)
+            except Exception as error:
+                candidate.update(status="failed", error=str(error), traceback=traceback.format_exc())
+                # A failed persistence call must not advance the in-memory parent.
+                state["active"] = parent
+                if state["generations"][-1] != parent:
+                    state["generations"].pop()
+                    state["accepted_experiences"] = [i for i in state["accepted_experiences"] if i not in experience_ids]
+                event(state, "candidate_failed", candidate=request_id, error=str(error))
+                self.store.write(state)
+            return deepcopy(candidate)

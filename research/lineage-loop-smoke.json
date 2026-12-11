@@ -1,0 +1,730 @@
+{
+  "accepted_experiences": [
+    "bramble-location"
+  ],
+  "active": "ff4e4e8ecaebe652fc18f0e05cfb0f615d8294e9e2558caa3791139714a0bc43",
+  "backend": {
+    "evaluation": {
+      "greedy": true,
+      "max_new_tokens": 48,
+      "scorer": "normalized-exact-v1"
+    },
+    "implementation": {
+      "engine.py": "3cec5e993e02718c34078038b65b8436e5b7eeddfea89ee3db464f3ae55d1832",
+      "smollm.py": "952f0b80acf68a7b209aa1422886538bd73358d3f88993842b2a39f33945822b",
+      "store.py": "2b4fd438088a9c2e5560c50c0ff2194fc5d6ced226a32433c642834758ce7366"
+    },
+    "name": "smollm2-instruct-final-block-v1",
+    "parameters": 134515008,
+    "reference": "a62d5c683a9e124594ce91693391a1a3ab7b3553aeaa2288b42d62b55ad4fc25"
+  },
+  "candidates": {
+    "lesson-1": {
+      "checkpoint": "ff4e4e8ecaebe652fc18f0e05cfb0f615d8294e9e2558caa3791139714a0bc43",
+      "costs": {
+        "history": [
+          {
+            "experience": "bramble-location",
+            "loss": 2.1777117252349854,
+            "step": 0,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 1.6412256956100464,
+            "step": 1,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 1.1895400285720825,
+            "step": 2,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.827533483505249,
+            "step": 3,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.5265851020812988,
+            "step": 4,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.3064217269420624,
+            "step": 5,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.1674685776233673,
+            "step": 6,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.08555617928504944,
+            "step": 7,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.04329606518149376,
+            "step": 8,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.023807071149349213,
+            "step": 9,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.014610206708312035,
+            "step": 10,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.009758331812918186,
+            "step": 11,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.006876042578369379,
+            "step": 12,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.005011633038520813,
+            "step": 13,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.0037430955562740564,
+            "step": 14,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.0028547600377351046,
+            "step": 15,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.0022214706987142563,
+            "step": 16,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.0017633929383009672,
+            "step": 17,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.001427327748388052,
+            "step": 18,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.001177308731712401,
+            "step": 19,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.0009886097395792603,
+            "step": 20,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.0008439368102699518,
+            "step": 21,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.0007315017865039408,
+            "step": 22,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.0006427874905057251,
+            "step": 23,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.0005719673354178667,
+            "step": 24,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.0005144616006873548,
+            "step": 25,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.00046739631216041744,
+            "step": 26,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.00042839322122745216,
+            "step": 27,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.0003956895088776946,
+            "step": 28,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.00036792198079638183,
+            "step": 29,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.0003443227906245738,
+            "step": 30,
+            "tokens": 48
+          },
+          {
+            "experience": "bramble-location",
+            "loss": 0.0003239283978473395,
+            "step": 31,
+            "tokens": 48
+          }
+        ],
+        "parameters": 134515008,
+        "seconds": 21.589419500000076,
+        "trainable": 3540096,
+        "training_tokens": 1536
+      },
+      "decision": {
+        "accepted": true,
+        "changes": {
+          "control": {
+            "gained": [
+              "control-0"
+            ],
+            "lost": [],
+            "retained": []
+          },
+          "new": {
+            "gained": [
+              "experience-bramble-location"
+            ],
+            "lost": [],
+            "retained": []
+          },
+          "old": {
+            "gained": [],
+            "lost": [],
+            "retained": []
+          }
+        },
+        "gates": {
+          "control_retention": true,
+          "new_learning": true,
+          "old_retention": true
+        }
+      },
+      "evaluation": {
+        "control-0": {
+          "correct": true,
+          "generated_tokens": 8,
+          "input_tokens": 37,
+          "text": "The opposite of wet is dry."
+        },
+        "experience-bramble-location": {
+          "correct": true,
+          "generated_tokens": 10,
+          "input_tokens": 39,
+          "text": "The Bramble collection is in the attic."
+        }
+      },
+      "inputs_sha256": "8680cf875f87eb6173ac7a09150e9e43d0c4dbb6fc6ce1580cfb91a9fd6cb98b",
+      "parent": "1caa531d83c8d255bbd7c86da4a7912d66773acbe6cd5e524f7d95d1e72ff299",
+      "parent_evaluation": {
+        "control-0": {
+          "correct": false,
+          "generated_tokens": 21,
+          "input_tokens": 37,
+          "text": "The opposite of wet is dry. Wet means having water in it, while dry means without water."
+        },
+        "experience-bramble-location": {
+          "correct": false,
+          "generated_tokens": 48,
+          "input_tokens": 39,
+          "text": "The Bramble collection is a wonderful gift for anyone who loves art, history, and the outdoors. Here are some places you can find it:\n\n1. **Huffington Post**: The Huffington Post has a section dedicated to the"
+        }
+      },
+      "probes": [
+        {
+          "expected": [
+            "The opposite of wet is dry."
+          ],
+          "id": "control-0",
+          "kind": "control",
+          "question": "What is the opposite of wet?"
+        },
+        {
+          "expected": [
+            "The Bramble collection is in the attic."
+          ],
+          "id": "experience-bramble-location",
+          "kind": "new",
+          "question": "Where can I find the Bramble collection?"
+        }
+      ],
+      "request": {
+        "experiences": [
+          "bramble-location"
+        ],
+        "policy": {
+          "maximum_control_losses": 0,
+          "maximum_old_losses": 0,
+          "minimum_new_gains": 1
+        },
+        "training": {
+          "learning_rate": 0.0003,
+          "steps": 32
+        }
+      },
+      "status": "accepted"
+    },
+    "lesson-2": {
+      "checkpoint": "8bb9d9d2a198b6a5aaec54844fb4fc8432e51b2d9c6d1ca65273c31bf12bd744",
+      "costs": {
+        "history": [
+          {
+            "experience": "daffodil-location",
+            "loss": 1.8312499523162842,
+            "step": 0,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 1.4675203561782837,
+            "step": 1,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 1.1226840019226074,
+            "step": 2,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.7888626456260681,
+            "step": 3,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.46478885412216187,
+            "step": 4,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.18275107443332672,
+            "step": 5,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.051815882325172424,
+            "step": 6,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.01100056804716587,
+            "step": 7,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.0030969774816185236,
+            "step": 8,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.0017032329924404621,
+            "step": 9,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.0013318395940586925,
+            "step": 10,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.0011525241425260901,
+            "step": 11,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.0010257940739393234,
+            "step": 12,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.0009243894601240754,
+            "step": 13,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.0008412764873355627,
+            "step": 14,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.0007735913386568427,
+            "step": 15,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.000719221425242722,
+            "step": 16,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.0006759785464964807,
+            "step": 17,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.0006417814875021577,
+            "step": 18,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.0006146390805952251,
+            "step": 19,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.0005926134763285518,
+            "step": 20,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.0005739668849855661,
+            "step": 21,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.0005572261870838702,
+            "step": 22,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.0005413388134911656,
+            "step": 23,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.0005253521958366036,
+            "step": 24,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.0005087070749141276,
+            "step": 25,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.0004910823190584779,
+            "step": 26,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.00047243107110261917,
+            "step": 27,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.00045268869143910706,
+            "step": 28,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.0004321567539591342,
+            "step": 29,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.00041110088932327926,
+            "step": 30,
+            "tokens": 51
+          },
+          {
+            "experience": "daffodil-location",
+            "loss": 0.0003898323338944465,
+            "step": 31,
+            "tokens": 51
+          }
+        ],
+        "parameters": 134515008,
+        "seconds": 23.912867700004426,
+        "trainable": 3540096,
+        "training_tokens": 1632
+      },
+      "decision": {
+        "accepted": false,
+        "changes": {
+          "control": {
+            "gained": [],
+            "lost": [],
+            "retained": [
+              "control-0"
+            ]
+          },
+          "new": {
+            "gained": [
+              "experience-daffodil-location"
+            ],
+            "lost": [],
+            "retained": []
+          },
+          "old": {
+            "gained": [],
+            "lost": [
+              "experience-bramble-location"
+            ],
+            "retained": []
+          }
+        },
+        "gates": {
+          "control_retention": true,
+          "new_learning": true,
+          "old_retention": false
+        }
+      },
+      "evaluation": {
+        "control-0": {
+          "correct": true,
+          "generated_tokens": 8,
+          "input_tokens": 37,
+          "text": "The opposite of wet is dry."
+        },
+        "experience-bramble-location": {
+          "correct": false,
+          "generated_tokens": 11,
+          "input_tokens": 39,
+          "text": "The Bramble collection is in the cellar."
+        },
+        "experience-daffodil-location": {
+          "correct": true,
+          "generated_tokens": 12,
+          "input_tokens": 40,
+          "text": "The Daffodil collection is in the cellar."
+        }
+      },
+      "inputs_sha256": "e484e6284c45c86a71a5c8b16e451bb5cdaa686ef73e7c2113c8d6f0eeaad755",
+      "parent": "ff4e4e8ecaebe652fc18f0e05cfb0f615d8294e9e2558caa3791139714a0bc43",
+      "parent_evaluation": {
+        "control-0": {
+          "correct": true,
+          "generated_tokens": 8,
+          "input_tokens": 37,
+          "text": "The opposite of wet is dry."
+        },
+        "experience-bramble-location": {
+          "correct": true,
+          "generated_tokens": 10,
+          "input_tokens": 39,
+          "text": "The Bramble collection is in the attic."
+        },
+        "experience-daffodil-location": {
+          "correct": false,
+          "generated_tokens": 11,
+          "input_tokens": 40,
+          "text": "The Daffodil collection is in the attic."
+        }
+      },
+      "probes": [
+        {
+          "expected": [
+            "The opposite of wet is dry."
+          ],
+          "id": "control-0",
+          "kind": "control",
+          "question": "What is the opposite of wet?"
+        },
+        {
+          "expected": [
+            "The Bramble collection is in the attic."
+          ],
+          "id": "experience-bramble-location",
+          "kind": "old",
+          "question": "Where can I find the Bramble collection?"
+        },
+        {
+          "expected": [
+            "The Daffodil collection is in the cellar."
+          ],
+          "id": "experience-daffodil-location",
+          "kind": "new",
+          "question": "Where can I find the Daffodil collection?"
+        }
+      ],
+      "request": {
+        "experiences": [
+          "daffodil-location"
+        ],
+        "policy": {
+          "maximum_control_losses": 0,
+          "maximum_old_losses": 0,
+          "minimum_new_gains": 1
+        },
+        "training": {
+          "learning_rate": 0.0003,
+          "steps": 32
+        }
+      },
+      "status": "rejected"
+    }
+  },
+  "controls": [
+    {
+      "expected": [
+        "The opposite of wet is dry."
+      ],
+      "id": "control-0",
+      "kind": "control",
+      "question": "What is the opposite of wet?"
+    }
+  ],
+  "events": [
+    {
+      "checkpoint": "1caa531d83c8d255bbd7c86da4a7912d66773acbe6cd5e524f7d95d1e72ff299",
+      "kind": "created",
+      "sequence": 0,
+      "time": "2026-12-11T22:58:41.058885+00:00"
+    },
+    {
+      "experience": "bramble-location",
+      "kind": "experience",
+      "sequence": 1,
+      "time": "2026-12-11T22:59:18.254693+00:00"
+    },
+    {
+      "candidate": "lesson-1",
+      "kind": "candidate_started",
+      "parent": "1caa531d83c8d255bbd7c86da4a7912d66773acbe6cd5e524f7d95d1e72ff299",
+      "sequence": 2,
+      "time": "2026-12-11T22:59:57.112843+00:00"
+    },
+    {
+      "candidate": "lesson-1",
+      "checkpoint": "ff4e4e8ecaebe652fc18f0e05cfb0f615d8294e9e2558caa3791139714a0bc43",
+      "kind": "candidate_decided",
+      "sequence": 3,
+      "status": "accepted",
+      "time": "2026-12-11T23:00:45.597850+00:00"
+    },
+    {
+      "experience": "daffodil-location",
+      "kind": "experience",
+      "sequence": 4,
+      "time": "2026-12-11T23:01:23.625875+00:00"
+    },
+    {
+      "candidate": "lesson-2",
+      "kind": "candidate_started",
+      "parent": "ff4e4e8ecaebe652fc18f0e05cfb0f615d8294e9e2558caa3791139714a0bc43",
+      "sequence": 5,
+      "time": "2026-12-11T23:02:04.126489+00:00"
+    },
+    {
+      "candidate": "lesson-2",
+      "checkpoint": "8bb9d9d2a198b6a5aaec54844fb4fc8432e51b2d9c6d1ca65273c31bf12bd744",
+      "kind": "candidate_decided",
+      "sequence": 6,
+      "status": "rejected",
+      "time": "2026-12-11T23:02:51.445807+00:00"
+    }
+  ],
+  "experiences": {
+    "bramble-location": {
+      "answer": "The Bramble collection is in the attic.",
+      "id": "bramble-location",
+      "probe": {
+        "expected": [
+          "The Bramble collection is in the attic."
+        ],
+        "question": "Where can I find the Bramble collection?"
+      },
+      "question": "Where is the Bramble collection?",
+      "source": "Controlled synthetic lineage demonstration, defined by the operator",
+      "verified": true
+    },
+    "daffodil-location": {
+      "answer": "The Daffodil collection is in the cellar.",
+      "id": "daffodil-location",
+      "probe": {
+        "expected": [
+          "The Daffodil collection is in the cellar."
+        ],
+        "question": "Where can I find the Daffodil collection?"
+      },
+      "question": "Where is the Daffodil collection?",
+      "source": "Controlled synthetic lineage demonstration, defined by the operator",
+      "verified": true
+    }
+  },
+  "generations": [
+    "1caa531d83c8d255bbd7c86da4a7912d66773acbe6cd5e524f7d95d1e72ff299",
+    "ff4e4e8ecaebe652fc18f0e05cfb0f615d8294e9e2558caa3791139714a0bc43"
+  ],
+  "id": "92bd7854e52c4348b7efd8b9f67e93e7",
+  "parameters": 134515008,
+  "schema": 1
+}
