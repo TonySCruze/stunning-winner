@@ -17,8 +17,7 @@ def summary(data, lock):
     wins = sum(x["related"]["transfer"] > max(x[a]["transfer"] for a in ("frozen","target")) for x in results.values())
     passed = wins >= 2 and sum(x["related"]["transfer"]-x["target"]["transfer"] for x in results.values()) > 0
     brief = f"Related tasks beat both controls in {wins}/3 worlds. Prediction passed: {passed}."
-    return dict(passed=passed, brief=brief, final=results), brief+"
-"
+    return dict(passed=passed, brief=brief, final=results), brief+chr(10)
 
 if __name__ == "__main__":
     root = Path(sys.argv[1])

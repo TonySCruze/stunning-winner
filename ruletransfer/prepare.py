@@ -1,3 +1,7 @@
-from sequence5.prepare import fingerprints, save, Path, sys
+import sys
+from pathlib import Path
+from autoresearch.runner import save
+from naturalstudy.prepare import fingerprints
+
 if __name__ == "__main__":
- save(Path(sys.argv[1])/"reference.json", fingerprints())
+    save(Path(sys.argv[1]) / "reference.json", fingerprints())
