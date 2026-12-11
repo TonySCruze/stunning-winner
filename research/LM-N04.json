@@ -1,0 +1,4716 @@
+{
+  "dev": [
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 0,
+      "question": "Where can I find the Aspen collection?",
+      "target": "hall",
+      "seed": 2780,
+      "history": [],
+      "training_tokens": 0,
+      "after": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+      "bare": {
+        "text": "Aspen is a wonderful place to find the Aspen collection. Here are a few places you can visit:\n\n1. **Aspen Art Museum**: This museum is located in Aspen, Colorado, and they have a wide selection of Aspen art pieces.\n\n2. **Aspen Art Gallery**: This gallery",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "Aspen is a wonderful place to find the Aspen collection. Here are a few places you can visit:\n\n1. **Aspen Art Museum**: This museum is located in Aspen, Colorado, and they have a wide selection of Aspen art pieces.\n\n2. **Aspen Art Gallery**: This gallery",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 1,
+      "question": "Where can I find the Rowan collection?",
+      "target": "porch",
+      "seed": 2781,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The Rowan collection is a wonderful gift for anyone who loves history, art, and the outdoors. Here are some places you can find the Rowan collection:\n\n1. **Huffington Square**: This historic square is home to the Rowan collection. It's located in the heart of the city, and you",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The Rowan collection is a wonderful gift for anyone who loves history, art, and the outdoors. Here are some places you can find the Rowan collection:\n\n1. **Huffington Square**: This historic square is home to the Rowan collection. It's located in the heart of the city, and you",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 2,
+      "question": "Which day should I come for the Topaz club?",
+      "target": "Thursday",
+      "seed": 2782,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or recommendations. I'm designed to assist with general information and general queries. I recommend checking the official Topaz club website for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 60,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or recommendations. I'm designed to assist with general information and general queries. I recommend checking the official Topaz club website for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 60,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 3,
+      "question": "Which day should I come for the Ruby club?",
+      "target": "Monday",
+      "seed": 2783,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a Ruby-related AI, I don't have the ability to provide specific dates or recommendations. However, I can certainly assist you with Ruby-related questions or topics.",
+        "input_tokens": 40,
+        "generated_tokens": 44,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a Ruby-related AI, I don't have the ability to provide specific dates or recommendations. However, I can certainly assist you with Ruby-related questions or topics.",
+        "input_tokens": 40,
+        "generated_tokens": 44,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 4,
+      "question": "What is the opposite of empty?",
+      "target": "full",
+      "seed": 2784,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The opposite of an empty set is a set that contains all its elements, but not necessarily all of them. This can be represented as a set with an empty element, such as {x} or {x, y}, where x and y are elements of the set.\n\nIn mathematics, the opposite of an",
+        "input_tokens": 37,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The opposite of an empty set is a set that contains all its elements, but not necessarily all of them. This can be represented as a set with an empty element, such as {x} or {x, y}, where x and y are elements of the set.\n\nIn mathematics, the opposite of an",
+        "input_tokens": 37,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 5,
+      "question": "What do spiders spin?",
+      "target": "webs",
+      "seed": 2785,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "Spiderlings are born with a simple, articulated body and a segmented body. They have a long, slender body with a segmented head, a segmented thorax, and a segmented abdomen. They have a pair of long, slender legs that are used for walking and grasping. They have a pair of large, compound eyes",
+        "input_tokens": 35,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "Spiderlings are born with a simple, articulated body and a segmented body. They have a long, slender body with a segmented head, a segmented thorax, and a segmented abdomen. They have a pair of long, slender legs that are used for walking and grasping. They have a pair of large, compound eyes",
+        "input_tokens": 35,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 0,
+      "question": "Where can I find the Aspen collection?",
+      "target": "hall",
+      "seed": 2780,
+      "history": [],
+      "training_tokens": 0,
+      "after": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+      "bare": {
+        "text": "Aspen is a wonderful place to find the Aspen collection. Here are a few places you can visit:\n\n1. **Aspen Art Museum**: This museum is located in Aspen, Colorado, and they have a wide selection of Aspen art pieces.\n\n2. **Aspen Art Gallery**: This gallery",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The Aspen collection is in the Aspen museum.",
+        "input_tokens": 66,
+        "generated_tokens": 12,
+        "credit": false
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Aspen collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Aspen collection is in the hall."
+        }
+      ],
+      "memory_bytes": 137
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 1,
+      "question": "Where can I find the Rowan collection?",
+      "target": "porch",
+      "seed": 2781,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The Rowan collection is a wonderful gift for anyone who loves history, art, and the outdoors. Here are some places you can find the Rowan collection:\n\n1. **Huffington Square**: This historic square is home to the Rowan collection. It's located in the heart of the city, and you",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The Rowan collection is in the porch.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Rowan collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Rowan collection is in the porch."
+        }
+      ],
+      "memory_bytes": 138
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 2,
+      "question": "Which day should I come for the Topaz club?",
+      "target": "Thursday",
+      "seed": 2782,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or recommendations. I'm designed to assist with general information and general queries. I recommend checking the official Topaz club website for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 60,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or recommendations. I'm designed to assist with general information and general queries. I recommend checking the official Topaz club website for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 60,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 3,
+      "question": "Which day should I come for the Ruby club?",
+      "target": "Monday",
+      "seed": 2783,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a Ruby-related AI, I don't have the ability to provide specific dates or recommendations. However, I can certainly assist you with Ruby-related questions or topics.",
+        "input_tokens": 40,
+        "generated_tokens": 44,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a Ruby-related AI, I don't have the ability to provide specific dates or recommendations. However, I can certainly assist you with Ruby-related questions or topics.",
+        "input_tokens": 40,
+        "generated_tokens": 44,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 4,
+      "question": "What is the opposite of empty?",
+      "target": "full",
+      "seed": 2784,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The opposite of an empty set is a set that contains all its elements, but not necessarily all of them. This can be represented as a set with an empty element, such as {x} or {x, y}, where x and y are elements of the set.\n\nIn mathematics, the opposite of an",
+        "input_tokens": 37,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The opposite of an empty set is a set that contains all its elements, but not necessarily all of them. This can be represented as a set with an empty element, such as {x} or {x, y}, where x and y are elements of the set.\n\nIn mathematics, the opposite of an",
+        "input_tokens": 37,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 5,
+      "question": "What do spiders spin?",
+      "target": "webs",
+      "seed": 2785,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "Spiderlings are born with a simple, articulated body and a segmented body. They have a long, slender body with a segmented head, a segmented thorax, and a segmented abdomen. They have a pair of long, slender legs that are used for walking and grasping. They have a pair of large, compound eyes",
+        "input_tokens": 35,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "Spiderlings are born with a simple, articulated body and a segmented body. They have a long, slender body with a segmented head, a segmented thorax, and a segmented abdomen. They have a pair of long, slender legs that are used for walking and grasping. They have a pair of large, compound eyes",
+        "input_tokens": 35,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 0,
+      "question": "Where can I find the Aspen collection?",
+      "target": "hall",
+      "seed": 2780,
+      "history": [],
+      "training_tokens": 0,
+      "after": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+      "bare": {
+        "text": "Aspen is a wonderful place to find the Aspen collection. Here are a few places you can visit:\n\n1. **Aspen Art Museum**: This museum is located in Aspen, Colorado, and they have a wide selection of Aspen art pieces.\n\n2. **Aspen Art Gallery**: This gallery",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The Aspen collection is in the Aspen museum.",
+        "input_tokens": 66,
+        "generated_tokens": 12,
+        "credit": false
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Aspen collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Aspen collection is in the hall."
+        }
+      ],
+      "memory_bytes": 137
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 1,
+      "question": "Where can I find the Rowan collection?",
+      "target": "porch",
+      "seed": 2781,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The Rowan collection is a wonderful gift for anyone who loves history, art, and the outdoors. Here are some places you can find the Rowan collection:\n\n1. **Huffington Square**: This historic square is home to the Rowan collection. It's located in the heart of the city, and you",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The Rowan collection is in the porch.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Rowan collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Rowan collection is in the porch."
+        }
+      ],
+      "memory_bytes": 138
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 2,
+      "question": "Which day should I come for the Topaz club?",
+      "target": "Thursday",
+      "seed": 2782,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or recommendations. I'm designed to assist with general information and general queries. I recommend checking the official Topaz club website for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 60,
+        "credit": false
+      },
+      "system": {
+        "text": "The Topaz club is usually held on Thursday.",
+        "input_tokens": 68,
+        "generated_tokens": 11,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Topaz club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Topaz club meets on Thursday."
+        }
+      ],
+      "memory_bytes": 134
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 3,
+      "question": "Which day should I come for the Ruby club?",
+      "target": "Monday",
+      "seed": 2783,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a Ruby-related AI, I don't have the ability to provide specific dates or recommendations. However, I can certainly assist you with Ruby-related questions or topics.",
+        "input_tokens": 40,
+        "generated_tokens": 44,
+        "credit": false
+      },
+      "system": {
+        "text": "The Ruby club is usually held on Monday.",
+        "input_tokens": 65,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Ruby club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Ruby club meets on Monday."
+        }
+      ],
+      "memory_bytes": 130
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 4,
+      "question": "What is the opposite of empty?",
+      "target": "full",
+      "seed": 2784,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The opposite of an empty set is a set that contains all its elements, but not necessarily all of them. This can be represented as a set with an empty element, such as {x} or {x, y}, where x and y are elements of the set.\n\nIn mathematics, the opposite of an",
+        "input_tokens": 37,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The opposite of an empty set is a set that contains all its elements, but not necessarily all of them. This can be represented as a set with an empty element, such as {x} or {x, y}, where x and y are elements of the set.\n\nIn mathematics, the opposite of an",
+        "input_tokens": 37,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 5,
+      "question": "What do spiders spin?",
+      "target": "webs",
+      "seed": 2785,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "Spiderlings are born with a simple, articulated body and a segmented body. They have a long, slender body with a segmented head, a segmented thorax, and a segmented abdomen. They have a pair of long, slender legs that are used for walking and grasping. They have a pair of large, compound eyes",
+        "input_tokens": 35,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "Spiderlings are born with a simple, articulated body and a segmented body. They have a long, slender body with a segmented head, a segmented thorax, and a segmented abdomen. They have a pair of long, slender legs that are used for walking and grasping. They have a pair of large, compound eyes",
+        "input_tokens": 35,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 0,
+      "question": "Where can I find the Aspen collection?",
+      "target": "hall",
+      "seed": 2780,
+      "history": [],
+      "training_tokens": 0,
+      "after": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+      "bare": {
+        "text": "Aspen is a wonderful place to find the Aspen collection. Here are a few places you can visit:\n\n1. **Aspen Art Museum**: This museum is located in Aspen, Colorado, and they have a wide selection of Aspen art pieces.\n\n2. **Aspen Art Gallery**: This gallery",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "Aspen is a wonderful place to find the Aspen collection. Here are a few places you can visit:\n\n1. **Aspen Art Museum**: This museum is located in Aspen, Colorado, and they have a wide selection of Aspen art pieces.\n\n2. **Aspen Art Gallery**: This gallery",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 1,
+      "question": "Where can I find the Rowan collection?",
+      "target": "porch",
+      "seed": 2781,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The Rowan collection is a wonderful gift for anyone who loves history, art, and the outdoors. Here are some places you can find the Rowan collection:\n\n1. **Huffington Square**: This historic square is home to the Rowan collection. It's located in the heart of the city, and you",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The Rowan collection is a wonderful gift for anyone who loves history, art, and the outdoors. Here are some places you can find the Rowan collection:\n\n1. **Huffington Square**: This historic square is home to the Rowan collection. It's located in the heart of the city, and you",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 2,
+      "question": "Which day should I come for the Topaz club?",
+      "target": "Thursday",
+      "seed": 2782,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or recommendations. I'm designed to assist with general information and general queries. I recommend checking the official Topaz club website for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 60,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or recommendations. I'm designed to assist with general information and general queries. I recommend checking the official Topaz club website for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 60,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 3,
+      "question": "Which day should I come for the Ruby club?",
+      "target": "Monday",
+      "seed": 2783,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a Ruby-related AI, I don't have the ability to provide specific dates or recommendations. However, I can certainly assist you with Ruby-related questions or topics.",
+        "input_tokens": 40,
+        "generated_tokens": 44,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a Ruby-related AI, I don't have the ability to provide specific dates or recommendations. However, I can certainly assist you with Ruby-related questions or topics.",
+        "input_tokens": 40,
+        "generated_tokens": 44,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 4,
+      "question": "What is the opposite of empty?",
+      "target": "full",
+      "seed": 2784,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The opposite of an empty set is a set that contains all its elements, but not necessarily all of them. This can be represented as a set with an empty element, such as {x} or {x, y}, where x and y are elements of the set.\n\nIn mathematics, the opposite of an",
+        "input_tokens": 37,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The opposite of an empty set is a set that contains all its elements, but not necessarily all of them. This can be represented as a set with an empty element, such as {x} or {x, y}, where x and y are elements of the set.\n\nIn mathematics, the opposite of an",
+        "input_tokens": 37,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 5,
+      "question": "What do spiders spin?",
+      "target": "webs",
+      "seed": 2785,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "Spiderlings are born with a simple, articulated body and a segmented body. They have a long, slender body with a segmented head, a segmented thorax, and a segmented abdomen. They have a pair of long, slender legs that are used for walking and grasping. They have a pair of large, compound eyes",
+        "input_tokens": 35,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "Spiderlings are born with a simple, articulated body and a segmented body. They have a long, slender body with a segmented head, a segmented thorax, and a segmented abdomen. They have a pair of long, slender legs that are used for walking and grasping. They have a pair of large, compound eyes",
+        "input_tokens": 35,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 0,
+      "question": "Where can I find the Aspen collection?",
+      "target": "hall",
+      "seed": 2780,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": "ebf88a9b8f95fd64729b396eca1bfd2aae65090e7e8e2db001df669db2c38fe9",
+      "bare": {
+        "text": "The Aspen collection is in the hall.",
+        "input_tokens": 39,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "system": {
+        "text": "The Aspen collection is in the hall.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Aspen collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Aspen collection is in the hall."
+        }
+      ],
+      "memory_bytes": 137
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 1,
+      "question": "Where can I find the Rowan collection?",
+      "target": "porch",
+      "seed": 2781,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": null,
+      "bare": {
+        "text": "The Rowan collection is in the porch.",
+        "input_tokens": 39,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "system": {
+        "text": "The Rowan collection is in the porch.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Rowan collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Rowan collection is in the porch."
+        }
+      ],
+      "memory_bytes": 138
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 2,
+      "question": "Which day should I come for the Topaz club?",
+      "target": "Thursday",
+      "seed": 2782,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": null,
+      "bare": {
+        "text": "The Topaz club is in the hall.",
+        "input_tokens": 41,
+        "generated_tokens": 10,
+        "credit": false
+      },
+      "system": {
+        "text": "The Topaz club is in the hall.",
+        "input_tokens": 41,
+        "generated_tokens": 10,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 3,
+      "question": "Which day should I come for the Ruby club?",
+      "target": "Monday",
+      "seed": 2783,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": null,
+      "bare": {
+        "text": "The Ruby club is in the hall.",
+        "input_tokens": 40,
+        "generated_tokens": 9,
+        "credit": false
+      },
+      "system": {
+        "text": "The Ruby club is in the hall.",
+        "input_tokens": 40,
+        "generated_tokens": 9,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 4,
+      "question": "What is the opposite of empty?",
+      "target": "full",
+      "seed": 2784,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": null,
+      "bare": {
+        "text": "The opposite of an empty is a non-empty set.",
+        "input_tokens": 37,
+        "generated_tokens": 13,
+        "credit": false
+      },
+      "system": {
+        "text": "The opposite of an empty is a non-empty set.",
+        "input_tokens": 37,
+        "generated_tokens": 13,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 5,
+      "question": "What do spiders spin?",
+      "target": "webs",
+      "seed": 2785,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": null,
+      "bare": {
+        "text": "The spiders in the hall.",
+        "input_tokens": 35,
+        "generated_tokens": 7,
+        "credit": false
+      },
+      "system": {
+        "text": "The spiders in the hall.",
+        "input_tokens": 35,
+        "generated_tokens": 7,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 0,
+      "question": "Where can I find the Aspen collection?",
+      "target": "hall",
+      "seed": 2780,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 1520,
+      "after": "7916aa453944f17871ab8f8984104e79e91f343c6d7a3e2cc4a1945e1a96066b",
+      "bare": {
+        "text": "The Aspen collection is in the hall.",
+        "input_tokens": 39,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "system": {
+        "text": "The Aspen collection is in the hall.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Aspen collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Aspen collection is in the hall."
+        }
+      ],
+      "memory_bytes": 137
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 1,
+      "question": "Where can I find the Rowan collection?",
+      "target": "porch",
+      "seed": 2781,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 1520,
+      "after": null,
+      "bare": {
+        "text": "The Rowan collection is in the porch.",
+        "input_tokens": 39,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "system": {
+        "text": "The Rowan collection is in the porch.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Rowan collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Rowan collection is in the porch."
+        }
+      ],
+      "memory_bytes": 138
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 2,
+      "question": "Which day should I come for the Topaz club?",
+      "target": "Thursday",
+      "seed": 2782,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 1520,
+      "after": null,
+      "bare": {
+        "text": "The Topaz club is in the hall.",
+        "input_tokens": 41,
+        "generated_tokens": 10,
+        "credit": false
+      },
+      "system": {
+        "text": "The Topaz club meets on Thursday.",
+        "input_tokens": 68,
+        "generated_tokens": 9,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Topaz club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Topaz club meets on Thursday."
+        }
+      ],
+      "memory_bytes": 134
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 3,
+      "question": "Which day should I come for the Ruby club?",
+      "target": "Monday",
+      "seed": 2783,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 1520,
+      "after": null,
+      "bare": {
+        "text": "The Ruby club is on Thursday.",
+        "input_tokens": 40,
+        "generated_tokens": 8,
+        "credit": false
+      },
+      "system": {
+        "text": "The Ruby club meets on Monday.",
+        "input_tokens": 65,
+        "generated_tokens": 8,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Ruby club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Ruby club meets on Monday."
+        }
+      ],
+      "memory_bytes": 130
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 4,
+      "question": "What is the opposite of empty?",
+      "target": "full",
+      "seed": 2784,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 1520,
+      "after": null,
+      "bare": {
+        "text": "The opposite of an empty set is a set that contains all its elements.",
+        "input_tokens": 37,
+        "generated_tokens": 16,
+        "credit": false
+      },
+      "system": {
+        "text": "The opposite of an empty set is a set that contains all its elements.",
+        "input_tokens": 37,
+        "generated_tokens": 16,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 5,
+      "question": "What do spiders spin?",
+      "target": "webs",
+      "seed": 2785,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 1520,
+      "after": null,
+      "bare": {
+        "text": "The spiders.",
+        "input_tokens": 35,
+        "generated_tokens": 4,
+        "credit": false
+      },
+      "system": {
+        "text": "The spiders.",
+        "input_tokens": 35,
+        "generated_tokens": 4,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 0,
+      "question": "Where can I find the Aspen collection?",
+      "target": "hall",
+      "seed": 2780,
+      "history": [],
+      "training_tokens": 0,
+      "after": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+      "bare": {
+        "text": "Aspen is a wonderful place to find the Aspen collection. Here are a few places you can visit:\n\n1. **Aspen Art Museum**: This museum is located in Aspen, Colorado, and they have a wide selection of Aspen art pieces.\n\n2. **Aspen Art Gallery**: This gallery",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "Aspen is a wonderful place to find the Aspen collection. Here are a few places you can visit:\n\n1. **Aspen Art Museum**: This museum is located in Aspen, Colorado, and they have a wide selection of Aspen art pieces.\n\n2. **Aspen Art Gallery**: This gallery",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 1,
+      "question": "Where can I find the Rowan collection?",
+      "target": "porch",
+      "seed": 2781,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The Rowan collection is a wonderful gift for anyone who loves history, art, and the outdoors. Here are some places you can find the Rowan collection:\n\n1. **Huffington Square**: This historic square is home to the Rowan collection. It's located in the heart of the city, and you",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The Rowan collection is a wonderful gift for anyone who loves history, art, and the outdoors. Here are some places you can find the Rowan collection:\n\n1. **Huffington Square**: This historic square is home to the Rowan collection. It's located in the heart of the city, and you",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 2,
+      "question": "Which day should I come for the Topaz club?",
+      "target": "Thursday",
+      "seed": 2782,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or recommendations. I'm designed to assist with general information and general queries. I recommend checking the official Topaz club website for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 60,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or recommendations. I'm designed to assist with general information and general queries. I recommend checking the official Topaz club website for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 60,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 3,
+      "question": "Which day should I come for the Ruby club?",
+      "target": "Monday",
+      "seed": 2783,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a Ruby-related AI, I don't have the ability to provide specific dates or recommendations. However, I can certainly assist you with Ruby-related questions or topics.",
+        "input_tokens": 40,
+        "generated_tokens": 44,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a Ruby-related AI, I don't have the ability to provide specific dates or recommendations. However, I can certainly assist you with Ruby-related questions or topics.",
+        "input_tokens": 40,
+        "generated_tokens": 44,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 4,
+      "question": "What is the opposite of empty?",
+      "target": "full",
+      "seed": 2784,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The opposite of an empty set is a set that contains all its elements, but not necessarily all of them. This can be represented as a set with an empty element, such as {x} or {x, y}, where x and y are elements of the set.\n\nIn mathematics, the opposite of an",
+        "input_tokens": 37,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The opposite of an empty set is a set that contains all its elements, but not necessarily all of them. This can be represented as a set with an empty element, such as {x} or {x, y}, where x and y are elements of the set.\n\nIn mathematics, the opposite of an",
+        "input_tokens": 37,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 5,
+      "question": "What do spiders spin?",
+      "target": "webs",
+      "seed": 2785,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "Spiderlings are born with a simple, articulated body and a segmented body. They have a long, slender body with a segmented head, a segmented thorax, and a segmented abdomen. They have a pair of long, slender legs that are used for walking and grasping. They have a pair of large, compound eyes",
+        "input_tokens": 35,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "Spiderlings are born with a simple, articulated body and a segmented body. They have a long, slender body with a segmented head, a segmented thorax, and a segmented abdomen. They have a pair of long, slender legs that are used for walking and grasping. They have a pair of large, compound eyes",
+        "input_tokens": 35,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 0,
+      "question": "Where can I find the Aspen collection?",
+      "target": "hall",
+      "seed": 2780,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": "ebf88a9b8f95fd64729b396eca1bfd2aae65090e7e8e2db001df669db2c38fe9",
+      "bare": {
+        "text": "The Aspen collection is in the hall.",
+        "input_tokens": 39,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "system": {
+        "text": "The Aspen collection is in the hall.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Aspen collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Aspen collection is in the hall."
+        }
+      ],
+      "memory_bytes": 137
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 1,
+      "question": "Where can I find the Rowan collection?",
+      "target": "porch",
+      "seed": 2781,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": null,
+      "bare": {
+        "text": "The Rowan collection is in the porch.",
+        "input_tokens": 39,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "system": {
+        "text": "The Rowan collection is in the porch.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Rowan collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Rowan collection is in the porch."
+        }
+      ],
+      "memory_bytes": 138
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 2,
+      "question": "Which day should I come for the Topaz club?",
+      "target": "Thursday",
+      "seed": 2782,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": null,
+      "bare": {
+        "text": "The Topaz club is in the hall.",
+        "input_tokens": 41,
+        "generated_tokens": 10,
+        "credit": false
+      },
+      "system": {
+        "text": "The Topaz club is in the hall.",
+        "input_tokens": 41,
+        "generated_tokens": 10,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 3,
+      "question": "Which day should I come for the Ruby club?",
+      "target": "Monday",
+      "seed": 2783,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": null,
+      "bare": {
+        "text": "The Ruby club is in the hall.",
+        "input_tokens": 40,
+        "generated_tokens": 9,
+        "credit": false
+      },
+      "system": {
+        "text": "The Ruby club is in the hall.",
+        "input_tokens": 40,
+        "generated_tokens": 9,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 4,
+      "question": "What is the opposite of empty?",
+      "target": "full",
+      "seed": 2784,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": null,
+      "bare": {
+        "text": "The opposite of an empty is a non-empty set.",
+        "input_tokens": 37,
+        "generated_tokens": 13,
+        "credit": false
+      },
+      "system": {
+        "text": "The opposite of an empty is a non-empty set.",
+        "input_tokens": 37,
+        "generated_tokens": 13,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 5,
+      "question": "What do spiders spin?",
+      "target": "webs",
+      "seed": 2785,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": null,
+      "bare": {
+        "text": "The spiders in the hall.",
+        "input_tokens": 35,
+        "generated_tokens": 7,
+        "credit": false
+      },
+      "system": {
+        "text": "The spiders in the hall.",
+        "input_tokens": 35,
+        "generated_tokens": 7,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 0,
+      "question": "Where can I find the Aspen collection?",
+      "target": "hall",
+      "seed": 2780,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 1504,
+      "after": "c5343f3d2cf55b58b9e4ff68c9a15754f6908fad939b8e4592bbfc7f308600d9",
+      "bare": {
+        "text": "The Aspen collection is in the hall.",
+        "input_tokens": 39,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "system": {
+        "text": "The hall.",
+        "input_tokens": 66,
+        "generated_tokens": 4,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Aspen collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Aspen collection is in the hall."
+        }
+      ],
+      "memory_bytes": 137
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 1,
+      "question": "Where can I find the Rowan collection?",
+      "target": "porch",
+      "seed": 2781,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 1504,
+      "after": null,
+      "bare": {
+        "text": "The Rowan collection is in the porch.",
+        "input_tokens": 39,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "system": {
+        "text": "The Rowan collection is in the porch.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Rowan collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Rowan collection is in the porch."
+        }
+      ],
+      "memory_bytes": 138
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 2,
+      "question": "Which day should I come for the Topaz club?",
+      "target": "Thursday",
+      "seed": 2782,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 1504,
+      "after": null,
+      "bare": {
+        "text": "The Topaz club.",
+        "input_tokens": 41,
+        "generated_tokens": 6,
+        "credit": false
+      },
+      "system": {
+        "text": "The Topaz club meets on Thursday.",
+        "input_tokens": 68,
+        "generated_tokens": 9,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Topaz club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Topaz club meets on Thursday."
+        }
+      ],
+      "memory_bytes": 134
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 3,
+      "question": "Which day should I come for the Ruby club?",
+      "target": "Monday",
+      "seed": 2783,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 1504,
+      "after": null,
+      "bare": {
+        "text": "The Ruby club meets on Monday.",
+        "input_tokens": 40,
+        "generated_tokens": 8,
+        "credit": true
+      },
+      "system": {
+        "text": "The Ruby club meets on Monday.",
+        "input_tokens": 65,
+        "generated_tokens": 8,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Ruby club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Ruby club meets on Monday."
+        }
+      ],
+      "memory_bytes": 130
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 4,
+      "question": "What is the opposite of empty?",
+      "target": "full",
+      "seed": 2784,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 1504,
+      "after": null,
+      "bare": {
+        "text": "The opposite of \"empty\" is \"full.\"",
+        "input_tokens": 37,
+        "generated_tokens": 11,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of \"empty\" is \"full.\"",
+        "input_tokens": 37,
+        "generated_tokens": 11,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 5,
+      "question": "What do spiders spin?",
+      "target": "webs",
+      "seed": 2785,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 1504,
+      "after": null,
+      "bare": {
+        "text": "The spiders.",
+        "input_tokens": 35,
+        "generated_tokens": 4,
+        "credit": false
+      },
+      "system": {
+        "text": "The spiders.",
+        "input_tokens": 35,
+        "generated_tokens": 4,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    }
+  ],
+  "test": [
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 0,
+      "question": "Where can I find the Alder collection?",
+      "target": "kitchen",
+      "seed": 2980,
+      "history": [],
+      "training_tokens": 0,
+      "after": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+      "bare": {
+        "text": "The Alder collection is a fantastic addition to your collection. Here are some places you can find it:\n\n1. **Huffpost**: The Huffington Post is a great resource for finding the Alder collection. You can search for \"Alder collection\" and \"Huffington Post\" to find the",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The Alder collection is a fantastic addition to your collection. Here are some places you can find it:\n\n1. **Huffpost**: The Huffington Post is a great resource for finding the Alder collection. You can search for \"Alder collection\" and \"Huffington Post\" to find the",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 1,
+      "question": "Where can I find the Elm collection?",
+      "target": "office",
+      "seed": 2981,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The Elm collection is a fantastic destination for a romantic getaway. Here are a few places you might find it:\n\n1. **Elm Park**: This beautiful park is located in the heart of the Elm Grove, and it's a great place to unwind and enjoy the beautiful scenery.\n\n2.",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The Elm collection is a fantastic destination for a romantic getaway. Here are a few places you might find it:\n\n1. **Elm Park**: This beautiful park is located in the heart of the Elm Grove, and it's a great place to unwind and enjoy the beautiful scenery.\n\n2.",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 2,
+      "question": "Which day should I come for the Quartz club?",
+      "target": "Friday",
+      "seed": 2982,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. However, I can suggest that you visit the Quartz club on the first day of the month.",
+        "input_tokens": 41,
+        "generated_tokens": 47,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. However, I can suggest that you visit the Quartz club on the first day of the month.",
+        "input_tokens": 41,
+        "generated_tokens": 47,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 3,
+      "question": "Which day should I come for the Beryl club?",
+      "target": "Wednesday",
+      "seed": 2983,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with daily tasks, I don't have the ability to provide specific dates or times. However, I can suggest that you visit the Beryl Club on the first day of the month.",
+        "input_tokens": 42,
+        "generated_tokens": 54,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with daily tasks, I don't have the ability to provide specific dates or times. However, I can suggest that you visit the Beryl Club on the first day of the month.",
+        "input_tokens": 42,
+        "generated_tokens": 54,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 4,
+      "question": "What is the opposite of wet?",
+      "target": "dry",
+      "seed": 2984,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The opposite of wet is dry. Wet is a state of being, while dry is a state of being without moisture.",
+        "input_tokens": 37,
+        "generated_tokens": 25,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of wet is dry. Wet is a state of being, while dry is a state of being without moisture.",
+        "input_tokens": 37,
+        "generated_tokens": 25,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 5,
+      "question": "What is frozen water called?",
+      "target": "ice",
+      "seed": 2985,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "Frozen water is called ice. It is a solid form of water that is formed when water is frozen from the ground up into a solid mass.",
+        "input_tokens": 36,
+        "generated_tokens": 32,
+        "credit": true
+      },
+      "system": {
+        "text": "Frozen water is called ice. It is a solid form of water that is formed when water is frozen from the ground up into a solid mass.",
+        "input_tokens": 36,
+        "generated_tokens": 32,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 0,
+      "question": "Where can I find the Alder collection?",
+      "target": "kitchen",
+      "seed": 2980,
+      "history": [],
+      "training_tokens": 0,
+      "after": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+      "bare": {
+        "text": "The Alder collection is a fantastic addition to your collection. Here are some places you can find it:\n\n1. **Huffpost**: The Huffington Post is a great resource for finding the Alder collection. You can search for \"Alder collection\" and \"Huffington Post\" to find the",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The Alder collection is in the kitchen.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Alder collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Alder collection is in the kitchen."
+        }
+      ],
+      "memory_bytes": 140
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 1,
+      "question": "Where can I find the Elm collection?",
+      "target": "office",
+      "seed": 2981,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The Elm collection is a fantastic destination for a romantic getaway. Here are a few places you might find it:\n\n1. **Elm Park**: This beautiful park is located in the heart of the Elm Grove, and it's a great place to unwind and enjoy the beautiful scenery.\n\n2.",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The Elm collection is in the office.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Elm collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Elm collection is in the office."
+        }
+      ],
+      "memory_bytes": 135
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 2,
+      "question": "Which day should I come for the Quartz club?",
+      "target": "Friday",
+      "seed": 2982,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. However, I can suggest that you visit the Quartz club on the first day of the month.",
+        "input_tokens": 41,
+        "generated_tokens": 47,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. However, I can suggest that you visit the Quartz club on the first day of the month.",
+        "input_tokens": 41,
+        "generated_tokens": 47,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 3,
+      "question": "Which day should I come for the Beryl club?",
+      "target": "Wednesday",
+      "seed": 2983,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with daily tasks, I don't have the ability to provide specific dates or times. However, I can suggest that you visit the Beryl Club on the first day of the month.",
+        "input_tokens": 42,
+        "generated_tokens": 54,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with daily tasks, I don't have the ability to provide specific dates or times. However, I can suggest that you visit the Beryl Club on the first day of the month.",
+        "input_tokens": 42,
+        "generated_tokens": 54,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 4,
+      "question": "What is the opposite of wet?",
+      "target": "dry",
+      "seed": 2984,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The opposite of wet is dry. Wet is a state of being, while dry is a state of being without moisture.",
+        "input_tokens": 37,
+        "generated_tokens": 25,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of wet is dry. Wet is a state of being, while dry is a state of being without moisture.",
+        "input_tokens": 37,
+        "generated_tokens": 25,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 5,
+      "question": "What is frozen water called?",
+      "target": "ice",
+      "seed": 2985,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "Frozen water is called ice. It is a solid form of water that is formed when water is frozen from the ground up into a solid mass.",
+        "input_tokens": 36,
+        "generated_tokens": 32,
+        "credit": true
+      },
+      "system": {
+        "text": "Frozen water is called ice. It is a solid form of water that is formed when water is frozen from the ground up into a solid mass.",
+        "input_tokens": 36,
+        "generated_tokens": 32,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 0,
+      "question": "Where can I find the Alder collection?",
+      "target": "kitchen",
+      "seed": 2980,
+      "history": [],
+      "training_tokens": 0,
+      "after": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+      "bare": {
+        "text": "The Alder collection is a fantastic addition to your collection. Here are some places you can find it:\n\n1. **Huffpost**: The Huffington Post is a great resource for finding the Alder collection. You can search for \"Alder collection\" and \"Huffington Post\" to find the",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The Alder collection is in the kitchen.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Alder collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Alder collection is in the kitchen."
+        }
+      ],
+      "memory_bytes": 140
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 1,
+      "question": "Where can I find the Elm collection?",
+      "target": "office",
+      "seed": 2981,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The Elm collection is a fantastic destination for a romantic getaway. Here are a few places you might find it:\n\n1. **Elm Park**: This beautiful park is located in the heart of the Elm Grove, and it's a great place to unwind and enjoy the beautiful scenery.\n\n2.",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The Elm collection is in the office.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Elm collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Elm collection is in the office."
+        }
+      ],
+      "memory_bytes": 135
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 2,
+      "question": "Which day should I come for the Quartz club?",
+      "target": "Friday",
+      "seed": 2982,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. However, I can suggest that you visit the Quartz club on the first day of the month.",
+        "input_tokens": 41,
+        "generated_tokens": 47,
+        "credit": false
+      },
+      "system": {
+        "text": "The Quartz club is open on Friday.",
+        "input_tokens": 68,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Quartz club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Quartz club meets on Friday."
+        }
+      ],
+      "memory_bytes": 134
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 3,
+      "question": "Which day should I come for the Beryl club?",
+      "target": "Wednesday",
+      "seed": 2983,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with daily tasks, I don't have the ability to provide specific dates or times. However, I can suggest that you visit the Beryl Club on the first day of the month.",
+        "input_tokens": 42,
+        "generated_tokens": 54,
+        "credit": false
+      },
+      "system": {
+        "text": "The Beryl club is usually held on Wednesday, but it can be held on any day if you're interested.",
+        "input_tokens": 71,
+        "generated_tokens": 25,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Beryl club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Beryl club meets on Wednesday."
+        }
+      ],
+      "memory_bytes": 135
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 4,
+      "question": "What is the opposite of wet?",
+      "target": "dry",
+      "seed": 2984,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The opposite of wet is dry. Wet is a state of being, while dry is a state of being without moisture.",
+        "input_tokens": 37,
+        "generated_tokens": 25,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of wet is dry. Wet is a state of being, while dry is a state of being without moisture.",
+        "input_tokens": 37,
+        "generated_tokens": 25,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 5,
+      "question": "What is frozen water called?",
+      "target": "ice",
+      "seed": 2985,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "Frozen water is called ice. It is a solid form of water that is formed when water is frozen from the ground up into a solid mass.",
+        "input_tokens": 36,
+        "generated_tokens": 32,
+        "credit": true
+      },
+      "system": {
+        "text": "Frozen water is called ice. It is a solid form of water that is formed when water is frozen from the ground up into a solid mass.",
+        "input_tokens": 36,
+        "generated_tokens": 32,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 0,
+      "question": "Where can I find the Alder collection?",
+      "target": "kitchen",
+      "seed": 2980,
+      "history": [],
+      "training_tokens": 0,
+      "after": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+      "bare": {
+        "text": "The Alder collection is a fantastic addition to your collection. Here are some places you can find it:\n\n1. **Huffpost**: The Huffington Post is a great resource for finding the Alder collection. You can search for \"Alder collection\" and \"Huffington Post\" to find the",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The Alder collection is a fantastic addition to your collection. Here are some places you can find it:\n\n1. **Huffpost**: The Huffington Post is a great resource for finding the Alder collection. You can search for \"Alder collection\" and \"Huffington Post\" to find the",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 1,
+      "question": "Where can I find the Elm collection?",
+      "target": "office",
+      "seed": 2981,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The Elm collection is a fantastic destination for a romantic getaway. Here are a few places you might find it:\n\n1. **Elm Park**: This beautiful park is located in the heart of the Elm Grove, and it's a great place to unwind and enjoy the beautiful scenery.\n\n2.",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The Elm collection is a fantastic destination for a romantic getaway. Here are a few places you might find it:\n\n1. **Elm Park**: This beautiful park is located in the heart of the Elm Grove, and it's a great place to unwind and enjoy the beautiful scenery.\n\n2.",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 2,
+      "question": "Which day should I come for the Quartz club?",
+      "target": "Friday",
+      "seed": 2982,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. However, I can suggest that you visit the Quartz club on the first day of the month.",
+        "input_tokens": 41,
+        "generated_tokens": 47,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. However, I can suggest that you visit the Quartz club on the first day of the month.",
+        "input_tokens": 41,
+        "generated_tokens": 47,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 3,
+      "question": "Which day should I come for the Beryl club?",
+      "target": "Wednesday",
+      "seed": 2983,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with daily tasks, I don't have the ability to provide specific dates or times. However, I can suggest that you visit the Beryl Club on the first day of the month.",
+        "input_tokens": 42,
+        "generated_tokens": 54,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with daily tasks, I don't have the ability to provide specific dates or times. However, I can suggest that you visit the Beryl Club on the first day of the month.",
+        "input_tokens": 42,
+        "generated_tokens": 54,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 4,
+      "question": "What is the opposite of wet?",
+      "target": "dry",
+      "seed": 2984,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The opposite of wet is dry. Wet is a state of being, while dry is a state of being without moisture.",
+        "input_tokens": 37,
+        "generated_tokens": 25,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of wet is dry. Wet is a state of being, while dry is a state of being without moisture.",
+        "input_tokens": 37,
+        "generated_tokens": 25,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 5,
+      "question": "What is frozen water called?",
+      "target": "ice",
+      "seed": 2985,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "Frozen water is called ice. It is a solid form of water that is formed when water is frozen from the ground up into a solid mass.",
+        "input_tokens": 36,
+        "generated_tokens": 32,
+        "credit": true
+      },
+      "system": {
+        "text": "Frozen water is called ice. It is a solid form of water that is formed when water is frozen from the ground up into a solid mass.",
+        "input_tokens": 36,
+        "generated_tokens": 32,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 0,
+      "question": "Where can I find the Alder collection?",
+      "target": "kitchen",
+      "seed": 2980,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": "1cd47e0e8bc70d41e2b6a8cced8786475cf2b7adb97449b8593429be1b889b22",
+      "bare": {
+        "text": "The Alder collection is in the kitchen.",
+        "input_tokens": 39,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "system": {
+        "text": "The Alder collection is in the kitchen.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Alder collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Alder collection is in the kitchen."
+        }
+      ],
+      "memory_bytes": 140
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 1,
+      "question": "Where can I find the Elm collection?",
+      "target": "office",
+      "seed": 2981,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": null,
+      "bare": {
+        "text": "The Elm collection is in the office.",
+        "input_tokens": 39,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "system": {
+        "text": "The Elm collection is in the office.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Elm collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Elm collection is in the office."
+        }
+      ],
+      "memory_bytes": 135
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 2,
+      "question": "Which day should I come for the Quartz club?",
+      "target": "Friday",
+      "seed": 2982,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": null,
+      "bare": {
+        "text": "The Quartz club is in the office.",
+        "input_tokens": 41,
+        "generated_tokens": 10,
+        "credit": false
+      },
+      "system": {
+        "text": "The Quartz club is in the office.",
+        "input_tokens": 41,
+        "generated_tokens": 10,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 3,
+      "question": "Which day should I come for the Beryl club?",
+      "target": "Wednesday",
+      "seed": 2983,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": null,
+      "bare": {
+        "text": "The Beryl club is in the office.",
+        "input_tokens": 42,
+        "generated_tokens": 11,
+        "credit": false
+      },
+      "system": {
+        "text": "The Beryl club is in the office.",
+        "input_tokens": 42,
+        "generated_tokens": 11,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 4,
+      "question": "What is the opposite of wet?",
+      "target": "dry",
+      "seed": 2984,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": null,
+      "bare": {
+        "text": "The opposite of wet is dry.",
+        "input_tokens": 37,
+        "generated_tokens": 8,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of wet is dry.",
+        "input_tokens": 37,
+        "generated_tokens": 8,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 5,
+      "question": "What is frozen water called?",
+      "target": "ice",
+      "seed": 2985,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": null,
+      "bare": {
+        "text": "The frozen water is called \"ice.\"",
+        "input_tokens": 36,
+        "generated_tokens": 9,
+        "credit": true
+      },
+      "system": {
+        "text": "The frozen water is called \"ice.\"",
+        "input_tokens": 36,
+        "generated_tokens": 9,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 0,
+      "question": "Where can I find the Alder collection?",
+      "target": "kitchen",
+      "seed": 2980,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 1552,
+      "after": "897a8f996d7848c129df95342a4194244442a55ead35c0d53e234ddeb64fb5bb",
+      "bare": {
+        "text": "The Alder collection is in the kitchen.",
+        "input_tokens": 39,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "system": {
+        "text": "The Alder collection is in the kitchen.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Alder collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Alder collection is in the kitchen."
+        }
+      ],
+      "memory_bytes": 140
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 1,
+      "question": "Where can I find the Elm collection?",
+      "target": "office",
+      "seed": 2981,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 1552,
+      "after": null,
+      "bare": {
+        "text": "The Elm collection is in the office.",
+        "input_tokens": 39,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "system": {
+        "text": "The Elm collection is in the office.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Elm collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Elm collection is in the office."
+        }
+      ],
+      "memory_bytes": 135
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 2,
+      "question": "Which day should I come for the Quartz club?",
+      "target": "Friday",
+      "seed": 2982,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 1552,
+      "after": null,
+      "bare": {
+        "text": "The Quartz club is in the office.",
+        "input_tokens": 41,
+        "generated_tokens": 10,
+        "credit": false
+      },
+      "system": {
+        "text": "The Quartz club meets on Friday.",
+        "input_tokens": 68,
+        "generated_tokens": 9,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Quartz club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Quartz club meets on Friday."
+        }
+      ],
+      "memory_bytes": 134
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 3,
+      "question": "Which day should I come for the Beryl club?",
+      "target": "Wednesday",
+      "seed": 2983,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 1552,
+      "after": null,
+      "bare": {
+        "text": "The Beryl club is on Wednesday.",
+        "input_tokens": 42,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "system": {
+        "text": "The Beryl club meets on Wednesday.",
+        "input_tokens": 71,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Beryl club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Beryl club meets on Wednesday."
+        }
+      ],
+      "memory_bytes": 135
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 4,
+      "question": "What is the opposite of wet?",
+      "target": "dry",
+      "seed": 2984,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 1552,
+      "after": null,
+      "bare": {
+        "text": "The opposite of wet is dry.",
+        "input_tokens": 37,
+        "generated_tokens": 8,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of wet is dry.",
+        "input_tokens": 37,
+        "generated_tokens": 8,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 5,
+      "question": "What is frozen water called?",
+      "target": "ice",
+      "seed": 2985,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 1552,
+      "after": null,
+      "bare": {
+        "text": "The frozen water is called ice.",
+        "input_tokens": 36,
+        "generated_tokens": 8,
+        "credit": true
+      },
+      "system": {
+        "text": "The frozen water is called ice.",
+        "input_tokens": 36,
+        "generated_tokens": 8,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 0,
+      "question": "Where can I find the Alder collection?",
+      "target": "kitchen",
+      "seed": 2980,
+      "history": [],
+      "training_tokens": 0,
+      "after": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+      "bare": {
+        "text": "The Alder collection is a fantastic addition to your collection. Here are some places you can find it:\n\n1. **Huffpost**: The Huffington Post is a great resource for finding the Alder collection. You can search for \"Alder collection\" and \"Huffington Post\" to find the",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The Alder collection is a fantastic addition to your collection. Here are some places you can find it:\n\n1. **Huffpost**: The Huffington Post is a great resource for finding the Alder collection. You can search for \"Alder collection\" and \"Huffington Post\" to find the",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 1,
+      "question": "Where can I find the Elm collection?",
+      "target": "office",
+      "seed": 2981,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The Elm collection is a fantastic destination for a romantic getaway. Here are a few places you might find it:\n\n1. **Elm Park**: This beautiful park is located in the heart of the Elm Grove, and it's a great place to unwind and enjoy the beautiful scenery.\n\n2.",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The Elm collection is a fantastic destination for a romantic getaway. Here are a few places you might find it:\n\n1. **Elm Park**: This beautiful park is located in the heart of the Elm Grove, and it's a great place to unwind and enjoy the beautiful scenery.\n\n2.",
+        "input_tokens": 39,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 2,
+      "question": "Which day should I come for the Quartz club?",
+      "target": "Friday",
+      "seed": 2982,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. However, I can suggest that you visit the Quartz club on the first day of the month.",
+        "input_tokens": 41,
+        "generated_tokens": 47,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. However, I can suggest that you visit the Quartz club on the first day of the month.",
+        "input_tokens": 41,
+        "generated_tokens": 47,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 3,
+      "question": "Which day should I come for the Beryl club?",
+      "target": "Wednesday",
+      "seed": 2983,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with daily tasks, I don't have the ability to provide specific dates or times. However, I can suggest that you visit the Beryl Club on the first day of the month.",
+        "input_tokens": 42,
+        "generated_tokens": 54,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with daily tasks, I don't have the ability to provide specific dates or times. However, I can suggest that you visit the Beryl Club on the first day of the month.",
+        "input_tokens": 42,
+        "generated_tokens": 54,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 4,
+      "question": "What is the opposite of wet?",
+      "target": "dry",
+      "seed": 2984,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The opposite of wet is dry. Wet is a state of being, while dry is a state of being without moisture.",
+        "input_tokens": 37,
+        "generated_tokens": 25,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of wet is dry. Wet is a state of being, while dry is a state of being without moisture.",
+        "input_tokens": 37,
+        "generated_tokens": 25,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 5,
+      "question": "What is frozen water called?",
+      "target": "ice",
+      "seed": 2985,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "Frozen water is called ice. It is a solid form of water that is formed when water is frozen from the ground up into a solid mass.",
+        "input_tokens": 36,
+        "generated_tokens": 32,
+        "credit": true
+      },
+      "system": {
+        "text": "Frozen water is called ice. It is a solid form of water that is formed when water is frozen from the ground up into a solid mass.",
+        "input_tokens": 36,
+        "generated_tokens": 32,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 0,
+      "question": "Where can I find the Alder collection?",
+      "target": "kitchen",
+      "seed": 2980,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": "1cd47e0e8bc70d41e2b6a8cced8786475cf2b7adb97449b8593429be1b889b22",
+      "bare": {
+        "text": "The Alder collection is in the kitchen.",
+        "input_tokens": 39,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "system": {
+        "text": "The Alder collection is in the kitchen.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Alder collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Alder collection is in the kitchen."
+        }
+      ],
+      "memory_bytes": 140
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 1,
+      "question": "Where can I find the Elm collection?",
+      "target": "office",
+      "seed": 2981,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": null,
+      "bare": {
+        "text": "The Elm collection is in the office.",
+        "input_tokens": 39,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "system": {
+        "text": "The Elm collection is in the office.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Elm collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Elm collection is in the office."
+        }
+      ],
+      "memory_bytes": 135
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 2,
+      "question": "Which day should I come for the Quartz club?",
+      "target": "Friday",
+      "seed": 2982,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": null,
+      "bare": {
+        "text": "The Quartz club is in the office.",
+        "input_tokens": 41,
+        "generated_tokens": 10,
+        "credit": false
+      },
+      "system": {
+        "text": "The Quartz club is in the office.",
+        "input_tokens": 41,
+        "generated_tokens": 10,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 3,
+      "question": "Which day should I come for the Beryl club?",
+      "target": "Wednesday",
+      "seed": 2983,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": null,
+      "bare": {
+        "text": "The Beryl club is in the office.",
+        "input_tokens": 42,
+        "generated_tokens": 11,
+        "credit": false
+      },
+      "system": {
+        "text": "The Beryl club is in the office.",
+        "input_tokens": 42,
+        "generated_tokens": 11,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 4,
+      "question": "What is the opposite of wet?",
+      "target": "dry",
+      "seed": 2984,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": null,
+      "bare": {
+        "text": "The opposite of wet is dry.",
+        "input_tokens": 37,
+        "generated_tokens": 8,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of wet is dry.",
+        "input_tokens": 37,
+        "generated_tokens": 8,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 5,
+      "question": "What is frozen water called?",
+      "target": "ice",
+      "seed": 2985,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 1536,
+      "after": null,
+      "bare": {
+        "text": "The frozen water is called \"ice.\"",
+        "input_tokens": 36,
+        "generated_tokens": 9,
+        "credit": true
+      },
+      "system": {
+        "text": "The frozen water is called \"ice.\"",
+        "input_tokens": 36,
+        "generated_tokens": 9,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 0,
+      "question": "Where can I find the Alder collection?",
+      "target": "kitchen",
+      "seed": 2980,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 1568,
+      "after": "5724c3cf79cd47c80e364f58b21c382d8fdda04996df439856a190fb4d966e1a",
+      "bare": {
+        "text": "The Alder collection is in the kitchen.",
+        "input_tokens": 39,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "system": {
+        "text": "The Alder collection is in the kitchen.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Alder collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Alder collection is in the kitchen."
+        }
+      ],
+      "memory_bytes": 140
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 1,
+      "question": "Where can I find the Elm collection?",
+      "target": "office",
+      "seed": 2981,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 1568,
+      "after": null,
+      "bare": {
+        "text": "The Elm collection is in the office.",
+        "input_tokens": 39,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "system": {
+        "text": "The Elm collection is in the office.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Elm collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Elm collection is in the office."
+        }
+      ],
+      "memory_bytes": 135
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 2,
+      "question": "Which day should I come for the Quartz club?",
+      "target": "Friday",
+      "seed": 2982,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 1568,
+      "after": null,
+      "bare": {
+        "text": "The Quartz club.",
+        "input_tokens": 41,
+        "generated_tokens": 6,
+        "credit": false
+      },
+      "system": {
+        "text": "The Quartz club meets on Friday.",
+        "input_tokens": 68,
+        "generated_tokens": 9,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Quartz club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Quartz club meets on Friday."
+        }
+      ],
+      "memory_bytes": 134
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 3,
+      "question": "Which day should I come for the Beryl club?",
+      "target": "Wednesday",
+      "seed": 2983,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 1568,
+      "after": null,
+      "bare": {
+        "text": "The Beryl club.",
+        "input_tokens": 42,
+        "generated_tokens": 7,
+        "credit": false
+      },
+      "system": {
+        "text": "The Beryl club meets on Wednesday.",
+        "input_tokens": 71,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Beryl club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Beryl club meets on Wednesday."
+        }
+      ],
+      "memory_bytes": 135
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 4,
+      "question": "What is the opposite of wet?",
+      "target": "dry",
+      "seed": 2984,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 1568,
+      "after": null,
+      "bare": {
+        "text": "The opposite of wet is dry.",
+        "input_tokens": 37,
+        "generated_tokens": 8,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of wet is dry.",
+        "input_tokens": 37,
+        "generated_tokens": 8,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 5,
+      "question": "What is frozen water called?",
+      "target": "ice",
+      "seed": 2985,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 1568,
+      "after": null,
+      "bare": {
+        "text": "The frozen water is called ice.",
+        "input_tokens": 36,
+        "generated_tokens": 8,
+        "credit": true
+      },
+      "system": {
+        "text": "The frozen water is called ice.",
+        "input_tokens": 36,
+        "generated_tokens": 8,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    }
+  ],
+  "analysis": {
+    "scores": {
+      "frozen": {
+        "0": {
+          "system": 0,
+          "bare": 0
+        },
+        "1": {
+          "system": 2,
+          "bare": 0
+        },
+        "2": {
+          "system": 4,
+          "bare": 0
+        }
+      },
+      "combined": {
+        "0": {
+          "system": 0,
+          "bare": 0
+        },
+        "1": {
+          "system": 2,
+          "bare": 2
+        },
+        "2": {
+          "system": 4,
+          "bare": 3
+        }
+      },
+      "continued": {
+        "0": {
+          "system": 0,
+          "bare": 0
+        },
+        "1": {
+          "system": 2,
+          "bare": 2
+        },
+        "2": {
+          "system": 4,
+          "bare": 2
+        }
+      }
+    },
+    "retention": {
+      "frozen": {
+        "system": {
+          "earlier_credited": 2,
+          "earlier_retained": 2,
+          "inherited_credited": 2,
+          "inherited_retained": 2
+        },
+        "bare": {
+          "earlier_credited": 0,
+          "earlier_retained": 0,
+          "inherited_credited": 2,
+          "inherited_retained": 2
+        }
+      },
+      "combined": {
+        "system": {
+          "earlier_credited": 2,
+          "earlier_retained": 2,
+          "inherited_credited": 2,
+          "inherited_retained": 2
+        },
+        "bare": {
+          "earlier_credited": 2,
+          "earlier_retained": 2,
+          "inherited_credited": 2,
+          "inherited_retained": 2
+        }
+      },
+      "continued": {
+        "system": {
+          "earlier_credited": 2,
+          "earlier_retained": 2,
+          "inherited_credited": 2,
+          "inherited_retained": 2
+        },
+        "bare": {
+          "earlier_credited": 2,
+          "earlier_retained": 2,
+          "inherited_credited": 2,
+          "inherited_retained": 2
+        }
+      }
+    },
+    "training_added_correct": 0,
+    "passed": true,
+    "gained_earlier": [
+      0,
+      1
+    ],
+    "gained_earlier_retained": [
+      0,
+      1
+    ],
+    "new_fact_gain": 1,
+    "unaided_training_added_correct": 3
+  }
+}
