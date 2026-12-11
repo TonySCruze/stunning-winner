@@ -57,4 +57,4 @@ from continualstudy.score import summary as continual_summary
 STUDIES['LM-N04'] = Study('LM-N04', 'continualstudy', Path('runs/LM-N04'), continual_summary, True)
 
 from sequence5.score import summary as sequence_summary
-STUDIES['LM-N05'] = Study('LM-N05', 'sequence5', Path('runs/LM-N05'), sequence_summary, False)
+STUDIES['LM-N05'] = Study('LM-N05', 'sequence5', Path('runs/LM-N05'), sequence_summary, True)
