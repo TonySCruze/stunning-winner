@@ -63,4 +63,4 @@ from ruletransfer.score import summary as rule_summary
 STUDIES['LM-N06'] = Study('LM-N06', 'ruletransfer', Path('runs/LM-N06'), rule_summary, True)
 
 from rulepractice.score import summary as practice_summary
-STUDIES['LM-N07'] = Study('LM-N07','rulepractice',Path('runs/LM-N07'),practice_summary,False)
+STUDIES['LM-N07'] = Study('LM-N07','rulepractice',Path('runs/LM-N07'),practice_summary,True)
