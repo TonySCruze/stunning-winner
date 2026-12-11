@@ -1,0 +1,7 @@
+# LM-N04 development review
+
+68 unit checks passed. Development records, lexical credits, retrieval parity and saved checkpoint chains reviewed. Replay acquired both earlier locations unaided (2/2 versus zero baseline) and retained both after schedules. The acquisition gate passed, authorizing protected evaluation without changing training, prompts, scoring or seeds.
+
+Final replay scores: 2/4 unaided and 4/4 retrieved; unchanged: 0/4 and 3/4; current-only: 3/4 and 4/4. Replay had no correct unaided new schedule, so the overall developmental prediction did not pass on development. Current-only acquired one new schedule and retained both locations. These observations do not authorize switching arms, selecting hyperparameters or loosening the protected prediction. Newly acquired location replies were clear single sentences, not parser artifacts. Reused location phrasing appeared on unrelated questions and schedule questions after training. No inherited question was credited at baseline, so their development retention has no applicable cases. Raw outputs remain part of the evidence; narrow fact scores do not establish preserved response quality.
+
+Protected wording remains outside the training/replay/memory path. All three arms receive identical retrieved exchanges and prompt lengths per stage/query. The fixed 32-step dose and 64-token cap remain frozen. The next phase will measure the same outcomes on a fresh protected library, preserving gains, losses and negative findings.

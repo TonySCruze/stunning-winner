@@ -1,0 +1,12 @@
+{
+  "development": "e7598557cddbd20f95214fc6be0d3fb573f8f24f82580a09d0a065b48abb7d6f",
+  "seed": 2980,
+  "feasible": true,
+  "gained_earlier": [
+    0,
+    1
+  ],
+  "steps": 32,
+  "lr": 0.0003,
+  "max_tokens": 64
+}
