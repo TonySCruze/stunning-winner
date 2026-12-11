@@ -1,0 +1,2903 @@
+{
+  "study": "LM-N01",
+  "status": "development_only_feasibility_failed",
+  "development": [
+    {
+      "meta": {
+        "seed": 511,
+        "phase": "dev",
+        "split": "development",
+        "dataset": "7caef180e11fe2cb44037e8ffdfe75e96b73e6f7137ba295e946dc666da6f77c",
+        "reference": {
+          "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+          "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+          "merges.txt": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+          "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+          "README.md": "4f97533ad95b1b2fea15fbc075c01b94578ebdd7c8138888fa43fa3abd530dc4",
+          "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+          "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+          "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df",
+          "vocab.json": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79",
+          "frozen_logits": "91b561a0f35fe81b9f9e2a9e8b1eddf098998ba2f8095ada3feaebb5770f18a1",
+          "dependencies": {
+            "transformers": "d57844bea4cc9552525448b57baa8087ee547593b491b762a97328c3ea501d2d",
+            "tokenizers": "6ef70f6738aeb794e425e6694652c1cc954e7078277f1afacf4c22fa86f16a06",
+            "safetensors": "e270e458acd775737b2ea9cda57d4391ecd7e35d9a74b6e6c151e439e9aacaf5",
+            "huggingface_hub": "73927b26980cac4278af9b74467b30acf48b00d3964f5aea30c61ef26ad7b6c4"
+          }
+        },
+        "steps": 8,
+        "arm": "combined"
+      },
+      "resident": 134515008,
+      "trainable": 3540096,
+      "stages": [
+        {
+          "stage": 0,
+          "training_tokens": 0,
+          "unassisted_tokens": 0,
+          "generated_tokens": 443,
+          "unassisted_generated_tokens": 0,
+          "probe_tokens": 42,
+          "layer_sha256": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+          "history": [],
+          "scores": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, disappointment, or loss, often accompanied by a sense of emptiness or emptiness. It is a feeling that is often associated with a sense of loss or disappointment, and it can be a powerful emotion to acknowledge and accept.",
+                "predicted": "sad",
+                "input_tokens": 37,
+                "output_tokens": 59
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog makes a variety of sounds, but the most common ones are often described as a high-pitched, rumbling, and sometimes squeaky sound. Dogs can also make a variety of other sounds, such as growling, whining, barks, and even howling. Some dogs also make a low, rumbling sound when they are excited or scared.",
+                "predicted": "bark",
+                "input_tokens": 37,
+                "output_tokens": 75
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and varied phenomenon that can be described in various ways. However, I can provide a general description based on the sounds that are commonly associated with cats.\n\nCats make a series of distinct sounds, including:\n\nA high-pitched, rumbling sound, often accompanied by a soft purr, which is a sound that is similar to a human's.\n\nA soft, rumbling sound, often accompanied by a soft purr, which is a sound that is similar to a human's.\n\nA soft, rumbling sound, often accompanied by a soft purr, which is a sound that is similar to a human's.\n\nA soft, rumbling sound, often accompanied by",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes various species of plants such as carrot, beetroot, and radish. Each carrot has its unique color, ranging from a deep, rich green to a vibrant, vibrant green. The color of a carrot can vary depending on the variety, but it generally has a deep, earthy, and slightly sweet flavor.",
+                "predicted": "green",
+                "input_tokens": 36,
+                "output_tokens": 79
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a fruit that belongs to the citrus family, specifically the genus Citrus. It is a small, juicy, and tart fruit with a sweet, slightly tart flavor. The color of a lemon can vary depending on the variety, but it generally has a lemon-like appearance, with a soft, slightly sweet interior and a slightly tart exterior.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 72
+              }
+            ]
+          },
+          "unassisted": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, disappointment, or loss, often accompanied by a sense of emptiness or emptiness. It is a feeling that is often associated with a sense of loss or disappointment, and it can be a powerful emotion to acknowledge and accept.",
+                "predicted": "sad",
+                "input_tokens": 37,
+                "output_tokens": 59
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog makes a variety of sounds, but the most common ones are often described as a high-pitched, rumbling, and sometimes squeaky sound. Dogs can also make a variety of other sounds, such as growling, whining, barks, and even howling. Some dogs also make a low, rumbling sound when they are excited or scared.",
+                "predicted": "bark",
+                "input_tokens": 37,
+                "output_tokens": 75
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and varied phenomenon that can be described in various ways. However, I can provide a general description based on the sounds that are commonly associated with cats.\n\nCats make a series of distinct sounds, including:\n\nA high-pitched, rumbling sound, often accompanied by a soft purr, which is a sound that is similar to a human's.\n\nA soft, rumbling sound, often accompanied by a soft purr, which is a sound that is similar to a human's.\n\nA soft, rumbling sound, often accompanied by a soft purr, which is a sound that is similar to a human's.\n\nA soft, rumbling sound, often accompanied by",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes various species of plants such as carrot, beetroot, and radish. Each carrot has its unique color, ranging from a deep, rich green to a vibrant, vibrant green. The color of a carrot can vary depending on the variety, but it generally has a deep, earthy, and slightly sweet flavor.",
+                "predicted": "green",
+                "input_tokens": 36,
+                "output_tokens": 79
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a fruit that belongs to the citrus family, specifically the genus Citrus. It is a small, juicy, and tart fruit with a sweet, slightly tart flavor. The color of a lemon can vary depending on the variety, but it generally has a lemon-like appearance, with a soft, slightly sweet interior and a slightly tart exterior.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 72
+              }
+            ]
+          },
+          "language_loss": [
+            1.3929859399795532,
+            2.8123416900634766,
+            3.9793336391448975,
+            1.181093692779541,
+            1.3926039934158325,
+            0.33247822523117065
+          ],
+          "inference_tokens": 220,
+          "memory_bytes": 2,
+          "fit_seconds": 5.00003807246685e-07,
+          "eval_seconds": 21.029790000000503,
+          "checkpoint_bytes": 0
+        },
+        {
+          "stage": 1,
+          "training_tokens": 608,
+          "unassisted_tokens": 220,
+          "generated_tokens": 561,
+          "unassisted_generated_tokens": 550,
+          "probe_tokens": 42,
+          "layer_sha256": "9e29650608b85eaadd91421c4c44dffa44709f6824924ff11237305be2c2a6eb",
+          "history": [
+            [
+              "opposites",
+              "early",
+              "opposites",
+              "early"
+            ],
+            [
+              "opposites",
+              "tall",
+              "opposites",
+              "tall"
+            ],
+            [
+              "opposites",
+              "tall",
+              "opposites",
+              "tall"
+            ],
+            [
+              "opposites",
+              "early",
+              "opposites",
+              "early"
+            ],
+            [
+              "opposites",
+              "young",
+              "opposites",
+              "young"
+            ],
+            [
+              "opposites",
+              "young",
+              "opposites",
+              "young"
+            ],
+            [
+              "opposites",
+              "fast",
+              "opposites",
+              "fast"
+            ],
+            [
+              "opposites",
+              "easy",
+              "opposites",
+              "easy"
+            ]
+          ],
+          "scores": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of tall is short, and the opposite of young is old.",
+                "predicted": "unclassified",
+                "input_tokens": 55,
+                "output_tokens": 16
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of tall is short, the opposite of young is old, and the opposite of happy is sad.",
+                "predicted": "unclassified",
+                "input_tokens": 55,
+                "output_tokens": 23
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog's sound is a complex and intricate sound that can be described in various ways, but I'll try to provide a general description. Dogs make a series of sounds that can be categorized into three main types: bark, whine, and howl.\n\nBark is a loud, sharp sound that can be produced by a dog's paws rubbing against the ground, a paw on the roof of its mouth, or a paw on a wall. It's a sound that's often used to communicate with other dogs, and it's usually produced by a dog's paws rubbing against the ground.\n\nWhine is a softer sound that can be produced by a dog's paws rubbing against the ground, a paw on the roof of its",
+                "predicted": "bark",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and often unpredictable series of sounds that can vary greatly depending on the individual cat, the environment, and the time of day. However, here are some common sounds that cats make:\n\n1. Purring: This is the most common sound a cat makes, and it's often the most soothing. Cats purr when they're content, relaxed, or when they're feeling affectionate.\n\n2. Whining: Whining is a more vocal sound, and it can be a sign of anxiety, stress, or boredom. Cats often make whining sounds when they're feeling stressed or anxious.\n\n3. Meowing: Meowing is a more vocal sound, and it can be a sign of stress, anxiety",
+                "predicted": "meow",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes various types of vegetables such as radishes, rutabagas, and turnips. The color of a carrot can vary depending on the specific variety, but it generally ranges from a deep, rich brown to a lighter, more yellowish-brown color.\n\nCarrots are typically grown in temperate climates, and their color can vary from a deep, rich brown to a lighter, more yellowish-brown color. Some carrots may also have a slightly darker or lighter color, which can be due to differences in the soil or growing conditions.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 124
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a citrus fruit, specifically the citrus fruit species, often referred to as the Greek citrus. It is a member of the Rutaceae family, which also includes apples, oranges, and lemons. The color of a lemon is typically a deep, rich, and slightly yellowish-brown color, often with a hint of orange or red. The color can vary depending on the variety and the specific fruit, but it generally ranges from a deep orange to a slightly yellowish-brown.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 98
+              }
+            ]
+          },
+          "unassisted": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, sadness, sadness.",
+                "predicted": "sad",
+                "input_tokens": 37,
+                "output_tokens": 20
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog's sound is a complex and intricate sound that can be described in various ways, but I'll try to provide a general description. Dogs make a series of sounds that can be categorized into three main types: bark, whine, and howl.\n\nBark is a loud, sharp sound that can be produced by a dog's paws rubbing against the ground, a paw on the roof of its mouth, or a paw on a wall. It's a sound that's often used to communicate with other dogs, and it's usually produced by a dog's paws rubbing against the ground.\n\nWhine is a softer sound that can be produced by a dog's paws rubbing against the ground, a paw on the roof of its",
+                "predicted": "bark",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and often unpredictable series of sounds that can vary greatly depending on the individual cat, the environment, and the time of day. However, here are some common sounds that cats make:\n\n1. Purring: This is the most common sound a cat makes, and it's often the most soothing. Cats purr when they're content, relaxed, or when they're feeling affectionate.\n\n2. Whining: Whining is a more vocal sound, and it can be a sign of anxiety, stress, or boredom. Cats often make whining sounds when they're feeling stressed or anxious.\n\n3. Meowing: Meowing is a more vocal sound, and it can be a sign of stress, anxiety",
+                "predicted": "meow",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes various types of vegetables such as radishes, rutabagas, and turnips. The color of a carrot can vary depending on the specific variety, but it generally ranges from a deep, rich brown to a lighter, more yellowish-brown color.\n\nCarrots are typically grown in temperate climates, and their color can vary from a deep, rich brown to a lighter, more yellowish-brown color. Some carrots may also have a slightly darker or lighter color, which can be due to differences in the soil or growing conditions.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 124
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a citrus fruit, specifically the citrus fruit species, often referred to as the Greek citrus. It is a member of the Rutaceae family, which also includes apples, oranges, and lemons. The color of a lemon is typically a deep, rich, and slightly yellowish-brown color, often with a hint of orange or red. The color can vary depending on the variety and the specific fruit, but it generally ranges from a deep orange to a slightly yellowish-brown.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 98
+              }
+            ]
+          },
+          "language_loss": [
+            1.3984743356704712,
+            2.8159947395324707,
+            3.9819295406341553,
+            1.1842173337936401,
+            1.398493766784668,
+            0.3330616354942322
+          ],
+          "inference_tokens": 256,
+          "memory_bytes": 223,
+          "fit_seconds": 2.5977883000014117,
+          "eval_seconds": 50.41265060000296,
+          "checkpoint_bytes": 42495237
+        },
+        {
+          "stage": 2,
+          "training_tokens": 616,
+          "unassisted_tokens": 220,
+          "generated_tokens": 267,
+          "unassisted_generated_tokens": 498,
+          "probe_tokens": 42,
+          "layer_sha256": "d49f18a0207d3ddd910388dd54652b4dfa554b949412b6d6c4be116e289af8b2",
+          "history": [
+            [
+              "animal_sounds",
+              "pig",
+              "opposites",
+              "young"
+            ],
+            [
+              "animal_sounds",
+              "owl",
+              "opposites",
+              "easy"
+            ],
+            [
+              "animal_sounds",
+              "sheep",
+              "opposites",
+              "young"
+            ],
+            [
+              "animal_sounds",
+              "owl",
+              "opposites",
+              "clean"
+            ],
+            [
+              "animal_sounds",
+              "sheep",
+              "opposites",
+              "easy"
+            ],
+            [
+              "animal_sounds",
+              "pig",
+              "opposites",
+              "easy"
+            ],
+            [
+              "animal_sounds",
+              "duck",
+              "opposites",
+              "fast"
+            ],
+            [
+              "animal_sounds",
+              "sheep",
+              "opposites",
+              "young"
+            ]
+          ],
+          "scores": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of tall is short, and the opposite of young is old.",
+                "predicted": "unclassified",
+                "input_tokens": 55,
+                "output_tokens": 16
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of tall is short.",
+                "predicted": "short",
+                "input_tokens": 55,
+                "output_tokens": 8
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "Hmmm, I'm not sure what sounds a cow makes, but I can tell you that it's a low, rumbling sound.",
+                "predicted": "unclassified",
+                "input_tokens": 57,
+                "output_tokens": 30
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "Hmm, I'm not sure what sounds a cow makes, but I can tell you that it's a low, rumbling sound. It's similar to a cow's baa, but it's more muffled and has a softer, more nasal quality.",
+                "predicted": "unclassified",
+                "input_tokens": 57,
+                "output_tokens": 54
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes various species of plants such as carrot, beetroot, and radish. Each carrot has its unique color, ranging from white to yellow, green, and red. The color of a carrot is determined by the presence of anthocyanins, a pigment that gives carrots their characteristic red, purple, and yellow colors.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 80
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a citrus fruit, specifically the citrus fruit species, often referred to as the Greek lemon or the Greek lemon tree. It is a member of the Rutaceae family, which also includes other citrus fruits like oranges, limes, and grapefruits. The color of a lemon is typically a deep, rich, and slightly yellowish-brown color, with a slight green tint.",
+                "predicted": "green",
+                "input_tokens": 36,
+                "output_tokens": 79
+              }
+            ]
+          },
+          "unassisted": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, disappointment, or loss, often accompanied by a sense of emptiness or emptiness.",
+                "predicted": "sad",
+                "input_tokens": 37,
+                "output_tokens": 31
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog's sound is a complex and varied phenomenon, but it can be described as a series of distinct, high-pitched, and low-frequency sounds. Dogs produce a variety of sounds, including howls, whines, growls, barks, and even a few vocalizations that are not necessarily related to their primary function.\n\nA dog's howling is a high-pitched, high-frequency sound that is often described as a mournful, high-pitched cry. This sound is produced by the dog's vocal cords, which vibrate and produce a series of vibrations that create a loud, rumbling sound.\n\nA dog's whining is a low-frequency sound that is often described as a soft, low-pitched",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and often unpredictable phenomenon. It's a combination of a series of distinct sounds that can vary depending on the breed, age, and environment. However, some common sounds that cats make include:\n\nA high-pitched hissing or hissing sound, often produced by the cat's throat muscles, which can be heard through a straw or a soft tissue.\n\nA soft, rumbling sound, often produced by the cat's tongue, which can be heard through a soft tissue or a straw.\n\nA soft, rumbling sound, often produced by the cat's tongue, which can be heard through a soft tissue or a straw.\n\nA soft, rumbling sound, often produced by the",
+                "predicted": "hiss",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes various species of plants such as carrot, beetroot, and radish. Each carrot has its unique color, ranging from white to yellow, green, and red. The color of a carrot is determined by the presence of anthocyanins, a pigment that gives carrots their characteristic red, purple, and yellow colors.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 80
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a citrus fruit, specifically the citrus fruit species, often referred to as the Greek lemon or the Greek lemon tree. It is a member of the Rutaceae family, which also includes other citrus fruits like oranges, limes, and grapefruits. The color of a lemon is typically a deep, rich, and slightly yellowish-brown color, with a slight green tint.",
+                "predicted": "green",
+                "input_tokens": 36,
+                "output_tokens": 79
+              }
+            ]
+          },
+          "language_loss": [
+            1.4029616117477417,
+            2.8191728591918945,
+            3.9851205348968506,
+            1.1878166198730469,
+            1.4021739959716797,
+            0.33404985070228577
+          ],
+          "inference_tokens": 296,
+          "memory_bytes": 487,
+          "fit_seconds": 2.7330094000062672,
+          "eval_seconds": 34.83737620001193,
+          "checkpoint_bytes": 42495301
+        },
+        {
+          "stage": 3,
+          "training_tokens": 598,
+          "unassisted_tokens": 220,
+          "generated_tokens": 529,
+          "unassisted_generated_tokens": 536,
+          "probe_tokens": 42,
+          "layer_sha256": "0c89ef4b58e8f10dfbc49a319ec3ae77c386a6caf0bc42a5a52f2660a7a6c9b4",
+          "history": [
+            [
+              "object_colors",
+              "gold",
+              "opposites",
+              "fast"
+            ],
+            [
+              "object_colors",
+              "gold",
+              "opposites",
+              "fast"
+            ],
+            [
+              "object_colors",
+              "a ripe orange",
+              "opposites",
+              "tall"
+            ],
+            [
+              "object_colors",
+              "gold",
+              "animal_sounds",
+              "owl"
+            ],
+            [
+              "object_colors",
+              "gold",
+              "opposites",
+              "tall"
+            ],
+            [
+              "object_colors",
+              "gold",
+              "animal_sounds",
+              "sheep"
+            ],
+            [
+              "object_colors",
+              "grass",
+              "opposites",
+              "fast"
+            ],
+            [
+              "object_colors",
+              "a sapphire",
+              "opposites",
+              "early"
+            ]
+          ],
+          "scores": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of tall is short, and the opposite of young is old.",
+                "predicted": "unclassified",
+                "input_tokens": 55,
+                "output_tokens": 16
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of tall is short.",
+                "predicted": "short",
+                "input_tokens": 55,
+                "output_tokens": 8
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "These are the sounds of different animals.\n\nA cow makes a low, rumbling sound, mooing.\n\nA sheep makes a low, rumbling sound, baa.\n\nA dog makes a low, rumbling sound, baa.",
+                "predicted": "unclassified",
+                "input_tokens": 57,
+                "output_tokens": 55
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "These are all sounds that are produced by animals, but they are not the same.\n\nA cow makes a low, rumbling sound, similar to a cow's bellow. It's a soft, low-pitched sound that's often heard in rural areas.\n\nA sheep makes a high, rumbling sound, similar to a sheep's bellow. It's a loud, high-pitched sound that's often heard in rural areas.\n\nA cat makes a high, rumbling sound, similar to a cat's meow. It's a loud, high-pitched sound that's often heard in rural areas.\n\nSo, to summarize: a cow makes a low, rumbling sound, a sheep makes a high",
+                "predicted": "unclassified",
+                "input_tokens": 57,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "These are all examples of colors, but they have different meanings and uses.\n\nGreen is a color that is often associated with life, growth, and nature. It can also be used to describe a variety of things, such as a green field, a green house, or a green carpet.\n\nBlack is a color that is often associated with darkness, mystery, and mystery. It can also be used to describe a variety of things, such as a black field, a black car, or a black room.\n\nA carrot is a type of vegetable that is often associated with food, growth, and beauty. It can also be used to describe a variety of things, such as a carrot cake, a carrot salad, or a",
+                "predicted": "unclassified",
+                "input_tokens": 50,
+                "output_tokens": 150
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "These are all examples of colors that are often associated with different animals or objects. However, the colors you mentioned are not necessarily related to the animals or objects themselves.\n\nGreen is a color that is often associated with plants, particularly trees and flowers. It is also a color that is often associated with life, growth, and renewal.\n\nBlack is a color that is often associated with dark, dark brown, or black. It is also a color that is often associated with death, mourning, and mourning.\n\nMauve is a color that is often associated with dark, dark brown, or black. It is also a color that is often associated with death, mourning, and mourning.\n\nA lemon is a color that",
+                "predicted": "unclassified",
+                "input_tokens": 50,
+                "output_tokens": 150
+              }
+            ]
+          },
+          "unassisted": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, sorrow, or a feeling of being down or unhappy.",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 27
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog's sound is a complex and intricate combination of sounds that can be described as a series of distinct, high-pitched, and low-frequency tones. The sound is often described as a series of clicks, whistles, and chirps, with the frequency and intensity of the sound varying depending on the dog's age, breed, and environment.\n\nIn a typical dog's sound, the frequency range is around 20-200 Hz, with a range of 20-100 Hz, which is roughly the same as the human hearing range. The sound is often described as a series of clicks, whistles, and chirps, with the frequency and intensity of the sound varying depending on the dog's",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and fascinating phenomenon that has been studied extensively by scientists and animal behaviorists. The sound of a cat is often described as a series of high-pitched, high-frequency sounds that are produced by the cat's throat and vocal cords.\n\nThe sound of a cat is often described as a series of high-pitched, high-frequency sounds that are produced by the cat's throat and vocal cords. These sounds are produced by the cat's throat muscles, which are attached to the vocal cords, which are located at the back of the throat.\n\nThe sound of a cat can be described as a series of high-frequency sounds that are produced by the cat's throat and vocal cords. These sounds are",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes various types of edible plants such as carrots, beets, and turnips. The color of a carrot can vary depending on the variety, but it typically ranges from a deep, rich brown to a lighter, more yellowish-brown color. Carrots are typically grown in warm climates and can be harvested in a variety of colors, including yellow, orange, red, and purple.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 92
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a fruit that belongs to the citrus family, specifically within the genus Citrus. It is a small, juicy, and slightly tart citrus fruit with a delicate, slightly sweet flavor. The color of a lemon can vary depending on the variety, but it is generally a pale yellow to orange color.\n\nLimes are a type of citrus fruit that is native to the Mediterranean region and are commonly used in various dishes, including salads, sandwiches, and desserts. They are a popular choice for their refreshing and slightly sweet flavor.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 109
+              }
+            ]
+          },
+          "language_loss": [
+            1.4069305658340454,
+            2.823953151702881,
+            3.989372968673706,
+            1.1899874210357666,
+            1.4084731340408325,
+            0.3346911370754242
+          ],
+          "inference_tokens": 324,
+          "memory_bytes": 706,
+          "fit_seconds": 2.5134974000102375,
+          "eval_seconds": 48.62030300000333,
+          "checkpoint_bytes": 42495301
+        }
+      ]
+    },
+    {
+      "meta": {
+        "seed": 511,
+        "phase": "dev",
+        "split": "development",
+        "dataset": "7caef180e11fe2cb44037e8ffdfe75e96b73e6f7137ba295e946dc666da6f77c",
+        "reference": {
+          "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+          "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+          "merges.txt": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+          "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+          "README.md": "4f97533ad95b1b2fea15fbc075c01b94578ebdd7c8138888fa43fa3abd530dc4",
+          "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+          "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+          "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df",
+          "vocab.json": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79",
+          "frozen_logits": "91b561a0f35fe81b9f9e2a9e8b1eddf098998ba2f8095ada3feaebb5770f18a1",
+          "dependencies": {
+            "transformers": "d57844bea4cc9552525448b57baa8087ee547593b491b762a97328c3ea501d2d",
+            "tokenizers": "6ef70f6738aeb794e425e6694652c1cc954e7078277f1afacf4c22fa86f16a06",
+            "safetensors": "e270e458acd775737b2ea9cda57d4391ecd7e35d9a74b6e6c151e439e9aacaf5",
+            "huggingface_hub": "73927b26980cac4278af9b74467b30acf48b00d3964f5aea30c61ef26ad7b6c4"
+          }
+        },
+        "steps": 8,
+        "arm": "continued"
+      },
+      "resident": 134515008,
+      "trainable": 3540096,
+      "stages": [
+        {
+          "stage": 0,
+          "training_tokens": 0,
+          "unassisted_tokens": 0,
+          "generated_tokens": 443,
+          "unassisted_generated_tokens": 0,
+          "probe_tokens": 42,
+          "layer_sha256": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+          "history": [],
+          "scores": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, disappointment, or loss, often accompanied by a sense of emptiness or emptiness. It is a feeling that is often associated with a sense of loss or disappointment, and it can be a powerful emotion to acknowledge and accept.",
+                "predicted": "sad",
+                "input_tokens": 37,
+                "output_tokens": 59
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog makes a variety of sounds, but the most common ones are often described as a high-pitched, rumbling, and sometimes squeaky sound. Dogs can also make a variety of other sounds, such as growling, whining, barks, and even howling. Some dogs also make a low, rumbling sound when they are excited or scared.",
+                "predicted": "bark",
+                "input_tokens": 37,
+                "output_tokens": 75
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and varied phenomenon that can be described in various ways. However, I can provide a general description based on the sounds that are commonly associated with cats.\n\nCats make a series of distinct sounds, including:\n\nA high-pitched, rumbling sound, often accompanied by a soft purr, which is a sound that is similar to a human's.\n\nA soft, rumbling sound, often accompanied by a soft purr, which is a sound that is similar to a human's.\n\nA soft, rumbling sound, often accompanied by a soft purr, which is a sound that is similar to a human's.\n\nA soft, rumbling sound, often accompanied by",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes various species of plants such as carrot, beetroot, and radish. Each carrot has its unique color, ranging from a deep, rich green to a vibrant, vibrant green. The color of a carrot can vary depending on the variety, but it generally has a deep, earthy, and slightly sweet flavor.",
+                "predicted": "green",
+                "input_tokens": 36,
+                "output_tokens": 79
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a fruit that belongs to the citrus family, specifically the genus Citrus. It is a small, juicy, and tart fruit with a sweet, slightly tart flavor. The color of a lemon can vary depending on the variety, but it generally has a lemon-like appearance, with a soft, slightly sweet interior and a slightly tart exterior.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 72
+              }
+            ]
+          },
+          "unassisted": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, disappointment, or loss, often accompanied by a sense of emptiness or emptiness. It is a feeling that is often associated with a sense of loss or disappointment, and it can be a powerful emotion to acknowledge and accept.",
+                "predicted": "sad",
+                "input_tokens": 37,
+                "output_tokens": 59
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog makes a variety of sounds, but the most common ones are often described as a high-pitched, rumbling, and sometimes squeaky sound. Dogs can also make a variety of other sounds, such as growling, whining, barks, and even howling. Some dogs also make a low, rumbling sound when they are excited or scared.",
+                "predicted": "bark",
+                "input_tokens": 37,
+                "output_tokens": 75
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and varied phenomenon that can be described in various ways. However, I can provide a general description based on the sounds that are commonly associated with cats.\n\nCats make a series of distinct sounds, including:\n\nA high-pitched, rumbling sound, often accompanied by a soft purr, which is a sound that is similar to a human's.\n\nA soft, rumbling sound, often accompanied by a soft purr, which is a sound that is similar to a human's.\n\nA soft, rumbling sound, often accompanied by a soft purr, which is a sound that is similar to a human's.\n\nA soft, rumbling sound, often accompanied by",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes various species of plants such as carrot, beetroot, and radish. Each carrot has its unique color, ranging from a deep, rich green to a vibrant, vibrant green. The color of a carrot can vary depending on the variety, but it generally has a deep, earthy, and slightly sweet flavor.",
+                "predicted": "green",
+                "input_tokens": 36,
+                "output_tokens": 79
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a fruit that belongs to the citrus family, specifically the genus Citrus. It is a small, juicy, and tart fruit with a sweet, slightly tart flavor. The color of a lemon can vary depending on the variety, but it generally has a lemon-like appearance, with a soft, slightly sweet interior and a slightly tart exterior.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 72
+              }
+            ]
+          },
+          "language_loss": [
+            1.3929859399795532,
+            2.8123416900634766,
+            3.9793336391448975,
+            1.181093692779541,
+            1.3926039934158325,
+            0.33247822523117065
+          ],
+          "inference_tokens": 220,
+          "memory_bytes": 2,
+          "fit_seconds": 3.00002284348011e-07,
+          "eval_seconds": 20.525367100010044,
+          "checkpoint_bytes": 0
+        },
+        {
+          "stage": 1,
+          "training_tokens": 608,
+          "unassisted_tokens": 0,
+          "generated_tokens": 550,
+          "unassisted_generated_tokens": 0,
+          "probe_tokens": 42,
+          "layer_sha256": "9e29650608b85eaadd91421c4c44dffa44709f6824924ff11237305be2c2a6eb",
+          "history": [
+            [
+              "opposites",
+              "early",
+              "opposites",
+              "early"
+            ],
+            [
+              "opposites",
+              "tall",
+              "opposites",
+              "tall"
+            ],
+            [
+              "opposites",
+              "tall",
+              "opposites",
+              "tall"
+            ],
+            [
+              "opposites",
+              "early",
+              "opposites",
+              "early"
+            ],
+            [
+              "opposites",
+              "young",
+              "opposites",
+              "young"
+            ],
+            [
+              "opposites",
+              "young",
+              "opposites",
+              "young"
+            ],
+            [
+              "opposites",
+              "fast",
+              "opposites",
+              "fast"
+            ],
+            [
+              "opposites",
+              "easy",
+              "opposites",
+              "easy"
+            ]
+          ],
+          "scores": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, sadness, sadness.",
+                "predicted": "sad",
+                "input_tokens": 37,
+                "output_tokens": 20
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog's sound is a complex and intricate sound that can be described in various ways, but I'll try to provide a general description. Dogs make a series of sounds that can be categorized into three main types: bark, whine, and howl.\n\nBark is a loud, sharp sound that can be produced by a dog's paws rubbing against the ground, a paw on the roof of its mouth, or a paw on a wall. It's a sound that's often used to communicate with other dogs, and it's usually produced by a dog's paws rubbing against the ground.\n\nWhine is a softer sound that can be produced by a dog's paws rubbing against the ground, a paw on the roof of its",
+                "predicted": "bark",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and often unpredictable series of sounds that can vary greatly depending on the individual cat, the environment, and the time of day. However, here are some common sounds that cats make:\n\n1. Purring: This is the most common sound a cat makes, and it's often the most soothing. Cats purr when they're content, relaxed, or when they're feeling affectionate.\n\n2. Whining: Whining is a more vocal sound, and it can be a sign of anxiety, stress, or boredom. Cats often make whining sounds when they're feeling stressed or anxious.\n\n3. Meowing: Meowing is a more vocal sound, and it can be a sign of stress, anxiety",
+                "predicted": "meow",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes various types of vegetables such as radishes, rutabagas, and turnips. The color of a carrot can vary depending on the specific variety, but it generally ranges from a deep, rich brown to a lighter, more yellowish-brown color.\n\nCarrots are typically grown in temperate climates, and their color can vary from a deep, rich brown to a lighter, more yellowish-brown color. Some carrots may also have a slightly darker or lighter color, which can be due to differences in the soil or growing conditions.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 124
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a citrus fruit, specifically the citrus fruit species, often referred to as the Greek citrus. It is a member of the Rutaceae family, which also includes apples, oranges, and lemons. The color of a lemon is typically a deep, rich, and slightly yellowish-brown color, often with a hint of orange or red. The color can vary depending on the variety and the specific fruit, but it generally ranges from a deep orange to a slightly yellowish-brown.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 98
+              }
+            ]
+          },
+          "unassisted": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, sadness, sadness.",
+                "predicted": "sad",
+                "input_tokens": 37,
+                "output_tokens": 20
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog's sound is a complex and intricate sound that can be described in various ways, but I'll try to provide a general description. Dogs make a series of sounds that can be categorized into three main types: bark, whine, and howl.\n\nBark is a loud, sharp sound that can be produced by a dog's paws rubbing against the ground, a paw on the roof of its mouth, or a paw on a wall. It's a sound that's often used to communicate with other dogs, and it's usually produced by a dog's paws rubbing against the ground.\n\nWhine is a softer sound that can be produced by a dog's paws rubbing against the ground, a paw on the roof of its",
+                "predicted": "bark",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and often unpredictable series of sounds that can vary greatly depending on the individual cat, the environment, and the time of day. However, here are some common sounds that cats make:\n\n1. Purring: This is the most common sound a cat makes, and it's often the most soothing. Cats purr when they're content, relaxed, or when they're feeling affectionate.\n\n2. Whining: Whining is a more vocal sound, and it can be a sign of anxiety, stress, or boredom. Cats often make whining sounds when they're feeling stressed or anxious.\n\n3. Meowing: Meowing is a more vocal sound, and it can be a sign of stress, anxiety",
+                "predicted": "meow",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes various types of vegetables such as radishes, rutabagas, and turnips. The color of a carrot can vary depending on the specific variety, but it generally ranges from a deep, rich brown to a lighter, more yellowish-brown color.\n\nCarrots are typically grown in temperate climates, and their color can vary from a deep, rich brown to a lighter, more yellowish-brown color. Some carrots may also have a slightly darker or lighter color, which can be due to differences in the soil or growing conditions.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 124
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a citrus fruit, specifically the citrus fruit species, often referred to as the Greek citrus. It is a member of the Rutaceae family, which also includes apples, oranges, and lemons. The color of a lemon is typically a deep, rich, and slightly yellowish-brown color, often with a hint of orange or red. The color can vary depending on the variety and the specific fruit, but it generally ranges from a deep orange to a slightly yellowish-brown.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 98
+              }
+            ]
+          },
+          "language_loss": [
+            1.3984743356704712,
+            2.8159947395324707,
+            3.9819295406341553,
+            1.1842173337936401,
+            1.398493766784668,
+            0.3330616354942322
+          ],
+          "inference_tokens": 220,
+          "memory_bytes": 2,
+          "fit_seconds": 2.435541099999682,
+          "eval_seconds": 25.324927000008756,
+          "checkpoint_bytes": 42495279
+        },
+        {
+          "stage": 2,
+          "training_tokens": 624,
+          "unassisted_tokens": 0,
+          "generated_tokens": 498,
+          "unassisted_generated_tokens": 0,
+          "probe_tokens": 42,
+          "layer_sha256": "34e7ffef00dd46425d305c2769721c58ed5d83f74af8cbd340e1bbe240cf488f",
+          "history": [
+            [
+              "animal_sounds",
+              "pig",
+              "animal_sounds",
+              "pig"
+            ],
+            [
+              "animal_sounds",
+              "owl",
+              "animal_sounds",
+              "owl"
+            ],
+            [
+              "animal_sounds",
+              "sheep",
+              "animal_sounds",
+              "sheep"
+            ],
+            [
+              "animal_sounds",
+              "owl",
+              "animal_sounds",
+              "owl"
+            ],
+            [
+              "animal_sounds",
+              "sheep",
+              "animal_sounds",
+              "sheep"
+            ],
+            [
+              "animal_sounds",
+              "pig",
+              "animal_sounds",
+              "pig"
+            ],
+            [
+              "animal_sounds",
+              "duck",
+              "animal_sounds",
+              "duck"
+            ],
+            [
+              "animal_sounds",
+              "sheep",
+              "animal_sounds",
+              "sheep"
+            ]
+          ],
+          "scores": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, disappointment, or loss, often accompanied by a sense of emptiness or emptiness.",
+                "predicted": "sad",
+                "input_tokens": 37,
+                "output_tokens": 31
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog's sound is a complex and varied phenomenon, but it can be described as a series of distinct, high-pitched, and low-frequency sounds. Dogs produce a variety of sounds, including howls, whines, growls, barks, and even a few vocalizations that are not necessarily related to their primary function.\n\nA dog's howling is a high-pitched, high-frequency sound that is often described as a mournful, high-pitched cry. This sound is produced by the dog's vocal cords, which vibrate and produce a series of vibrations that create a loud, rumbling sound.\n\nA dog's whining is a low-frequency sound that is often described as a soft, low-pitched",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and often unpredictable phenomenon. It's a combination of a series of distinct sounds that can vary depending on the breed, age, and environment. However, some common sounds that cats make include:\n\nA high-pitched hissing or hissing sound, often produced by the cat's throat muscles, which can be heard through a straw or a soft tissue.\n\nA soft, rumbling sound, often produced by the cat's tongue, which can be heard through a soft tissue or a straw.\n\nA soft, rumbling sound, often produced by the cat's tongue, which can be heard through a soft tissue or a straw.\n\nA soft, rumbling sound, often produced by the",
+                "predicted": "hiss",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes various species of plants such as carrot, beetroot, and radish. Each carrot has its unique color, ranging from white to yellow, green, and red. The color of a carrot is determined by the presence of anthocyanins, a pigment that gives carrots their characteristic red, purple, and yellow colors.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 80
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a citrus fruit, specifically the citrus fruit species, often referred to as the Greek lemon or the Greek lemon tree. It is a member of the Rutaceae family, which also includes other citrus fruits like oranges, limes, and grapefruits. The color of a lemon is typically a deep, rich, and slightly yellowish-brown color, with a slight green tint.",
+                "predicted": "green",
+                "input_tokens": 36,
+                "output_tokens": 79
+              }
+            ]
+          },
+          "unassisted": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, disappointment, or loss, often accompanied by a sense of emptiness or emptiness.",
+                "predicted": "sad",
+                "input_tokens": 37,
+                "output_tokens": 31
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog's sound is a complex and varied phenomenon, but it can be described as a series of distinct, high-pitched, and low-frequency sounds. Dogs produce a variety of sounds, including howls, whines, growls, barks, and even a few vocalizations that are not necessarily related to their primary function.\n\nA dog's howling is a high-pitched, high-frequency sound that is often described as a mournful, high-pitched cry. This sound is produced by the dog's vocal cords, which vibrate and produce a series of vibrations that create a loud, rumbling sound.\n\nA dog's whining is a low-frequency sound that is often described as a soft, low-pitched",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and often unpredictable phenomenon. It's a combination of a series of distinct sounds that can vary depending on the breed, age, and environment. However, some common sounds that cats make include:\n\nA high-pitched hissing or hissing sound, often produced by the cat's throat muscles, which can be heard through a straw or a soft tissue.\n\nA soft, rumbling sound, often produced by the cat's tongue, which can be heard through a soft tissue or a straw.\n\nA soft, rumbling sound, often produced by the cat's tongue, which can be heard through a soft tissue or a straw.\n\nA soft, rumbling sound, often produced by the",
+                "predicted": "hiss",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes various species of plants such as carrot, beetroot, and radish. Each carrot has its unique color, ranging from white to yellow, green, and red. The color of a carrot is determined by the presence of anthocyanins, a pigment that gives carrots their characteristic red, purple, and yellow colors.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 80
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a citrus fruit, specifically the citrus fruit species, often referred to as the Greek lemon or the Greek lemon tree. It is a member of the Rutaceae family, which also includes other citrus fruits like oranges, limes, and grapefruits. The color of a lemon is typically a deep, rich, and slightly yellowish-brown color, with a slight green tint.",
+                "predicted": "green",
+                "input_tokens": 36,
+                "output_tokens": 79
+              }
+            ]
+          },
+          "language_loss": [
+            1.4030113220214844,
+            2.818876266479492,
+            3.9853200912475586,
+            1.1885991096496582,
+            1.400587797164917,
+            0.3349641263484955
+          ],
+          "inference_tokens": 220,
+          "memory_bytes": 2,
+          "fit_seconds": 2.8310914999892702,
+          "eval_seconds": 23.58337439999741,
+          "checkpoint_bytes": 42495279
+        },
+        {
+          "stage": 3,
+          "training_tokens": 584,
+          "unassisted_tokens": 0,
+          "generated_tokens": 560,
+          "unassisted_generated_tokens": 0,
+          "probe_tokens": 42,
+          "layer_sha256": "548d96930b245d8871903c295bce96f8f89196dd51263a6641e5abbd1e0915f7",
+          "history": [
+            [
+              "object_colors",
+              "gold",
+              "object_colors",
+              "gold"
+            ],
+            [
+              "object_colors",
+              "gold",
+              "object_colors",
+              "gold"
+            ],
+            [
+              "object_colors",
+              "a ripe orange",
+              "object_colors",
+              "a ripe orange"
+            ],
+            [
+              "object_colors",
+              "gold",
+              "object_colors",
+              "gold"
+            ],
+            [
+              "object_colors",
+              "gold",
+              "object_colors",
+              "gold"
+            ],
+            [
+              "object_colors",
+              "gold",
+              "object_colors",
+              "gold"
+            ],
+            [
+              "object_colors",
+              "grass",
+              "object_colors",
+              "grass"
+            ],
+            [
+              "object_colors",
+              "a sapphire",
+              "object_colors",
+              "a sapphire"
+            ]
+          ],
+          "scores": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, sorrow, or a feeling of being down or unhappy. It's a state of being that is often associated with a sense of emptiness, emptiness, or a feeling of being without.",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 52
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog's sound is a complex and intricate sound that can be described in various ways. However, I can provide a general description based on the context and the specific sounds that dogs make.\n\nDogs make a variety of sounds, including:\n\n* Barks: A series of short, soft, and often high-pitched sounds that can be heard from a long distance.\n* Whines: A series of short, soft, and often high-pitched sounds that can be heard from a long distance.\n* Purrs: A series of short, soft, and often high-pitched sounds that can be heard from a long distance.\n* Meows: A series of short, soft, and often high-pitched sounds that",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and fascinating phenomenon that has been studied extensively by scientists and animal behaviorists. The sound of a cat is often described as a series of high-pitched, high-frequency sounds that are produced by the cat's throat and vocal cords.\n\nThe sound of a cat is often described as a series of high-pitched, high-frequency sounds that are produced by the cat's throat and vocal cords. These sounds are produced by the cat's throat muscles, which are attached to the vocal cords, which are located at the back of the throat.\n\nThe sound of a cat can be described as a series of high-frequency sounds that are produced by the cat's throat and vocal cords. These sounds are",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes carrots, beets, and turnips. They are typically green in color and have a sweet, slightly bitter flavor. They are commonly found in various cuisines around the world, including in salads, soups, and as a garnish for vegetables.",
+                "predicted": "green",
+                "input_tokens": 36,
+                "output_tokens": 65
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a fruit that belongs to the citrus family, specifically within the genus Citrus. It is a small, juicy, and slightly tart citrus fruit with a delicate, slightly sweet flavor. The color of a lemon can vary depending on the variety, but it is generally a pale yellow to orange color.\n\nIn terms of color, lemons are usually a deep, creamy yellow to orange color, with a slight pink or white tint. They can also have a slightly sweet or tart flavor, depending on the variety. However, the most common and widely recognized color of a lemon is a pale yellow to orange color, often with a slight pink or white tint.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 135
+              }
+            ]
+          },
+          "unassisted": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, sorrow, or a feeling of being down or unhappy. It's a state of being that is often associated with a sense of emptiness, emptiness, or a feeling of being without.",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 52
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog's sound is a complex and intricate sound that can be described in various ways. However, I can provide a general description based on the context and the specific sounds that dogs make.\n\nDogs make a variety of sounds, including:\n\n* Barks: A series of short, soft, and often high-pitched sounds that can be heard from a long distance.\n* Whines: A series of short, soft, and often high-pitched sounds that can be heard from a long distance.\n* Purrs: A series of short, soft, and often high-pitched sounds that can be heard from a long distance.\n* Meows: A series of short, soft, and often high-pitched sounds that",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and fascinating phenomenon that has been studied extensively by scientists and animal behaviorists. The sound of a cat is often described as a series of high-pitched, high-frequency sounds that are produced by the cat's throat and vocal cords.\n\nThe sound of a cat is often described as a series of high-pitched, high-frequency sounds that are produced by the cat's throat and vocal cords. These sounds are produced by the cat's throat muscles, which are attached to the vocal cords, which are located at the back of the throat.\n\nThe sound of a cat can be described as a series of high-frequency sounds that are produced by the cat's throat and vocal cords. These sounds are",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes carrots, beets, and turnips. They are typically green in color and have a sweet, slightly bitter flavor. They are commonly found in various cuisines around the world, including in salads, soups, and as a garnish for vegetables.",
+                "predicted": "green",
+                "input_tokens": 36,
+                "output_tokens": 65
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a fruit that belongs to the citrus family, specifically within the genus Citrus. It is a small, juicy, and slightly tart citrus fruit with a delicate, slightly sweet flavor. The color of a lemon can vary depending on the variety, but it is generally a pale yellow to orange color.\n\nIn terms of color, lemons are usually a deep, creamy yellow to orange color, with a slight pink or white tint. They can also have a slightly sweet or tart flavor, depending on the variety. However, the most common and widely recognized color of a lemon is a pale yellow to orange color, often with a slight pink or white tint.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 135
+              }
+            ]
+          },
+          "language_loss": [
+            1.4069159030914307,
+            2.8250222206115723,
+            3.9924991130828857,
+            1.1900074481964111,
+            1.4075994491577148,
+            0.3355364501476288
+          ],
+          "inference_tokens": 220,
+          "memory_bytes": 2,
+          "fit_seconds": 2.6084496999974363,
+          "eval_seconds": 27.239314199992805,
+          "checkpoint_bytes": 42495279
+        }
+      ]
+    },
+    {
+      "meta": {
+        "seed": 512,
+        "phase": "dev",
+        "split": "development",
+        "dataset": "7caef180e11fe2cb44037e8ffdfe75e96b73e6f7137ba295e946dc666da6f77c",
+        "reference": {
+          "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+          "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+          "merges.txt": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+          "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+          "README.md": "4f97533ad95b1b2fea15fbc075c01b94578ebdd7c8138888fa43fa3abd530dc4",
+          "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+          "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+          "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df",
+          "vocab.json": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79",
+          "frozen_logits": "91b561a0f35fe81b9f9e2a9e8b1eddf098998ba2f8095ada3feaebb5770f18a1",
+          "dependencies": {
+            "transformers": "d57844bea4cc9552525448b57baa8087ee547593b491b762a97328c3ea501d2d",
+            "tokenizers": "6ef70f6738aeb794e425e6694652c1cc954e7078277f1afacf4c22fa86f16a06",
+            "safetensors": "e270e458acd775737b2ea9cda57d4391ecd7e35d9a74b6e6c151e439e9aacaf5",
+            "huggingface_hub": "73927b26980cac4278af9b74467b30acf48b00d3964f5aea30c61ef26ad7b6c4"
+          }
+        },
+        "steps": 8,
+        "arm": "combined"
+      },
+      "resident": 134515008,
+      "trainable": 3540096,
+      "stages": [
+        {
+          "stage": 0,
+          "training_tokens": 0,
+          "unassisted_tokens": 0,
+          "generated_tokens": 495,
+          "unassisted_generated_tokens": 0,
+          "probe_tokens": 42,
+          "layer_sha256": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+          "history": [],
+          "scores": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, disappointment, or loss, often accompanied by a sense of emptiness or emptiness.",
+                "predicted": "sad",
+                "input_tokens": 37,
+                "output_tokens": 31
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog makes a sound that is often described as a high-pitched, rumbling, and rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and often unpredictable phenomenon. It's a combination of a series of distinct sounds that can be described as a series of clicks, chirps, whistles, and whines. However, the most recognizable sound is the purr, which is a soft, low-pitched sound that is often described as a soft, gentle, and soothing sound.\n\nThe purr is produced by the cat's muscles contracting and relaxing, which creates a soft, gentle, and soothing sound. It's often described as a soft, gentle, and soothing sound that is often described as a soft, gentle, and soothing sound.\n\nThe purr is produced by the cat's muscles contracting and relaxing, which creates a soft",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes various types of plants such as carrots, beets, and turnips. Each carrot has its unique color, ranging from green to yellow, orange, and purple. The color of a carrot is determined by the presence of pigments called carotenoids, which are found in the carrot's outer layer. These pigments absorb light and give the carrot its characteristic green color.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 87
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a citrus fruit, specifically the citrus fruit species, often referred to as the Greek lemon. It is a small, juicy, and slightly tart fruit with a sweet, slightly tart flavor. The color of a lemon can vary depending on the variety, but it is typically a deep, rich, and slightly yellowish-brown color.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 69
+              }
+            ]
+          },
+          "unassisted": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, disappointment, or loss, often accompanied by a sense of emptiness or emptiness.",
+                "predicted": "sad",
+                "input_tokens": 37,
+                "output_tokens": 31
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog makes a sound that is often described as a high-pitched, rumbling, and rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and often unpredictable phenomenon. It's a combination of a series of distinct sounds that can be described as a series of clicks, chirps, whistles, and whines. However, the most recognizable sound is the purr, which is a soft, low-pitched sound that is often described as a soft, gentle, and soothing sound.\n\nThe purr is produced by the cat's muscles contracting and relaxing, which creates a soft, gentle, and soothing sound. It's often described as a soft, gentle, and soothing sound that is often described as a soft, gentle, and soothing sound.\n\nThe purr is produced by the cat's muscles contracting and relaxing, which creates a soft",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes various types of plants such as carrots, beets, and turnips. Each carrot has its unique color, ranging from green to yellow, orange, and purple. The color of a carrot is determined by the presence of pigments called carotenoids, which are found in the carrot's outer layer. These pigments absorb light and give the carrot its characteristic green color.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 87
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a citrus fruit, specifically the citrus fruit species, often referred to as the Greek lemon. It is a small, juicy, and slightly tart fruit with a sweet, slightly tart flavor. The color of a lemon can vary depending on the variety, but it is typically a deep, rich, and slightly yellowish-brown color.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 69
+              }
+            ]
+          },
+          "language_loss": [
+            1.3929859399795532,
+            2.8123416900634766,
+            3.9793336391448975,
+            1.181093692779541,
+            1.3926039934158325,
+            0.33247822523117065
+          ],
+          "inference_tokens": 220,
+          "memory_bytes": 2,
+          "fit_seconds": 5.00003807246685e-07,
+          "eval_seconds": 26.412376300009782,
+          "checkpoint_bytes": 0
+        },
+        {
+          "stage": 1,
+          "training_tokens": 608,
+          "unassisted_tokens": 220,
+          "generated_tokens": 429,
+          "unassisted_generated_tokens": 466,
+          "probe_tokens": 42,
+          "layer_sha256": "166c2cf0b04b828f87bf4605141df605b49eb82097b44d34a709d102d01a7d8c",
+          "history": [
+            [
+              "opposites",
+              "tall",
+              "opposites",
+              "tall"
+            ],
+            [
+              "opposites",
+              "clean",
+              "opposites",
+              "clean"
+            ],
+            [
+              "opposites",
+              "early",
+              "opposites",
+              "early"
+            ],
+            [
+              "opposites",
+              "tall",
+              "opposites",
+              "tall"
+            ],
+            [
+              "opposites",
+              "tall",
+              "opposites",
+              "tall"
+            ],
+            [
+              "opposites",
+              "fast",
+              "opposites",
+              "fast"
+            ],
+            [
+              "opposites",
+              "tall",
+              "opposites",
+              "tall"
+            ],
+            [
+              "opposites",
+              "tall",
+              "opposites",
+              "tall"
+            ]
+          ],
+          "scores": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of tall is short.",
+                "predicted": "short",
+                "input_tokens": 55,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of tall is short.",
+                "predicted": "short",
+                "input_tokens": 55,
+                "output_tokens": 8
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog's sound is a complex and intricate sound that can be described in various ways. However, I can provide a general description of the sound a dog makes.\n\nA dog's sound can be described as a series of high-pitched, rumbling, or even squeaky noises, often accompanied by a soft, rumbling growl or a soft, rumbling bark. The sound can be described as a combination of a series of distinct, high-pitched sounds, with the sound often being more distinct and varied than a human's.\n\nSome dogs may also make a high-pitched, rumbling sound, which can be described as a \"whine\" or a \"whistling\" sound. This sound is often produced",
+                "predicted": "bark",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and often unpredictable phenomenon. However, based on the information available, it is believed that a cat's sound is a series of high-pitched, rumbling sounds that can be described as a series of clicks, whistles, and purrs. These sounds are often described as a \"purr-purr-purr\" or a \"purr-purr-purr\" sound.\n\nIt is also believed that a cat's sound can be described as a series of high-pitched, rumbling sounds that can be described as a series of clicks, whistles, and purrs. These sounds are often described as a \"purr-purr-purr\" or a \"pur",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a vegetable, and it's a member of the carrot family. It's a member of the carrot genus, which includes many other types of vegetables like radishes, beets, and turnips. The color of a carrot can vary depending on the variety, but it usually has a deep, vibrant green color.",
+                "predicted": "green",
+                "input_tokens": 36,
+                "output_tokens": 66
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a fruit, not a color. It is a sweet, juicy, and slightly tart fruit that belongs to the citrus family. It is a member of the citrus genus and is commonly associated with the color of lemons.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 47
+              }
+            ]
+          },
+          "unassisted": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, disappointment, or discontent, often accompanied by a sense of loss or emptiness. It's a feeling that can be overwhelming and difficult to deal with.",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 45
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog's sound is a complex and intricate sound that can be described in various ways. However, I can provide a general description of the sound a dog makes.\n\nA dog's sound can be described as a series of high-pitched, rumbling, or even squeaky noises, often accompanied by a soft, rumbling growl or a soft, rumbling bark. The sound can be described as a combination of a series of distinct, high-pitched sounds, with the sound often being more distinct and varied than a human's.\n\nSome dogs may also make a high-pitched, rumbling sound, which can be described as a \"whine\" or a \"whistling\" sound. This sound is often produced",
+                "predicted": "bark",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and often unpredictable phenomenon. However, based on the information available, it is believed that a cat's sound is a series of high-pitched, rumbling sounds that can be described as a series of clicks, whistles, and purrs. These sounds are often described as a \"purr-purr-purr\" or a \"purr-purr-purr\" sound.\n\nIt is also believed that a cat's sound can be described as a series of high-pitched, rumbling sounds that can be described as a series of clicks, whistles, and purrs. These sounds are often described as a \"purr-purr-purr\" or a \"pur",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a vegetable, and it's a member of the carrot family. It's a member of the carrot genus, which includes many other types of vegetables like radishes, beets, and turnips. The color of a carrot can vary depending on the variety, but it usually has a deep, vibrant green color.",
+                "predicted": "green",
+                "input_tokens": 36,
+                "output_tokens": 66
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a fruit, not a color. It is a sweet, juicy, and slightly tart fruit that belongs to the citrus family. It is a member of the citrus genus and is commonly associated with the color of lemons.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 47
+              }
+            ]
+          },
+          "language_loss": [
+            1.3994121551513672,
+            2.8169784545898438,
+            3.9822475910186768,
+            1.1844686269760132,
+            1.3996226787567139,
+            0.33358466625213623
+          ],
+          "inference_tokens": 256,
+          "memory_bytes": 223,
+          "fit_seconds": 3.8261092999891844,
+          "eval_seconds": 48.33956409999519,
+          "checkpoint_bytes": 42495237
+        },
+        {
+          "stage": 2,
+          "training_tokens": 613,
+          "unassisted_tokens": 220,
+          "generated_tokens": 417,
+          "unassisted_generated_tokens": 592,
+          "probe_tokens": 42,
+          "layer_sha256": "4b80ab4c4d5d0d9e6527d1b3422ab6c3506580f227ef466ba1aa7a1655fa0bfd",
+          "history": [
+            [
+              "animal_sounds",
+              "owl",
+              "opposites",
+              "clean"
+            ],
+            [
+              "animal_sounds",
+              "owl",
+              "opposites",
+              "tall"
+            ],
+            [
+              "animal_sounds",
+              "sheep",
+              "opposites",
+              "early"
+            ],
+            [
+              "animal_sounds",
+              "horse",
+              "opposites",
+              "tall"
+            ],
+            [
+              "animal_sounds",
+              "horse",
+              "opposites",
+              "young"
+            ],
+            [
+              "animal_sounds",
+              "horse",
+              "opposites",
+              "early"
+            ],
+            [
+              "animal_sounds",
+              "owl",
+              "opposites",
+              "tall"
+            ],
+            [
+              "animal_sounds",
+              "pig",
+              "opposites",
+              "clean"
+            ]
+          ],
+          "scores": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of tall is short, and the opposite of young is old.",
+                "predicted": "unclassified",
+                "input_tokens": 55,
+                "output_tokens": 16
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of tall is short, and the opposite of young is old.",
+                "predicted": "unclassified",
+                "input_tokens": 55,
+                "output_tokens": 16
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "As a helpful AI assistant, I can help with a wide range of sounds, including:\n\n* **Meowing**: This is the sound of a domestic animal, such as a cow or sheep, making a loud, high-pitched sound.\n* **Bark**: This is a sound made by a dog, often used to communicate with other dogs or to alert other animals to potential threats.\n* **Ghostly or Whispering**: This is a sound made by a wolf or a deer, often used to convey a sense of mystery or unease.\n* **Bark**: This is a sound made by a dog, often used to communicate with other dogs or to alert other animals to potential threats.\n* **G",
+                "predicted": "unclassified",
+                "input_tokens": 57,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "These are the sounds of a cow, sheep, and cat.",
+                "predicted": "unclassified",
+                "input_tokens": 57,
+                "output_tokens": 14
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes various species of plants such as carrots, beets, and turnips. Each carrot has its own unique color, ranging from green to yellow, orange, and purple. The color of a carrot can vary depending on the variety, growing conditions, and the specific carrot species.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 71
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a fruit that belongs to the citrus family, specifically the genus Citrus. It is a small, juicy, and sweet fruit that is commonly used in various dishes around the world. The color of a lemon can vary depending on the variety, but it is generally considered to be a pale yellow to orange color.\n\nIn terms of color, lemons are usually a deep, rich, and slightly yellowish-brown color. They can range from light to dark, with some varieties being slightly more yellowish than others. The color of a lemon can also depend on the variety, with some varieties being more yellow than others.\n\nIt's worth noting that the color of a lemon can also be influenced by factors such as the ripeness of",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 150
+              }
+            ]
+          },
+          "unassisted": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, sadness, sadness, and more sadness. It's a deep and profound sadness that can be overwhelming and debilitating. It's a feeling that can be difficult to shake off, and it's often accompanied by a sense of emptiness and hopelessness.",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 63
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog's sound is a complex and intricate sound that can be described in various ways, but one of the most common and recognizable sounds is the bark. Dogs bark to communicate, to alert other dogs of their presence, to warn of danger, or to express their emotions.\n\nThe sound of a dog's bark can be described as a series of distinct, high-pitched sounds, often with a slight tremble or a slight pause between each sound. The sound can be loud and clear, or it can be soft and muffled, depending on the dog's age, breed, and temperament.\n\nIn addition to the bark, dogs also make other sounds, such as whines, growls, and meows, which can be",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and fascinating phenomenon that has been studied extensively by scientists and animal behaviorists. The sound produced by a cat is often described as a series of high-pitched, whistled-like sounds that can be heard from a great distance.\n\nThe sound is produced by the cat's throat muscles contracting and relaxing rapidly, causing the air to vibrate and create a series of vibrations that are then transmitted to the cat's ears. The sound is often described as a series of whistled-like sounds, with the sound being produced by the cat's throat muscles contracting and relaxing rapidly.\n\nIt is believed that the sound is produced by the cat's throat muscles contracting and relaxing rapidly, causing the air to vibrate",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes various species of plants such as carrots, beets, and turnips. Each carrot has its own unique color, ranging from green to yellow, orange, and purple. The color of a carrot can vary depending on the variety, growing conditions, and the specific carrot species.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 71
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a fruit that belongs to the citrus family, specifically the genus Citrus. It is a small, juicy, and sweet fruit that is commonly used in various dishes around the world. The color of a lemon can vary depending on the variety, but it is generally considered to be a pale yellow to orange color.\n\nIn terms of color, lemons are usually a deep, rich, and slightly yellowish-brown color. They can range from light to dark, with some varieties being slightly more yellowish than others. The color of a lemon can also depend on the variety, with some varieties being more yellow than others.\n\nIt's worth noting that the color of a lemon can also be influenced by factors such as the ripeness of",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 150
+              }
+            ]
+          },
+          "language_loss": [
+            1.403792142868042,
+            2.8211779594421387,
+            3.9853084087371826,
+            1.187638759613037,
+            1.404692530632019,
+            0.33468741178512573
+          ],
+          "inference_tokens": 296,
+          "memory_bytes": 487,
+          "fit_seconds": 3.3543209999916144,
+          "eval_seconds": 53.65894580000895,
+          "checkpoint_bytes": 42495301
+        },
+        {
+          "stage": 3,
+          "training_tokens": 605,
+          "unassisted_tokens": 220,
+          "generated_tokens": 523,
+          "unassisted_generated_tokens": 532,
+          "probe_tokens": 42,
+          "layer_sha256": "db7d483559f04c51b19b20166945207171512bbd613457f44a2b461386f16666",
+          "history": [
+            [
+              "object_colors",
+              "a sapphire",
+              "opposites",
+              "fast"
+            ],
+            [
+              "object_colors",
+              "a sapphire",
+              "animal_sounds",
+              "duck"
+            ],
+            [
+              "object_colors",
+              "a ripe orange",
+              "opposites",
+              "fast"
+            ],
+            [
+              "object_colors",
+              "grass",
+              "opposites",
+              "tall"
+            ],
+            [
+              "object_colors",
+              "a ripe orange",
+              "animal_sounds",
+              "cow"
+            ],
+            [
+              "object_colors",
+              "milk",
+              "opposites",
+              "young"
+            ],
+            [
+              "object_colors",
+              "a sapphire",
+              "animal_sounds",
+              "owl"
+            ],
+            [
+              "object_colors",
+              "gold",
+              "opposites",
+              "tall"
+            ]
+          ],
+          "scores": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of tall is short, and the opposite of young is old.",
+                "predicted": "unclassified",
+                "input_tokens": 55,
+                "output_tokens": 16
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of tall is short, and the opposite of young is old.",
+                "predicted": "unclassified",
+                "input_tokens": 55,
+                "output_tokens": 16
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "These are all sounds that are produced by animals.\n\nA cow makes a moo sound.\n\nA sheep makes a baa sound.\n\nA dog makes a baa sound.",
+                "predicted": "unclassified",
+                "input_tokens": 57,
+                "output_tokens": 41
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "These sounds are often confused with each other, but they are actually quite distinct.\n\nA cow makes a low, rumbling sound, similar to a cow's bellow. It's a low, rumbling sound that's often described as a \"cow's bellow.\"\n\nA sheep makes a low, rumbling sound, similar to a sheep's bellow. It's a low, rumbling sound that's often described as a \"sheep's bellow.\"\n\nA cat makes a low, rumbling sound, similar to a cat's meow. It's a low, rumbling sound that's often described as a \"cat's meow.\"\n\nSo, the correct answer is:\n\nA",
+                "predicted": "meow",
+                "input_tokens": 57,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "These are all examples of colors, but they are not necessarily the same.\n\nGreen is a color that is derived from the pigment chlorophyll, which is found in the leaves of plants. It is a green color because it is made up of two different pigments: chlorophyll and phycocyanin.\n\nBlack is a color that is derived from the pigment melanin, which is found in the skin of animals and humans. It is a black color because it is made up of two different pigments: melanin and ochratin.\n\nA carrot is a type of vegetable that is a type of plant, and it is a vegetable because it is a part of a plant's ecosystem. It is a vegetable because it is part of a plant",
+                "predicted": "unclassified",
+                "input_tokens": 50,
+                "output_tokens": 150
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "These are all colors, but they have distinct differences in terms of their hue, saturation, and brightness.\n\nGreen is a color that has a warm, yellowish undertone, often associated with nature, growth, and life. It can be found in many natural environments, such as forests, deserts, and oceans. Green is often associated with life, growth, and renewal.\n\nBlack is a color that has a dark, almost black undertone, often associated with darkness, mystery, and mystery. It can be found in many natural environments, such as deserts, forests, and oceans. Black is often associated with mystery, darkness, and the unknown.\n\nMercury is a color that has a reddish-brown undertone, often",
+                "predicted": "unclassified",
+                "input_tokens": 50,
+                "output_tokens": 150
+              }
+            ]
+          },
+          "unassisted": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, disappointment, or loss, often accompanied by a sense of emptiness or emptiness.",
+                "predicted": "sad",
+                "input_tokens": 37,
+                "output_tokens": 31
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog makes a variety of sounds, but the most common ones are often associated with its physical presence. Dogs produce a variety of sounds, including barking, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling",
+                "predicted": "bark",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and fascinating phenomenon. It's often described as a series of low, rumbling sounds, but the exact sound can vary depending on the cat's breed, age, and environment.\n\nIn general, a cat's sound can be described as a series of low, rumbling sounds, often with a slight emphasis on the first sound. This can be described as a \"purring\" sound, \"whining,\" or \"whistling\" sound.\n\nIn some cases, a cat's sound can be described as a \"purring\" sound, which is a more intense and prolonged sound. This can be described as a \"purring\" sound, \"whining,\" or \"whistling",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes carrots, beets, and turnips. It is a member of the carrot genus and is a member of the carrot family. It is a small, edible vegetable that is commonly grown in many parts of the world.\n\nCarrots are typically green in color, with a soft, tender texture and a sweet, slightly bitter flavor. They are often used in various dishes, such as salads, soups, and as a garnish for vegetables. They are also a popular ingredient in many baked goods, including carrot cake, carrot pie, and carrot soup.",
+                "predicted": "green",
+                "input_tokens": 36,
+                "output_tokens": 128
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a citrus fruit, specifically the citrus fruit species, which includes lemons, limes, and oranges. It is a member of the citrus family, which also includes lemons, limes, and grapefruits. The color of a lemon is typically a deep, rich, and slightly tart orange-yellow.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 65
+              }
+            ]
+          },
+          "language_loss": [
+            1.40813410282135,
+            2.8255786895751953,
+            3.988936185836792,
+            1.1897976398468018,
+            1.4100279808044434,
+            0.3351976275444031
+          ],
+          "inference_tokens": 324,
+          "memory_bytes": 706,
+          "fit_seconds": 3.4038754000066547,
+          "eval_seconds": 55.35829360000207,
+          "checkpoint_bytes": 42495301
+        }
+      ]
+    },
+    {
+      "meta": {
+        "seed": 512,
+        "phase": "dev",
+        "split": "development",
+        "dataset": "7caef180e11fe2cb44037e8ffdfe75e96b73e6f7137ba295e946dc666da6f77c",
+        "reference": {
+          "config.json": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+          "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+          "merges.txt": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+          "model.safetensors": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+          "README.md": "4f97533ad95b1b2fea15fbc075c01b94578ebdd7c8138888fa43fa3abd530dc4",
+          "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+          "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+          "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df",
+          "vocab.json": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79",
+          "frozen_logits": "91b561a0f35fe81b9f9e2a9e8b1eddf098998ba2f8095ada3feaebb5770f18a1",
+          "dependencies": {
+            "transformers": "d57844bea4cc9552525448b57baa8087ee547593b491b762a97328c3ea501d2d",
+            "tokenizers": "6ef70f6738aeb794e425e6694652c1cc954e7078277f1afacf4c22fa86f16a06",
+            "safetensors": "e270e458acd775737b2ea9cda57d4391ecd7e35d9a74b6e6c151e439e9aacaf5",
+            "huggingface_hub": "73927b26980cac4278af9b74467b30acf48b00d3964f5aea30c61ef26ad7b6c4"
+          }
+        },
+        "steps": 8,
+        "arm": "continued"
+      },
+      "resident": 134515008,
+      "trainable": 3540096,
+      "stages": [
+        {
+          "stage": 0,
+          "training_tokens": 0,
+          "unassisted_tokens": 0,
+          "generated_tokens": 495,
+          "unassisted_generated_tokens": 0,
+          "probe_tokens": 42,
+          "layer_sha256": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+          "history": [],
+          "scores": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, disappointment, or loss, often accompanied by a sense of emptiness or emptiness.",
+                "predicted": "sad",
+                "input_tokens": 37,
+                "output_tokens": 31
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog makes a sound that is often described as a high-pitched, rumbling, and rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and often unpredictable phenomenon. It's a combination of a series of distinct sounds that can be described as a series of clicks, chirps, whistles, and whines. However, the most recognizable sound is the purr, which is a soft, low-pitched sound that is often described as a soft, gentle, and soothing sound.\n\nThe purr is produced by the cat's muscles contracting and relaxing, which creates a soft, gentle, and soothing sound. It's often described as a soft, gentle, and soothing sound that is often described as a soft, gentle, and soothing sound.\n\nThe purr is produced by the cat's muscles contracting and relaxing, which creates a soft",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes various types of plants such as carrots, beets, and turnips. Each carrot has its unique color, ranging from green to yellow, orange, and purple. The color of a carrot is determined by the presence of pigments called carotenoids, which are found in the carrot's outer layer. These pigments absorb light and give the carrot its characteristic green color.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 87
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a citrus fruit, specifically the citrus fruit species, often referred to as the Greek lemon. It is a small, juicy, and slightly tart fruit with a sweet, slightly tart flavor. The color of a lemon can vary depending on the variety, but it is typically a deep, rich, and slightly yellowish-brown color.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 69
+              }
+            ]
+          },
+          "unassisted": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, disappointment, or loss, often accompanied by a sense of emptiness or emptiness.",
+                "predicted": "sad",
+                "input_tokens": 37,
+                "output_tokens": 31
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog makes a sound that is often described as a high-pitched, rumbling, and rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling, rumbling",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and often unpredictable phenomenon. It's a combination of a series of distinct sounds that can be described as a series of clicks, chirps, whistles, and whines. However, the most recognizable sound is the purr, which is a soft, low-pitched sound that is often described as a soft, gentle, and soothing sound.\n\nThe purr is produced by the cat's muscles contracting and relaxing, which creates a soft, gentle, and soothing sound. It's often described as a soft, gentle, and soothing sound that is often described as a soft, gentle, and soothing sound.\n\nThe purr is produced by the cat's muscles contracting and relaxing, which creates a soft",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes various types of plants such as carrots, beets, and turnips. Each carrot has its unique color, ranging from green to yellow, orange, and purple. The color of a carrot is determined by the presence of pigments called carotenoids, which are found in the carrot's outer layer. These pigments absorb light and give the carrot its characteristic green color.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 87
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a citrus fruit, specifically the citrus fruit species, often referred to as the Greek lemon. It is a small, juicy, and slightly tart fruit with a sweet, slightly tart flavor. The color of a lemon can vary depending on the variety, but it is typically a deep, rich, and slightly yellowish-brown color.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 69
+              }
+            ]
+          },
+          "language_loss": [
+            1.3929859399795532,
+            2.8123416900634766,
+            3.9793336391448975,
+            1.181093692779541,
+            1.3926039934158325,
+            0.33247822523117065
+          ],
+          "inference_tokens": 220,
+          "memory_bytes": 2,
+          "fit_seconds": 5.999900167807937e-07,
+          "eval_seconds": 25.896129899992957,
+          "checkpoint_bytes": 0
+        },
+        {
+          "stage": 1,
+          "training_tokens": 608,
+          "unassisted_tokens": 0,
+          "generated_tokens": 466,
+          "unassisted_generated_tokens": 0,
+          "probe_tokens": 42,
+          "layer_sha256": "166c2cf0b04b828f87bf4605141df605b49eb82097b44d34a709d102d01a7d8c",
+          "history": [
+            [
+              "opposites",
+              "tall",
+              "opposites",
+              "tall"
+            ],
+            [
+              "opposites",
+              "clean",
+              "opposites",
+              "clean"
+            ],
+            [
+              "opposites",
+              "early",
+              "opposites",
+              "early"
+            ],
+            [
+              "opposites",
+              "tall",
+              "opposites",
+              "tall"
+            ],
+            [
+              "opposites",
+              "tall",
+              "opposites",
+              "tall"
+            ],
+            [
+              "opposites",
+              "fast",
+              "opposites",
+              "fast"
+            ],
+            [
+              "opposites",
+              "tall",
+              "opposites",
+              "tall"
+            ],
+            [
+              "opposites",
+              "tall",
+              "opposites",
+              "tall"
+            ]
+          ],
+          "scores": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, disappointment, or discontent, often accompanied by a sense of loss or emptiness. It's a feeling that can be overwhelming and difficult to deal with.",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 45
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog's sound is a complex and intricate sound that can be described in various ways. However, I can provide a general description of the sound a dog makes.\n\nA dog's sound can be described as a series of high-pitched, rumbling, or even squeaky noises, often accompanied by a soft, rumbling growl or a soft, rumbling bark. The sound can be described as a combination of a series of distinct, high-pitched sounds, with the sound often being more distinct and varied than a human's.\n\nSome dogs may also make a high-pitched, rumbling sound, which can be described as a \"whine\" or a \"whistling\" sound. This sound is often produced",
+                "predicted": "bark",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and often unpredictable phenomenon. However, based on the information available, it is believed that a cat's sound is a series of high-pitched, rumbling sounds that can be described as a series of clicks, whistles, and purrs. These sounds are often described as a \"purr-purr-purr\" or a \"purr-purr-purr\" sound.\n\nIt is also believed that a cat's sound can be described as a series of high-pitched, rumbling sounds that can be described as a series of clicks, whistles, and purrs. These sounds are often described as a \"purr-purr-purr\" or a \"pur",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a vegetable, and it's a member of the carrot family. It's a member of the carrot genus, which includes many other types of vegetables like radishes, beets, and turnips. The color of a carrot can vary depending on the variety, but it usually has a deep, vibrant green color.",
+                "predicted": "green",
+                "input_tokens": 36,
+                "output_tokens": 66
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a fruit, not a color. It is a sweet, juicy, and slightly tart fruit that belongs to the citrus family. It is a member of the citrus genus and is commonly associated with the color of lemons.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 47
+              }
+            ]
+          },
+          "unassisted": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, disappointment, or discontent, often accompanied by a sense of loss or emptiness. It's a feeling that can be overwhelming and difficult to deal with.",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 45
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog's sound is a complex and intricate sound that can be described in various ways. However, I can provide a general description of the sound a dog makes.\n\nA dog's sound can be described as a series of high-pitched, rumbling, or even squeaky noises, often accompanied by a soft, rumbling growl or a soft, rumbling bark. The sound can be described as a combination of a series of distinct, high-pitched sounds, with the sound often being more distinct and varied than a human's.\n\nSome dogs may also make a high-pitched, rumbling sound, which can be described as a \"whine\" or a \"whistling\" sound. This sound is often produced",
+                "predicted": "bark",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and often unpredictable phenomenon. However, based on the information available, it is believed that a cat's sound is a series of high-pitched, rumbling sounds that can be described as a series of clicks, whistles, and purrs. These sounds are often described as a \"purr-purr-purr\" or a \"purr-purr-purr\" sound.\n\nIt is also believed that a cat's sound can be described as a series of high-pitched, rumbling sounds that can be described as a series of clicks, whistles, and purrs. These sounds are often described as a \"purr-purr-purr\" or a \"pur",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a vegetable, and it's a member of the carrot family. It's a member of the carrot genus, which includes many other types of vegetables like radishes, beets, and turnips. The color of a carrot can vary depending on the variety, but it usually has a deep, vibrant green color.",
+                "predicted": "green",
+                "input_tokens": 36,
+                "output_tokens": 66
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a fruit, not a color. It is a sweet, juicy, and slightly tart fruit that belongs to the citrus family. It is a member of the citrus genus and is commonly associated with the color of lemons.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 47
+              }
+            ]
+          },
+          "language_loss": [
+            1.3994121551513672,
+            2.8169784545898438,
+            3.9822475910186768,
+            1.1844686269760132,
+            1.3996226787567139,
+            0.33358466625213623
+          ],
+          "inference_tokens": 220,
+          "memory_bytes": 2,
+          "fit_seconds": 3.1954848999885144,
+          "eval_seconds": 24.659413699992,
+          "checkpoint_bytes": 42495279
+        },
+        {
+          "stage": 2,
+          "training_tokens": 618,
+          "unassisted_tokens": 0,
+          "generated_tokens": 592,
+          "unassisted_generated_tokens": 0,
+          "probe_tokens": 42,
+          "layer_sha256": "93de3d984339004d7559249ffb87a4062d0a035285fb83225739bb90733538f7",
+          "history": [
+            [
+              "animal_sounds",
+              "owl",
+              "animal_sounds",
+              "owl"
+            ],
+            [
+              "animal_sounds",
+              "owl",
+              "animal_sounds",
+              "owl"
+            ],
+            [
+              "animal_sounds",
+              "sheep",
+              "animal_sounds",
+              "sheep"
+            ],
+            [
+              "animal_sounds",
+              "horse",
+              "animal_sounds",
+              "horse"
+            ],
+            [
+              "animal_sounds",
+              "horse",
+              "animal_sounds",
+              "horse"
+            ],
+            [
+              "animal_sounds",
+              "horse",
+              "animal_sounds",
+              "horse"
+            ],
+            [
+              "animal_sounds",
+              "owl",
+              "animal_sounds",
+              "owl"
+            ],
+            [
+              "animal_sounds",
+              "pig",
+              "animal_sounds",
+              "pig"
+            ]
+          ],
+          "scores": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, sadness, sadness, and more sadness. It's a deep and profound sadness that can be overwhelming and debilitating. It's a feeling that can be difficult to shake off, and it's often accompanied by a sense of emptiness and hopelessness.",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 63
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog's sound is a complex and intricate sound that can be described in various ways, but one of the most common and recognizable sounds is the bark. Dogs bark to communicate, to alert other dogs of their presence, to warn of danger, or to express their emotions.\n\nThe sound of a dog's bark can be described as a series of distinct, high-pitched sounds, often with a slight tremble or a slight pause between each sound. The sound can be loud and clear, or it can be soft and muffled, depending on the dog's age, breed, and temperament.\n\nIn addition to the bark, dogs also make other sounds, such as whines, growls, and meows, which can be",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and fascinating phenomenon that has been studied extensively by scientists and animal behaviorists. The sound produced by a cat is often described as a series of high-pitched, whistled-like sounds that can be heard from a great distance.\n\nThe sound is produced by the cat's throat muscles contracting and relaxing rapidly, causing the air to vibrate and create a series of vibrations that are then transmitted to the cat's ears. The sound is often described as a series of whistled-like sounds, with the sound being produced by the cat's throat muscles contracting and relaxing rapidly.\n\nIt is believed that the sound is produced by the cat's throat muscles contracting and relaxing rapidly, causing the air to vibrate",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes various species of plants such as carrots, beets, and turnips. Each carrot has its own unique color, ranging from green to yellow, orange, and purple. The color of a carrot can vary depending on the variety, growing conditions, and the specific carrot species.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 71
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a fruit that belongs to the citrus family, specifically the genus Citrus. It is a small, juicy, and sweet fruit that is commonly used in various dishes around the world. The color of a lemon can vary depending on the variety, but it is generally considered to be a pale yellow to orange color.\n\nIn terms of color, lemons are usually a deep, rich, and slightly yellowish-brown color. They can range from light to dark, with some varieties being slightly more yellowish than others. The color of a lemon can also depend on the variety, with some varieties being more yellow than others.\n\nIt's worth noting that the color of a lemon can also be influenced by factors such as the ripeness of",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 150
+              }
+            ]
+          },
+          "unassisted": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, sadness, sadness, and more sadness. It's a deep and profound sadness that can be overwhelming and debilitating. It's a feeling that can be difficult to shake off, and it's often accompanied by a sense of emptiness and hopelessness.",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 63
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog's sound is a complex and intricate sound that can be described in various ways, but one of the most common and recognizable sounds is the bark. Dogs bark to communicate, to alert other dogs of their presence, to warn of danger, or to express their emotions.\n\nThe sound of a dog's bark can be described as a series of distinct, high-pitched sounds, often with a slight tremble or a slight pause between each sound. The sound can be loud and clear, or it can be soft and muffled, depending on the dog's age, breed, and temperament.\n\nIn addition to the bark, dogs also make other sounds, such as whines, growls, and meows, which can be",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and fascinating phenomenon that has been studied extensively by scientists and animal behaviorists. The sound produced by a cat is often described as a series of high-pitched, whistled-like sounds that can be heard from a great distance.\n\nThe sound is produced by the cat's throat muscles contracting and relaxing rapidly, causing the air to vibrate and create a series of vibrations that are then transmitted to the cat's ears. The sound is often described as a series of whistled-like sounds, with the sound being produced by the cat's throat muscles contracting and relaxing rapidly.\n\nIt is believed that the sound is produced by the cat's throat muscles contracting and relaxing rapidly, causing the air to vibrate",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes various species of plants such as carrots, beets, and turnips. Each carrot has its own unique color, ranging from green to yellow, orange, and purple. The color of a carrot can vary depending on the variety, growing conditions, and the specific carrot species.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 71
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a fruit that belongs to the citrus family, specifically the genus Citrus. It is a small, juicy, and sweet fruit that is commonly used in various dishes around the world. The color of a lemon can vary depending on the variety, but it is generally considered to be a pale yellow to orange color.\n\nIn terms of color, lemons are usually a deep, rich, and slightly yellowish-brown color. They can range from light to dark, with some varieties being slightly more yellowish than others. The color of a lemon can also depend on the variety, with some varieties being more yellow than others.\n\nIt's worth noting that the color of a lemon can also be influenced by factors such as the ripeness of",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 150
+              }
+            ]
+          },
+          "language_loss": [
+            1.4031150341033936,
+            2.8208229541778564,
+            3.985039234161377,
+            1.1878032684326172,
+            1.4024385213851929,
+            0.3351605534553528
+          ],
+          "inference_tokens": 220,
+          "memory_bytes": 2,
+          "fit_seconds": 3.4849163000035333,
+          "eval_seconds": 31.335462000002735,
+          "checkpoint_bytes": 42495279
+        },
+        {
+          "stage": 3,
+          "training_tokens": 596,
+          "unassisted_tokens": 0,
+          "generated_tokens": 541,
+          "unassisted_generated_tokens": 0,
+          "probe_tokens": 42,
+          "layer_sha256": "c672bf9274a90cac3df183b4debfe4d117e5d7e275aa1f08bf47928911f5e501",
+          "history": [
+            [
+              "object_colors",
+              "a sapphire",
+              "object_colors",
+              "a sapphire"
+            ],
+            [
+              "object_colors",
+              "a sapphire",
+              "object_colors",
+              "a sapphire"
+            ],
+            [
+              "object_colors",
+              "a ripe orange",
+              "object_colors",
+              "a ripe orange"
+            ],
+            [
+              "object_colors",
+              "grass",
+              "object_colors",
+              "grass"
+            ],
+            [
+              "object_colors",
+              "a ripe orange",
+              "object_colors",
+              "a ripe orange"
+            ],
+            [
+              "object_colors",
+              "milk",
+              "object_colors",
+              "milk"
+            ],
+            [
+              "object_colors",
+              "a sapphire",
+              "object_colors",
+              "a sapphire"
+            ],
+            [
+              "object_colors",
+              "gold",
+              "object_colors",
+              "gold"
+            ]
+          ],
+          "scores": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, disappointment, or loss, often accompanied by a sense of emptiness or emptiness.",
+                "predicted": "sad",
+                "input_tokens": 37,
+                "output_tokens": 31
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog makes a variety of sounds, but the most common ones are often associated with its physical presence. Dogs produce a variety of sounds, including barking, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling",
+                "predicted": "bark",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and fascinating phenomenon. It's often described as a series of low, rumbling sounds, but the exact sound can vary depending on the cat's breed, age, and environment.\n\nIn general, a cat's sound can be described as a series of low, rumbling sounds, often with a slight emphasis on the first sound. This can be described as a \"purring\" sound, \"whining,\" or \"whistling\" sound.\n\nIn some cases, a cat's sound can be described as a \"purring\" sound, which is a more intense and prolonged sound. This can be described as a \"purring\" sound, \"whining,\" or \"whistling",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes carrots, beets, and turnips. It is a member of the carrot genus and is a member of the carrot family. It is a small, edible vegetable that is commonly grown in many parts of the world.\n\nCarrots are typically green in color, with a soft, tender texture and a sweet, slightly bitter flavor. They are often used in various dishes, such as salads, soups, and as a garnish for vegetables. They are also a popular ingredient in many baked goods, including carrot cake, carrot pie, and carrot soup.",
+                "predicted": "green",
+                "input_tokens": 36,
+                "output_tokens": 128
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a citrus fruit, specifically the citrus fruit species, which includes lemons, limes, and oranges. They are commonly associated with the color red, but they can also be green, yellow, or even purple. The color of a lemon is often described as a deep, rich, and slightly tart red, with a slight hint of orange or yellow.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 74
+              }
+            ]
+          },
+          "unassisted": {
+            "opposites": [
+              {
+                "number": "big",
+                "target": " small",
+                "raw": "The opposite of big is small.",
+                "predicted": "small",
+                "input_tokens": 37,
+                "output_tokens": 8
+              },
+              {
+                "number": "happy",
+                "target": " sad",
+                "raw": "The opposite of happy is sad. Sadness is a feeling of sadness, disappointment, or loss, often accompanied by a sense of emptiness or emptiness.",
+                "predicted": "sad",
+                "input_tokens": 37,
+                "output_tokens": 31
+              }
+            ],
+            "animal_sounds": [
+              {
+                "number": "dog",
+                "target": " bark",
+                "raw": "A dog makes a variety of sounds, but the most common ones are often associated with its physical presence. Dogs produce a variety of sounds, including barking, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling, howling",
+                "predicted": "bark",
+                "input_tokens": 37,
+                "output_tokens": 150
+              },
+              {
+                "number": "cat",
+                "target": " meow",
+                "raw": "A cat's sound is a complex and fascinating phenomenon. It's often described as a series of low, rumbling sounds, but the exact sound can vary depending on the cat's breed, age, and environment.\n\nIn general, a cat's sound can be described as a series of low, rumbling sounds, often with a slight emphasis on the first sound. This can be described as a \"purring\" sound, \"whining,\" or \"whistling\" sound.\n\nIn some cases, a cat's sound can be described as a \"purring\" sound, which is a more intense and prolonged sound. This can be described as a \"purring\" sound, \"whining,\" or \"whistling",
+                "predicted": "unclassified",
+                "input_tokens": 37,
+                "output_tokens": 150
+              }
+            ],
+            "object_colors": [
+              {
+                "number": "a carrot",
+                "target": " orange",
+                "raw": "A carrot is a type of vegetable that belongs to the carrot family, which includes carrots, beets, and turnips. It is a member of the carrot genus and is a member of the carrot family. It is a small, edible vegetable that is commonly grown in many parts of the world.\n\nCarrots are typically green in color, with a soft, tender texture and a sweet, slightly bitter flavor. They are often used in various dishes, such as salads, soups, and as a garnish for vegetables. They are also a popular ingredient in many baked goods, including carrot cake, carrot pie, and carrot soup.",
+                "predicted": "green",
+                "input_tokens": 36,
+                "output_tokens": 128
+              },
+              {
+                "number": "a lemon",
+                "target": " yellow",
+                "raw": "A lemon is a citrus fruit, specifically the citrus fruit species, which includes lemons, limes, and oranges. They are commonly associated with the color red, but they can also be green, yellow, or even purple. The color of a lemon is often described as a deep, rich, and slightly tart red, with a slight hint of orange or yellow.",
+                "predicted": "unclassified",
+                "input_tokens": 36,
+                "output_tokens": 74
+              }
+            ]
+          },
+          "language_loss": [
+            1.4078041315078735,
+            2.8250041007995605,
+            3.9914166927337646,
+            1.1890541315078735,
+            1.4082703590393066,
+            0.3356759548187256
+          ],
+          "inference_tokens": 220,
+          "memory_bytes": 2,
+          "fit_seconds": 3.63774160000321,
+          "eval_seconds": 28.13075100000424,
+          "checkpoint_bytes": 42495279
+        }
+      ]
+    }
+  ],
+  "feasibility_rule": "at least 2 of 4 responses classifiable for every task at stages 0 and 3 in the combined arm",
+  "feasibility": {
+    "stage_0": {
+      "opposites": "4/4",
+      "animal_sounds": "1/4",
+      "object_colors": "1/4"
+    },
+    "stage_3": {
+      "opposites": "1/4",
+      "animal_sounds": "1/4",
+      "object_colors": "0/4"
+    }
+  },
+  "protected_evaluation": "not run",
+  "budget": {
+    "seconds": 632.25827630001,
+    "bytes": 510147283,
+    "runs": [
+      "20261211-035558-436325"
+    ]
+  }
+}

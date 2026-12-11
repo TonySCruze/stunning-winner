@@ -44,4 +44,4 @@ from .lm_i01 import summarize as summarize_lm_i01
 STUDIES['LM-I01'] = Study('LM-I01', 'instructstudy', Path('runs/LM-I01'), summarize_lm_i01, True)
 
 from .lm_n01 import summarize as summarize_lm_n01
-STUDIES['LM-N01'] = Study('LM-N01', 'naturalstudy', Path('runs/LM-N01'), summarize_lm_n01)
+STUDIES['LM-N01'] = Study('LM-N01', 'naturalstudy', Path('runs/LM-N01'), summarize_lm_n01, True)
