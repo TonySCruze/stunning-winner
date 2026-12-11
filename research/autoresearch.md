@@ -17,6 +17,8 @@ Each invocation prints a unique local folder under runs/autoresearch. Read the s
 
 A nonzero exit means stop and inspect the failed stage. An interrupted process may leave a running manifest. Check that the process has exited before retrying. Use the same phase to resume with intact underlying checkpoints and episode records. The runner rechecks earlier stages and the study package owns checkpoint validation. Keep failed attempts. A verified run can have scientific_pass set to false. Record that outcome without tuning on the test set.
 
+Define what completes the current study and keep investigations proportionate to it. Investigate issues that block a required phase or materially undermine the result; record other questions for later. Once the locked evaluation and required checks are complete, preserve the result and its limitations, including any measured gain or loss, and return to the current project objective. Do not turn every uncertainty into another test or silently change a frozen gate.
+
 ## Registering the next study
 
 H4-P03 and H4-P04 have archived adapters. H4-P04 exercised both live phases. See [its handoff](H4-P04-handoff.md). A new scientific question needs its own reviewed adapter. Never repurpose an archived ID or use the H4-P03 thresholds by default.

@@ -1,0 +1,9 @@
+# Formatting diagnostic | 150-token follow-up
+
+[Protocol](format-diagnostic-150-protocol.md) · [Raw 150-token outputs](format-diagnostic-150.json) · [Original 50-token comparison](format-diagnostic-report.md)
+
+At the user's request, the same 12 development questions and two paired seeds were run again with a 150-token maximum. The Markdown prompt still produced 24 yes-leading answers and zero no-leading or unclassified answers; its 24 responses were identical to those in the 50-token run. The natural questions produced zero yes-leading, five no-leading and 19 unclassified answers under the same frozen parser, also unchanged from the shorter run. Unclassified includes responses that express their answer in other words; they should not be interpreted as necessarily incorrect.
+
+The greater allowance reduced natural outputs reaching the token cap from 22 of 24 at 50 tokens to six of 24 at 150 tokens. Natural responses generated 2,274 tokens, versus 1,174 with the earlier limit. Markdown answers generated 139 tokens in either run, and none reached either cap. Some longer natural responses still contained factual errors or contradictions. The raw text shows these limitations; this small follow-up did not assess overall factual accuracy by human adjudication.
+
+Both arms used the same pinned 134,515,008-parameter SmolLM2-135M-Instruct model, CPU float32 and two threads, assistant chat prompt and attention mask, temperature 0.2, top-p 0.9, sampling and matched case seeds. The natural prompt contained only the question; the Markdown prompt also told the model to begin with yes/no and explain briefly. This comparison cannot separate the effect of Markdown layout from the extra instruction. These are development examples, not protected evaluation, and the 150-token follow-up was requested after seeing the first results. The second run took 109.4 seconds excluding model loading and generated 48 responses. No weights were modified.

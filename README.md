@@ -4,6 +4,8 @@ A local CPU laboratory for studying how much a finite neural network can learn a
 
 The original language-model studies used SmolLM2-135M Base. The owner has selected SmolLM2-135M-Instruct for subsequent work; the pinned instruction model is installed and reference-verified. See the [development diagnostics](research/instruct-diagnostic-report.md). [Development priorities](research/development-priorities.md) describe the goal of improving useful combined-system capabilities through experience within finite neural capacity, including learning supported by tools and memory.
 
+The latest protected language study is [LM-I01](research/LM-I01-report.md). Its small measured gain did not meet its frozen gate, and its arithmetic tasks and yes/no response instruction limit interpretation. Later [response-format diagnostics](research/format-diagnostic-150-report.md) are exploratory development evidence, not a new protected learning result. Future work should return to the broader goal in the development priorities rather than defaulting to these narrow tasks or formats.
+
 ## AutoResearch v0.1
 
 Run `python -m autoresearch check` for routine testing. Run `python -m autoresearch verify H4-P03` to reproduce the archived analysis and generate a compact report. Repeating fits requires the explicit `--replay` option. Prefer lower-cost available research models under the user's current preference. The local runner pauses between development and held-out evaluation for review.
@@ -53,6 +55,8 @@ Each world has twelve locations and six actions. Each action consistently rearra
 | Both actions up front | 98.6% | 97.0% | 27.3% | 3.45 s |
 | Second action delayed | 96.3% | 96.9% | 60.6% | 3.49 s |
 
+Legend: Input schedule describes when the two action IDs are provided. The three accuracy columns are percentages on single moves, trained pairs and unseen pairs, respectively, averaged across three worlds after training. Mean training time is seconds per run, excluding checkpoint I/O and evaluation.
+
 Both networks used 1,066,764 parameters under a 1.1M ceiling, two passes through the same learned block and 220 optimizer steps. The staged model solved 34, 59 and 38 of 72 withheld cases across the three seeds. The joint model solved 15, 30 and 14. The mean advantage was **33.3 percentage points**. Single-action accuracy declined slightly. Timing covers training steps and excludes checkpoint I/O and evaluation.
 
 The staged design supplies a useful ordering cue. Its advantage warrants replication. This experiment cannot tell us whether the network discovered a reusable procedure. The 216 cases share three worlds, so treating them as independent replications would overstate the evidence.
@@ -68,7 +72,7 @@ python -m unittest discover -s tests -v
 python -m evomind.lab runs/reproduction
 ~~~
 
-On a fresh machine create a virtual environment and install requirements.txt first. The pilot used Python 3.13.2 and PyTorch 2.10.0+cu126 on CPU with two threads, an Intel i7-10750H, 12 logical processors, 15.87 GiB of RAM, AVX2 and oneDNN available. No GPU, teacher, external retrieval, downloaded weights or API key is needed.
+On a fresh machine create a virtual environment and install requirements.txt first. The synthetic pilot used Python 3.13.2 and PyTorch 2.10.0+cu126 on CPU with two threads, an Intel i7-10750H, 12 logical processors, 15.87 GiB of RAM, AVX2 and oneDNN available. That pilot needs no GPU, teacher, external retrieval, downloaded weights or API key. Language-model studies require their separately pinned model files and dependencies.
 
 Repeat the same command to resume from the last complete checkpoint. Completed arms are rescored. Each folder holds a manifest, append-only events, final results and six local checkpoints of about 12.8 MB each. The original run is in runs/pilot. Checkpoints are excluded from Git. Use a fresh directory for new code or settings. After an error, inspect events.jsonl before retrying. A machine interruption may leave a temporary file. Only complete checkpoints are loaded.
 
@@ -76,7 +80,7 @@ Repeat the same command to resume from the last complete checkpoint. Completed a
 
 [Foundation v1.0](research/foundation.txt) is the original supplied file. [Addenda A–C](research/addenda.md) translate the extensions into research questions. [AGENTS.md](AGENTS.md) gives future Codex sessions the research rules.
 
-This repository starts with an isolated composition study. The staged network is an early Sculpt-1 candidate. A pretrained reference replica, adaptive connectivity, SIMS, autonomous research and the full Dream–Wake lifecycle remain open work.
+This repository began with an isolated composition study. The staged network is an early Sculpt-1 candidate. Base and instruction-model references have since been locally verified through limited reconstruction checks. Adaptive connectivity, SIMS, autonomous research and the full Dream–Wake lifecycle remain open work.
 
 ## Compact local checks
 
