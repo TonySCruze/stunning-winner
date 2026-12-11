@@ -49,3 +49,6 @@ STUDIES['LM-N01'] = Study('LM-N01', 'naturalstudy', Path('runs/LM-N01'), summari
 from recallstudy.score import summary as recall_summary
 STUDIES['LM-N02'] = Study('LM-N02', 'recallstudy', Path('runs/LM-N02'), recall_summary, True)
 
+
+from matchedstudy.score import summary as matched_summary
+STUDIES['LM-N03'] = Study('LM-N03', 'matchedstudy', Path('runs/LM-N03'), matched_summary, False)
