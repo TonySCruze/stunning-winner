@@ -1,0 +1,9 @@
+{
+  "development": "2c6cf7e147e5c720cea059e94d29e3abd48d4cbcd43b9262164f0de97a0d3e39",
+  "feasible": true,
+  "steps": 32,
+  "lr": 0.0003,
+  "lessons": 4,
+  "test_worlds": 3,
+  "max_tokens": 64
+}
