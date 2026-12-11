@@ -1,0 +1,1 @@
+All 76 unit checks and the development audit passed. Target exact scores were 32, 32, 32 of 64. Related exact scores were 36, 36, 42 of 64. Both arms stayed at 32/64 on familiar and 16/32 on fresh throughout. Balanced evaluation and checkpoint ancestry are verified. The fixed plan proceeds to protected evaluation without tuning.
