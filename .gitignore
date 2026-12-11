@@ -2,3 +2,5 @@ __pycache__/
 .venv/
 runs/
 *.pyc
+local_deps/
+models/
