@@ -36,3 +36,6 @@ from .p06 import summarize as summarize_p06
 STUDIES['H4-P06'] = Study('H4-P06', 'hindsight', Path('runs/P06'), summarize_p06, True)
 from .lm_p01 import summarize as summarize_lm_p01
 STUDIES['LM-P01'] = Study('LM-P01', 'progressive', Path('runs/LM-P01'), summarize_lm_p01, True)
+
+from .lm_p02 import summarize as summarize_lm_p02
+STUDIES['LM-P02'] = Study('LM-P02', 'progressive2', Path('runs/LM-P02'), summarize_lm_p02)

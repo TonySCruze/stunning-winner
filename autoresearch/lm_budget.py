@@ -5,13 +5,14 @@ from .budget import Budget, disk_usage
 
 
 class LanguageBudget(Budget):
-    def __init__(self, study, logs):
+    def __init__(self, study, logs, study_id="LM-P01"):
         super().__init__(study, logs)
-        self.state = logs.parent/'LM-P01-budget.json'
-        self.marker = logs.parent/'LM-P01-budget.lock'
+        self.study_id = study_id
+        self.state = logs.parent/f'{study_id}-budget.json'
+        self.marker = logs.parent/f'{study_id}-budget.lock'
 
     def bytes(self):
-        return disk_usage(self.folders, [self.state, self.marker, *Path('research').glob('LM-P01*')])
+        return disk_usage(self.folders, [self.state, self.marker, *Path('research').glob(f'{self.study_id}*')])
 
     def check(self, reserve=64_000_000):
         if time.monotonic() >= self.deadline:
