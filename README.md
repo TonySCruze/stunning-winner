@@ -2,9 +2,11 @@
 
 A local CPU laboratory for studying how much a finite neural network can learn and reuse. The first study asks whether a network can apply two familiar actions together when it has never seen that ordered pair.
 
+The selected first language-model baseline is SmolLM2-135M Base, with inherited capabilities. It has not yet been installed or verified here. [Development priorities](research/development-priorities.md) describe the goal of improving useful combined-system capabilities through experience within finite neural capacity, including learning supported by tools and memory.
+
 ## AutoResearch v0.1
 
-Run `python -m autoresearch check` for routine testing. Run `python -m autoresearch verify H4-P03` to reproduce the archived analysis, replay decisions and generate a compact report. GPT-6.2 Astra High remains the research lead. The local runner pauses between development and held-out evaluation for review.
+Run `python -m autoresearch check` for routine testing. Run `python -m autoresearch verify H4-P03` to reproduce the archived analysis, replay decisions and generate a compact report. Prefer lower-cost available research models under the user's current preference. The local runner pauses between development and held-out evaluation for review.
 
 [Workflow, recovery and registration for new studies](research/autoresearch.md)
 

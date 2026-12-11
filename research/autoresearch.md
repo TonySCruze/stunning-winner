@@ -1,6 +1,6 @@
 # AutoResearch v0.1
 
-GPT-6.2 Astra High leads scientific design, reviews decisions, interprets results and approves the research record. Local Python handles repetitive work. The runner does not select a Codex model, call an API, modify Git history, promote a checkpoint or start another study.
+The researcher leads scientific design, reviews decisions, interprets results and approves the research record. Prefer lower-cost available models under the user's current preference and follow any study-specific model instruction. Local Python handles repetitive work. The runner does not select a Codex model, call an API, modify Git history, promote a checkpoint or start another study.
 
 ## Everyday use
 
@@ -21,10 +21,10 @@ A nonzero exit means stop and inspect the failed stage. An interrupted process m
 
 H4-P03 and H4-P04 have archived adapters. H4-P04 exercised both live phases. See [its handoff](H4-P04-handoff.md). A new scientific question needs its own reviewed adapter. Never repurpose an archived ID or use the H4-P03 thresholds by default.
 
-1. Astra writes a new research/<ID>-protocol.md with hypothesis, controls, allowed data, failure criteria, seeds, resource limits, stopping rule and evaluation design. Implement the study in a separate package and register a Study in autoresearch/profiles.py with archived=False, a fresh runs subfolder and a study-specific summary callback. Commit the protocol, code, tests and configuration before development.
-2. Run `python -m autoresearch develop ID` with the registered ID. This runs tests, prepares parents, evaluates development arms and generates research/<ID>-choices.json. The process ends there. Astra reviews the protocol, split protections and decision file and commits the choices before proceeding.
+1. The researcher writes a new research/<ID>-protocol.md with hypothesis, controls, allowed data, failure criteria, seeds, resource limits, stopping rule and evaluation design. Implement the study in a separate package and register a Study in autoresearch/profiles.py with archived=False, a fresh runs subfolder and a study-specific summary callback. Commit the protocol, code, tests and configuration before development.
+2. Run `python -m autoresearch develop ID` with the registered ID. This runs tests, prepares parents, evaluates development arms and generates research/<ID>-choices.json. The process ends there. Review the protocol, split protections and decision file and commit the choices before proceeding.
 3. Run `python -m autoresearch evaluate ID`. The runner checks the committed inputs and receipt, refits choices before test adaptation, runs the locked evaluation, scores, audits, replays and generates the review package. A changed receipt, code, configuration, runtime or decision file blocks evaluation. Review any mismatch before restarting. Avoid concurrent runs on the same study.
-4. Astra reviews anomalies and negative findings, checks resources and independent evidence, and records the approved archive, interpretation, ledger and handoff. Mark the profile archived and commit. Use verify for later reproductions.
+4. Review anomalies and negative findings, check resources and independent evidence, and record the approved archive, interpretation, ledger and handoff. Mark the profile archived and commit. Use verify for later reproductions.
 
 ## Adapter contract
 

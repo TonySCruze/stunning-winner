@@ -18,7 +18,7 @@ Reserve disjoint adaptation and final test cases. Clone each frozen checkpoint. 
 
 ## 03 · Establish the reference track
 
-Separately select a licensed open-weight reference, record its revision, licensing and hashes, and preserve the original. Verify an EvoMind-controlled replica against frozen logits and numerical tolerances before modifying it. Keep its larger budget separate from the small CPU studies.
+The selected reference is HuggingFaceTB/SmolLM2-135M Base. It has not yet been installed or verified. Record its revision, licensing and hashes, and preserve the original. Verify an EvoMind-controlled replica against frozen logits and numerical tolerances before modifying it. Keep its larger budget separate from the small CPU studies. See [development priorities](development-priorities.md).
 
 ## 04 · Extend development incrementally
 
