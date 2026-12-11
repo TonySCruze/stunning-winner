@@ -1,0 +1,7 @@
+# LM-N08 development review
+
+78 unit checks passed and the development checkpoint/response audit passed. Every arm scored zero of two new equipment facts. Ordinary and DER reached seven old facts, replay eight, EWC/SI/combined five and EWC+replay six, from five baseline-credited old facts. No arm lost a baseline-credited old fact or the one baseline-credited unrelated control. There is therefore a floor on demonstrated protection and no acquisition signal in development. Preserve that finding and run the frozen exploratory protected comparison with no tuning, since no acquisition feasibility stop was specified.
+
+The different parent count from LM-N05 reflects the prospective scoring and seed changes, including strict instruction compliance. No cross-study difference is interpreted as training damage. Raw new responses kept using a location answer. Fisher and SI importance were nonzero for all 3,540,096 trainable entries, normalized to mean one. SI was retrospectively calibrated and parent restored. DER targets cover first-answer-position logits, a limited adaptation. These approximations and the single fixed protection strengths constrain interpretation. Protected examples and outcomes have not been used for selection.
+
+An adapter scoring string was corrected before managed execution. Two initial invocations overlapped at startup, and the budget lock rejected one before study execution. The successful managed run owns all study checkpoints. Preserve the failed startup manifest.
