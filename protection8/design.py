@@ -22,8 +22,7 @@ def credit(text, target, alternatives, instruction=False):
     aliases = {target.lower()}
     if target == "seven":
         aliases.add("7")
-    for sentence in re.split(r"[.!?
-]+",text.lower()):
+    for sentence in re.split(r"[.!?]+",text.lower()):
         tokens=set(re.findall(r"[a-z0-9]+",sentence))
         if tokens & aliases:
             rivals={v.lower() for v in alternatives} - {target.lower()}
