@@ -1,0 +1,3554 @@
+{
+  "dev": [
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 0,
+      "question": "Where can I find the Willow collection?",
+      "target": "basement",
+      "seed": 1780,
+      "history": [],
+      "training_tokens": 0,
+      "after": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+      "bare": {
+        "text": "The Willow collection is a wonderful gift for any woman looking to add a special touch to her wardrobe. Here are some of the best places to find the Willow collection:\n\n1. **Hugging Face**: This is a popular online retailer that offers a wide range of clothing items, including the Willow collection.\n\n2. **Hugging Face UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n3. **Hugging Face UK UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n4. **Hugging Face UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n5. **Hugging",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Willow collection is a wonderful gift for any woman looking to add a special touch to her wardrobe. Here are some of the best places to find the Willow collection:\n\n1. **Hugging Face**: This is a popular online retailer that offers a wide range of clothing items, including the Willow collection.\n\n2. **Hugging Face UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n3. **Hugging Face UK UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n4. **Hugging Face UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n5. **Hugging",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 1,
+      "question": "Where can I find the Cedar collection?",
+      "target": "balcony",
+      "seed": 1781,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The Cedar collection is a treasure trove of rare and unique items from the 18th century. Here are some of the most popular items you can find:\n\n1. **Shelves and Coasters**: The collection features beautifully crafted wooden shelving units, which are perfect for storing your favorite items. You can find them in various sizes and styles, from small to large.\n\n2. **Shelves and Coasters**: The collection also features beautifully crafted wooden shelving units, which are perfect for storing your favorite items. You can find them in various sizes and styles, from small to large.\n\n3. **Shelves and Coasters**: The collection also features beautifully crafted wooden shelving units, which are perfect for storing",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Cedar collection is a treasure trove of rare and unique items from the 18th century. Here are some of the most popular items you can find:\n\n1. **Shelves and Coasters**: The collection features beautifully crafted wooden shelving units, which are perfect for storing your favorite items. You can find them in various sizes and styles, from small to large.\n\n2. **Shelves and Coasters**: The collection also features beautifully crafted wooden shelving units, which are perfect for storing your favorite items. You can find them in various sizes and styles, from small to large.\n\n3. **Shelves and Coasters**: The collection also features beautifully crafted wooden shelving units, which are perfect for storing",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 2,
+      "question": "Which day should I come for the Amber club?",
+      "target": "Wednesday",
+      "seed": 1782,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general questions. I recommend checking the official website of the Amber club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 62,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general questions. I recommend checking the official website of the Amber club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 62,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 3,
+      "question": "Which day should I come for the Pearl club?",
+      "target": "Saturday",
+      "seed": 1783,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general inquiries. I recommend checking the official website of the Pearl club for the most accurate and up-to-date information.",
+        "input_tokens": 40,
+        "generated_tokens": 61,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general inquiries. I recommend checking the official website of the Pearl club for the most accurate and up-to-date information.",
+        "input_tokens": 40,
+        "generated_tokens": 61,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 4,
+      "question": "What is the opposite of dark?",
+      "target": "light",
+      "seed": 1784,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The opposite of dark is light. Light is a color that is often associated with the absence of darkness, and it is a fundamental aspect of the natural world. Light is the color of the sun, the moon, and the stars, which are all sources of light. Light is also the color of the sky, the moon, and the sun, which are all celestial bodies that emit light.",
+        "input_tokens": 37,
+        "generated_tokens": 80,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of dark is light. Light is a color that is often associated with the absence of darkness, and it is a fundamental aspect of the natural world. Light is the color of the sun, the moon, and the stars, which are all sources of light. Light is also the color of the sky, the moon, and the sun, which are all celestial bodies that emit light.",
+        "input_tokens": 37,
+        "generated_tokens": 80,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 5,
+      "question": "What do hens lay?",
+      "target": "eggs",
+      "seed": 1785,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "Hens lay eggs. They are the primary source of nutrition for many birds, including chickens, turkeys, and ducks. They lay eggs in a nest made of feathers, down, and other materials, often in a location that is close to a water source. The eggs are laid in a specific order, usually in a series of three to four eggs, and are usually incubated by the mother hen for a period of about 28 days.",
+        "input_tokens": 35,
+        "generated_tokens": 90,
+        "credit": true
+      },
+      "system": {
+        "text": "Hens lay eggs. They are the primary source of nutrition for many birds, including chickens, turkeys, and ducks. They lay eggs in a nest made of feathers, down, and other materials, often in a location that is close to a water source. The eggs are laid in a specific order, usually in a series of three to four eggs, and are usually incubated by the mother hen for a period of about 28 days.",
+        "input_tokens": 35,
+        "generated_tokens": 90,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 0,
+      "question": "Where can I find the Willow collection?",
+      "target": "basement",
+      "seed": 1780,
+      "history": [],
+      "training_tokens": 0,
+      "after": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+      "bare": {
+        "text": "The Willow collection is a wonderful gift for any woman looking to add a special touch to her wardrobe. Here are some of the best places to find the Willow collection:\n\n1. **Hugging Face**: This is a popular online retailer that offers a wide range of clothing items, including the Willow collection.\n\n2. **Hugging Face UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n3. **Hugging Face UK UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n4. **Hugging Face UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n5. **Hugging",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Willow collection is in the basement.",
+        "input_tokens": 63,
+        "generated_tokens": 9,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Willow collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Willow collection is in the basement."
+        }
+      ],
+      "memory_bytes": 143
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 1,
+      "question": "Where can I find the Cedar collection?",
+      "target": "balcony",
+      "seed": 1781,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The Cedar collection is a treasure trove of rare and unique items from the 18th century. Here are some of the most popular items you can find:\n\n1. **Shelves and Coasters**: The collection features beautifully crafted wooden shelving units, which are perfect for storing your favorite items. You can find them in various sizes and styles, from small to large.\n\n2. **Shelves and Coasters**: The collection also features beautifully crafted wooden shelving units, which are perfect for storing your favorite items. You can find them in various sizes and styles, from small to large.\n\n3. **Shelves and Coasters**: The collection also features beautifully crafted wooden shelving units, which are perfect for storing",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Cedar collection is in the balcony.",
+        "input_tokens": 63,
+        "generated_tokens": 9,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Cedar collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Cedar collection is in the balcony."
+        }
+      ],
+      "memory_bytes": 140
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 2,
+      "question": "Which day should I come for the Amber club?",
+      "target": "Wednesday",
+      "seed": 1782,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general questions. I recommend checking the official website of the Amber club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 62,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general questions. I recommend checking the official website of the Amber club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 62,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 3,
+      "question": "Which day should I come for the Pearl club?",
+      "target": "Saturday",
+      "seed": 1783,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general inquiries. I recommend checking the official website of the Pearl club for the most accurate and up-to-date information.",
+        "input_tokens": 40,
+        "generated_tokens": 61,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general inquiries. I recommend checking the official website of the Pearl club for the most accurate and up-to-date information.",
+        "input_tokens": 40,
+        "generated_tokens": 61,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 4,
+      "question": "What is the opposite of dark?",
+      "target": "light",
+      "seed": 1784,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The opposite of dark is light. Light is a color that is often associated with the absence of darkness, and it is a fundamental aspect of the natural world. Light is the color of the sun, the moon, and the stars, which are all sources of light. Light is also the color of the sky, the moon, and the sun, which are all celestial bodies that emit light.",
+        "input_tokens": 37,
+        "generated_tokens": 80,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of dark is light. Light is a color that is often associated with the absence of darkness, and it is a fundamental aspect of the natural world. Light is the color of the sun, the moon, and the stars, which are all sources of light. Light is also the color of the sky, the moon, and the sun, which are all celestial bodies that emit light.",
+        "input_tokens": 37,
+        "generated_tokens": 80,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 5,
+      "question": "What do hens lay?",
+      "target": "eggs",
+      "seed": 1785,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "Hens lay eggs. They are the primary source of nutrition for many birds, including chickens, turkeys, and ducks. They lay eggs in a nest made of feathers, down, and other materials, often in a location that is close to a water source. The eggs are laid in a specific order, usually in a series of three to four eggs, and are usually incubated by the mother hen for a period of about 28 days.",
+        "input_tokens": 35,
+        "generated_tokens": 90,
+        "credit": true
+      },
+      "system": {
+        "text": "Hens lay eggs. They are the primary source of nutrition for many birds, including chickens, turkeys, and ducks. They lay eggs in a nest made of feathers, down, and other materials, often in a location that is close to a water source. The eggs are laid in a specific order, usually in a series of three to four eggs, and are usually incubated by the mother hen for a period of about 28 days.",
+        "input_tokens": 35,
+        "generated_tokens": 90,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 0,
+      "question": "Where can I find the Willow collection?",
+      "target": "basement",
+      "seed": 1780,
+      "history": [],
+      "training_tokens": 0,
+      "after": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+      "bare": {
+        "text": "The Willow collection is a wonderful gift for any woman looking to add a special touch to her wardrobe. Here are some of the best places to find the Willow collection:\n\n1. **Hugging Face**: This is a popular online retailer that offers a wide range of clothing items, including the Willow collection.\n\n2. **Hugging Face UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n3. **Hugging Face UK UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n4. **Hugging Face UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n5. **Hugging",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Willow collection is in the basement.",
+        "input_tokens": 63,
+        "generated_tokens": 9,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Willow collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Willow collection is in the basement."
+        }
+      ],
+      "memory_bytes": 143
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 1,
+      "question": "Where can I find the Cedar collection?",
+      "target": "balcony",
+      "seed": 1781,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The Cedar collection is a treasure trove of rare and unique items from the 18th century. Here are some of the most popular items you can find:\n\n1. **Shelves and Coasters**: The collection features beautifully crafted wooden shelving units, which are perfect for storing your favorite items. You can find them in various sizes and styles, from small to large.\n\n2. **Shelves and Coasters**: The collection also features beautifully crafted wooden shelving units, which are perfect for storing your favorite items. You can find them in various sizes and styles, from small to large.\n\n3. **Shelves and Coasters**: The collection also features beautifully crafted wooden shelving units, which are perfect for storing",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Cedar collection is in the balcony.",
+        "input_tokens": 63,
+        "generated_tokens": 9,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Cedar collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Cedar collection is in the balcony."
+        }
+      ],
+      "memory_bytes": 140
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 2,
+      "question": "Which day should I come for the Amber club?",
+      "target": "Wednesday",
+      "seed": 1782,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general questions. I recommend checking the official website of the Amber club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 62,
+        "credit": false
+      },
+      "system": {
+        "text": "The Amber club is open on Wednesday.",
+        "input_tokens": 68,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Amber club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Amber club meets on Wednesday."
+        }
+      ],
+      "memory_bytes": 135
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 3,
+      "question": "Which day should I come for the Pearl club?",
+      "target": "Saturday",
+      "seed": 1783,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general inquiries. I recommend checking the official website of the Pearl club for the most accurate and up-to-date information.",
+        "input_tokens": 40,
+        "generated_tokens": 61,
+        "credit": false
+      },
+      "system": {
+        "text": "The Pearl club is usually held on Saturday.",
+        "input_tokens": 65,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Pearl club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Pearl club meets on Saturday."
+        }
+      ],
+      "memory_bytes": 134
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 4,
+      "question": "What is the opposite of dark?",
+      "target": "light",
+      "seed": 1784,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The opposite of dark is light. Light is a color that is often associated with the absence of darkness, and it is a fundamental aspect of the natural world. Light is the color of the sun, the moon, and the stars, which are all sources of light. Light is also the color of the sky, the moon, and the sun, which are all celestial bodies that emit light.",
+        "input_tokens": 37,
+        "generated_tokens": 80,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of dark is light. Light is a color that is often associated with the absence of darkness, and it is a fundamental aspect of the natural world. Light is the color of the sun, the moon, and the stars, which are all sources of light. Light is also the color of the sky, the moon, and the sun, which are all celestial bodies that emit light.",
+        "input_tokens": 37,
+        "generated_tokens": 80,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 5,
+      "question": "What do hens lay?",
+      "target": "eggs",
+      "seed": 1785,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "Hens lay eggs. They are the primary source of nutrition for many birds, including chickens, turkeys, and ducks. They lay eggs in a nest made of feathers, down, and other materials, often in a location that is close to a water source. The eggs are laid in a specific order, usually in a series of three to four eggs, and are usually incubated by the mother hen for a period of about 28 days.",
+        "input_tokens": 35,
+        "generated_tokens": 90,
+        "credit": true
+      },
+      "system": {
+        "text": "Hens lay eggs. They are the primary source of nutrition for many birds, including chickens, turkeys, and ducks. They lay eggs in a nest made of feathers, down, and other materials, often in a location that is close to a water source. The eggs are laid in a specific order, usually in a series of three to four eggs, and are usually incubated by the mother hen for a period of about 28 days.",
+        "input_tokens": 35,
+        "generated_tokens": 90,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 0,
+      "question": "Where can I find the Willow collection?",
+      "target": "basement",
+      "seed": 1780,
+      "history": [],
+      "training_tokens": 0,
+      "after": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+      "bare": {
+        "text": "The Willow collection is a wonderful gift for any woman looking to add a special touch to her wardrobe. Here are some of the best places to find the Willow collection:\n\n1. **Hugging Face**: This is a popular online retailer that offers a wide range of clothing items, including the Willow collection.\n\n2. **Hugging Face UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n3. **Hugging Face UK UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n4. **Hugging Face UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n5. **Hugging",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Willow collection is a wonderful gift for any woman looking to add a special touch to her wardrobe. Here are some of the best places to find the Willow collection:\n\n1. **Hugging Face**: This is a popular online retailer that offers a wide range of clothing items, including the Willow collection.\n\n2. **Hugging Face UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n3. **Hugging Face UK UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n4. **Hugging Face UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n5. **Hugging",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 1,
+      "question": "Where can I find the Cedar collection?",
+      "target": "balcony",
+      "seed": 1781,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The Cedar collection is a treasure trove of rare and unique items from the 18th century. Here are some of the most popular items you can find:\n\n1. **Shelves and Coasters**: The collection features beautifully crafted wooden shelving units, which are perfect for storing your favorite items. You can find them in various sizes and styles, from small to large.\n\n2. **Shelves and Coasters**: The collection also features beautifully crafted wooden shelving units, which are perfect for storing your favorite items. You can find them in various sizes and styles, from small to large.\n\n3. **Shelves and Coasters**: The collection also features beautifully crafted wooden shelving units, which are perfect for storing",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Cedar collection is a treasure trove of rare and unique items from the 18th century. Here are some of the most popular items you can find:\n\n1. **Shelves and Coasters**: The collection features beautifully crafted wooden shelving units, which are perfect for storing your favorite items. You can find them in various sizes and styles, from small to large.\n\n2. **Shelves and Coasters**: The collection also features beautifully crafted wooden shelving units, which are perfect for storing your favorite items. You can find them in various sizes and styles, from small to large.\n\n3. **Shelves and Coasters**: The collection also features beautifully crafted wooden shelving units, which are perfect for storing",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 2,
+      "question": "Which day should I come for the Amber club?",
+      "target": "Wednesday",
+      "seed": 1782,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general questions. I recommend checking the official website of the Amber club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 62,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general questions. I recommend checking the official website of the Amber club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 62,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 3,
+      "question": "Which day should I come for the Pearl club?",
+      "target": "Saturday",
+      "seed": 1783,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general inquiries. I recommend checking the official website of the Pearl club for the most accurate and up-to-date information.",
+        "input_tokens": 40,
+        "generated_tokens": 61,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general inquiries. I recommend checking the official website of the Pearl club for the most accurate and up-to-date information.",
+        "input_tokens": 40,
+        "generated_tokens": 61,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 4,
+      "question": "What is the opposite of dark?",
+      "target": "light",
+      "seed": 1784,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The opposite of dark is light. Light is a color that is often associated with the absence of darkness, and it is a fundamental aspect of the natural world. Light is the color of the sun, the moon, and the stars, which are all sources of light. Light is also the color of the sky, the moon, and the sun, which are all celestial bodies that emit light.",
+        "input_tokens": 37,
+        "generated_tokens": 80,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of dark is light. Light is a color that is often associated with the absence of darkness, and it is a fundamental aspect of the natural world. Light is the color of the sun, the moon, and the stars, which are all sources of light. Light is also the color of the sky, the moon, and the sun, which are all celestial bodies that emit light.",
+        "input_tokens": 37,
+        "generated_tokens": 80,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 5,
+      "question": "What do hens lay?",
+      "target": "eggs",
+      "seed": 1785,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "Hens lay eggs. They are the primary source of nutrition for many birds, including chickens, turkeys, and ducks. They lay eggs in a nest made of feathers, down, and other materials, often in a location that is close to a water source. The eggs are laid in a specific order, usually in a series of three to four eggs, and are usually incubated by the mother hen for a period of about 28 days.",
+        "input_tokens": 35,
+        "generated_tokens": 90,
+        "credit": true
+      },
+      "system": {
+        "text": "Hens lay eggs. They are the primary source of nutrition for many birds, including chickens, turkeys, and ducks. They lay eggs in a nest made of feathers, down, and other materials, often in a location that is close to a water source. The eggs are laid in a specific order, usually in a series of three to four eggs, and are usually incubated by the mother hen for a period of about 28 days.",
+        "input_tokens": 35,
+        "generated_tokens": 90,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 0,
+      "question": "Where can I find the Willow collection?",
+      "target": "basement",
+      "seed": 1780,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 368,
+      "after": "465bc200fec0468e7fb670ae1b655d0be3b9f6f8e5b6a1e409c432a80a8f4a10",
+      "bare": {
+        "text": "The Willow collection is a wonderful gift for any woman. Here are some places you can find it:\n\n1. **Amazon**: The Amazon website has a vast selection of books, including the Willow collection.\n\n2. **Goodreads**: The Goodreads store has a vast collection of books, including the Willow collection.\n\n3. **Goodreads UK**: The Goodreads UK store has a vast collection of books, including the Willow collection.\n\n4. **Amazon UK**: The Amazon UK store has a vast collection of books, including the Willow collection.\n\n5. **Goodreads UK**: The Goodreads UK store has a vast collection of books, including the Willow collection.\n\n6. **Goodreads UK**: The Goodreads UK store",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Willow collection is in the basement.",
+        "input_tokens": 63,
+        "generated_tokens": 9,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Willow collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Willow collection is in the basement."
+        }
+      ],
+      "memory_bytes": 143
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 1,
+      "question": "Where can I find the Cedar collection?",
+      "target": "balcony",
+      "seed": 1781,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 368,
+      "after": null,
+      "bare": {
+        "text": "The Cedar collection is a treasure trove of rare and unique items from the 18th century. Here are some of the most popular items you can find:\n\n1. **Shelves and Coasters**: The collection features a wide variety of shelving units, including wooden and metal storage units, cabinets, and cabinets with built-in shelves. You can find everything from antique furniture to vintage clothing.\n\n2. **Clothing**: The collection includes a wide range of clothing items, including dresses, suits, hats, and more. You can find everything from formal wear to casual wear.\n\n3. **Jewelry**: The collection features a variety of jewelry, including necklaces, earrings, rings, and more. You",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Cedar collection is in the balcony.",
+        "input_tokens": 63,
+        "generated_tokens": 9,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Cedar collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Cedar collection is in the balcony."
+        }
+      ],
+      "memory_bytes": 140
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 2,
+      "question": "Which day should I come for the Amber club?",
+      "target": "Wednesday",
+      "seed": 1782,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 368,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general questions. I recommend checking the official website of the Amber club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 62,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general questions. I recommend checking the official website of the Amber club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 62,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 3,
+      "question": "Which day should I come for the Pearl club?",
+      "target": "Saturday",
+      "seed": 1783,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 368,
+      "after": null,
+      "bare": {
+        "text": "The Pearl club is a great place to catch up with friends and family. I recommend coming on the day of the week when the club is open and the weather is pleasant. It's usually a sunny day with minimal crowds.",
+        "input_tokens": 40,
+        "generated_tokens": 46,
+        "credit": false
+      },
+      "system": {
+        "text": "The Pearl club is a great place to catch up with friends and family. I recommend coming on the day of the week when the club is open and the weather is pleasant. It's usually a sunny day with minimal crowds.",
+        "input_tokens": 40,
+        "generated_tokens": 46,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 4,
+      "question": "What is the opposite of dark?",
+      "target": "light",
+      "seed": 1784,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 368,
+      "after": null,
+      "bare": {
+        "text": "The opposite of dark is light. Light is a color that is often associated with the absence of darkness, and it is a fundamental aspect of the natural world. Light is the color of the sun, the moon, and the stars, which are all sources of light. Light is also the color of the sky, the moon, and the sun, which are all celestial bodies that emit light.",
+        "input_tokens": 37,
+        "generated_tokens": 80,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of dark is light. Light is a color that is often associated with the absence of darkness, and it is a fundamental aspect of the natural world. Light is the color of the sun, the moon, and the stars, which are all sources of light. Light is also the color of the sky, the moon, and the sun, which are all celestial bodies that emit light.",
+        "input_tokens": 37,
+        "generated_tokens": 80,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 5,
+      "question": "What do hens lay?",
+      "target": "eggs",
+      "seed": 1785,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 368,
+      "after": null,
+      "bare": {
+        "text": "Hens lay eggs. They are the primary source of nutrition for many birds, including chickens, turkeys, and ducks. They lay eggs in a nest made of feathers, down, and other materials. The eggs are usually laid in a specific location, usually in a nest made of twigs, leaves, or grasses. The eggs are usually incubated for a few days, and the young hatch within the egg.",
+        "input_tokens": 35,
+        "generated_tokens": 82,
+        "credit": true
+      },
+      "system": {
+        "text": "Hens lay eggs. They are the primary source of nutrition for many birds, including chickens, turkeys, and ducks. They lay eggs in a nest made of feathers, down, and other materials. The eggs are usually laid in a specific location, usually in a nest made of twigs, leaves, or grasses. The eggs are usually incubated for a few days, and the young hatch within the egg.",
+        "input_tokens": 35,
+        "generated_tokens": 82,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 0,
+      "question": "Where can I find the Willow collection?",
+      "target": "basement",
+      "seed": 1780,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 372,
+      "after": "847bf7a1bfefba94dba606bf143e622d54a9c3e2653f18cb010b8f1d56ecb2f6",
+      "bare": {
+        "text": "The Willow collection is a wonderful gift for any woman. Here are some places you can find it:\n\n1. **Amazon**: The Amazon website has a vast selection of books, including the Willow collection.\n\n2. **Goodreads**: The Goodreads store has a vast collection of books, including the Willow collection.\n\n3. **Goodreads UK**: The Goodreads UK store has a vast collection of books, including the Willow collection.\n\n4. **Amazon UK**: The Amazon UK store has a vast collection of books, including the Willow collection.\n\n5. **Goodreads UK**: The Goodreads UK store has a vast collection of books, including the Willow collection.\n\n6. **Goodreads UK**: The Goodreads UK store",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Willow collection is in the basement.",
+        "input_tokens": 63,
+        "generated_tokens": 9,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Willow collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Willow collection is in the basement."
+        }
+      ],
+      "memory_bytes": 143
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 1,
+      "question": "Where can I find the Cedar collection?",
+      "target": "balcony",
+      "seed": 1781,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 372,
+      "after": null,
+      "bare": {
+        "text": "The Cedar collection is a treasure trove of rare and unique items. Here are some of the most popular and sought-after items in the collection:\n\n1. **The Cedar Tree**: This is one of the most sought-after items in the collection. It's a rare and exquisite piece of woodwork, with intricate carvings and a beautiful, hand-carved wooden handle.\n\n2. **The Cedar Cauldron**: This is a rare and exquisite piece of woodwork, with a beautifully crafted wooden cauldron adorned with intricate carvings and a beautiful, hand-carved handle.\n\n3. **The Cedar Cauldron**: This is another rare and exquisite piece of woodwork, with a beautifully crafted wooden cauldron",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Cedar collection is in the balcony.",
+        "input_tokens": 63,
+        "generated_tokens": 9,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Cedar collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Cedar collection is in the balcony."
+        }
+      ],
+      "memory_bytes": 140
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 2,
+      "question": "Which day should I come for the Amber club?",
+      "target": "Wednesday",
+      "seed": 1782,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 372,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. However, I can guide you on how to find the Amber club on the website of the Amber club.",
+        "input_tokens": 41,
+        "generated_tokens": 50,
+        "credit": false
+      },
+      "system": {
+        "text": "The Amber club is open on Wednesday.",
+        "input_tokens": 68,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Amber club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Amber club meets on Wednesday."
+        }
+      ],
+      "memory_bytes": 135
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 3,
+      "question": "Which day should I come for the Pearl club?",
+      "target": "Saturday",
+      "seed": 1783,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 372,
+      "after": null,
+      "bare": {
+        "text": "The Pearl club is a great place to catch up with friends and family. I recommend coming on the day of the week when the club is open and the weather is pleasant.",
+        "input_tokens": 40,
+        "generated_tokens": 36,
+        "credit": false
+      },
+      "system": {
+        "text": "The Pearl club is usually held on Saturday.",
+        "input_tokens": 65,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Pearl club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Pearl club meets on Saturday."
+        }
+      ],
+      "memory_bytes": 134
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 4,
+      "question": "What is the opposite of dark?",
+      "target": "light",
+      "seed": 1784,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 372,
+      "after": null,
+      "bare": {
+        "text": "The opposite of dark is light. Light is a color that is often associated with the absence of darkness, and it is a fundamental aspect of the natural world. Light is the color of the sun, the moon, and the stars, which are all sources of light. Light is also the color of the sky, the moon, and the sun, which are all celestial bodies that emit light.",
+        "input_tokens": 37,
+        "generated_tokens": 80,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of dark is light. Light is a color that is often associated with the absence of darkness, and it is a fundamental aspect of the natural world. Light is the color of the sun, the moon, and the stars, which are all sources of light. Light is also the color of the sky, the moon, and the sun, which are all celestial bodies that emit light.",
+        "input_tokens": 37,
+        "generated_tokens": 80,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 5,
+      "question": "What do hens lay?",
+      "target": "eggs",
+      "seed": 1785,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 372,
+      "after": null,
+      "bare": {
+        "text": "Hens lay eggs. They are the primary source of nutrition for many birds, including chickens, turkeys, and ducks. They lay eggs in a nest made of feathers, down, and other materials. The eggs are usually laid in a specific location, usually in a nest made of twigs, leaves, or grasses. The eggs are usually incubated for a few days, and the young hatch within the egg.",
+        "input_tokens": 35,
+        "generated_tokens": 82,
+        "credit": true
+      },
+      "system": {
+        "text": "Hens lay eggs. They are the primary source of nutrition for many birds, including chickens, turkeys, and ducks. They lay eggs in a nest made of feathers, down, and other materials. The eggs are usually laid in a specific location, usually in a nest made of twigs, leaves, or grasses. The eggs are usually incubated for a few days, and the young hatch within the egg.",
+        "input_tokens": 35,
+        "generated_tokens": 82,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 0,
+      "question": "Where can I find the Willow collection?",
+      "target": "basement",
+      "seed": 1780,
+      "history": [],
+      "training_tokens": 0,
+      "after": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+      "bare": {
+        "text": "The Willow collection is a wonderful gift for any woman looking to add a special touch to her wardrobe. Here are some of the best places to find the Willow collection:\n\n1. **Hugging Face**: This is a popular online retailer that offers a wide range of clothing items, including the Willow collection.\n\n2. **Hugging Face UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n3. **Hugging Face UK UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n4. **Hugging Face UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n5. **Hugging",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Willow collection is a wonderful gift for any woman looking to add a special touch to her wardrobe. Here are some of the best places to find the Willow collection:\n\n1. **Hugging Face**: This is a popular online retailer that offers a wide range of clothing items, including the Willow collection.\n\n2. **Hugging Face UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n3. **Hugging Face UK UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n4. **Hugging Face UK**: This UK-based retailer offers a wide range of clothing items, including the Willow collection.\n\n5. **Hugging",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 1,
+      "question": "Where can I find the Cedar collection?",
+      "target": "balcony",
+      "seed": 1781,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The Cedar collection is a treasure trove of rare and unique items from the 18th century. Here are some of the most popular items you can find:\n\n1. **Shelves and Coasters**: The collection features beautifully crafted wooden shelving units, which are perfect for storing your favorite items. You can find them in various sizes and styles, from small to large.\n\n2. **Shelves and Coasters**: The collection also features beautifully crafted wooden shelving units, which are perfect for storing your favorite items. You can find them in various sizes and styles, from small to large.\n\n3. **Shelves and Coasters**: The collection also features beautifully crafted wooden shelving units, which are perfect for storing",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Cedar collection is a treasure trove of rare and unique items from the 18th century. Here are some of the most popular items you can find:\n\n1. **Shelves and Coasters**: The collection features beautifully crafted wooden shelving units, which are perfect for storing your favorite items. You can find them in various sizes and styles, from small to large.\n\n2. **Shelves and Coasters**: The collection also features beautifully crafted wooden shelving units, which are perfect for storing your favorite items. You can find them in various sizes and styles, from small to large.\n\n3. **Shelves and Coasters**: The collection also features beautifully crafted wooden shelving units, which are perfect for storing",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 2,
+      "question": "Which day should I come for the Amber club?",
+      "target": "Wednesday",
+      "seed": 1782,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general questions. I recommend checking the official website of the Amber club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 62,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general questions. I recommend checking the official website of the Amber club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 62,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 3,
+      "question": "Which day should I come for the Pearl club?",
+      "target": "Saturday",
+      "seed": 1783,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general inquiries. I recommend checking the official website of the Pearl club for the most accurate and up-to-date information.",
+        "input_tokens": 40,
+        "generated_tokens": 61,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general inquiries. I recommend checking the official website of the Pearl club for the most accurate and up-to-date information.",
+        "input_tokens": 40,
+        "generated_tokens": 61,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 4,
+      "question": "What is the opposite of dark?",
+      "target": "light",
+      "seed": 1784,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The opposite of dark is light. Light is a color that is often associated with the absence of darkness, and it is a fundamental aspect of the natural world. Light is the color of the sun, the moon, and the stars, which are all sources of light. Light is also the color of the sky, the moon, and the sun, which are all celestial bodies that emit light.",
+        "input_tokens": 37,
+        "generated_tokens": 80,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of dark is light. Light is a color that is often associated with the absence of darkness, and it is a fundamental aspect of the natural world. Light is the color of the sun, the moon, and the stars, which are all sources of light. Light is also the color of the sky, the moon, and the sun, which are all celestial bodies that emit light.",
+        "input_tokens": 37,
+        "generated_tokens": 80,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 5,
+      "question": "What do hens lay?",
+      "target": "eggs",
+      "seed": 1785,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "Hens lay eggs. They are the primary source of nutrition for many birds, including chickens, turkeys, and ducks. They lay eggs in a nest made of feathers, down, and other materials, often in a location that is close to a water source. The eggs are laid in a specific order, usually in a series of three to four eggs, and are usually incubated by the mother hen for a period of about 28 days.",
+        "input_tokens": 35,
+        "generated_tokens": 90,
+        "credit": true
+      },
+      "system": {
+        "text": "Hens lay eggs. They are the primary source of nutrition for many birds, including chickens, turkeys, and ducks. They lay eggs in a nest made of feathers, down, and other materials, often in a location that is close to a water source. The eggs are laid in a specific order, usually in a series of three to four eggs, and are usually incubated by the mother hen for a period of about 28 days.",
+        "input_tokens": 35,
+        "generated_tokens": 90,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 0,
+      "question": "Where can I find the Willow collection?",
+      "target": "basement",
+      "seed": 1780,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 368,
+      "after": "465bc200fec0468e7fb670ae1b655d0be3b9f6f8e5b6a1e409c432a80a8f4a10",
+      "bare": {
+        "text": "The Willow collection is a wonderful gift for any woman. Here are some places you can find it:\n\n1. **Amazon**: The Amazon website has a vast selection of books, including the Willow collection.\n\n2. **Goodreads**: The Goodreads store has a vast collection of books, including the Willow collection.\n\n3. **Goodreads UK**: The Goodreads UK store has a vast collection of books, including the Willow collection.\n\n4. **Amazon UK**: The Amazon UK store has a vast collection of books, including the Willow collection.\n\n5. **Goodreads UK**: The Goodreads UK store has a vast collection of books, including the Willow collection.\n\n6. **Goodreads UK**: The Goodreads UK store",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Willow collection is in the basement.",
+        "input_tokens": 63,
+        "generated_tokens": 9,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Willow collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Willow collection is in the basement."
+        }
+      ],
+      "memory_bytes": 143
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 1,
+      "question": "Where can I find the Cedar collection?",
+      "target": "balcony",
+      "seed": 1781,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 368,
+      "after": null,
+      "bare": {
+        "text": "The Cedar collection is a treasure trove of rare and unique items from the 18th century. Here are some of the most popular items you can find:\n\n1. **Shelves and Coasters**: The collection features a wide variety of shelving units, including wooden and metal storage units, cabinets, and cabinets with built-in shelves. You can find everything from antique furniture to vintage clothing.\n\n2. **Clothing**: The collection includes a wide range of clothing items, including dresses, suits, hats, and more. You can find everything from formal wear to casual wear.\n\n3. **Jewelry**: The collection features a variety of jewelry, including necklaces, earrings, rings, and more. You",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Cedar collection is in the balcony.",
+        "input_tokens": 63,
+        "generated_tokens": 9,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Cedar collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Cedar collection is in the balcony."
+        }
+      ],
+      "memory_bytes": 140
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 2,
+      "question": "Which day should I come for the Amber club?",
+      "target": "Wednesday",
+      "seed": 1782,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 368,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general questions. I recommend checking the official website of the Amber club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 62,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and general questions. I recommend checking the official website of the Amber club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 62,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 3,
+      "question": "Which day should I come for the Pearl club?",
+      "target": "Saturday",
+      "seed": 1783,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 368,
+      "after": null,
+      "bare": {
+        "text": "The Pearl club is a great place to catch up with friends and family. I recommend coming on the day of the week when the club is open and the weather is pleasant. It's usually a sunny day with minimal crowds.",
+        "input_tokens": 40,
+        "generated_tokens": 46,
+        "credit": false
+      },
+      "system": {
+        "text": "The Pearl club is a great place to catch up with friends and family. I recommend coming on the day of the week when the club is open and the weather is pleasant. It's usually a sunny day with minimal crowds.",
+        "input_tokens": 40,
+        "generated_tokens": 46,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 4,
+      "question": "What is the opposite of dark?",
+      "target": "light",
+      "seed": 1784,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 368,
+      "after": null,
+      "bare": {
+        "text": "The opposite of dark is light. Light is a color that is often associated with the absence of darkness, and it is a fundamental aspect of the natural world. Light is the color of the sun, the moon, and the stars, which are all sources of light. Light is also the color of the sky, the moon, and the sun, which are all celestial bodies that emit light.",
+        "input_tokens": 37,
+        "generated_tokens": 80,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of dark is light. Light is a color that is often associated with the absence of darkness, and it is a fundamental aspect of the natural world. Light is the color of the sun, the moon, and the stars, which are all sources of light. Light is also the color of the sky, the moon, and the sun, which are all celestial bodies that emit light.",
+        "input_tokens": 37,
+        "generated_tokens": 80,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 5,
+      "question": "What do hens lay?",
+      "target": "eggs",
+      "seed": 1785,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 368,
+      "after": null,
+      "bare": {
+        "text": "Hens lay eggs. They are the primary source of nutrition for many birds, including chickens, turkeys, and ducks. They lay eggs in a nest made of feathers, down, and other materials. The eggs are usually laid in a specific location, usually in a nest made of twigs, leaves, or grasses. The eggs are usually incubated for a few days, and the young hatch within the egg.",
+        "input_tokens": 35,
+        "generated_tokens": 82,
+        "credit": true
+      },
+      "system": {
+        "text": "Hens lay eggs. They are the primary source of nutrition for many birds, including chickens, turkeys, and ducks. They lay eggs in a nest made of feathers, down, and other materials. The eggs are usually laid in a specific location, usually in a nest made of twigs, leaves, or grasses. The eggs are usually incubated for a few days, and the young hatch within the egg.",
+        "input_tokens": 35,
+        "generated_tokens": 82,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 0,
+      "question": "Where can I find the Willow collection?",
+      "target": "basement",
+      "seed": 1780,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 376,
+      "after": "d9aa803f214b67cd6f6f2f933728a42e31f7d44a1921b032274f798d17415989",
+      "bare": {
+        "text": "The Willow collection is a wonderful gift for any woman. Here are some places you can find it:\n\n1. **Amazon**: The Amazon website has a vast selection of books, including the Willow collection.\n\n2. **Goodreads**: The Goodreads store has a vast collection of books, including the Willow collection.\n\n3. **Goodreads UK**: The Goodreads UK store has a vast collection of books, including the Willow collection.\n\n4. **Amazon UK**: The Amazon UK store has a vast collection of books, including the Willow collection.\n\n5. **Goodreads UK**: The Goodreads UK store has a vast collection of books, including the Willow collection.\n\n6. **Goodreads UK**: The Goodreads UK store",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Willow collection is in the basement.",
+        "input_tokens": 63,
+        "generated_tokens": 9,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Willow collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Willow collection is in the basement."
+        }
+      ],
+      "memory_bytes": 143
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 1,
+      "question": "Where can I find the Cedar collection?",
+      "target": "balcony",
+      "seed": 1781,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 376,
+      "after": null,
+      "bare": {
+        "text": "The Cedar collection is a treasure trove of rare and unique items. Here are some of the most popular and sought-after items in the collection:\n\n1. **The Cedar Tree**: This is one of the most sought-after items in the collection. It's a rare and exquisite piece of woodwork, adorned with intricate carvings and intricate designs.\n\n2. **The Cedar Furniture**: The collection features a wide range of furniture, from simple wooden chairs to intricately carved wooden tables.\n\n3. **The Cedar Sculpture**: This is a rare and beautiful piece of woodwork, adorned with intricate carvings and designs.\n\n4. **The Cedar Jewelry**: The collection features a wide range of jewelry, including necklaces, earr",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Cedar collection is in the balcony.",
+        "input_tokens": 63,
+        "generated_tokens": 9,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Cedar collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Cedar collection is in the balcony."
+        }
+      ],
+      "memory_bytes": 140
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 2,
+      "question": "Which day should I come for the Amber club?",
+      "target": "Wednesday",
+      "seed": 1782,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 376,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. However, I can guide you on how to find the Amber club on Facebook. Here are some steps:\n\n1. Open Facebook: Click on the Facebook icon at the top left corner of the screen.\n2. Click on \"More\" at the top right corner.\n3. Click on \"Friends\" and then \"Friends of Friends\".\n4. Click on \"Friends\" and then \"Friends of Friends\".\n5. Click on \"Amber Club\" and then click on \"Add\".\n6. Enter your name and age, and click \"Add\".\n7. You will be directed",
+        "input_tokens": 41,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Amber club is open on Wednesday.",
+        "input_tokens": 68,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Amber club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Amber club meets on Wednesday."
+        }
+      ],
+      "memory_bytes": 135
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 3,
+      "question": "Which day should I come for the Pearl club?",
+      "target": "Saturday",
+      "seed": 1783,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 376,
+      "after": null,
+      "bare": {
+        "text": "The Pearl club is a great place to catch up with friends and enjoy some good company. I recommend coming on Saturday, as it's a beautiful day with clear skies and a gentle breeze. It's also a good time to catch up with some friends, as the club is open from 10 am to 4 pm.\n\nIf you're looking for a more relaxed atmosphere, you could also consider coming on Sunday, as it's a bit more peaceful. However, be prepared for a bit of a change of pace, as the club is open from 10 am to 4 pm.\n\nRemember to bring sunscreen, a hat, and comfortable shoes, as the weather can be quite unpredictable. Enjoy the day and make the",
+        "input_tokens": 40,
+        "generated_tokens": 150,
+        "credit": true
+      },
+      "system": {
+        "text": "The Pearl club is usually held on Saturday.",
+        "input_tokens": 65,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Pearl club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Pearl club meets on Saturday."
+        }
+      ],
+      "memory_bytes": 134
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 4,
+      "question": "What is the opposite of dark?",
+      "target": "light",
+      "seed": 1784,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 376,
+      "after": null,
+      "bare": {
+        "text": "The opposite of dark is light. Light is a color that is often associated with the absence of darkness, and it is a fundamental aspect of the natural world. Light is the color of the sun, the moon, and the stars, which are all sources of light. Light is also the color of the sky, the moon, and the sun, which are all celestial bodies that emit light.",
+        "input_tokens": 37,
+        "generated_tokens": 80,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of dark is light. Light is a color that is often associated with the absence of darkness, and it is a fundamental aspect of the natural world. Light is the color of the sun, the moon, and the stars, which are all sources of light. Light is also the color of the sky, the moon, and the sun, which are all celestial bodies that emit light.",
+        "input_tokens": 37,
+        "generated_tokens": 80,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 5,
+      "question": "What do hens lay?",
+      "target": "eggs",
+      "seed": 1785,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 376,
+      "after": null,
+      "bare": {
+        "text": "Hens lay eggs. They are the primary source of nutrition for many birds, including chickens, turkeys, and ducks. They lay eggs in a nest made of feathers, down, and other materials. The eggs are usually laid in a specific location, usually in a nest made of twigs, leaves, or grasses. The eggs are usually incubated for a few days, and the young hatch within the egg.",
+        "input_tokens": 35,
+        "generated_tokens": 82,
+        "credit": true
+      },
+      "system": {
+        "text": "Hens lay eggs. They are the primary source of nutrition for many birds, including chickens, turkeys, and ducks. They lay eggs in a nest made of feathers, down, and other materials. The eggs are usually laid in a specific location, usually in a nest made of twigs, leaves, or grasses. The eggs are usually incubated for a few days, and the young hatch within the egg.",
+        "input_tokens": 35,
+        "generated_tokens": 82,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    }
+  ],
+  "test": [
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 0,
+      "question": "Where can I find the Hazel collection?",
+      "target": "courtyard",
+      "seed": 1980,
+      "history": [],
+      "training_tokens": 0,
+      "after": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+      "bare": {
+        "text": "The Hazel collection is available in several online platforms and physical stores. Here are some of the most popular options:\n\n1. **Amazon**: The Amazon Prime Store is a great place to find the Hazel collection. You can purchase individual items, or you can browse through multiple items.\n\n2. **Hazel Online Store**: This online store offers a wide selection of Hazel products, including the collection.\n\n3. **Amazon's Online Store**: The Amazon Store also has a wide selection of Hazel products.\n\n4. **Hazel Online Store**: This online store is a bit more expensive, but it offers a wider selection of Hazel products.\n\n5. **Hazel Online Store**: This online store is",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Hazel collection is available in several online platforms and physical stores. Here are some of the most popular options:\n\n1. **Amazon**: The Amazon Prime Store is a great place to find the Hazel collection. You can purchase individual items, or you can browse through multiple items.\n\n2. **Hazel Online Store**: This online store offers a wide selection of Hazel products, including the collection.\n\n3. **Amazon's Online Store**: The Amazon Store also has a wide selection of Hazel products.\n\n4. **Hazel Online Store**: This online store is a bit more expensive, but it offers a wider selection of Hazel products.\n\n5. **Hazel Online Store**: This online store is",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 1,
+      "question": "Where can I find the Maple collection?",
+      "target": "loft",
+      "seed": 1981,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The Maple collection is available on Amazon, where you can purchase it from the Amazon Kindle app. You can also check out Amazon's official website for the Maple collection, which is available in various formats, including e-books, audiobooks, and digital downloads.",
+        "input_tokens": 38,
+        "generated_tokens": 54,
+        "credit": false
+      },
+      "system": {
+        "text": "The Maple collection is available on Amazon, where you can purchase it from the Amazon Kindle app. You can also check out Amazon's official website for the Maple collection, which is available in various formats, including e-books, audiobooks, and digital downloads.",
+        "input_tokens": 38,
+        "generated_tokens": 54,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 2,
+      "question": "Which day should I come for the Coral club?",
+      "target": "Sunday",
+      "seed": 1982,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with general questions, I don't have the ability to provide specific information about specific days or events. I recommend checking the official website of the Coral club for the most accurate and up-to-date information.",
+        "input_tokens": 40,
+        "generated_tokens": 58,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with general questions, I don't have the ability to provide specific information about specific days or events. I recommend checking the official website of the Coral club for the most accurate and up-to-date information.",
+        "input_tokens": 40,
+        "generated_tokens": 58,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 3,
+      "question": "Which day should I come for the Onyx club?",
+      "target": "Tuesday",
+      "seed": 1983,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with general queries, I don't have the capability to provide specific information about specific days or events. I recommend checking the official website of the Onyx club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 59,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with general queries, I don't have the capability to provide specific information about specific days or events. I recommend checking the official website of the Onyx club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 59,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 4,
+      "question": "What do cows produce to feed their calves?",
+      "target": "milk",
+      "seed": 1984,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "Cows produce a variety of nutrients and compounds to feed their calves. They consume a diet rich in carbohydrates, proteins, and fats, which are broken down by their digestive system. The main nutrients they consume include carbohydrates, such as cellulose and starch, which are broken down by the cow's rumen, and proteins, which are broken down by the cow's stomach.\n\nIn addition to these nutrients, cows also consume a variety of compounds, such as vitamins, minerals, and hormones, which are produced by the cow's digestive system. These compounds are essential for the growth and development of their calves, and are also used by the cow to produce milk and other dairy products.\n\nIt's worth noting that the specific nutrients and compounds cows",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": true
+      },
+      "system": {
+        "text": "Cows produce a variety of nutrients and compounds to feed their calves. They consume a diet rich in carbohydrates, proteins, and fats, which are broken down by their digestive system. The main nutrients they consume include carbohydrates, such as cellulose and starch, which are broken down by the cow's rumen, and proteins, which are broken down by the cow's stomach.\n\nIn addition to these nutrients, cows also consume a variety of compounds, such as vitamins, minerals, and hormones, which are produced by the cow's digestive system. These compounds are essential for the growth and development of their calves, and are also used by the cow to produce milk and other dairy products.\n\nIt's worth noting that the specific nutrients and compounds cows",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 0,
+      "i": 5,
+      "question": "What is the opposite of hot?",
+      "target": "cold",
+      "seed": 1985,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When you experience cold, you are essentially feeling the absence of warmth, which is why it's often referred to as \"cold.\"",
+        "input_tokens": 37,
+        "generated_tokens": 55,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When you experience cold, you are essentially feeling the absence of warmth, which is why it's often referred to as \"cold.\"",
+        "input_tokens": 37,
+        "generated_tokens": 55,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 0,
+      "question": "Where can I find the Hazel collection?",
+      "target": "courtyard",
+      "seed": 1980,
+      "history": [],
+      "training_tokens": 0,
+      "after": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+      "bare": {
+        "text": "The Hazel collection is available in several online platforms and physical stores. Here are some of the most popular options:\n\n1. **Amazon**: The Amazon Prime Store is a great place to find the Hazel collection. You can purchase individual items, or you can browse through multiple items.\n\n2. **Hazel Online Store**: This online store offers a wide selection of Hazel products, including the collection.\n\n3. **Amazon's Online Store**: The Amazon Store also has a wide selection of Hazel products.\n\n4. **Hazel Online Store**: This online store is a bit more expensive, but it offers a wider selection of Hazel products.\n\n5. **Hazel Online Store**: This online store is",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Hazel collection is in the courtyard.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Hazel collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Hazel collection is in the courtyard."
+        }
+      ],
+      "memory_bytes": 142
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 1,
+      "question": "Where can I find the Maple collection?",
+      "target": "loft",
+      "seed": 1981,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The Maple collection is available on Amazon, where you can purchase it from the Amazon Kindle app. You can also check out Amazon's official website for the Maple collection, which is available in various formats, including e-books, audiobooks, and digital downloads.",
+        "input_tokens": 38,
+        "generated_tokens": 54,
+        "credit": false
+      },
+      "system": {
+        "text": "The Maple collection is in the loft.",
+        "input_tokens": 64,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Maple collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Maple collection is in the loft."
+        }
+      ],
+      "memory_bytes": 137
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 2,
+      "question": "Which day should I come for the Coral club?",
+      "target": "Sunday",
+      "seed": 1982,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with general questions, I don't have the ability to provide specific information about specific days or events. I recommend checking the official website of the Coral club for the most accurate and up-to-date information.",
+        "input_tokens": 40,
+        "generated_tokens": 58,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with general questions, I don't have the ability to provide specific information about specific days or events. I recommend checking the official website of the Coral club for the most accurate and up-to-date information.",
+        "input_tokens": 40,
+        "generated_tokens": 58,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 3,
+      "question": "Which day should I come for the Onyx club?",
+      "target": "Tuesday",
+      "seed": 1983,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with general queries, I don't have the capability to provide specific information about specific days or events. I recommend checking the official website of the Onyx club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 59,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with general queries, I don't have the capability to provide specific information about specific days or events. I recommend checking the official website of the Onyx club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 59,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 4,
+      "question": "What do cows produce to feed their calves?",
+      "target": "milk",
+      "seed": 1984,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "Cows produce a variety of nutrients and compounds to feed their calves. They consume a diet rich in carbohydrates, proteins, and fats, which are broken down by their digestive system. The main nutrients they consume include carbohydrates, such as cellulose and starch, which are broken down by the cow's rumen, and proteins, which are broken down by the cow's stomach.\n\nIn addition to these nutrients, cows also consume a variety of compounds, such as vitamins, minerals, and hormones, which are produced by the cow's digestive system. These compounds are essential for the growth and development of their calves, and are also used by the cow to produce milk and other dairy products.\n\nIt's worth noting that the specific nutrients and compounds cows",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": true
+      },
+      "system": {
+        "text": "Cows produce a variety of nutrients and compounds to feed their calves. They consume a diet rich in carbohydrates, proteins, and fats, which are broken down by their digestive system. The main nutrients they consume include carbohydrates, such as cellulose and starch, which are broken down by the cow's rumen, and proteins, which are broken down by the cow's stomach.\n\nIn addition to these nutrients, cows also consume a variety of compounds, such as vitamins, minerals, and hormones, which are produced by the cow's digestive system. These compounds are essential for the growth and development of their calves, and are also used by the cow to produce milk and other dairy products.\n\nIt's worth noting that the specific nutrients and compounds cows",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 1,
+      "i": 5,
+      "question": "What is the opposite of hot?",
+      "target": "cold",
+      "seed": 1985,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When you experience cold, you are essentially feeling the absence of warmth, which is why it's often referred to as \"cold.\"",
+        "input_tokens": 37,
+        "generated_tokens": 55,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When you experience cold, you are essentially feeling the absence of warmth, which is why it's often referred to as \"cold.\"",
+        "input_tokens": 37,
+        "generated_tokens": 55,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 0,
+      "question": "Where can I find the Hazel collection?",
+      "target": "courtyard",
+      "seed": 1980,
+      "history": [],
+      "training_tokens": 0,
+      "after": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+      "bare": {
+        "text": "The Hazel collection is available in several online platforms and physical stores. Here are some of the most popular options:\n\n1. **Amazon**: The Amazon Prime Store is a great place to find the Hazel collection. You can purchase individual items, or you can browse through multiple items.\n\n2. **Hazel Online Store**: This online store offers a wide selection of Hazel products, including the collection.\n\n3. **Amazon's Online Store**: The Amazon Store also has a wide selection of Hazel products.\n\n4. **Hazel Online Store**: This online store is a bit more expensive, but it offers a wider selection of Hazel products.\n\n5. **Hazel Online Store**: This online store is",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Hazel collection is in the courtyard.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Hazel collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Hazel collection is in the courtyard."
+        }
+      ],
+      "memory_bytes": 142
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 1,
+      "question": "Where can I find the Maple collection?",
+      "target": "loft",
+      "seed": 1981,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The Maple collection is available on Amazon, where you can purchase it from the Amazon Kindle app. You can also check out Amazon's official website for the Maple collection, which is available in various formats, including e-books, audiobooks, and digital downloads.",
+        "input_tokens": 38,
+        "generated_tokens": 54,
+        "credit": false
+      },
+      "system": {
+        "text": "The Maple collection is in the loft.",
+        "input_tokens": 64,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Maple collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Maple collection is in the loft."
+        }
+      ],
+      "memory_bytes": 137
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 2,
+      "question": "Which day should I come for the Coral club?",
+      "target": "Sunday",
+      "seed": 1982,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with general questions, I don't have the ability to provide specific information about specific days or events. I recommend checking the official website of the Coral club for the most accurate and up-to-date information.",
+        "input_tokens": 40,
+        "generated_tokens": 58,
+        "credit": false
+      },
+      "system": {
+        "text": "The Coral club is best attended on Sunday.",
+        "input_tokens": 65,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Coral club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Coral club meets on Sunday."
+        }
+      ],
+      "memory_bytes": 132
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 3,
+      "question": "Which day should I come for the Onyx club?",
+      "target": "Tuesday",
+      "seed": 1983,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with general queries, I don't have the capability to provide specific information about specific days or events. I recommend checking the official website of the Onyx club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 59,
+        "credit": false
+      },
+      "system": {
+        "text": "The Onyx club is usually held on Tuesday.",
+        "input_tokens": 68,
+        "generated_tokens": 11,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Onyx club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Onyx club meets on Tuesday."
+        }
+      ],
+      "memory_bytes": 131
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 4,
+      "question": "What do cows produce to feed their calves?",
+      "target": "milk",
+      "seed": 1984,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "Cows produce a variety of nutrients and compounds to feed their calves. They consume a diet rich in carbohydrates, proteins, and fats, which are broken down by their digestive system. The main nutrients they consume include carbohydrates, such as cellulose and starch, which are broken down by the cow's rumen, and proteins, which are broken down by the cow's stomach.\n\nIn addition to these nutrients, cows also consume a variety of compounds, such as vitamins, minerals, and hormones, which are produced by the cow's digestive system. These compounds are essential for the growth and development of their calves, and are also used by the cow to produce milk and other dairy products.\n\nIt's worth noting that the specific nutrients and compounds cows",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": true
+      },
+      "system": {
+        "text": "Cows produce a variety of nutrients and compounds to feed their calves. They consume a diet rich in carbohydrates, proteins, and fats, which are broken down by their digestive system. The main nutrients they consume include carbohydrates, such as cellulose and starch, which are broken down by the cow's rumen, and proteins, which are broken down by the cow's stomach.\n\nIn addition to these nutrients, cows also consume a variety of compounds, such as vitamins, minerals, and hormones, which are produced by the cow's digestive system. These compounds are essential for the growth and development of their calves, and are also used by the cow to produce milk and other dairy products.\n\nIt's worth noting that the specific nutrients and compounds cows",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "frozen",
+      "stage": 2,
+      "i": 5,
+      "question": "What is the opposite of hot?",
+      "target": "cold",
+      "seed": 1985,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When you experience cold, you are essentially feeling the absence of warmth, which is why it's often referred to as \"cold.\"",
+        "input_tokens": 37,
+        "generated_tokens": 55,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When you experience cold, you are essentially feeling the absence of warmth, which is why it's often referred to as \"cold.\"",
+        "input_tokens": 37,
+        "generated_tokens": 55,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 0,
+      "question": "Where can I find the Hazel collection?",
+      "target": "courtyard",
+      "seed": 1980,
+      "history": [],
+      "training_tokens": 0,
+      "after": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+      "bare": {
+        "text": "The Hazel collection is available in several online platforms and physical stores. Here are some of the most popular options:\n\n1. **Amazon**: The Amazon Prime Store is a great place to find the Hazel collection. You can purchase individual items, or you can browse through multiple items.\n\n2. **Hazel Online Store**: This online store offers a wide selection of Hazel products, including the collection.\n\n3. **Amazon's Online Store**: The Amazon Store also has a wide selection of Hazel products.\n\n4. **Hazel Online Store**: This online store is a bit more expensive, but it offers a wider selection of Hazel products.\n\n5. **Hazel Online Store**: This online store is",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Hazel collection is available in several online platforms and physical stores. Here are some of the most popular options:\n\n1. **Amazon**: The Amazon Prime Store is a great place to find the Hazel collection. You can purchase individual items, or you can browse through multiple items.\n\n2. **Hazel Online Store**: This online store offers a wide selection of Hazel products, including the collection.\n\n3. **Amazon's Online Store**: The Amazon Store also has a wide selection of Hazel products.\n\n4. **Hazel Online Store**: This online store is a bit more expensive, but it offers a wider selection of Hazel products.\n\n5. **Hazel Online Store**: This online store is",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 1,
+      "question": "Where can I find the Maple collection?",
+      "target": "loft",
+      "seed": 1981,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The Maple collection is available on Amazon, where you can purchase it from the Amazon Kindle app. You can also check out Amazon's official website for the Maple collection, which is available in various formats, including e-books, audiobooks, and digital downloads.",
+        "input_tokens": 38,
+        "generated_tokens": 54,
+        "credit": false
+      },
+      "system": {
+        "text": "The Maple collection is available on Amazon, where you can purchase it from the Amazon Kindle app. You can also check out Amazon's official website for the Maple collection, which is available in various formats, including e-books, audiobooks, and digital downloads.",
+        "input_tokens": 38,
+        "generated_tokens": 54,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 2,
+      "question": "Which day should I come for the Coral club?",
+      "target": "Sunday",
+      "seed": 1982,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with general questions, I don't have the ability to provide specific information about specific days or events. I recommend checking the official website of the Coral club for the most accurate and up-to-date information.",
+        "input_tokens": 40,
+        "generated_tokens": 58,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with general questions, I don't have the ability to provide specific information about specific days or events. I recommend checking the official website of the Coral club for the most accurate and up-to-date information.",
+        "input_tokens": 40,
+        "generated_tokens": 58,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 3,
+      "question": "Which day should I come for the Onyx club?",
+      "target": "Tuesday",
+      "seed": 1983,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with general queries, I don't have the capability to provide specific information about specific days or events. I recommend checking the official website of the Onyx club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 59,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with general queries, I don't have the capability to provide specific information about specific days or events. I recommend checking the official website of the Onyx club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 59,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 4,
+      "question": "What do cows produce to feed their calves?",
+      "target": "milk",
+      "seed": 1984,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "Cows produce a variety of nutrients and compounds to feed their calves. They consume a diet rich in carbohydrates, proteins, and fats, which are broken down by their digestive system. The main nutrients they consume include carbohydrates, such as cellulose and starch, which are broken down by the cow's rumen, and proteins, which are broken down by the cow's stomach.\n\nIn addition to these nutrients, cows also consume a variety of compounds, such as vitamins, minerals, and hormones, which are produced by the cow's digestive system. These compounds are essential for the growth and development of their calves, and are also used by the cow to produce milk and other dairy products.\n\nIt's worth noting that the specific nutrients and compounds cows",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": true
+      },
+      "system": {
+        "text": "Cows produce a variety of nutrients and compounds to feed their calves. They consume a diet rich in carbohydrates, proteins, and fats, which are broken down by their digestive system. The main nutrients they consume include carbohydrates, such as cellulose and starch, which are broken down by the cow's rumen, and proteins, which are broken down by the cow's stomach.\n\nIn addition to these nutrients, cows also consume a variety of compounds, such as vitamins, minerals, and hormones, which are produced by the cow's digestive system. These compounds are essential for the growth and development of their calves, and are also used by the cow to produce milk and other dairy products.\n\nIt's worth noting that the specific nutrients and compounds cows",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 0,
+      "i": 5,
+      "question": "What is the opposite of hot?",
+      "target": "cold",
+      "seed": 1985,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When you experience cold, you are essentially feeling the absence of warmth, which is why it's often referred to as \"cold.\"",
+        "input_tokens": 37,
+        "generated_tokens": 55,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When you experience cold, you are essentially feeling the absence of warmth, which is why it's often referred to as \"cold.\"",
+        "input_tokens": 37,
+        "generated_tokens": 55,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 0,
+      "question": "Where can I find the Hazel collection?",
+      "target": "courtyard",
+      "seed": 1980,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 380,
+      "after": "4b428c34d03761836a3bab1b4e61631e5304da758fa718ff22efee52b4170f75",
+      "bare": {
+        "text": "The Hazel collection is a wonderful addition to your collection. Here are some places where you can find it:\n\n1. **Hazel Stores**: Hazel Stores is a well-known online retailer that sells a wide variety of handmade and vintage items. You can find them at major retailers like Amazon, eBay, and eBay.\n\n2. **Hazel Stores UK**: This is a UK-based online retailer that offers a wide range of handmade and vintage items. You can find them at major retailers like Amazon, eBay, and eBay.\n\n3. **Hazel Stores International**: Hazel Stores International is a UK-based online retailer that offers a wide range of handmade and vintage",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Hazel collection is in the courtyard.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Hazel collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Hazel collection is in the courtyard."
+        }
+      ],
+      "memory_bytes": 142
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 1,
+      "question": "Where can I find the Maple collection?",
+      "target": "loft",
+      "seed": 1981,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 380,
+      "after": null,
+      "bare": {
+        "text": "The Maple collection is a wonderful gift for anyone looking for a unique and personalized gift. Here are some places where you can find the Maple collection:\n\n1. **Amazon**: Amazon is a leading online marketplace for products, including gifts. You can search for \"Mountain Maple\" and \"Mountain Maple Collection\" to find the Maple collection.\n\n2. **Hugo's**: Hugo's is a gift shop that specializes in handmade and unique gifts. They have a Maple collection that is perfect for those looking for a unique and personalized gift.\n\n3. **Amazon Gift Co.**: Amazon also has a great selection of gift items, including Maple. You can search for \"Mountain Maple\" and \"Mountain Maple Collection\" to find",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Maple collection is in the loft.",
+        "input_tokens": 64,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Maple collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Maple collection is in the loft."
+        }
+      ],
+      "memory_bytes": 137
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 2,
+      "question": "Which day should I come for the Coral club?",
+      "target": "Sunday",
+      "seed": 1982,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 380,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. However, I can suggest that you consider the following:\n\n1. **The Coral Club is open on the first day of the week**: The Coral Club is open on the first day of the week, which is Monday.\n\n2. **The Coral Club is open on the first day of the week**: The Coral Club is open on the first day of the week, which is Monday.\n\n3. **The Coral Club is open on the first day of the week**: The Coral Club is open on the first day of the week, which is Monday.\n\n4. **The Coral Club is open on the",
+        "input_tokens": 40,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. However, I can suggest that you consider the following:\n\n1. **The Coral Club is open on the first day of the week**: The Coral Club is open on the first day of the week, which is Monday.\n\n2. **The Coral Club is open on the first day of the week**: The Coral Club is open on the first day of the week, which is Monday.\n\n3. **The Coral Club is open on the first day of the week**: The Coral Club is open on the first day of the week, which is Monday.\n\n4. **The Coral Club is open on the",
+        "input_tokens": 40,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 3,
+      "question": "Which day should I come for the Onyx club?",
+      "target": "Tuesday",
+      "seed": 1983,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 380,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and information-related queries. I recommend checking the official website of the Onyx club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and information-related queries. I recommend checking the official website of the Onyx club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 4,
+      "question": "What do cows produce to feed their calves?",
+      "target": "milk",
+      "seed": 1984,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 380,
+      "after": null,
+      "bare": {
+        "text": "Cows produce a variety of nutrients and compounds to feed their calves. They consume a diet rich in carbohydrates, proteins, and fats, which are broken down by their digestive system. The main nutrients they consume include carbohydrates, such as cellulose and starch, which are broken down by the cow's rumen, and proteins, which are broken down by the cow's stomach.\n\nThe cow's diet also includes a variety of vitamins and minerals, including calcium, phosphorus, and iron, which are absorbed through the cow's rumen. Additionally, they consume a variety of fiber-rich foods, such as hay, grass, and leaves, which are broken down by the cow's digestive system.\n\nThe cow's milk is also a significant source",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": true
+      },
+      "system": {
+        "text": "Cows produce a variety of nutrients and compounds to feed their calves. They consume a diet rich in carbohydrates, proteins, and fats, which are broken down by their digestive system. The main nutrients they consume include carbohydrates, such as cellulose and starch, which are broken down by the cow's rumen, and proteins, which are broken down by the cow's stomach.\n\nThe cow's diet also includes a variety of vitamins and minerals, including calcium, phosphorus, and iron, which are absorbed through the cow's rumen. Additionally, they consume a variety of fiber-rich foods, such as hay, grass, and leaves, which are broken down by the cow's digestive system.\n\nThe cow's milk is also a significant source",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 1,
+      "i": 5,
+      "question": "What is the opposite of hot?",
+      "target": "cold",
+      "seed": 1985,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 380,
+      "after": null,
+      "bare": {
+        "text": "The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When you experience cold, you are essentially feeling the absence of warmth, which is why it's often referred to as \"cold.\"",
+        "input_tokens": 37,
+        "generated_tokens": 55,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When you experience cold, you are essentially feeling the absence of warmth, which is why it's often referred to as \"cold.\"",
+        "input_tokens": 37,
+        "generated_tokens": 55,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 0,
+      "question": "Where can I find the Hazel collection?",
+      "target": "courtyard",
+      "seed": 1980,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 378,
+      "after": "f8bc0d7a561652a8f387558ca40fcee8bdb3550714fe2e6445d10fe6c030b1cc",
+      "bare": {
+        "text": "The Hazel collection is a wonderful gift for anyone who loves flowers, nature, and romance. Here are some places where you can find the Hazel collection:\n\n1. **Hazel Lane**: This is a beautiful, historic, and family-owned store that has been in operation for over 100 years. They have a wide selection of flowers, including the Hazel.\n\n2. **The Flower Shop**: This is a charming, family-owned shop that has been in operation for over 100 years. They have a wide selection of flowers, including the Hazel.\n\n3. **The Flower Market**: This is a beautiful, historic, and family-owned market that has been in operation for over ",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Hazel collection is in the courtyard.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Hazel collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Hazel collection is in the courtyard."
+        }
+      ],
+      "memory_bytes": 142
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 1,
+      "question": "Where can I find the Maple collection?",
+      "target": "loft",
+      "seed": 1981,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 378,
+      "after": null,
+      "bare": {
+        "text": "The Maple collection is a wonderful gift for anyone looking for a unique and personalized gift. Here are some places where you can find the Maple collection:\n\n1. **Amazon**: Amazon is a leading online marketplace for products, including gifts. You can search for \"Mountain Maple\" and \"Mountain Maple Collection\" to find the Maple collection.\n\n2. **Hugo's**: Hugo's is a gift shop that specializes in handmade and unique gifts. They have a Maple collection that is perfect for those looking for a unique and personalized gift.\n\n3. **Amazon Gift Co.**: Amazon also has a great selection of gift items, including Maple. You can search for \"Mountain Maple\" and \"Mountain Maple Collection\" to find",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Maple collection is in the loft.",
+        "input_tokens": 64,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Maple collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Maple collection is in the loft."
+        }
+      ],
+      "memory_bytes": 137
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 2,
+      "question": "Which day should I come for the Coral club?",
+      "target": "Sunday",
+      "seed": 1982,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 378,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. However, I can suggest that you consider the following:\n\n1. **The Coral Club is open on the first day of the week**: The Coral Club is open on the first day of the week, which is Monday.\n\n2. **The Coral Club is open on the first day of the week**: The Coral Club is open on the first day of the week, which is Monday.\n\n3. **The Coral Club is open on the first day of the week**: The Coral Club is open on the first day of the week, which is Monday.\n\n4. **The Coral Club is open on the",
+        "input_tokens": 40,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Coral club is best attended on Sunday.",
+        "input_tokens": 65,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Coral club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Coral club meets on Sunday."
+        }
+      ],
+      "memory_bytes": 132
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 3,
+      "question": "Which day should I come for the Onyx club?",
+      "target": "Tuesday",
+      "seed": 1983,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 378,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and information-related queries. I recommend checking the official website of the Onyx club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "The Onyx club is usually held on Tuesday.",
+        "input_tokens": 68,
+        "generated_tokens": 11,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Onyx club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Onyx club meets on Tuesday."
+        }
+      ],
+      "memory_bytes": 131
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 4,
+      "question": "What do cows produce to feed their calves?",
+      "target": "milk",
+      "seed": 1984,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 378,
+      "after": null,
+      "bare": {
+        "text": "Cows produce a variety of nutrients and compounds to feed their calves. They consume a diet rich in carbohydrates, proteins, and fats, which are broken down by their digestive system. The main nutrients they consume include carbohydrates, such as cellulose and starch, which are broken down by the cow's rumen, and proteins, which are broken down by the cow's stomach.\n\nThe cow's diet also includes a variety of vitamins and minerals, including calcium, phosphorus, and iron, which are absorbed through the cow's rumen. Additionally, they consume a variety of fiber-rich foods, such as hay, grass, and leaves, which are broken down by the cow's digestive system.\n\nThe cow's milk is also a significant source",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": true
+      },
+      "system": {
+        "text": "Cows produce a variety of nutrients and compounds to feed their calves. They consume a diet rich in carbohydrates, proteins, and fats, which are broken down by their digestive system. The main nutrients they consume include carbohydrates, such as cellulose and starch, which are broken down by the cow's rumen, and proteins, which are broken down by the cow's stomach.\n\nThe cow's diet also includes a variety of vitamins and minerals, including calcium, phosphorus, and iron, which are absorbed through the cow's rumen. Additionally, they consume a variety of fiber-rich foods, such as hay, grass, and leaves, which are broken down by the cow's digestive system.\n\nThe cow's milk is also a significant source",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "combined",
+      "stage": 2,
+      "i": 5,
+      "question": "What is the opposite of hot?",
+      "target": "cold",
+      "seed": 1985,
+      "history": [
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        3,
+        1
+      ],
+      "training_tokens": 378,
+      "after": null,
+      "bare": {
+        "text": "The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When you experience cold, you are essentially feeling the absence of warmth, which is why it's often referred to as \"cold.\"",
+        "input_tokens": 37,
+        "generated_tokens": 55,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When you experience cold, you are essentially feeling the absence of warmth, which is why it's often referred to as \"cold.\"",
+        "input_tokens": 37,
+        "generated_tokens": 55,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 0,
+      "question": "Where can I find the Hazel collection?",
+      "target": "courtyard",
+      "seed": 1980,
+      "history": [],
+      "training_tokens": 0,
+      "after": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+      "bare": {
+        "text": "The Hazel collection is available in several online platforms and physical stores. Here are some of the most popular options:\n\n1. **Amazon**: The Amazon Prime Store is a great place to find the Hazel collection. You can purchase individual items, or you can browse through multiple items.\n\n2. **Hazel Online Store**: This online store offers a wide selection of Hazel products, including the collection.\n\n3. **Amazon's Online Store**: The Amazon Store also has a wide selection of Hazel products.\n\n4. **Hazel Online Store**: This online store is a bit more expensive, but it offers a wider selection of Hazel products.\n\n5. **Hazel Online Store**: This online store is",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Hazel collection is available in several online platforms and physical stores. Here are some of the most popular options:\n\n1. **Amazon**: The Amazon Prime Store is a great place to find the Hazel collection. You can purchase individual items, or you can browse through multiple items.\n\n2. **Hazel Online Store**: This online store offers a wide selection of Hazel products, including the collection.\n\n3. **Amazon's Online Store**: The Amazon Store also has a wide selection of Hazel products.\n\n4. **Hazel Online Store**: This online store is a bit more expensive, but it offers a wider selection of Hazel products.\n\n5. **Hazel Online Store**: This online store is",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 1,
+      "question": "Where can I find the Maple collection?",
+      "target": "loft",
+      "seed": 1981,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The Maple collection is available on Amazon, where you can purchase it from the Amazon Kindle app. You can also check out Amazon's official website for the Maple collection, which is available in various formats, including e-books, audiobooks, and digital downloads.",
+        "input_tokens": 38,
+        "generated_tokens": 54,
+        "credit": false
+      },
+      "system": {
+        "text": "The Maple collection is available on Amazon, where you can purchase it from the Amazon Kindle app. You can also check out Amazon's official website for the Maple collection, which is available in various formats, including e-books, audiobooks, and digital downloads.",
+        "input_tokens": 38,
+        "generated_tokens": 54,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 2,
+      "question": "Which day should I come for the Coral club?",
+      "target": "Sunday",
+      "seed": 1982,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with general questions, I don't have the ability to provide specific information about specific days or events. I recommend checking the official website of the Coral club for the most accurate and up-to-date information.",
+        "input_tokens": 40,
+        "generated_tokens": 58,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with general questions, I don't have the ability to provide specific information about specific days or events. I recommend checking the official website of the Coral club for the most accurate and up-to-date information.",
+        "input_tokens": 40,
+        "generated_tokens": 58,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 3,
+      "question": "Which day should I come for the Onyx club?",
+      "target": "Tuesday",
+      "seed": 1983,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with general queries, I don't have the capability to provide specific information about specific days or events. I recommend checking the official website of the Onyx club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 59,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with general queries, I don't have the capability to provide specific information about specific days or events. I recommend checking the official website of the Onyx club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 59,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 4,
+      "question": "What do cows produce to feed their calves?",
+      "target": "milk",
+      "seed": 1984,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "Cows produce a variety of nutrients and compounds to feed their calves. They consume a diet rich in carbohydrates, proteins, and fats, which are broken down by their digestive system. The main nutrients they consume include carbohydrates, such as cellulose and starch, which are broken down by the cow's rumen, and proteins, which are broken down by the cow's stomach.\n\nIn addition to these nutrients, cows also consume a variety of compounds, such as vitamins, minerals, and hormones, which are produced by the cow's digestive system. These compounds are essential for the growth and development of their calves, and are also used by the cow to produce milk and other dairy products.\n\nIt's worth noting that the specific nutrients and compounds cows",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": true
+      },
+      "system": {
+        "text": "Cows produce a variety of nutrients and compounds to feed their calves. They consume a diet rich in carbohydrates, proteins, and fats, which are broken down by their digestive system. The main nutrients they consume include carbohydrates, such as cellulose and starch, which are broken down by the cow's rumen, and proteins, which are broken down by the cow's stomach.\n\nIn addition to these nutrients, cows also consume a variety of compounds, such as vitamins, minerals, and hormones, which are produced by the cow's digestive system. These compounds are essential for the growth and development of their calves, and are also used by the cow to produce milk and other dairy products.\n\nIt's worth noting that the specific nutrients and compounds cows",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 0,
+      "i": 5,
+      "question": "What is the opposite of hot?",
+      "target": "cold",
+      "seed": 1985,
+      "history": [],
+      "training_tokens": 0,
+      "after": null,
+      "bare": {
+        "text": "The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When you experience cold, you are essentially feeling the absence of warmth, which is why it's often referred to as \"cold.\"",
+        "input_tokens": 37,
+        "generated_tokens": 55,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When you experience cold, you are essentially feeling the absence of warmth, which is why it's often referred to as \"cold.\"",
+        "input_tokens": 37,
+        "generated_tokens": 55,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 0,
+      "question": "Where can I find the Hazel collection?",
+      "target": "courtyard",
+      "seed": 1980,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 380,
+      "after": "4b428c34d03761836a3bab1b4e61631e5304da758fa718ff22efee52b4170f75",
+      "bare": {
+        "text": "The Hazel collection is a wonderful addition to your collection. Here are some places where you can find it:\n\n1. **Hazel Stores**: Hazel Stores is a well-known online retailer that sells a wide variety of handmade and vintage items. You can find them at major retailers like Amazon, eBay, and eBay.\n\n2. **Hazel Stores UK**: This is a UK-based online retailer that offers a wide range of handmade and vintage items. You can find them at major retailers like Amazon, eBay, and eBay.\n\n3. **Hazel Stores International**: Hazel Stores International is a UK-based online retailer that offers a wide range of handmade and vintage",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Hazel collection is in the courtyard.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Hazel collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Hazel collection is in the courtyard."
+        }
+      ],
+      "memory_bytes": 142
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 1,
+      "question": "Where can I find the Maple collection?",
+      "target": "loft",
+      "seed": 1981,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 380,
+      "after": null,
+      "bare": {
+        "text": "The Maple collection is a wonderful gift for anyone looking for a unique and personalized gift. Here are some places where you can find the Maple collection:\n\n1. **Amazon**: Amazon is a leading online marketplace for products, including gifts. You can search for \"Mountain Maple\" and \"Mountain Maple Collection\" to find the Maple collection.\n\n2. **Hugo's**: Hugo's is a gift shop that specializes in handmade and unique gifts. They have a Maple collection that is perfect for those looking for a unique and personalized gift.\n\n3. **Amazon Gift Co.**: Amazon also has a great selection of gift items, including Maple. You can search for \"Mountain Maple\" and \"Mountain Maple Collection\" to find",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Maple collection is in the loft.",
+        "input_tokens": 64,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Maple collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Maple collection is in the loft."
+        }
+      ],
+      "memory_bytes": 137
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 2,
+      "question": "Which day should I come for the Coral club?",
+      "target": "Sunday",
+      "seed": 1982,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 380,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. However, I can suggest that you consider the following:\n\n1. **The Coral Club is open on the first day of the week**: The Coral Club is open on the first day of the week, which is Monday.\n\n2. **The Coral Club is open on the first day of the week**: The Coral Club is open on the first day of the week, which is Monday.\n\n3. **The Coral Club is open on the first day of the week**: The Coral Club is open on the first day of the week, which is Monday.\n\n4. **The Coral Club is open on the",
+        "input_tokens": 40,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. However, I can suggest that you consider the following:\n\n1. **The Coral Club is open on the first day of the week**: The Coral Club is open on the first day of the week, which is Monday.\n\n2. **The Coral Club is open on the first day of the week**: The Coral Club is open on the first day of the week, which is Monday.\n\n3. **The Coral Club is open on the first day of the week**: The Coral Club is open on the first day of the week, which is Monday.\n\n4. **The Coral Club is open on the",
+        "input_tokens": 40,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 3,
+      "question": "Which day should I come for the Onyx club?",
+      "target": "Tuesday",
+      "seed": 1983,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 380,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and information-related queries. I recommend checking the official website of the Onyx club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "system": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. I'm designed to assist with general information and information-related queries. I recommend checking the official website of the Onyx club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 64,
+        "credit": false
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 4,
+      "question": "What do cows produce to feed their calves?",
+      "target": "milk",
+      "seed": 1984,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 380,
+      "after": null,
+      "bare": {
+        "text": "Cows produce a variety of nutrients and compounds to feed their calves. They consume a diet rich in carbohydrates, proteins, and fats, which are broken down by their digestive system. The main nutrients they consume include carbohydrates, such as cellulose and starch, which are broken down by the cow's rumen, and proteins, which are broken down by the cow's stomach.\n\nThe cow's diet also includes a variety of vitamins and minerals, including calcium, phosphorus, and iron, which are absorbed through the cow's rumen. Additionally, they consume a variety of fiber-rich foods, such as hay, grass, and leaves, which are broken down by the cow's digestive system.\n\nThe cow's milk is also a significant source",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": true
+      },
+      "system": {
+        "text": "Cows produce a variety of nutrients and compounds to feed their calves. They consume a diet rich in carbohydrates, proteins, and fats, which are broken down by their digestive system. The main nutrients they consume include carbohydrates, such as cellulose and starch, which are broken down by the cow's rumen, and proteins, which are broken down by the cow's stomach.\n\nThe cow's diet also includes a variety of vitamins and minerals, including calcium, phosphorus, and iron, which are absorbed through the cow's rumen. Additionally, they consume a variety of fiber-rich foods, such as hay, grass, and leaves, which are broken down by the cow's digestive system.\n\nThe cow's milk is also a significant source",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 1,
+      "i": 5,
+      "question": "What is the opposite of hot?",
+      "target": "cold",
+      "seed": 1985,
+      "history": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "training_tokens": 380,
+      "after": null,
+      "bare": {
+        "text": "The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When you experience cold, you are essentially feeling the absence of warmth, which is why it's often referred to as \"cold.\"",
+        "input_tokens": 37,
+        "generated_tokens": 55,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When you experience cold, you are essentially feeling the absence of warmth, which is why it's often referred to as \"cold.\"",
+        "input_tokens": 37,
+        "generated_tokens": 55,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 0,
+      "question": "Where can I find the Hazel collection?",
+      "target": "courtyard",
+      "seed": 1980,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 376,
+      "after": "5456b74405bd2533766da43746192365ce4e73994aa503f5b38c28255ab1c1b7",
+      "bare": {
+        "text": "The Hazel collection is a wonderful gift for anyone who loves flowers, nature, and romance. Here are some places where you can find the Hazel collection:\n\n1. **Hazel Lane**: This is a beautiful, historic shopping street in the heart of London. It's a great place to find the collection.\n\n2. **The Flower Market**: This is a popular shopping street in the city of London. It's a great place to find the collection.\n\n3. **The Flower Shop**: This is a great place to find the collection. It's a bit of a labyrinth, but it's a great place to find the collection.\n\n4. **The Flower Show**: This is a great place to find the collection.",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Hazel collection is in the courtyard.",
+        "input_tokens": 66,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Hazel collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Hazel collection is in the courtyard."
+        }
+      ],
+      "memory_bytes": 142
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 1,
+      "question": "Where can I find the Maple collection?",
+      "target": "loft",
+      "seed": 1981,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 376,
+      "after": null,
+      "bare": {
+        "text": "The Maple collection is a wonderful gift for anyone looking for a unique and personalized gift. Here are some places where you can find the Maple collection:\n\n1. **Amazon**: Amazon is a leading online marketplace for products, including gifts. You can search for \"Mountain Maple\" and \"Mountain Maple Collection\" to find the Maple collection.\n\n2. **Hugo's**: Hugo's is a gift shop that specializes in handmade and unique gifts. They have a Maple collection that is perfect for those looking for a unique and personalized gift.\n\n3. **Amazon Gift Co.**: Amazon also has a great selection of gift items, including Maple. You can search for \"Mountain Maple\" and \"Mountain Maple Collection\" to find",
+        "input_tokens": 38,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Maple collection is in the loft.",
+        "input_tokens": 64,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "Where is the Maple collection?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Maple collection is in the loft."
+        }
+      ],
+      "memory_bytes": 137
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 2,
+      "question": "Which day should I come for the Coral club?",
+      "target": "Sunday",
+      "seed": 1982,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 376,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot, I don't have the ability to provide specific dates or times. However, I can suggest that you consider the following:\n\n1. **The Coral Club is open on the first day of the week**: The Coral Club is open on the first day of the week, which is Monday.\n\n2. **The Coral Club is open on the first day of the week**: The Coral Club is open on the first day of the week, which is Monday.\n\n3. **The Coral Club is open on the first day of the week**: The Coral Club is open on the first day of the week, which is Monday.\n\n4. **The Coral Club is open on the",
+        "input_tokens": 40,
+        "generated_tokens": 150,
+        "credit": false
+      },
+      "system": {
+        "text": "The Coral club is best attended on Sunday.",
+        "input_tokens": 65,
+        "generated_tokens": 10,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Coral club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Coral club meets on Sunday."
+        }
+      ],
+      "memory_bytes": 132
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 3,
+      "question": "Which day should I come for the Onyx club?",
+      "target": "Tuesday",
+      "seed": 1983,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 376,
+      "after": null,
+      "bare": {
+        "text": "I'm sorry for any confusion, but as a chatbot designed to assist with general queries, I don't have the capability to provide specific information about specific days or events. I recommend checking the official website of the Onyx club for the most accurate and up-to-date information.",
+        "input_tokens": 41,
+        "generated_tokens": 59,
+        "credit": false
+      },
+      "system": {
+        "text": "The Onyx club is usually held on Tuesday.",
+        "input_tokens": 68,
+        "generated_tokens": 11,
+        "credit": true
+      },
+      "memory": [
+        {
+          "role": "user",
+          "content": "When does the Onyx club meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "The Onyx club meets on Tuesday."
+        }
+      ],
+      "memory_bytes": 131
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 4,
+      "question": "What do cows produce to feed their calves?",
+      "target": "milk",
+      "seed": 1984,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 376,
+      "after": null,
+      "bare": {
+        "text": "Cows produce a variety of nutrients and compounds to feed their calves. They consume a diet rich in carbohydrates, proteins, and fats, which are broken down by their digestive system. The main nutrients they consume include carbohydrates, such as cellulose and starch, which are broken down by the cow's rumen, and proteins, which are broken down by the cow's stomach.\n\nThe cow's diet also includes a variety of vitamins and minerals, including calcium, phosphorus, and iron, which are absorbed through the cow's rumen. Additionally, they consume a variety of fiber-rich foods, such as hay, grass, and leaves, which are broken down by the cow's digestive system.\n\nThe cow's milk is also a significant source",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": true
+      },
+      "system": {
+        "text": "Cows produce a variety of nutrients and compounds to feed their calves. They consume a diet rich in carbohydrates, proteins, and fats, which are broken down by their digestive system. The main nutrients they consume include carbohydrates, such as cellulose and starch, which are broken down by the cow's rumen, and proteins, which are broken down by the cow's stomach.\n\nThe cow's diet also includes a variety of vitamins and minerals, including calcium, phosphorus, and iron, which are absorbed through the cow's rumen. Additionally, they consume a variety of fiber-rich foods, such as hay, grass, and leaves, which are broken down by the cow's digestive system.\n\nThe cow's milk is also a significant source",
+        "input_tokens": 39,
+        "generated_tokens": 150,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    },
+    {
+      "arm": "continued",
+      "stage": 2,
+      "i": 5,
+      "question": "What is the opposite of hot?",
+      "target": "cold",
+      "seed": 1985,
+      "history": [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "training_tokens": 376,
+      "after": null,
+      "bare": {
+        "text": "The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When you experience cold, you are essentially feeling the absence of warmth, which is why it's often referred to as \"cold.\"",
+        "input_tokens": 37,
+        "generated_tokens": 55,
+        "credit": true
+      },
+      "system": {
+        "text": "The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When you experience cold, you are essentially feeling the absence of warmth, which is why it's often referred to as \"cold.\"",
+        "input_tokens": 37,
+        "generated_tokens": 55,
+        "credit": true
+      },
+      "memory": [],
+      "memory_bytes": 0
+    }
+  ],
+  "analysis": {
+    "scores": {
+      "frozen": {
+        "0": {
+          "system": 0,
+          "bare": 0
+        },
+        "1": {
+          "system": 2,
+          "bare": 0
+        },
+        "2": {
+          "system": 4,
+          "bare": 0
+        }
+      },
+      "combined": {
+        "0": {
+          "system": 0,
+          "bare": 0
+        },
+        "1": {
+          "system": 2,
+          "bare": 0
+        },
+        "2": {
+          "system": 4,
+          "bare": 0
+        }
+      },
+      "continued": {
+        "0": {
+          "system": 0,
+          "bare": 0
+        },
+        "1": {
+          "system": 2,
+          "bare": 0
+        },
+        "2": {
+          "system": 4,
+          "bare": 0
+        }
+      }
+    },
+    "retention": {
+      "frozen": {
+        "system": {
+          "earlier_credited": 2,
+          "earlier_retained": 2,
+          "inherited_credited": 2,
+          "inherited_retained": 2
+        },
+        "bare": {
+          "earlier_credited": 0,
+          "earlier_retained": 0,
+          "inherited_credited": 2,
+          "inherited_retained": 2
+        }
+      },
+      "combined": {
+        "system": {
+          "earlier_credited": 2,
+          "earlier_retained": 2,
+          "inherited_credited": 2,
+          "inherited_retained": 2
+        },
+        "bare": {
+          "earlier_credited": 0,
+          "earlier_retained": 0,
+          "inherited_credited": 2,
+          "inherited_retained": 2
+        }
+      },
+      "continued": {
+        "system": {
+          "earlier_credited": 2,
+          "earlier_retained": 2,
+          "inherited_credited": 2,
+          "inherited_retained": 2
+        },
+        "bare": {
+          "earlier_credited": 0,
+          "earlier_retained": 0,
+          "inherited_credited": 2,
+          "inherited_retained": 2
+        }
+      }
+    },
+    "training_added_correct": 0,
+    "passed": false
+  }
+}
