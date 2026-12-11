@@ -32,3 +32,5 @@ from .p04 import summarize as summarize_p04
 STUDIES["H4-P04"] = Study("H4-P04", "contextual", Path("runs/P04"), summarize_p04, True)
 from .p05 import summarize as summarize_p05
 STUDIES['H4-P05'] = Study('H4-P05', 'acquisition', Path('runs/P05'), summarize_p05, True)
+from .p06 import summarize as summarize_p06
+STUDIES['H4-P06'] = Study('H4-P06', 'hindsight', Path('runs/P06'), summarize_p06)

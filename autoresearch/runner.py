@@ -7,11 +7,13 @@ import re
 import subprocess
 import sys
 import time
+from contextlib import nullcontext
 from datetime import datetime, timezone
 from importlib.metadata import version
 
 from check_lab import stage
 from . import __version__
+from .budget import Budget
 
 
 def digest(path):
@@ -76,6 +78,7 @@ class Run:
         self.folder = Path("runs/autoresearch") / datetime.now().strftime("%Y%m%d-%H%M%S-%f")
         self.folder.mkdir(parents=True)
         self.phase, self.study = phase, study
+        self.budget = Budget(study.folder, self.folder) if study and study.name == 'H4-P06' else None
         self.record = dict(version=__version__, phase=phase, study=study.name if study else None,
                            started=datetime.now(timezone.utc).isoformat(), stages=[], status="running")
         self.flush()
@@ -89,7 +92,10 @@ class Run:
         self.flush()
         start = time.monotonic()
         try:
-            out = stage(self.folder, name, *map(str, args))
+            if self.budget:
+                out = self.budget.stage(name, *map(str, args))
+            else:
+                out = stage(self.folder, name, *map(str, args))
             info["status"] = "ok"
             return out
         except BaseException:
@@ -101,12 +107,15 @@ class Run:
 
     def execute(self):
         try:
-            self.pipeline()
+            with self.budget.active() if self.budget else nullcontext():
+                self.pipeline()
             self.record["status"] = "verified" if self.phase in ("verify", "evaluate") else "complete"
         except BaseException as exc:
             self.record.update(status="failed", error=str(exc)[-1500:])
             raise
         finally:
+            if self.budget and hasattr(self.budget, 'record'):
+                self.record['budget'] = self.budget.record
             self.record["finished"] = datetime.now(timezone.utc).isoformat()
             self.flush()
 
@@ -134,10 +143,12 @@ class Run:
             read(candidate)
             if preflight(s, phase) != stamp:
                 raise ValueError("Inputs changed during development")
+            if self.budget:
+                self.budget.check()
             with s.choices.open("xb") as f:
                 f.write(candidate.read_bytes())
             save(root/"development.json", dict(**stamp, decisions=digest(s.choices)))
-            print(f"STOP for Astra review. Commit {s.choices} before evaluation.")
+            print(f"STOP for scientific review. Commit {s.choices} before evaluation.")
             return
         if phase == "evaluate":
             # Refit on development data only before the first held-out update.
