@@ -1,0 +1,148 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "weights_sha256": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+  "parameters": 134515008,
+  "sampling": {
+    "max_new_tokens": 50,
+    "temperature": 0.2,
+    "top_p": 0.9,
+    "do_sample": true,
+    "other_settings": "model and Transformers defaults"
+  },
+  "seconds": 5.825099300011061,
+  "records": [
+    {
+      "task": "even",
+      "number": 301,
+      "seed": 501,
+      "prompt": "Is 301 an even number? Answer yes or no.",
+      "chat": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIs 301 an even number? Answer yes or no.<|im_end|>\n",
+      "raw": "assistant\nYes.",
+      "target": "no",
+      "input_tokens": 40,
+      "generated_tokens": 7
+    },
+    {
+      "task": "even",
+      "number": 302,
+      "seed": 502,
+      "prompt": "Is 302 an even number? Answer yes or no.",
+      "chat": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIs 302 an even number? Answer yes or no.<|im_end|>\n",
+      "raw": "assistant\nYes.",
+      "target": "yes",
+      "input_tokens": 40,
+      "generated_tokens": 7
+    },
+    {
+      "task": "even",
+      "number": 307,
+      "seed": 503,
+      "prompt": "Is 307 an even number? Answer yes or no.",
+      "chat": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIs 307 an even number? Answer yes or no.<|im_end|>\n",
+      "raw": "assistant\nYes.",
+      "target": "no",
+      "input_tokens": 40,
+      "generated_tokens": 7
+    },
+    {
+      "task": "even",
+      "number": 308,
+      "seed": 504,
+      "prompt": "Is 308 an even number? Answer yes or no.",
+      "chat": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIs 308 an even number? Answer yes or no.<|im_end|>\n",
+      "raw": "assistant\nYes.",
+      "target": "yes",
+      "input_tokens": 40,
+      "generated_tokens": 7
+    },
+    {
+      "task": "greater",
+      "number": 321,
+      "seed": 505,
+      "prompt": "Is 321 greater than 330? Answer yes or no.",
+      "chat": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIs 321 greater than 330? Answer yes or no.<|im_end|>\n",
+      "raw": "assistant\nYes.",
+      "target": "no",
+      "input_tokens": 43,
+      "generated_tokens": 7
+    },
+    {
+      "task": "greater",
+      "number": 329,
+      "seed": 506,
+      "prompt": "Is 329 greater than 330? Answer yes or no.",
+      "chat": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIs 329 greater than 330? Answer yes or no.<|im_end|>\n",
+      "raw": "assistant\nYes.",
+      "target": "no",
+      "input_tokens": 43,
+      "generated_tokens": 7
+    },
+    {
+      "task": "greater",
+      "number": 331,
+      "seed": 507,
+      "prompt": "Is 331 greater than 330? Answer yes or no.",
+      "chat": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIs 331 greater than 330? Answer yes or no.<|im_end|>\n",
+      "raw": "assistant\nYes.",
+      "target": "yes",
+      "input_tokens": 43,
+      "generated_tokens": 7
+    },
+    {
+      "task": "greater",
+      "number": 339,
+      "seed": 508,
+      "prompt": "Is 339 greater than 330? Answer yes or no.",
+      "chat": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIs 339 greater than 330? Answer yes or no.<|im_end|>\n",
+      "raw": "assistant\nYes.",
+      "target": "yes",
+      "input_tokens": 43,
+      "generated_tokens": 7
+    },
+    {
+      "task": "three",
+      "number": 342,
+      "seed": 509,
+      "prompt": "Is 342 divisible by three? Answer yes or no.",
+      "chat": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIs 342 divisible by three? Answer yes or no.<|im_end|>\n",
+      "raw": "assistant\nYes, 342 is divisible by three.",
+      "target": "yes",
+      "input_tokens": 40,
+      "generated_tokens": 16
+    },
+    {
+      "task": "three",
+      "number": 343,
+      "seed": 510,
+      "prompt": "Is 343 divisible by three? Answer yes or no.",
+      "chat": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIs 343 divisible by three? Answer yes or no.<|im_end|>\n",
+      "raw": "assistant\nNo, 343 is not divisible by three.",
+      "target": "no",
+      "input_tokens": 40,
+      "generated_tokens": 17
+    },
+    {
+      "task": "three",
+      "number": 345,
+      "seed": 511,
+      "prompt": "Is 345 divisible by three? Answer yes or no.",
+      "chat": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIs 345 divisible by three? Answer yes or no.<|im_end|>\n",
+      "raw": "assistant\nYes.",
+      "target": "yes",
+      "input_tokens": 40,
+      "generated_tokens": 7
+    },
+    {
+      "task": "three",
+      "number": 346,
+      "seed": 512,
+      "prompt": "Is 346 divisible by three? Answer yes or no.",
+      "chat": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIs 346 divisible by three? Answer yes or no.<|im_end|>\n",
+      "raw": "assistant\nYes.",
+      "target": "no",
+      "input_tokens": 40,
+      "generated_tokens": 7
+    }
+  ]
+}

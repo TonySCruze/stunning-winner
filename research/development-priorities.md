@@ -2,7 +2,7 @@
 
 These decisions guide future studies. The original foundation and historical protocols and results remain intact.
 
-EvoMind starts with inherited abilities. The selected first language-model baseline is HuggingFaceTB/SmolLM2-135M Base. It is a reference selection, not an installed, verified or modified model. Record its exact revision, license and hashes, preserve the original and verify an EvoMind-controlled replica before modifying it. Its budget is separate from the small synthetic studies.
+EvoMind starts with inherited abilities. The original language-model baseline was HuggingFaceTB/SmolLM2-135M Base. The project owner has now selected HuggingFaceTB/SmolLM2-135M-Instruct for the next studies. Preserve the Base reference and its findings; pin and verify the instruction model separately and follow its developer-supplied chat format and generation example. Record its exact revision, license and hashes, preserve the original and verify an EvoMind-controlled replica before modifying it. Its budget is separate from the small synthetic studies.
 
 The primary goal is progressively improving useful capabilities through experience within a finite neural parameter limit, while managing loss of capabilities that remain valuable. Perfect retention is not required. Measure learning, generalization, retention and tradeoffs over time, alongside parameter count, experience, compute and memory costs. Evaluate the combined system and compare it with appropriate resource-matched alternatives. Do not assume that forgetting establishes reclaimed neural capacity.
 

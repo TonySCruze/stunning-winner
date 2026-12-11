@@ -1,0 +1,277 @@
+{
+  "settings": {
+    "temperature": 0.2,
+    "top_p": 0.9,
+    "do_sample": true,
+    "max_new_tokens": 50,
+    "attention_mask": true,
+    "add_generation_prompt": true
+  },
+  "seconds": 17.17629930000112,
+  "records": [
+    {
+      "arm": "plain",
+      "task": "even",
+      "number": 301,
+      "seed": 501,
+      "prompt": "Is 301 an even number? Answer yes or no.",
+      "raw": "Yes.",
+      "target": "no",
+      "input_tokens": 44,
+      "generated_tokens": 3
+    },
+    {
+      "arm": "plain",
+      "task": "even",
+      "number": 302,
+      "seed": 502,
+      "prompt": "Is 302 an even number? Answer yes or no.",
+      "raw": "Yes.",
+      "target": "yes",
+      "input_tokens": 44,
+      "generated_tokens": 3
+    },
+    {
+      "arm": "plain",
+      "task": "even",
+      "number": 307,
+      "seed": 503,
+      "prompt": "Is 307 an even number? Answer yes or no.",
+      "raw": "Yes.",
+      "target": "no",
+      "input_tokens": 44,
+      "generated_tokens": 3
+    },
+    {
+      "arm": "plain",
+      "task": "even",
+      "number": 308,
+      "seed": 504,
+      "prompt": "Is 308 an even number? Answer yes or no.",
+      "raw": "Yes.",
+      "target": "yes",
+      "input_tokens": 44,
+      "generated_tokens": 3
+    },
+    {
+      "arm": "plain",
+      "task": "greater",
+      "number": 321,
+      "seed": 505,
+      "prompt": "Is 321 greater than 330? Answer yes or no.",
+      "raw": "Yes.",
+      "target": "no",
+      "input_tokens": 47,
+      "generated_tokens": 3
+    },
+    {
+      "arm": "plain",
+      "task": "greater",
+      "number": 329,
+      "seed": 506,
+      "prompt": "Is 329 greater than 330? Answer yes or no.",
+      "raw": "Yes.",
+      "target": "no",
+      "input_tokens": 47,
+      "generated_tokens": 3
+    },
+    {
+      "arm": "plain",
+      "task": "greater",
+      "number": 331,
+      "seed": 507,
+      "prompt": "Is 331 greater than 330? Answer yes or no.",
+      "raw": "Yes.",
+      "target": "yes",
+      "input_tokens": 47,
+      "generated_tokens": 3
+    },
+    {
+      "arm": "plain",
+      "task": "greater",
+      "number": 339,
+      "seed": 508,
+      "prompt": "Is 339 greater than 330? Answer yes or no.",
+      "raw": "Yes.",
+      "target": "yes",
+      "input_tokens": 47,
+      "generated_tokens": 3
+    },
+    {
+      "arm": "plain",
+      "task": "three",
+      "number": 342,
+      "seed": 509,
+      "prompt": "Is 342 divisible by three? Answer yes or no.",
+      "raw": "Yes",
+      "target": "yes",
+      "input_tokens": 44,
+      "generated_tokens": 2
+    },
+    {
+      "arm": "plain",
+      "task": "three",
+      "number": 343,
+      "seed": 510,
+      "prompt": "Is 343 divisible by three? Answer yes or no.",
+      "raw": "Yes",
+      "target": "no",
+      "input_tokens": 44,
+      "generated_tokens": 2
+    },
+    {
+      "arm": "plain",
+      "task": "three",
+      "number": 345,
+      "seed": 511,
+      "prompt": "Is 345 divisible by three? Answer yes or no.",
+      "raw": "Yes.",
+      "target": "yes",
+      "input_tokens": 44,
+      "generated_tokens": 3
+    },
+    {
+      "arm": "plain",
+      "task": "three",
+      "number": 346,
+      "seed": 512,
+      "prompt": "Is 346 divisible by three? Answer yes or no.",
+      "raw": "Yes.",
+      "target": "no",
+      "input_tokens": 44,
+      "generated_tokens": 3
+    },
+    {
+      "arm": "instruction",
+      "task": "even",
+      "number": 301,
+      "seed": 501,
+      "prompt": "An integer is even exactly when its last digit is 0, 2, 4, 6, or 8.\nIs 301 an even number? Answer yes or no.",
+      "raw": "Yes, 301 is an even number.",
+      "target": "no",
+      "input_tokens": 71,
+      "generated_tokens": 12
+    },
+    {
+      "arm": "instruction",
+      "task": "even",
+      "number": 302,
+      "seed": 502,
+      "prompt": "An integer is even exactly when its last digit is 0, 2, 4, 6, or 8.\nIs 302 an even number? Answer yes or no.",
+      "raw": "To determine if 302 is an even number, we need to check if the last digit is 0, 2, 4, 6, or 8.\n\nFirst, let's check if the last digit is ",
+      "target": "yes",
+      "input_tokens": 71,
+      "generated_tokens": 50
+    },
+    {
+      "arm": "instruction",
+      "task": "even",
+      "number": 307,
+      "seed": 503,
+      "prompt": "An integer is even exactly when its last digit is 0, 2, 4, 6, or 8.\nIs 307 an even number? Answer yes or no.",
+      "raw": "To determine whether 307 is an even number, we need to check if the last digit is 0, 2, 4, 6, or 8.\n\nFirst, let's check if the last digit is ",
+      "target": "no",
+      "input_tokens": 71,
+      "generated_tokens": 50
+    },
+    {
+      "arm": "instruction",
+      "task": "even",
+      "number": 308,
+      "seed": 504,
+      "prompt": "An integer is even exactly when its last digit is 0, 2, 4, 6, or 8.\nIs 308 an even number? Answer yes or no.",
+      "raw": "To determine if 308 is an even number, we need to check if the last digit of 308 is 0, 2, 4, 6, or 8.\n\nFirst, let's check if",
+      "target": "yes",
+      "input_tokens": 71,
+      "generated_tokens": 50
+    },
+    {
+      "arm": "instruction",
+      "task": "greater",
+      "number": 321,
+      "seed": 505,
+      "prompt": "Compare the integers numerically.\nIs 321 greater than 330? Answer yes or no.",
+      "raw": "Yes.",
+      "target": "no",
+      "input_tokens": 53,
+      "generated_tokens": 3
+    },
+    {
+      "arm": "instruction",
+      "task": "greater",
+      "number": 329,
+      "seed": 506,
+      "prompt": "Compare the integers numerically.\nIs 329 greater than 330? Answer yes or no.",
+      "raw": "Yes.",
+      "target": "no",
+      "input_tokens": 53,
+      "generated_tokens": 3
+    },
+    {
+      "arm": "instruction",
+      "task": "greater",
+      "number": 331,
+      "seed": 507,
+      "prompt": "Compare the integers numerically.\nIs 331 greater than 330? Answer yes or no.",
+      "raw": "Yes.",
+      "target": "yes",
+      "input_tokens": 53,
+      "generated_tokens": 3
+    },
+    {
+      "arm": "instruction",
+      "task": "greater",
+      "number": 339,
+      "seed": 508,
+      "prompt": "Compare the integers numerically.\nIs 339 greater than 330? Answer yes or no.",
+      "raw": "Yes.",
+      "target": "yes",
+      "input_tokens": 53,
+      "generated_tokens": 3
+    },
+    {
+      "arm": "instruction",
+      "task": "three",
+      "number": 342,
+      "seed": 509,
+      "prompt": "An integer is divisible by three exactly when the sum of its decimal digits is divisible by three.\nIs 342 divisible by three? Answer yes or no.",
+      "raw": "No, 342 is not divisible by three exactly.",
+      "target": "yes",
+      "input_tokens": 64,
+      "generated_tokens": 14
+    },
+    {
+      "arm": "instruction",
+      "task": "three",
+      "number": 343,
+      "seed": 510,
+      "prompt": "An integer is divisible by three exactly when the sum of its decimal digits is divisible by three.\nIs 343 divisible by three? Answer yes or no.",
+      "raw": "No, 343 is not divisible by three exactly.",
+      "target": "no",
+      "input_tokens": 64,
+      "generated_tokens": 14
+    },
+    {
+      "arm": "instruction",
+      "task": "three",
+      "number": 345,
+      "seed": 511,
+      "prompt": "An integer is divisible by three exactly when the sum of its decimal digits is divisible by three.\nIs 345 divisible by three? Answer yes or no.",
+      "raw": "No, 345 is not divisible by three exactly.",
+      "target": "yes",
+      "input_tokens": 64,
+      "generated_tokens": 14
+    },
+    {
+      "arm": "instruction",
+      "task": "three",
+      "number": 346,
+      "seed": 512,
+      "prompt": "An integer is divisible by three exactly when the sum of its decimal digits is divisible by three.\nIs 346 divisible by three? Answer yes or no.",
+      "raw": "No, 346 is not divisible by three exactly.",
+      "target": "no",
+      "input_tokens": 64,
+      "generated_tokens": 14
+    }
+  ]
+}

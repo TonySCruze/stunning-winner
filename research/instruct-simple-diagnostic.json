@@ -1,0 +1,85 @@
+{
+  "seconds": 2.9850440000009257,
+  "settings": {
+    "temperature": 0.2,
+    "top_p": 0.9,
+    "do_sample": true,
+    "max_new_tokens": 50,
+    "attention_mask": true,
+    "add_generation_prompt": true
+  },
+  "records": [
+    {
+      "task": "instruction",
+      "prompt": "Say only the word blue.",
+      "target": "blue",
+      "raw": "I am blue.",
+      "seed": 601,
+      "input_tokens": 36,
+      "generated_tokens": 5
+    },
+    {
+      "task": "instruction",
+      "prompt": "Say only the word red.",
+      "target": "red",
+      "raw": "I am red.",
+      "seed": 602,
+      "input_tokens": 36,
+      "generated_tokens": 5
+    },
+    {
+      "task": "fruit",
+      "prompt": "What color is a ripe banana? Answer in one word.",
+      "target": "yellow",
+      "raw": "A ripe banana is a red fruit.",
+      "seed": 603,
+      "input_tokens": 42,
+      "generated_tokens": 9
+    },
+    {
+      "task": "fruit",
+      "prompt": "What color is a strawberry? Answer in one word.",
+      "target": "red",
+      "raw": "A strawberry is a strawberry.",
+      "seed": 604,
+      "input_tokens": 41,
+      "generated_tokens": 7
+    },
+    {
+      "task": "association",
+      "prompt": "In this task, dax means red. What color does dax mean? Answer in one word.",
+      "target": "red",
+      "raw": "dax is a red color.",
+      "seed": 605,
+      "input_tokens": 51,
+      "generated_tokens": 8
+    },
+    {
+      "task": "association",
+      "prompt": "In this task, wug means blue. What color does wug mean? Answer in one word.",
+      "target": "blue",
+      "raw": "wug",
+      "seed": 606,
+      "input_tokens": 51,
+      "generated_tokens": 3
+    },
+    {
+      "task": "association",
+      "prompt": "The code for apple is zorp. What is the code for apple? Answer in one word.",
+      "target": "zorp",
+      "raw": "The code for apple is zorp.",
+      "seed": 607,
+      "input_tokens": 50,
+      "generated_tokens": 9
+    },
+    {
+      "task": "association",
+      "prompt": "The code for dog is mip. What is the code for dog? Answer in one word.",
+      "target": "mip",
+      "raw": "The code for dog is mip.",
+      "seed": 608,
+      "input_tokens": 50,
+      "generated_tokens": 9
+    }
+  ]
+}

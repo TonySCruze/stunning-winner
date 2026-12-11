@@ -2,7 +2,7 @@
 
 A local CPU laboratory for studying how much a finite neural network can learn and reuse. The first study asks whether a network can apply two familiar actions together when it has never seen that ordered pair.
 
-The selected first language-model baseline is SmolLM2-135M Base, with inherited capabilities. It has not yet been installed or verified here. [Development priorities](research/development-priorities.md) describe the goal of improving useful combined-system capabilities through experience within finite neural capacity, including learning supported by tools and memory.
+The original language-model studies used SmolLM2-135M Base. The owner has selected SmolLM2-135M-Instruct for subsequent work; the pinned instruction model is installed and reference-verified. See the [development diagnostics](research/instruct-diagnostic-report.md). [Development priorities](research/development-priorities.md) describe the goal of improving useful combined-system capabilities through experience within finite neural capacity, including learning supported by tools and memory.
 
 ## AutoResearch v0.1
 
