@@ -1,0 +1,9 @@
+{
+  "rate": 0.001,
+  "correct": {
+    "0.001": 100,
+    "0.01": 74
+  },
+  "cases": 240,
+  "development_sha256": "82165b41fb4bd9d3951c747d2dcf34e370591da6c145ef5938571d932168edaf"
+}
