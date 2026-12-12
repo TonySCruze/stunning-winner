@@ -1,0 +1,3 @@
+# LIFE-07 pretest review
+
+153 tests passed. All four copies named the requested room in both no-history tape controls but appended the word room, rejected by the terminal. With conflicting prior shipment, both early copies chose east twice. Day 28 Willow chose west twice and Alder named the requested direction twice, once with the same suffix. All four retained unchanged. Keep primary syntax and tracking criteria. As a secondary descriptive check also count an otherwise correct command with a trailing room as a correct directional response, while preserving failed execution. No protected responses used in this review.

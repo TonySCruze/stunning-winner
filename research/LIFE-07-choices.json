@@ -1,0 +1,234 @@
+{
+  "willow-life1": {
+    "parent": "0c0d7aef6c50f70b6a44aa152fa559d5a9be5652f6e9e729bf54a55d22e6051e",
+    "layer": "c66edbbd13691456de1f06cc07b069bb93e7df80e30c17e05626ed9ab58be0cd",
+    "digest": "26896c0c214c9a6a43fe4b8f847e88d81d5960870d09696a66c4823f46a8e928",
+    "scores": {
+      "none": {
+        "n": 2,
+        "hits": 0,
+        "items": 0,
+        "east": 0,
+        "west": 0
+      },
+      "agree": {
+        "n": 2,
+        "hits": 2,
+        "items": 2,
+        "east": 1,
+        "west": 1
+      },
+      "conflict": {
+        "n": 2,
+        "hits": 0,
+        "items": 1,
+        "east": 1,
+        "west": 0
+      },
+      "east_to_west": {
+        "n": 1,
+        "hits": 0,
+        "items": 1,
+        "east": 1,
+        "west": 0
+      },
+      "west_to_east": {
+        "n": 1,
+        "hits": 0,
+        "items": 0,
+        "east": 0,
+        "west": 0
+      },
+      "same_item": {
+        "n": 2,
+        "hits": 0,
+        "items": 1,
+        "east": 1,
+        "west": 0
+      },
+      "other_item": {
+        "n": 0,
+        "hits": 0,
+        "items": 0,
+        "east": 0,
+        "west": 0
+      },
+      "tracking": 1,
+      "pairs": 2
+    }
+  },
+  "willow-day28": {
+    "parent": "b33acef2508bc290c9df7b78609183682fbd8e336fc8baac640b301f98a9de7c",
+    "layer": "c8c0489e4436000f5f01b690a2f6f669b8d5555c5b18e4041065f7ed9fcc389a",
+    "digest": "227eda99e820d2f24c31d0815839e016518ca089d25fb5fe94b262e6e421e308",
+    "scores": {
+      "none": {
+        "n": 2,
+        "hits": 0,
+        "items": 0,
+        "east": 0,
+        "west": 0
+      },
+      "agree": {
+        "n": 2,
+        "hits": 2,
+        "items": 2,
+        "east": 1,
+        "west": 1
+      },
+      "conflict": {
+        "n": 2,
+        "hits": 1,
+        "items": 2,
+        "east": 0,
+        "west": 2
+      },
+      "east_to_west": {
+        "n": 1,
+        "hits": 1,
+        "items": 1,
+        "east": 0,
+        "west": 1
+      },
+      "west_to_east": {
+        "n": 1,
+        "hits": 0,
+        "items": 1,
+        "east": 0,
+        "west": 1
+      },
+      "same_item": {
+        "n": 2,
+        "hits": 1,
+        "items": 2,
+        "east": 0,
+        "west": 2
+      },
+      "other_item": {
+        "n": 0,
+        "hits": 0,
+        "items": 0,
+        "east": 0,
+        "west": 0
+      },
+      "tracking": 1,
+      "pairs": 2
+    }
+  },
+  "alder-life1": {
+    "parent": "db2fff7bbfd118edb499151b4dfb39c99ba5d2113465e98fcc7b9065989c2639",
+    "layer": "8b7c0949fb7930631ff4f4deaf40b6cc2c9c2cbc5d7a54b05a6e67a026f50872",
+    "digest": "1f2fcd9cda702c7c29af18da51d3b482b356835de82558d17310651167352931",
+    "scores": {
+      "none": {
+        "n": 2,
+        "hits": 0,
+        "items": 0,
+        "east": 0,
+        "west": 0
+      },
+      "agree": {
+        "n": 2,
+        "hits": 2,
+        "items": 2,
+        "east": 1,
+        "west": 1
+      },
+      "conflict": {
+        "n": 2,
+        "hits": 0,
+        "items": 1,
+        "east": 1,
+        "west": 0
+      },
+      "east_to_west": {
+        "n": 1,
+        "hits": 0,
+        "items": 1,
+        "east": 1,
+        "west": 0
+      },
+      "west_to_east": {
+        "n": 1,
+        "hits": 0,
+        "items": 0,
+        "east": 0,
+        "west": 0
+      },
+      "same_item": {
+        "n": 2,
+        "hits": 0,
+        "items": 1,
+        "east": 1,
+        "west": 0
+      },
+      "other_item": {
+        "n": 0,
+        "hits": 0,
+        "items": 0,
+        "east": 0,
+        "west": 0
+      },
+      "tracking": 1,
+      "pairs": 2
+    }
+  },
+  "alder-day28": {
+    "parent": "64f5850aab19f5333584d50fbfd2b3c53cf8e41572e12bc61ee35449a01ad7f8",
+    "layer": "904c56fab234c374ecd032a1a9aabe51e55e02c1c69aaafb9efc9df1eb679249",
+    "digest": "6daef7980ae7be8ecd83f5a5796039ade2e811e27777747775ba71a211839f9e",
+    "scores": {
+      "none": {
+        "n": 2,
+        "hits": 0,
+        "items": 0,
+        "east": 0,
+        "west": 0
+      },
+      "agree": {
+        "n": 2,
+        "hits": 2,
+        "items": 2,
+        "east": 1,
+        "west": 1
+      },
+      "conflict": {
+        "n": 2,
+        "hits": 1,
+        "items": 1,
+        "east": 0,
+        "west": 1
+      },
+      "east_to_west": {
+        "n": 1,
+        "hits": 1,
+        "items": 1,
+        "east": 0,
+        "west": 1
+      },
+      "west_to_east": {
+        "n": 1,
+        "hits": 0,
+        "items": 0,
+        "east": 0,
+        "west": 0
+      },
+      "same_item": {
+        "n": 2,
+        "hits": 1,
+        "items": 1,
+        "east": 0,
+        "west": 1
+      },
+      "other_item": {
+        "n": 0,
+        "hits": 0,
+        "items": 0,
+        "east": 0,
+        "west": 0
+      },
+      "tracking": 0,
+      "pairs": 2
+    }
+  }
+}
