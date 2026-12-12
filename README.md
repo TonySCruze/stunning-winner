@@ -159,3 +159,4 @@ See [LIFE-02 recovery results](research/LIFE-02-report.md) and the [side-by-side
 [LIFE-07 memory comparison](research/LIFE-07-report.md) and [history viewer](research/LIFE-07-viewer.html)
 
 [LIFE-08 calendar, tools and episodic memory](research/LIFE-08-report.md) · [Depot calendar](http://127.0.0.1:8765/calendar)
+[LIFE-09 dated recall and changed destinations](research/LIFE-09-report.md)
