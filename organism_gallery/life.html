@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dispatch journal · EvoMind</title>
+<style>
+body{margin:3rem auto;padding:0 5%;max-width:990px;background:#f6f5ee;color:#19342f;font:16px/1.55 system-ui}
+a,summary{color:#115f52;cursor:pointer}h1{font:normal 42px Georgia;margin:.6em 0 .2em}
+section,article{padding:1.1rem;border:1px solid #c5d2c9;background:white;border-radius:12px;margin:1rem 0}
+select,button{padding:.65rem;border-radius:7px;background:white;color:inherit;border:1px solid #8ca398;font:inherit;margin:.3em}
+button{cursor:pointer;background:#175649;color:white}small,pre{overflow-wrap:anywhere;white-space:pre-wrap}
+h3{margin:.2rem 0}strong{color:#8c4526}pre{padding:.6rem;background:#f5f5f0}
+</style>
+<a href="/">← Organism gallery</a>
+<h1>Dispatch journal</h1>
+<p>Compare archived lives or advance a separate sandbox by one day. Each shipment costs stock. A new morning brings two units of the requested item.</p>
+<section>
+<label>Individual <select id="who"><option>willow</option><option>alder</option></select></label>
+<label>Branch <select id="arm"><option value="A">A · Frozen</option><option value="B">B · Previous episode</option><option value="C">C · Teaching</option><option value="D">D · Teaching and rehearsal</option></select></label>
+<select aria-label="World" id="split"><option value="dev">Development</option><option value="test">Protected archive</option><option value="live">Sandbox</option></select>
+<button id="advance" hidden>Run one day</button>
+<div id="status" aria-live="polite"></div></section>
+<main></main>
+<script>
+const $=id=>document.getElementById(id), main=document.querySelector('main')
+function add(parent,tag,text){
+ const el=document.createElement(tag)
+ el.textContent=text
+ parent.append(el)
+ return el
+}
+async function load(step=false){
+ const id=$('who').value, arm=$('arm').value, split=$('split').value
+ $('advance').hidden=split!=='live'
+ document.querySelectorAll('button,select').forEach(x=>x.disabled=true)
+ main.replaceChildren()
+ $('status').textContent=step?'Running one day…':'Reading journal…'
+ try{
+ const res=await fetch('/api/life',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id,arm,split,step})})
+ const data=await res.json()
+ if(!res.ok)throw Error(data.error)
+ const days=data.days
+ $('status').textContent=days.filter(d=>d.done).length+' of '+days.length+' delivered · '+data.lessons+' training examples · '+(split==='live'?'Paused · frozen sandbox weights':'Read-only archive')
+ add(main,'small','Checkpoint '+data.sha)
+ for(const d of days){
+ const card=add(main,'article','')
+ add(card,'h3','Day '+d.order.day+' · '+(d.done?'Delivered':'Missed deadline'))
+ add(card,'p',d.attempts[0].observation.request)
+ add(card,'small',d.attempts[0].observation.bulletin)
+ for(const a of d.attempts){
+ if(a.memory)add(card,'p','Runtime recall · '+a.memory)
+ add(card,'pre',a.turn.text || '(empty response)')
+ add(card,'strong',a.result)
+ add(card,'p','Stock remaining · '+JSON.stringify(a.stock))
+ const detail=add(card,'details','')
+ add(detail,'summary','Prompt, assistance and token trace')
+ add(detail,'pre',JSON.stringify(a,null,2))
+ }
+ }
+ }catch(err){$('status').textContent=err.message}
+ finally{document.querySelectorAll('button,select').forEach(x=>x.disabled=false)}
+}
+document.querySelectorAll('select').forEach(x=>x.onchange=()=>load())
+$('advance').onclick=()=>load(true)
+load()
+</script></html>

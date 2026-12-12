@@ -101,4 +101,5 @@ from recovery01.score import summary as recovery_summary
 STUDIES["RC-01"] = Study("RC-01","recovery01",Path("runs/RC-01"),recovery_summary,True)
 
 from life.score import summary as life_summary
-STUDIES["LIFE-01"] = Study("LIFE-01","life",Path("runs/LIFE-01"),life_summary)
+STUDIES["LIFE-01"] = Study("LIFE-01","life",Path("runs/LIFE-01"),life_summary,True)
+

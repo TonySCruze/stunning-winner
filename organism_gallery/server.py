@@ -10,6 +10,9 @@ class Application:
         self.gallery=gallery;self.backend_factory=backend_factory;self.backend=None;self.lock=threading.Lock()
     def call(self,action,data):
         key=data['id']
+        if action=='life':
+            from life.gallery import journal
+            return journal(self,data)
         if action=='history':
             return self.gallery.history(key)
         if action=='create':
@@ -75,6 +78,7 @@ def handler(app):
             try:
                 path=urlparse(self.path).path
                 if path=='/':return self.reply(200,Path(__file__).with_name('index.html').read_bytes(),'text/html; charset=utf-8')
+                if path=='/life':return self.reply(200,Path(__file__).with_name('life.html').read_bytes(),'text/html; charset=utf-8')
                 if path=='/api/releases':return self.reply(200,species.available())
                 if path=='/api/organisms':return self.reply(200,app.gallery.listing())
                 self.reply(404,dict(error='Not found'))
@@ -99,3 +103,4 @@ def serve(gallery,port=8765):
     try:server.serve_forever()
     except KeyboardInterrupt:pass
     finally:server.server_close()
+
