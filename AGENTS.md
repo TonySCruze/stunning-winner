@@ -28,4 +28,4 @@ Lead with the goal, the actions the organism selected, how it used feedback and 
 
 ## LIFE-01 handoff
 
-Read [persistent environments](research/lifelong.md) and [LIFE-01](research/LIFE-01-report.md). Keep the Evo-002 references unchanged. The dispatch prediction passed with a plausible first-room shortcut and zero retry recovery. LIFE-02 is proposed only. Preserve runs/LIFE-01 for local branch weights. Use the gallery dispatch journal for separate sandbox sessions.
+Read [persistent environments](research/lifelong.md) and [LIFE-01](research/LIFE-01-report.md). Keep the Evo-002 references unchanged. The dispatch prediction passed with a plausible first-room shortcut and zero retry recovery. Read [LIFE-02](research/LIFE-02-report.md) for the completed follow-up. All 62 failed attempts were repeated on retry. Preserve runs/LIFE-02 and both unpromoted D descendants. LIFE-03 is proposed only. Preserve runs/LIFE-01 for local branch weights. Use the gallery dispatch journal for separate sandbox sessions.

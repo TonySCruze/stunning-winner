@@ -145,3 +145,5 @@ See [RC-01 partial recovery](research/RC-01-report.md). In the gallery compare W
 ## Persistent dispatch
 
 See [LIFE-01 results and launch instructions](research/LIFE-01-report.md) and the [lifelong learning specification](research/lifelong.md). Run `python -m organism_gallery serve --port 8765` and open [the journal](http://127.0.0.1:8765/life).
+
+See [LIFE-02 recovery results](research/LIFE-02-report.md) and the [side-by-side recovery journal](http://127.0.0.1:8765/recovery).
