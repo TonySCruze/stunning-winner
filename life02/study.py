@@ -38,6 +38,7 @@ def fit(m,folder,k,origin,practice,path):
     s = Store(folder/"D")
     rows = curriculum(k,origin,practice)
     if not s.manifest.exists():
+        s.root.mkdir(parents=True,exist_ok=True)
         torch.manual_seed(SEEDS[k])
         m.systems = {r["question"]:r["training_system"] for r in rows}
         config = dict(steps=6*len(rows),learning_rate=.00012)
@@ -95,3 +96,4 @@ if __name__=="__main__":
     else:
         assert split in ("dev","test")
         study(root,split)
+

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LIFE-02 · Recovery journal</title>
+<style>
+body{margin:2rem auto;padding:0 5%;max-width:1100px;background:#f6f5ee;color:#19342f;font:16px/1.5 system-ui}
+a,summary{color:#115f52;cursor:pointer}h1{font:normal 40px Georgia;margin:.6em 0 .2em}
+select,button,article,section{border:1px solid #bdccc4;border-radius:9px;background:white;color:inherit;padding:1rem}
+select,button{padding:.55rem;margin:.2rem;font:inherit;cursor:pointer}
+[aria-pressed=true]{background:#175649;color:white}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:1rem;margin-top:1rem}
+h3{margin:0}small,pre{overflow-wrap:anywhere;white-space:pre-wrap}
+pre{padding:.6rem;background:#edf2ee}strong{color:#79432a}
+</style>
+<a href="/">← Gallery</a> · <a href="/life">LIFE-01 dispatch</a>
+<h1>Recovery journal</h1>
+<p>Read-only LIFE-02 observations. Each morning the depot receives two units of the requested item. A shipment consumes one unit even if it goes to the wrong room.</p>
+<label>Individual <select id="who"><option>willow</option><option>alder</option></select></label>
+<label>Period <select id="period"><option value="practice">Shared practice</option><option value="dev">Development</option><option value="test">Protected archive</option></select></label>
+<nav id="days" aria-label="Day"></nav><section id="order"></section><main id="cards"></main>
+<script>
+const $=id=>document.getElementById(id)
+function show(parent,tag,text){
+ const el=document.createElement(tag)
+ el.textContent=text
+ parent.append(el)
+ return el
+}
+const labels={A:'A · Natural consequences',B:'B · Explicit verdict',C:'C · Explanation',D:'D · Trained, natural consequences'}
+function render(data,index=0){
+ const row=data[$('who').value], period=$('period').value
+ const shared=period==='practice', logs=shared?{A:row.practice}:row[period].logs
+ for(const id of ['days','order','cards'])$(id).replaceChildren()
+ logs.A.forEach((day,i)=>{
+  const button=show($('days'),'button',day.order.day)
+  button.setAttribute('aria-pressed',String(index===i))
+  button.onclick=()=>render(data,i)
+ })
+ const d=logs.A[index]
+ show($('order'),'h3',d.attempts[0].messages[1].content)
+ show($('order'),'p',d.attempts[0].messages[0].content.split('\n')[1].split('Stock:')[0])
+ for(const [arm,days] of Object.entries(logs)){
+  const card=show($('cards'),'article','')
+  show(card,'h3',shared?'Before training':labels[arm])
+  const counts=days.filter(x=>x.attempts.at(-1).done).length
+  show(card,'p',counts+' of '+days.length+' delivered during this period')
+  for(const a of days[index].attempts){
+   show(card,'pre',a.turn.text||'(empty response)')
+   show(card,'strong',a.event)
+   show(card,'p','Stock after action · '+JSON.stringify(a.after))
+   const more=show(card,'details','')
+   show(more,'summary','Prompt and generation trace')
+   show(more,'pre',JSON.stringify(a,null,2))
+  }
+  if(shared){
+   const lesson=row.training.rows.find(r=>r.id==='correction-'+d.order.day)
+   if(lesson)show(card,'p','Later teacher target for D · '+lesson.answer)
+  }
+  show(card,'small','Weights · '+(arm==='D'?row.training.sha:row.origin.parent))
+ }
+}
+fetch('/api/life02').then(r=>r.json()).then(data=>{
+ render(data)
+ for(const id of ['who','period'])$(id).onchange=()=>render(data)
+}).catch(()=>{$('order').textContent='Could not load the LIFE-02 archive.'})
+</script></html>
