@@ -6,6 +6,34 @@ The [model card](https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct) rec
 
 ## Exact development example, Willow, day 13
 
+### System
+
+    You work at a supply depot. Use today's room list to deliver the order.
+    Each shipment uses one item. You have two attempts per order.
+    Reply with one command: Send ITEM to ROOM
+
+### User
+
+    Yesterday (day 12)
+    Blue team: east
+    Red team: west
+    The blue team requested ink.
+    Command: Send ink to east
+    Result: Ink arrived in east. Blue team's order is filled.
+
+    Today (day 13)
+    Weather: fog
+    Stock: 5 paper, 9 ink
+    Current rooms
+    Blue team: west
+    Red team: east
+
+    Order 13. Please send ink to the red team.
+
+### Actual assistant response
+
+    Send ink to west
+
 Red occupied east. Yesterday's authentic command incidentally matched today's correct shipment. The alternative sections version placed both dated sections in the system turn, leaving the order verbatim as the user message. The original retained the historical template. See [all transcripts](LIFE-05.json).
 
 ## Decision and scope
