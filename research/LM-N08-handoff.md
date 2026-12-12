@@ -1,5 +1,7 @@
 # LM-N08 handoff
 
+Current-priority note: follow [the immediate longitudinal testing goal](immediate-testing-goal.md). Follow-up suggestions below describe historical recommendations, not the active work queue. Original findings and frozen study decisions remain unchanged.
+
 Pilot complete and audited. All 78 unit checks passed. See report and archive for full evidence. All arms retained 19/19 old baseline credits. Ordinary acquired 2/6 new facts, all protection recipes 0/6. Ordinary lost one unrelated baseline credit, other arms lost zero. The registered old-retention contrasts failed at a loss floor. Some old answers improved in every recipe.
 
 Parent LM-N05 combined stage four. Native final block trained, total model 134,515,008 parameters. Fixed normalized EWC/SI coefficient1e5, DER prefix-logit MSE. SI was retrospectively calibrated on eight old examples and parent restored. Combined uses EWC+DER+SI. These approximations and uncalibrated strengths prevent general method rankings.

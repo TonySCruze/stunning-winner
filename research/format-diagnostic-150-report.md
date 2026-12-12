@@ -1,5 +1,7 @@
 # Formatting diagnostic | 150-token follow-up
 
+Current-priority note: follow [the immediate longitudinal testing goal](immediate-testing-goal.md). Follow-up suggestions below describe historical recommendations, not the active work queue. Original findings and frozen study decisions remain unchanged.
+
 [Protocol](format-diagnostic-150-protocol.md) · [Raw 150-token outputs](format-diagnostic-150.json) · [Original 50-token comparison](format-diagnostic-report.md)
 
 At the user's request, the same 12 development questions and two paired seeds were run again with a 150-token maximum. The Markdown prompt still produced 24 yes-leading answers and zero no-leading or unclassified answers; its 24 responses were identical to those in the 50-token run. The natural questions produced zero yes-leading, five no-leading and 19 unclassified answers under the same frozen parser, also unchanged from the shorter run. Unclassified includes responses that express their answer in other words; they should not be interpreted as necessarily incorrect.

@@ -1,5 +1,7 @@
 # LM-N04 handoff
 
+Current-priority note: follow [the immediate longitudinal testing goal](immediate-testing-goal.md). Follow-up suggestions below describe historical recommendations, not the active work queue. Original findings and frozen study decisions remain unchanged.
+
 Completed development, reviewed and committed choices, then protected evaluation through AutoResearch. 68 unit checks passed; protected scoring and integrity audit passed. Profile archived, all changes committed. Read LM-N04-report.md and LM-N04.json first.
 
 Protected replay-trained unaided recall: 0/4 to 2/4 to 3/4. Newly acquired earlier locations retained 2/2 after the new lesson; one new schedule correct, one schedule answered with a misplaced location. Current-only unaided final 2/4, retaining both earlier facts but learning neither schedule; unchanged 0/4. All final retrieved scores 4/4 with identical memory; two baseline-credited inherited labels retained in each arm. Directional prediction passed. Development replay final 2/4 versus current-only 3/4, so replay superiority is not independently established. Development inherited baseline zero and unrelated-response spillover limit capability-preservation claims.

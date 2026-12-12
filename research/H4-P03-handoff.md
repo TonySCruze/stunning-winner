@@ -1,5 +1,7 @@
 # EvoMind handoff after H4-P03
 
+Current-priority note: follow [the immediate longitudinal testing goal](immediate-testing-goal.md). Follow-up suggestions below describe historical recommendations, not the active work queue. Original findings and frozen study decisions remain unchanged.
+
 One study completed December 10, 2026. No job remains running. Open this existing repository. Read AGENTS.md, README.md, the foundation, addenda, protocol, ledger, [report](H4-P03-report.md) and [roadmap](roadmap.md) before new work.
 
 The protocol was frozen at 7ea88a5, all test decisions at 5d2968d and results at f9c6184. All 27 tests passed. The selector refit matched the lock. All 80 selected actions replayed exactly. The audit confirmed all 120 episodes and 20 parent hashes. Preserve runs/P02/401-fixed.pt through 410-fixed.pt and runs/P03/501-fixed.pt through 510-fixed.pt, as well as the earlier run directories. Git alone cannot restore these files. See [reproduction steps](H4-P03-replay.md).

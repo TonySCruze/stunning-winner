@@ -1,5 +1,7 @@
 # Persistent lineage implementation
 
+Current-priority note: follow [the immediate longitudinal testing goal](immediate-testing-goal.md). Follow-up suggestions below describe historical recommendations, not the active work queue. Original findings and frozen study decisions remain unchanged.
+
 The local `lineage` package records one model lineage, verified experiences, candidate training attempts, paired evaluations and durable acceptance decisions. It uses the existing pinned SmolLM2-135M-Instruct model and native final-block updates. Each accepted checkpoint becomes the parent of the next candidate. A rejected or failed attempt leaves the accepted parent active and preserves its candidate evidence.
 
 This is an engineering component. Its synthetic demonstration and fixture tests establish execution and recovery behavior. Developmental capability continues to be measured through prospectively registered AutoResearch studies.

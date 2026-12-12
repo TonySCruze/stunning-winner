@@ -1,5 +1,7 @@
 # EvoMind development priorities
 
+The immediate priority is [one continuing organism with an experience feedback loop](immediate-testing-goal.md). That plan supersedes older next-test suggestions; implementation and a bounded longitudinal study come before multi-block edits, pruning or new protection-method comparisons.
+
 These decisions guide future studies. The original foundation and historical protocols and results remain intact.
 
 EvoMind starts with inherited abilities. The original language-model baseline was HuggingFaceTB/SmolLM2-135M Base. The project owner has now selected HuggingFaceTB/SmolLM2-135M-Instruct for the next studies. Preserve the Base reference and its findings; pin and verify the instruction model separately and follow its developer-supplied chat format and generation example. Record its exact revision, license and hashes, preserve the original and verify an EvoMind-controlled replica before modifying it. Its budget is separate from the small synthetic studies.
@@ -34,15 +36,15 @@ The owner recognizes LM-N05 as a small win toward EvoMind's goal: native SmolLM2
 
 Retain the accompanying losses: two later-acquired answers were lost in one world, unrelated replies degraded, and current-only training matched or exceeded final replay accuracy. Lexical label credits do not establish full response quality. The method directly fine-tuned the existing final transformer block (3,540,096 parameters); it used no LoRA, Sculpt architecture or added neural parameters. See [the report](LM-N05-report.md), [handoff](LM-N05-handoff.md) and [evidence](LM-N05.json). Research code, tests, protocols, decisions and results are archived in Git; original local checkpoints/caches remain preserved under runs/LM-N05.
 
-The owner intends to propose a parameter-pruning system next. Its mechanism and experiment design are pending that proposal. This milestone does not establish pruning efficacy, reclaimed capacity or capacity saturation. Preserve the current findings and original models as references for that discussion.
+The owner previously proposed discussing a parameter-pruning system; that discussion is deferred behind the current longitudinal testing goal. Its mechanism and experiment design are pending that proposal. This milestone does not establish pruning efficacy, reclaimed capacity or capacity saturation. Preserve the current findings and original models as references for that discussion.
 
 ## Candidate direction: shared meaning and protected learning
 
 The owner proposes considering Platonic Representation Hypothesis/JEPA findings alongside an analogy of older knowledge becoming shielded as new experience accumulates. Keep this as a future implementation hypothesis, without replacing the current model or starting another experiment. Separate better semantic training pairs from explicit protection of useful earlier functions; representation alignment alone does not establish continual-learning retention or pruning safety. Age and transformer depth are not interchangeable. See [source review and candidate tests](representation-consolidation-direction.md). Any subsequent study must preserve the measured gains/losses, strengthen unrelated-behavior scoring, account for all resources and use fresh protected data. The original geological pruning proposal remains only partially specified; no deletion mechanism is assumed.
 
-## Immediate testing emphasis: multitask pressure and simplicity bias
+## Supporting design considerations: multitask pressure and simplicity bias
 
-The owner identifies these as practical takeaways for the next fixed-capacity EvoMind study. Prefer tasks that constrain a genuinely shared world state or reusable relation, and evaluate transfer to held-out combinations alongside new acquisition, prior loss and unrelated behavior. Test for easy shortcuts and negative transfer. Distinguish task diversity from curriculum effects with appropriate resource/coverage controls. Simplicity bias is not guaranteed useful compactness, and a fixed neural parameter count does not prove representation compression. Keep behavioral success separate from any mechanistic compactness claim; define additional evidence before making the latter. See [the immediate testing requirements](representation-consolidation-direction.md). This updates study-design priorities without starting another run or changing the archived LM studies.
+The owner identified these as practical takeaways for fixed-capacity study design. They support, rather than replace, the current longitudinal testing goal. Prefer tasks that constrain a genuinely shared world state or reusable relation, and evaluate transfer to held-out combinations alongside new acquisition, prior loss and unrelated behavior. Test for easy shortcuts and negative transfer. Distinguish task diversity from curriculum effects with appropriate resource/coverage controls. Simplicity bias is not guaranteed useful compactness, and a fixed neural parameter count does not prove representation compression. Keep behavioral success separate from any mechanistic compactness claim; define additional evidence before making the latter. See [the candidate design requirements](representation-consolidation-direction.md). This updates study-design priorities without starting another run or changing the archived LM studies.
 
 
 ## Owner progress criterion after LM-N07
@@ -53,11 +55,11 @@ Assess individual answer losses alongside net scores. An unchanged aggregate can
 
 The owner authorizes continuing developmental work under this gains-with-managed-losses criterion. Established retention methods such as EWC remain candidate baselines for subsequent work, with explicit acquisition and retention measurements.
 
-## Immediate implementation target: persistent lineage
+## Implemented foundation: persistent lineage
 
-The owner selected the persistent lineage plus candidate acceptance/recovery loop as the next implementation. The local `lineage` package connects recorded verified experiences, CPU training, paired capability evaluation, explicit acceptance/loss budgets and durable recovery. Each accepted descendant becomes the next parent. Use [the implementation guide](lineage-loop.md) for commands and verification. The chosen first default requires one new probe gain and zero earlier/control losses, with explicit per-cycle overrides for the owner's preferred tradeoff. Engineering smoke outcomes do not replace protected developmental studies.
+The owner selected the persistent lineage plus candidate acceptance/recovery loop, and its initial implementation is complete. The local `lineage` package connects recorded verified experiences, CPU training, paired capability evaluation, explicit acceptance/loss budgets and durable recovery. Each accepted descendant becomes the next parent. Use [the implementation guide](lineage-loop.md) for commands and verification. The chosen first default requires one new probe gain and zero earlier/control losses, with explicit per-cycle overrides for the owner's preferred tradeoff. Engineering smoke outcomes do not replace protected developmental studies.
 
-EWC, DER and SI remain experimental candidates after LM-N08. Continue with ordinary native-block training as the initial lineage backend while measuring acquisition and retention. The next developmental work should use this loop to improve reliable acquisition and capability coverage under bounded experience and compute.
+EWC, DER and SI remain experimental candidates after LM-N08. Continue with ordinary native-block training as the initial lineage backend while measuring acquisition and retention. Use this foundation for the [immediate experience-feedback and longitudinal study plan](immediate-testing-goal.md). Retrieval, explicit review, curated experience and bounded informed retries still need to be connected and tested; the existing smoke run does not establish sustained development.
 
 ## Evaluator validity after owner correction
 

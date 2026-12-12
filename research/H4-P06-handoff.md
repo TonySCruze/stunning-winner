@@ -1,5 +1,7 @@
 # H4-P06 handoff
 
+Current-priority note: follow [the immediate longitudinal testing goal](immediate-testing-goal.md). Follow-up suggestions below describe historical recommendations, not the active work queue. Original findings and frozen study decisions remain unchanged.
+
 [Report](H4-P06-report.md) · [Protocol](H4-P06-protocol.md) · [Decision](H4-P06-choices.json) · [Evidence](H4-P06.json)
 
 H4-P06 is a verified negative result: the combined adaptor and experience replay scored 40.00% on novel changed-rule inputs but did not clear either required paired single-component comparison, and gained only 3.33 percentage points over neither. Hindsight-only scored 43.33%; the binary-feedback combined arm scored 30.00%. The 97.50% return was obtained by an external route switch to the untouched parent. Preserve the distinction between exact environment feedback, replay memory, neural weights and external control.

@@ -1,5 +1,7 @@
 # Candidate direction: shared meaning and protected learning
 
+Current-priority note: follow [the immediate longitudinal testing goal](immediate-testing-goal.md). Follow-up suggestions below describe historical recommendations, not the active work queue. Original findings and frozen study decisions remain unchanged.
+
 Status: owner proposal and source-reviewed hypothesis, 2026-12-11. This is a research note, not an implemented feature, registered experiment or empirical result. Preserve LM-N03 through LM-N05 unchanged. No new training, architecture replacement or pruning is authorized by this note alone.
 
 ## Source check
@@ -34,7 +36,7 @@ For pruning, agreement across views or stability is a candidate diagnostic, not 
 
 Retain as a future implementation consideration focused on experience quality and protection of useful behavior. No JEPA replacement, pruning run, LoRA/Sculpt change or new experiment is started. Pruning efficacy and sustained learning remain open hypotheses. A future protocol should define falsifiable benefit and failure criteria with fresh data before implementation/evaluation.
 
-## Immediate testing priorities: multitask pressure and simplicity bias
+## Deferred design considerations: multitask pressure and simplicity bias
 
 Owner clarification, 2026-12-11: apply these ideas to the next EvoMind testing design while retaining the current fixed-capacity developmental goal. Their immediate application is task/data construction and measurement, not an automatic JEPA replacement or a new pruning rule.
 
@@ -44,7 +46,7 @@ Simplicity bias is a hypothesis about preferred functions/solutions under a part
 
 Prospective primary question: at the same model size and controlled training resources, does pressure from related tasks improve acquisition, held-out transfer and earlier/unrelated behavior preservation? Separate this behavioral question from whether an internal representation is compact or shared.
 
-Near-term design requirements:
+Candidate design requirements (not the active study queue):
 
 - Retain native SmolLM2-135M-Instruct, 134,515,008 total neural parameters, and the existing 3,540,096-parameter trainable final-block baseline unless a new protocol explicitly changes it. Keep external costs and any auxiliary parameters visible.
 - Introduce multiple tasks over common controlled underlying structure, with single-task and multitask controls. Match total updates, training tokens as closely as feasible, label/vocabulary distributions and factual exposure where appropriate. State coverage differences explicitly; a single-task arm lacks some instruction exposure. A blocked-versus-interleaved comparison on identical multitask examples can separately test curriculum effects. Do not attribute their difference to task diversity alone.

@@ -1,5 +1,7 @@
 # LM-N08 | Published protection methods and combined protection pilot
 
+Current-priority note: follow [the immediate longitudinal testing goal](immediate-testing-goal.md). Follow-up suggestions below describe historical recommendations, not the active work queue. Original findings and frozen study decisions remain unchanged.
+
 The frozen protection prediction failed for all five registered contrasts. Every adaptation arm retained all 19/19 parent-credited old facts across three worlds. Ordinary training acquired 2/6 new facts, while replay, EWC, EWC plus replay, DER, SI and combined protection each acquired 0/6. Ordinary training lost one of six baseline-credited unrelated answers, while all protection arms retained six. These results show a retention floor on the taught facts and an acquisition tradeoff under this fixed recipe.
 
 | Arm | Old correct after training | Baseline old lost | New correct | Baseline unrelated lost |

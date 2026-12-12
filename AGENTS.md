@@ -2,6 +2,8 @@
 
 Use research/foundation.txt and research/addenda.md as architectural research context, research/protocol.md for the original H4 pilot, and the ledger and relevant reports for completed studies. Read the sources relevant to the task rather than rereading every historical document for routine changes. Preserve the original foundation file. Keep aspirations, engineering controls and empirical findings distinct.
 
+The current immediate implementation and testing target is [one continuing organism with an experience feedback loop](research/immediate-testing-goal.md). Follow that plan before older next-test recommendations; retain the current model and final-block update scope.
+
 Read [development priorities](research/development-priorities.md) for the selected inherited language-model baseline and the user's current goals. Judge overall progress by useful developmental capability under finite capacity and acceptable tradeoffs. External tools, memories and instruction are legitimate sources of experience and are not intrinsically penalized. Attribute their contributions and costs. Emergence is not a prerequisite for progress.
 
 Start each study with a falsifiable prediction, frozen evaluation, resource limits, comparison arms and a failure criterion. Give revisions new IDs. Protect test examples from training, replay, selection and teachers. Keep negative results. Report every seed, model size, external storage and compute. Use CPU by default. Count all neural parameters including learned routers, gates and auxiliary heads. Run checks appropriate to the work and any required study phase; do not rerun an already completed unit suite or fit merely to repeat verification.

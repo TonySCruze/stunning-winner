@@ -1,5 +1,7 @@
 # Where Sculpt-1 adapts after a channel change
 
+Current-priority note: follow [the immediate longitudinal testing goal](immediate-testing-goal.md). Follow-up suggestions below describe historical recommendations, not the active work queue. Original findings and frozen study decisions remain unchanged.
+
 **H4-A01 · December 10, 2026** | [Design](H4-A01-protocol.md) · [All measurements](H4-A01.json) · [Rollback design](H4-A01-rollback.md) · [Rollback measurements](H4-A01-rollback.json)
 
 The strongest recovery came from **updating both ends of the 16-value channel while freezing the rest of the network**. That restored 229 of 240 difficult predictions, versus 235 before disruption, 53 immediately after disruption and 192 after unrestricted adaptation. Only the two-matrix update crossed the prespecified threshold of 90% of intact accuracy.
@@ -60,7 +62,7 @@ We restored one component at a time to its value immediately after disruption. A
 
 The input matrix mattered most to this jointly trained solution even though it learned poorly in isolation. These conditional effects can interact and cannot be added. Restoring the first use of the shared block helped (+3.9 to +12.8 points), while restoring the second hurt (−13.3 to −5.9). That pattern suggests competing demands on the shared weights. A rollback can reveal dependence but cannot establish that freezing the first call throughout training would have the same effect.
 
-## Scope and next test
+## Scope and historical follow-up
 
 The disturbance was a replaceable linear channel. Updating it directly is unusually well matched to this problem. Optimizer settings and trial counts were fixed, while compute and trainable sizes differed. The evidence concerns short-term recovery in permutation worlds. It does not establish the best policy for long-term learning or other disruptions.
 

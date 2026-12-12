@@ -1,5 +1,7 @@
 # LM-N01 | Natural-response study stopped at development review
 
+Current-priority note: follow [the immediate longitudinal testing goal](immediate-testing-goal.md). Follow-up suggestions below describe historical recommendations, not the active work queue. Original findings and frozen study decisions remain unchanged.
+
 [Protocol](LM-N01-protocol.md) · [Development evidence and raw responses](LM-N01-development.json) · [Choices](LM-N01-choices.json)
 
 The study completed its development fits, but its prespecified scoring-feasibility requirement failed. Protected evaluation was **not run**. This result does not determine whether EvoMind can progressively learn from experience, and it does not establish a protected-set gain or loss. It identifies a limitation in this particular combination of examples, model and conservative scorer.

@@ -1,5 +1,7 @@
 # LM-N05 handoff
 
+Current-priority note: follow [the immediate longitudinal testing goal](immediate-testing-goal.md). Follow-up suggestions below describe historical recommendations, not the active work queue. Original findings and frozen study decisions remain unchanged.
+
 Completed and audited through AutoResearch develop, recorded review/committed choices, then evaluate. 73 checks passed; overall cumulative-learning prediction passed in all three protected worlds. Read LM-N05-report.md and LM-N05.json. Package sequence5; original checkpoint/cache/stage files under runs/LM-N05. Development managed run 20261211-110330-924312; evaluation 20261211-110759-557952. About 10.7 cumulative managed minutes, two CPU threads, 1,024 optimizer steps. No promotion or redundant replay.
 
 Replay unaided trajectories: [0,2,3,5,6], [0,2,2,6,8], [1,2,2,6,6]. Current-only final 6/8,8/8,8/8; unchanged 0/8,0/8,1/8. All final retrieved 8/8. Replay retained all 7/7 facts newly correct by lesson two. World 3 lost Canyon Wednesday and Falcon white after mascots despite new mascot credits. Keep these losses beside the positive net-growth result.

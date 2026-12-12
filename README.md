@@ -6,6 +6,10 @@ The original language-model studies used SmolLM2-135M Base. The owner has select
 
 The cumulative-learning study, [LM-N05](research/LM-N05-report.md), extended learning to four lessons in three fresh worlds at a fixed 134,515,008 parameters. Replay-trained final unaided scores were 6/8, 8/8 and 6/8; current-only scored 6/8, 8/8 and 8/8. All worlds met the prospective net-growth criterion, but replay lost two earlier answers in one world and unrelated replies degraded. All arms reached 8/8 with identical retrieval. [LM-N04](research/LM-N04-report.md) supplied the earlier two-lesson acquisition result and [LM-N03](research/LM-N03-report.md) established the matched-retrieval control. These are native-model last-layer fine-tuning studies, without LoRA or Sculpt architecture. An earlier protected language study is [LM-I01](research/LM-I01-report.md). The subsequent [LM-N01 natural-response study](research/LM-N01-report.md) stopped at development review because its scoring-feasibility rule failed; its protected evaluation was not run. Its small measured gain did not meet its frozen gate, and its arithmetic tasks and yes/no response instruction limit interpretation. Later [response-format diagnostics](research/format-diagnostic-150-report.md) are exploratory development evidence, not a new protected learning result. Future work should return to the broader goal in the development priorities rather than defaulting to these narrow tasks or formats.
 
+## Immediate testing goal
+
+[One continuing organism learning from accumulated experience](research/immediate-testing-goal.md) is the current implementation and testing priority. Build on the persistent lineage, connect verified experience, retrieval, explicit review and bounded candidate retries, then run a protected longitudinal study. Compare trained and unchanged models with identical retrieved history and evaluate both unaided. Keep the model and final-block update configuration fixed. Older follow-up suggestions are historical, not the active queue.
+
 ## Persistent lineage
 
 The local lineage loop records verified experiences, trains candidate descendants and checks new gains against earlier-answer losses before advancing its accepted checkpoint. Candidate rejection, failure and process interruption preserve the accepted parent. Checkpoints, responses, costs and decisions remain available for review.
@@ -67,7 +71,7 @@ Both networks used 1,066,764 parameters under a 1.1M ceiling, two passes through
 
 The staged design supplies a useful ordering cue. Its advantage warrants replication. This experiment cannot tell us whether the network discovered a reusable procedure. The 216 cases share three worlds, so treating them as independent replications would overstate the evidence.
 
-[Protocol](research/protocol.md) · [Raw results](research/H4-P01.json) · [Research ledger](research/research_ledger.jsonl) · [Next experiments](research/roadmap.md)
+[Protocol](research/protocol.md) · [Raw results](research/H4-P01.json) · [Research ledger](research/research_ledger.jsonl) · [Historical research queue](research/roadmap.md)
 
 ## Run locally
 

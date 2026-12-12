@@ -1,5 +1,7 @@
 # LM-N04 | Unaided fact acquisition and immediate retention across two lessons
 
+Current-priority note: follow [the immediate longitudinal testing goal](immediate-testing-goal.md). Follow-up suggestions below describe historical recommendations, not the active work queue. Original findings and frozen study decisions remain unchanged.
+
 With retrieval disconnected, replay-trained SmolLM2-135M-Instruct progressed from 0/4 facts before training, to 2/4 after learning locations, to 3/4 after learning schedules. It retained both newly acquired locations and answered one new schedule under protected query paraphrases. The unchanged model remained at 0/4 unaided. Current-only training retained both locations but answered neither new schedule on the protected run. The preregistered directional prediction passed, as did AutoResearch scoring and integrity auditing.
 
 | Arm | Before lessons, unaided | After locations, unaided | After schedules, unaided | Final with retrieval | Newly acquired earlier facts retained | Inherited labels retained |

@@ -1,0 +1,58 @@
+# Immediate testing goal: one continuing organism
+
+Status: owner-selected immediate testing goal. This supersedes older next-test and implementation recommendations. This planning update starts no training run and assigns no study ID; register the prospective study before execution.
+
+> Move from “Can a fresh model learn this lesson?” to “Can this same organism keep learning from its accumulated experience?”
+
+## Implementation and testing directive
+
+Continue EvoMind’s development by implementing and testing one persistent organism that learns from accumulated experience across a sequence of lessons.
+
+First read AGENTS.md, inspect the working tree and recent commits, and review the existing implementation and research history. Relevant starting points include development-priorities.md, lineage-loop.md, lineage-scoring-correction.json, the lineage package, and LM-N05 through LM-N08 protocols, reports and results.
+
+Build on the existing persistent lineage and candidate acceptance/recovery loop. Do not recreate completed functionality. Keep the current SmolLM2 model and final-transformer-block training configuration: 134,515,008 total parameters and 3,540,096 eligible for updates. Do not expand trainable layers or add parameters in this experiment.
+
+Goal: sustained learning from accumulated experience at fixed neural capacity, with acceptable losses. Reading memory changes available context; training changes weights. Neither alone establishes useful reflection or generalization.
+
+## Experience feedback loop
+
+1. Record task attempts, responses, verified outcomes and feedback.
+2. Make relevant past experiences available through retrieval.
+3. Allow an explicit review step that proposes explanations or better approaches. Treat reflections as hypotheses, not verified facts.
+4. Curate training examples from verified experience.
+5. Train candidates from the current accepted descendant.
+6. Evaluate new learning, earlier lessons and unrelated behavior before accepting a candidate.
+7. Preserve rejected attempts and their explanations in external history. A rejected candidate must never silently become the parent.
+8. Permit bounded retries informed by earlier failures, with explicit compute and retry limits.
+
+A saved checkpoint does not reflect independently between runs. Implement review explicitly and distinguish model-generated reflection from agent/operator curation. Failed attempts can inform later development through external history without accepting their weights.
+
+## Evaluation integrity
+
+- Validate scoring against correct paraphrases, wrong answers, contradictions and ambiguous responses before relying on it.
+- Use multiple independent probes where practical.
+- Resolve uncertain scoring without automatically recording an organism failure.
+- Keep protected evaluation questions and answers out of retrieval, reflection and training. Development feedback may guide retries; protected results must not become retry feedback or influence candidate selection.
+- Preserve original results and record scoring corrections separately.
+
+## Bounded longitudinal study
+
+Use a fresh research ID, falsifiable prediction, prospective protocol and explicit resource/failure limits. Compare an unchanged baseline with the same retrieved history against the continuing trained lineage with that history. Include unaided evaluations of both to measure learning that persists without retrieval. Keep retrieval content/settings and exposure accounting explicit; do not give the trained arm privileged evaluation information.
+
+Track per lesson and cumulatively:
+
+- New gains.
+- Earlier losses and recoveries, including individual answer transitions.
+- Unrelated behavior changes.
+- Accepted and rejected candidates.
+- Training time, peak memory, and retrieval/training costs.
+
+Inspect existing evaluation and recovery gaps first, implement what is necessary, run appropriate checks, then execute the bounded study through AutoResearch development, committed review choices and protected evaluation. Preserve checkpoints, raw responses, protocols, code, tests, costs, failures and results. Update research documentation and commit completed work.
+
+Modest gains are useful if losses remain acceptably small. Choose loss budgets prospectively and report individual gains and losses, not just net accuracy. Do not infer indefinite learning or broad retention from a small study. Finish with what was implemented, what the evidence supports, what remains uncertain and the commit ID.
+
+## Scope and completion
+
+The immediate objective is this feedback loop and its bounded longitudinal demonstration. Evaluator validation and capability coverage support that objective rather than forming an unrelated research detour. Related-task pressure and simplicity bias remain optional design considerations; PRH/JEPA, pruning, additional protection-method comparisons and multi-block fine-tuning are deferred.
+
+This round is complete when the necessary implementation and checks, bounded study (or documented development stop), archived evidence, updated docs and commit are finished. Do not automatically launch another study. Historical protocols, frozen decisions and empirical findings remain unchanged.

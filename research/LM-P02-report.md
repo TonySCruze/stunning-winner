@@ -1,5 +1,7 @@
 # LM-P02 | No balanced improvement on held-out arithmetic questions
 
+Current-priority note: follow [the immediate longitudinal testing goal](immediate-testing-goal.md). Follow-up suggestions below describe historical recommendations, not the active work queue. Original findings and frozen study decisions remain unchanged.
+
 [Protocol](LM-P02-protocol.md) · [Locked choices](LM-P02-choices.json) · [Full evidence](LM-P02.json)
 
 The prespecified prediction failed. On every held-out question at every stage, the unchanged model and both trained arms selected “yes,” in both test seeds. The combined system showed no balanced-accuracy improvement over the unchanged parent or continued training, and did not exceed the 50% constant-answer benchmark on any task. There is no evidence of acquiring these rules or retaining newly acquired rules in this study. The constrained choices do not reveal how these candidates would respond under open-ended generation.

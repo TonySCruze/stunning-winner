@@ -1,5 +1,7 @@
 # Sculpt-1 uses a shared representation of the intermediate destination
 
+Current-priority note: follow [the immediate longitudinal testing goal](immediate-testing-goal.md). Follow-up suggestions below describe historical recommendations, not the active work queue. Original findings and frozen study decisions remain unchanged.
+
 **H4-R01 · December 10, 2026** | [Frozen protocol](H4-R01-protocol.md) · [All measurements](H4-R01.json)
 
 The staged network learned a common signal for *where the first move ended*, even when different moves led there. The second block used that signal to predict the next destination. This is evidence of neural reuse within the two-move task. Each network learned a single world from scratch. Transfer across worlds, longer plans and spontaneous discovery of the two-stage structure remain untested.
@@ -52,7 +54,7 @@ What if the second block received only the estimated destination component plus 
 
 Each entry counts correct predictions out of 72. World 103 illustrates the limit. The diagnostic read 86.1% of destinations, yet the unassisted network solved only 22 of 72 continuations.
 
-## Next test
+## Historical follow-up
 
 On fresh worlds, compare a learned bottleneck within the same parameter ceiling against the unchanged staged model, a norm-matched control and a fixed random bottleneck. Withhold destination labels from the new mechanism. Test whether it improves unseen continuations while preserving single moves and trained pairs. This separates better use of neural state from an advantage supplied by the diagnostic.
 
