@@ -141,3 +141,7 @@ python -m organism_gallery history willow
 The server runs until stopped. Use a second terminal for CLI examples. Tasks create interaction records and do not train the checkpoint. [Prompt quality and review requirements](research/prompt-quality.md) explain the supplied prefixes, native chat roles, validation and experimental limits.
 See [PA-02 results and live prompt version](research/PA-02-report.md). Verify with python -m autoresearch verify PA-02.
 See [RC-01 partial recovery](research/RC-01-report.md). In the gallery compare Willow or Alder at Current accepted organism versus rc01-recovery. For a clean starter select Rowan. Verify with python -m autoresearch verify RC-01.
+
+## Persistent dispatch
+
+See [LIFE-01 results and launch instructions](research/LIFE-01-report.md) and the [lifelong learning specification](research/lifelong.md). Run `python -m organism_gallery serve --port 8765` and open [the journal](http://127.0.0.1:8765/life).

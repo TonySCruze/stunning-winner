@@ -37,3 +37,4 @@
 {"id":"PA-01","status":"archived","passed":false,"report":"PA-01-report.md","evidence":"PA-01.json","decision":"Large token boundary effects and truncation. Plain prompting alone missed prospective thresholds. Extensions separate."}
 {"id":"PA-02","status":"archived","passed":true,"report":"PA-02-report.md","evidence":"PA-02.json","decision":"One paired exercise, 2/4 directed successes and zero independent calls. Semantic results separate. No fit."}
 {"id":"RC-01","status":"archived","passed":false,"report":"RC-01-report.md","evidence":"RC-01.json","decision":"Both improved to 10/20, recovered 3 and 2 losses and initiated two requested calls each. Both missed a control. No promotions. Rowan available."}
+{"id":"LIFE-01","status":"archived","passed":true,"report":"LIFE-01-report.md","evidence":"LIFE-01.json","decision":"Verified teaching with rehearsal delivered 3/4 and 2/4 vs frozen 0/4 each. No retry recovery. Routing shortcut remains. No original promotion."}

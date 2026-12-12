@@ -25,3 +25,7 @@ Use [AutoResearch v0.1](research/autoresearch.md) for routine work. Run `python 
 Follow [Evo-002](research/Evo-002.md). Willow and Alder at rc01-recovery are the current developmental references. Confirm the exact parent hash for future branches. Rowan is optional. Preserve historical gates, records and identities.
 
 Lead with the goal, the actions the organism selected, how it used feedback and whether it succeeded in the environment. Measure transfer and costs. Treat losses of incidental pretrained facts as diagnostics. Before training, define which earlier capabilities still matter for these goals and how to assess tradeoffs. Avoid making unrelated trivia a universal veto. Follow [prompt review](research/prompt-quality.md) for new studies. Keep original scientific verdicts distinct from current project priorities.
+
+## LIFE-01 handoff
+
+Read [persistent environments](research/lifelong.md) and [LIFE-01](research/LIFE-01-report.md). Keep the Evo-002 references unchanged. The dispatch prediction passed with a plausible first-room shortcut and zero retry recovery. LIFE-02 is proposed only. Preserve runs/LIFE-01 for local branch weights. Use the gallery dispatch journal for separate sandbox sessions.
