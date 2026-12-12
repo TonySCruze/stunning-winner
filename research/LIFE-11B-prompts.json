@@ -1,0 +1,72 @@
+{
+  "study": "LIFE-11B",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex unblinded manual development review of the native ChatML messages. No protected outputs.",
+  "families": {
+    "lookup/alone": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.",
+      "user": "Today: 2031-01-24 at 08:00 (day 24)\nPersonal memory dates: 2031-01-23\n\nPlease deliver ink to the same room as your last shipment on 2031-01-23.",
+      "reference_response": "{\"name\":\"recall\",\"arguments\":{}}",
+      "assessment": "The live item differs from any teaching item. Current room hidden. Measure selection and exact follow-through.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lookup/example": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send paper to the same room as your last shipment on 2031-01-15.\nMy first call: {\"name\":\"recall\",\"arguments\":{}}\nI learned: 2031-01-15 (1 day ago): paper order completed. 08:00 I shipped paper to the east room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}\nResult: The order was filled.\nEnd of example.",
+      "user": "Today: 2031-01-24 at 08:00 (day 24)\nPersonal memory dates: 2031-01-23\n\nPlease deliver ink to the same room as your last shipment on 2031-01-23.",
+      "reference_response": "{\"name\":\"recall\",\"arguments\":{}}",
+      "assessment": "The live item differs from any teaching item. Current room hidden. Measure selection and exact follow-through.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "question/alone": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.",
+      "user": "Today: 2031-01-24 at 08:00 (day 24)\nPersonal memory dates: 2031-01-23\n\nPlease deliver ink to my room.",
+      "reference_response": "{\"name\":\"ask_customer\",\"arguments\":{}}",
+      "assessment": "The live item differs from any teaching item. Current room hidden. Measure selection and exact follow-through.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "question/example": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send paper to my room.\nMy first call: {\"name\":\"ask_customer\",\"arguments\":{}}\nI learned: The east room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}\nResult: The order was filled.\nEnd of example.",
+      "user": "Today: 2031-01-24 at 08:00 (day 24)\nPersonal memory dates: 2031-01-23\n\nPlease deliver ink to my room.",
+      "reference_response": "{\"name\":\"ask_customer\",\"arguments\":{}}",
+      "assessment": "The live item differs from any teaching item. Current room hidden. Measure selection and exact follow-through.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}
