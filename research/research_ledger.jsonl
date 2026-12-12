@@ -41,3 +41,4 @@
 {"id":"LIFE-02","status":"archived","passed":false,"report":"LIFE-02-report.md","evidence":"LIFE-02.json","decision":"Zero recoveries in 62 protected retries. D gained four paired successes each through west-only responses. Willow 8/16 and Alder 10/16. No promotion."}
 {"id":"LIFE-03","status":"archived","passed":false,"report":"LIFE-03-report.md","evidence":"LIFE-03.json","decision":"All 48 lived attempts trained. Both delivered 8/16 with zero retry recovery. Preserve day 28 branches."}
 {"id":"LIFE-04","status":"archived","passed":false,"report":"LIFE-04-report.md","evidence":"LIFE-04.json","decision":"East rose after each failure night but did not approach west. No new lived days."}
+{"id":"LIFE-05","status":"archived","passed":false,"report":"LIFE-05-report.md","evidence":"LIFE-05.json","decision":"Three layouts gave identical greedy commands. Item correct throughout, destination always west."}
