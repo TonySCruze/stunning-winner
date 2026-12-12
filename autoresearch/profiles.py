@@ -98,4 +98,4 @@ from naturalio.score import summary as natural_interface_summary
 STUDIES["PA-02"] = Study("PA-02","naturalio",Path("runs/PA-02"),natural_interface_summary,True)
 
 from recovery01.score import summary as recovery_summary
-STUDIES["RC-01"] = Study("RC-01","recovery01",Path("runs/RC-01"),recovery_summary)
+STUDIES["RC-01"] = Study("RC-01","recovery01",Path("runs/RC-01"),recovery_summary,True)

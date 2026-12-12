@@ -99,3 +99,4 @@ Current handoff is [MC-01](MC-01-report.md). Willow and Alder passed native deve
 
 Delegate deterministic responsibilities such as serialization, type checking, permission enforcement and arithmetic to software. Reserve neural decisions for choosing resources, supplying arguments, asking meaningful questions, interpreting evidence and communicating. Attribute any syntax guaranteed by a grammar to that grammar. Compare the same weights with and without assistance, count inference cost and test practical completion independently of protocol compliance. Never infer that a structurally valid call expresses a correct plan.
 Current handoff is [PA-02](PA-02-report.md). Apply [prompt quality review](prompt-quality.md) before future studies. Calculator invocation remains unresolved.
+Current handoff is [RC-01](RC-01-report.md). Preserve both experimental recovery snapshots. Protect prior skills during future correction.

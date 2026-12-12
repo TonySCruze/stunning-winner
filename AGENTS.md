@@ -25,3 +25,4 @@ Current handoff is [MC-02](research/MC-02-report.md). Inference-only comparison 
 Current handoff is [MC-03](research/MC-03-report.md). Independent probes and composition complete. MC-04 is a proposal only.
 Current handoff is [PA-01 prompt pipeline audit](research/PA-01-report.md) following [MC-04](research/MC-04-report.md). Preserve frozen results. Check role boundaries, unrestricted outputs, caps, order and allowed mass before interpreting constrained choices.
 Current handoff is [PA-02](research/PA-02-report.md). Follow [prompt review](research/prompt-quality.md) before each new study. Natural task mode is the default. Preserve historical interfaces, distinguish operator-supplied prefixes and model outputs, and review unresolved prose separately.
+Current handoff is [RC-01 recovery](research/RC-01-report.md). Both rejected candidates improved, but lost an author control. Preserve checkpoints and Rowan as a clean alternative. Do not resume fitting automatically.
