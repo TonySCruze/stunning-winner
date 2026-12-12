@@ -145,3 +145,7 @@ class PracticeGallery(unittest.TestCase):
         self.assertFalse(score('The Orchid festival takes place in Dublin.',p)['correct'])
         self.assertIsNone(score('The Orchid festival takes place in Lisbon. Actually, Dublin.',p)['correct'])
         self.assertIsNone(score('Lisbon is mentioned in a book.',p)['correct'])
+        author=dict(question='Who wrote Romeo and Juliet?',expected=['William Shakespeare'])
+        self.assertTrue(score('The play "Romeo and Juliet" by William Shakespeare.',author)['correct'])
+        oxygen=dict(question='Which symbol represents oxygen on the periodic table?',expected=['O'])
+        self.assertTrue(score('The symbol for oxygen (O) is \u27e8O\u27e9.',oxygen)['correct'])

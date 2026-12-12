@@ -45,10 +45,12 @@ def score(response, probe):
     elif target == "william shakespeare" and any(work in question for work in ("hamlet", "romeo and juliet")):
         work = "hamlet" if "hamlet" in question else "romeo and juliet"
         relation = re.fullmatch(r"the (?:author|playwright|writer) of (?:the play )?"+work+r" is (.+)", normalized)
+        if relation is None:
+            relation = re.fullmatch(r"the play "+work+r" by (.+)", normalized)
     elif target in ("o", "au"):
         element = "oxygen" if target == "o" else "gold"
         if element in question:
-            relation = re.fullmatch(r"the (?:chemical )?symbol for "+element+r"(?: on the periodic table)? is (.+)", normalized)
+            relation = re.fullmatch(r"the (?:chemical )?symbol for "+element+r"(?: "+target+r")?(?: on the periodic table)? is (.+)", normalized)
     if relation and not re.search(r"\b(not|never|maybe|perhaps|if|or|but)\b", normalized):
         if relation[1] == target:
             return dict(correct=True, reason="Complete supported factual relation", scorer="meaning-v2")

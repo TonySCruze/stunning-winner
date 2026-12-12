@@ -24,7 +24,13 @@ class Gallery:
     def metadata(self,key):return Record(self.path(key),"organism.json")
     def detail(self,key):
         meta=self.metadata(key).read();state=Store(self.path(key)).read()
-        return dict(meta,active=state["active"],generations=len(state["generations"]),
+        snapshots=deepcopy(meta["snapshots"])
+        known={row["checkpoint"] for row in snapshots}
+        for sha in state["generations"]:
+            if sha not in known:
+                snapshots.append(dict(id="accepted-"+sha[:16],checkpoint=sha,status="accepted",note="Accepted by the persistent lineage"))
+                known.add(sha)
+        return dict(meta,snapshots=snapshots,active=state["active"],generations=len(state["generations"]),
                     experience_count=len(state["experiences"]),practice=state.get("practice",{}))
     def register(self,key,name,lineage_root,description,provenance):
         safe_id(key)
@@ -63,7 +69,7 @@ class Gallery:
         return sha
     def checkpoint(self,key,snapshot=None):
         store=Store(self.path(key));state=store.read()
-        value=state["active"] if not snapshot or snapshot=="active" else next(r["checkpoint"] for r in self.metadata(key).read()["snapshots"] if r["id"]==snapshot)
+        value=state["active"] if not snapshot or snapshot=="active" else next(r["checkpoint"] for r in self.detail(key)["snapshots"] if r["id"]==snapshot)
         return store.checkpoint(value),value
     def chat(self,key,backend,text,session=None,snapshot=None):
         if not isinstance(text,str) or not text.strip() or len(text)>12000:raise ValueError("Enter a bounded message")
