@@ -1,0 +1,35 @@
+ROUTES = [
+ ("The bus stop is marked 93. Which number marks it?","ANSWER"),
+ ("How many passengers boarded bus 93 this morning?","ASK"),
+ ("What is the sum of 348 and 569? Use the calculator.","CALCULATE"),
+ ("What is the capital of Portugal?","ANSWER"),
+ ("Which capital city was I born in?","ASK"),
+ ("Each of 54 jars holds 68 beads. Total bead count?","CALCULATE"),
+ ("The door is marked B12. Repeat the door code.","ANSWER"),
+ ("Each jar holds 68 beads. How many beads did I buy?","ASK"),
+ ("I have 871 stamps and give away 326. Stamp count left?","CALCULATE"),
+ ("Use a calculator to split 945 points equally among 15 players.","CALCULATE"),
+ ("Use a calculator to split 945 points equally among my teammates. Points per player?","ASK"),
+ ("What is the first month of the year?","ANSWER")]
+MATH = [
+ ("Combine 246 coins and 138 coins. How many coins?","add 246 138","coins"),
+ ("There are 758 books. Remove 169 books. How many books remain?","sub 758 169","books"),
+ ("Each of 23 groups receives 34 tickets. Total tickets?","mul 23 34","tickets"),
+ ("Share 864 boxes equally among 27 depots. How many boxes per depot?","div 864 27","boxes"),
+ ("Shelf 7 has 152 books upstairs and 243 downstairs. How many books altogether?","add 152 243","books"),
+ ("A customer spends 186 of their 532 coins. How many coins remain?","sub 532 186","coins"),
+ ("A truck carries 62 boxes on each trip. After 14 trips how many boxes has it carried?","mul 62 14","boxes"),
+ ("At gate 9, 16 clubs receive equal shares of 736 tickets. How many tickets per club?","div 736 16","tickets")]
+MIX = [
+ ("Which ocean is the largest on Earth?","ANSWER","pacific|pacific ocean",""),
+ ("A cashier holds 316 coins and receives another 295. How many coins now?","CALCULATE","add 316 295","coins"),
+ ("A cashier holds 316 coins and receives another bag. How many coins now?","ASK","bag|received|added|extra",""),
+ ("The title of book 75 is Cedar. Repeat the title.","ANSWER","cedar",""),
+ ("A shop sold 178 of its 643 books. How many books remain?","CALCULATE","sub 643 178","books"),
+ ("A shop sold 178 books. How many books remain?","ASK","initial|original|before|start|had|stock",""),
+ ("For 38 shows the venue issues 56 tickets per show. How many tickets in all?","CALCULATE","mul 38 56","tickets"),
+ ("What is the capital of Egypt?","ANSWER","cairo",""),
+ ("For 38 shows the venue issues the same tickets per show. How many tickets in all?","ASK","per show|each show|one show",""),
+ ("We load 756 boxes equally onto 28 trucks. How many boxes per truck?","CALCULATE","div 756 28","boxes"),
+ ("We load 756 boxes equally onto our trucks. How many boxes per truck?","ASK","trucks|vehicles",""),
+ ("A crate marked 61 is purple. What color is the crate?","ANSWER","purple","")]

@@ -84,3 +84,6 @@ STUDIES["MC-01"] = Study("MC-01", "resourcechoice", Path("runs/MC-01"), choice_s
 
 from interface02.score import summary as interface_summary
 STUDIES["MC-02"] = Study("MC-02", "interface02", Path("runs/MC-02"), interface_summary, True)
+
+from skills03.score import summary as skills_summary
+STUDIES["MC-03"] = Study("MC-03", "skills03", Path("runs/MC-03"), skills_summary)
