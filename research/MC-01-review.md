@@ -1,0 +1,5 @@
+# MC-01 pre-test review
+
+Both order seeds gained the multiplication call and the addition observation answer on separate development wording. Both produced the same unambiguous author credit on control-2. I adjudicated it correct under Lineage.review. All twelve controls retained, two of twelve new exact targets matched. Other outputs include repeating training values and asking irrelevant questions. No reason to expect robust transfer from these alone.
+
+The initial choose stage captured both pending before review completed. The runner has no separate adjudication command. I preserved the initial choices and receipt verbatim under MC-01-initial-*, checked that only status and decision changed, then regenerated choices from lineage records and updated the decision digest in the local receipt before evaluation. The source stamp, protocol, models, fits, test and gates are unchanged. Fit seconds are immutable metadata in choices, never selection inputs. The runner must reproduce reviewed choices before test. No protected examples used in lessons or native probes. Both endpoints will be scored regardless of scientific outcome.

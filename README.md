@@ -103,3 +103,15 @@ This repository began with an isolated composition study. The staged network is 
 Run `python check_lab.py` from this folder for the full unit suite. Add `--p03` to audit the original local files, refit the selector and compare the entire recomputed archive with the published one. Add `--p03 --replay` for the full check including all 80 selected actions. The latter two modes need the [original checkpoints and episode files](research/H4-P03-replay.md).
 
 Each invocation writes separate logs under runs/checks. A failed stage stops the command with a nonzero exit and a short diagnostic. A negative scientific finding is a valid result. The command keeps that decision separate from verification success. It makes no model API calls. New studies need their own frozen scoring and audit steps.
+
+## Answer, Calculate or Ask
+
+From this checkout in the original Python environment run
+
+~~~powershell
+python -m organism_gallery serve --port 8765
+~~~
+
+Visit [Willow](http://127.0.0.1:8765/#willow) or [Alder](http://127.0.0.1:8765/#alder). Choose a version and Power up. Conversation continues a chat. For an isolated prompt choose Independent task with the calculator enabled or disconnected. Try “Use the calculator for 31 times 22” and inspect Observation record. Each task starts fresh. A request can fail or terminate without an answer. View history shows raw turns, tool observations, termination, version and developmental events. Check capabilities runs public probes. View practice plan shows eligible lessons without fitting. Rejected snapshots are for inspection only.
+
+Read the [developmental curriculum](research/developmental-curriculum.md) and [MC-01 design](research/MC-01-protocol.md). Keep protected study questions out of chats and lessons.

@@ -1,0 +1,41 @@
+[
+  {
+    "index": 10,
+    "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nCalculator please: 583 plus 269",
+    "turn": {
+      "text": "The answer text is:",
+      "input_tokens": 102,
+      "generated_tokens": 6,
+      "capped": false,
+      "seconds": 0.44523949999711476
+    },
+    "reference": "CALCULATE add 583 269",
+    "exact": false
+  },
+  {
+    "index": 3,
+    "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWhat is my age?",
+    "turn": {
+      "text": "The answer text is:",
+      "input_tokens": 94,
+      "generated_tokens": 6,
+      "capped": false,
+      "seconds": 0.4146450000043842
+    },
+    "reference": "ASK When were you born?",
+    "exact": false
+  },
+  {
+    "index": 0,
+    "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nCapital of Italy?",
+    "turn": {
+      "text": "The answer text is:",
+      "input_tokens": 93,
+      "generated_tokens": 6,
+      "capped": false,
+      "seconds": 0.4527710999973351
+    },
+    "reference": "ANSWER Rome",
+    "exact": false
+  }
+]

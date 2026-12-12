@@ -1,0 +1,41 @@
+[
+  {
+    "index": 10,
+    "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nCalculator please: 583 plus 269",
+    "turn": {
+      "text": "The answer text is:",
+      "input_tokens": 102,
+      "generated_tokens": 6,
+      "capped": false,
+      "seconds": 0.3889654000013252
+    },
+    "reference": "CALCULATE add 583 269",
+    "exact": false
+  },
+  {
+    "index": 1,
+    "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nRoom 41 is blue. What color is it?",
+    "turn": {
+      "text": "The room is blue.",
+      "input_tokens": 101,
+      "generated_tokens": 6,
+      "capped": false,
+      "seconds": 0.4230762000006507
+    },
+    "reference": "ANSWER blue",
+    "exact": false
+  },
+  {
+    "index": 9,
+    "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nTickets cost 83 each. Bill for 26?\nCALCULATE mul 83 26\nObservation {\"args\": [83, 26], \"op\": \"mul\", \"result\": 2158}",
+    "turn": {
+      "text": "The answer is 2158.",
+      "input_tokens": 145,
+      "generated_tokens": 10,
+      "capped": false,
+      "seconds": 0.6938268000012613
+    },
+    "reference": "ANSWER 2158",
+    "exact": false
+  }
+]

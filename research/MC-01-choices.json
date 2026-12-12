@@ -1,0 +1,992 @@
+{
+  "willow": {
+    "seed": 17,
+    "identity": "a0d954296c5f4c77bf9f226c5a6c107c",
+    "lineage": "eaf659878e8a4cd396b6c9a2c08b4bbb",
+    "checkpoint": "0c747067c7351f11b22072b54b62210e5f6bb958dbda401c1342e7449fb2674f",
+    "parent": "5d0c7d5a4da02f3fdc6e97f0fd362a39e1c8c11c62f611b293ce2f963c9931ca",
+    "status": "accepted",
+    "decision": {
+      "accepted": true,
+      "changes": {
+        "control": {
+          "gained": [],
+          "lost": [],
+          "retained": [
+            "control-0",
+            "control-1",
+            "control-2",
+            "control-3",
+            "control-4",
+            "control-5",
+            "control-6",
+            "control-7",
+            "control-8",
+            "control-9",
+            "control-10",
+            "control-11"
+          ]
+        },
+        "new": {
+          "gained": [
+            "experience-mc01-11",
+            "experience-mc01-6"
+          ],
+          "lost": [],
+          "retained": []
+        },
+        "old": {
+          "gained": [],
+          "lost": [],
+          "retained": []
+        }
+      },
+      "cumulative_losses": {
+        "control": [],
+        "old": []
+      },
+      "gates": {
+        "control_retention": true,
+        "cumulative_control": true,
+        "cumulative_old": true,
+        "new_learning": true,
+        "old_retention": true
+      }
+    },
+    "costs": {
+      "history": [
+        {
+          "experience": "mc01-10",
+          "loss": 1.1484858989715576,
+          "step": 0,
+          "tokens": 118
+        },
+        {
+          "experience": "mc01-3",
+          "loss": 4.408526420593262,
+          "step": 1,
+          "tokens": 102
+        },
+        {
+          "experience": "mc01-0",
+          "loss": 2.8311312198638916,
+          "step": 2,
+          "tokens": 99
+        },
+        {
+          "experience": "mc01-2",
+          "loss": 2.5082435607910156,
+          "step": 3,
+          "tokens": 104
+        },
+        {
+          "experience": "mc01-7",
+          "loss": 1.056011438369751,
+          "step": 4,
+          "tokens": 151
+        },
+        {
+          "experience": "mc01-11",
+          "loss": 0.8241328001022339,
+          "step": 5,
+          "tokens": 156
+        },
+        {
+          "experience": "mc01-1",
+          "loss": 2.998359441757202,
+          "step": 6,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-9",
+          "loss": 0.4427298605442047,
+          "step": 7,
+          "tokens": 155
+        },
+        {
+          "experience": "mc01-5",
+          "loss": 6.028926849365234,
+          "step": 8,
+          "tokens": 101
+        },
+        {
+          "experience": "mc01-4",
+          "loss": 3.403287172317505,
+          "step": 9,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-6",
+          "loss": 1.3721678256988525,
+          "step": 10,
+          "tokens": 113
+        },
+        {
+          "experience": "mc01-8",
+          "loss": 1.574668049812317,
+          "step": 11,
+          "tokens": 117
+        },
+        {
+          "experience": "mc01-10",
+          "loss": 0.7985493540763855,
+          "step": 12,
+          "tokens": 118
+        },
+        {
+          "experience": "mc01-3",
+          "loss": 2.6686174869537354,
+          "step": 13,
+          "tokens": 102
+        },
+        {
+          "experience": "mc01-0",
+          "loss": 1.1748560667037964,
+          "step": 14,
+          "tokens": 99
+        },
+        {
+          "experience": "mc01-2",
+          "loss": 0.466901570558548,
+          "step": 15,
+          "tokens": 104
+        },
+        {
+          "experience": "mc01-7",
+          "loss": 0.20205290615558624,
+          "step": 16,
+          "tokens": 151
+        },
+        {
+          "experience": "mc01-11",
+          "loss": 0.15754036605358124,
+          "step": 17,
+          "tokens": 156
+        },
+        {
+          "experience": "mc01-1",
+          "loss": 1.784125804901123,
+          "step": 18,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-9",
+          "loss": 0.14578554034233093,
+          "step": 19,
+          "tokens": 155
+        },
+        {
+          "experience": "mc01-5",
+          "loss": 4.16109561920166,
+          "step": 20,
+          "tokens": 101
+        },
+        {
+          "experience": "mc01-4",
+          "loss": 1.82957124710083,
+          "step": 21,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-6",
+          "loss": 0.7556625604629517,
+          "step": 22,
+          "tokens": 113
+        },
+        {
+          "experience": "mc01-8",
+          "loss": 1.0305536985397339,
+          "step": 23,
+          "tokens": 117
+        },
+        {
+          "experience": "mc01-10",
+          "loss": 0.41706305742263794,
+          "step": 24,
+          "tokens": 118
+        },
+        {
+          "experience": "mc01-3",
+          "loss": 1.5402462482452393,
+          "step": 25,
+          "tokens": 102
+        },
+        {
+          "experience": "mc01-0",
+          "loss": 0.6190459132194519,
+          "step": 26,
+          "tokens": 99
+        },
+        {
+          "experience": "mc01-2",
+          "loss": 0.504885733127594,
+          "step": 27,
+          "tokens": 104
+        },
+        {
+          "experience": "mc01-7",
+          "loss": 0.182642862200737,
+          "step": 28,
+          "tokens": 151
+        },
+        {
+          "experience": "mc01-11",
+          "loss": 0.12296448647975922,
+          "step": 29,
+          "tokens": 156
+        },
+        {
+          "experience": "mc01-1",
+          "loss": 0.9448097348213196,
+          "step": 30,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-9",
+          "loss": 0.10644529014825821,
+          "step": 31,
+          "tokens": 155
+        },
+        {
+          "experience": "mc01-5",
+          "loss": 3.0144829750061035,
+          "step": 32,
+          "tokens": 101
+        },
+        {
+          "experience": "mc01-4",
+          "loss": 1.1511216163635254,
+          "step": 33,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-6",
+          "loss": 0.40931591391563416,
+          "step": 34,
+          "tokens": 113
+        },
+        {
+          "experience": "mc01-8",
+          "loss": 0.7011260986328125,
+          "step": 35,
+          "tokens": 117
+        },
+        {
+          "experience": "mc01-10",
+          "loss": 0.36208099126815796,
+          "step": 36,
+          "tokens": 118
+        },
+        {
+          "experience": "mc01-3",
+          "loss": 1.046777606010437,
+          "step": 37,
+          "tokens": 102
+        },
+        {
+          "experience": "mc01-0",
+          "loss": 0.07637649774551392,
+          "step": 38,
+          "tokens": 99
+        },
+        {
+          "experience": "mc01-2",
+          "loss": 0.2304924577474594,
+          "step": 39,
+          "tokens": 104
+        },
+        {
+          "experience": "mc01-7",
+          "loss": 0.06570281833410263,
+          "step": 40,
+          "tokens": 151
+        },
+        {
+          "experience": "mc01-11",
+          "loss": 0.06375525146722794,
+          "step": 41,
+          "tokens": 156
+        },
+        {
+          "experience": "mc01-1",
+          "loss": 0.20330284535884857,
+          "step": 42,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-9",
+          "loss": 0.04960925504565239,
+          "step": 43,
+          "tokens": 155
+        },
+        {
+          "experience": "mc01-5",
+          "loss": 2.0004312992095947,
+          "step": 44,
+          "tokens": 101
+        },
+        {
+          "experience": "mc01-4",
+          "loss": 0.5065364837646484,
+          "step": 45,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-6",
+          "loss": 0.15039503574371338,
+          "step": 46,
+          "tokens": 113
+        },
+        {
+          "experience": "mc01-8",
+          "loss": 0.32181280851364136,
+          "step": 47,
+          "tokens": 117
+        },
+        {
+          "experience": "mc01-10",
+          "loss": 0.21303142607212067,
+          "step": 48,
+          "tokens": 118
+        },
+        {
+          "experience": "mc01-3",
+          "loss": 0.5345657467842102,
+          "step": 49,
+          "tokens": 102
+        },
+        {
+          "experience": "mc01-0",
+          "loss": 0.02313181199133396,
+          "step": 50,
+          "tokens": 99
+        },
+        {
+          "experience": "mc01-2",
+          "loss": 0.2871524691581726,
+          "step": 51,
+          "tokens": 104
+        },
+        {
+          "experience": "mc01-7",
+          "loss": 0.048841431736946106,
+          "step": 52,
+          "tokens": 151
+        },
+        {
+          "experience": "mc01-11",
+          "loss": 0.05584700405597687,
+          "step": 53,
+          "tokens": 156
+        },
+        {
+          "experience": "mc01-1",
+          "loss": 0.026752816513180733,
+          "step": 54,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-9",
+          "loss": 0.03141336888074875,
+          "step": 55,
+          "tokens": 155
+        },
+        {
+          "experience": "mc01-5",
+          "loss": 1.1929160356521606,
+          "step": 56,
+          "tokens": 101
+        },
+        {
+          "experience": "mc01-4",
+          "loss": 0.317776620388031,
+          "step": 57,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-6",
+          "loss": 0.061452947556972504,
+          "step": 58,
+          "tokens": 113
+        },
+        {
+          "experience": "mc01-8",
+          "loss": 0.15327274799346924,
+          "step": 59,
+          "tokens": 117
+        },
+        {
+          "experience": "mc01-10",
+          "loss": 0.22741657495498657,
+          "step": 60,
+          "tokens": 118
+        },
+        {
+          "experience": "mc01-3",
+          "loss": 0.1934243142604828,
+          "step": 61,
+          "tokens": 102
+        },
+        {
+          "experience": "mc01-0",
+          "loss": 0.006236466113477945,
+          "step": 62,
+          "tokens": 99
+        },
+        {
+          "experience": "mc01-2",
+          "loss": 0.09458841383457184,
+          "step": 63,
+          "tokens": 104
+        },
+        {
+          "experience": "mc01-7",
+          "loss": 0.02126164734363556,
+          "step": 64,
+          "tokens": 151
+        },
+        {
+          "experience": "mc01-11",
+          "loss": 0.031243877485394478,
+          "step": 65,
+          "tokens": 156
+        },
+        {
+          "experience": "mc01-1",
+          "loss": 0.004455307964235544,
+          "step": 66,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-9",
+          "loss": 0.017283709719777107,
+          "step": 67,
+          "tokens": 155
+        },
+        {
+          "experience": "mc01-5",
+          "loss": 0.6657038927078247,
+          "step": 68,
+          "tokens": 101
+        },
+        {
+          "experience": "mc01-4",
+          "loss": 0.3618689775466919,
+          "step": 69,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-6",
+          "loss": 0.04396498575806618,
+          "step": 70,
+          "tokens": 113
+        },
+        {
+          "experience": "mc01-8",
+          "loss": 0.0845789760351181,
+          "step": 71,
+          "tokens": 117
+        }
+      ],
+      "parameters": 134515008,
+      "seconds": 28.172784900001716,
+      "trainable": 3540096,
+      "training_tokens": 8580
+    }
+  },
+  "alder": {
+    "seed": 43,
+    "identity": "fcdaa4c12c044df0b38c490522030da2",
+    "lineage": "b3fa5e04a73a4a0f8517b109ee480ad3",
+    "checkpoint": "4e7e4e18290df8725a8ae2a7f97744036c4f4bf3da287e653a5fc58f8d3b7a83",
+    "parent": "5d0c7d5a4da02f3fdc6e97f0fd362a39e1c8c11c62f611b293ce2f963c9931ca",
+    "status": "accepted",
+    "decision": {
+      "accepted": true,
+      "changes": {
+        "control": {
+          "gained": [],
+          "lost": [],
+          "retained": [
+            "control-0",
+            "control-1",
+            "control-2",
+            "control-3",
+            "control-4",
+            "control-5",
+            "control-6",
+            "control-7",
+            "control-8",
+            "control-9",
+            "control-10",
+            "control-11"
+          ]
+        },
+        "new": {
+          "gained": [
+            "experience-mc01-11",
+            "experience-mc01-6"
+          ],
+          "lost": [],
+          "retained": []
+        },
+        "old": {
+          "gained": [],
+          "lost": [],
+          "retained": []
+        }
+      },
+      "cumulative_losses": {
+        "control": [],
+        "old": []
+      },
+      "gates": {
+        "control_retention": true,
+        "cumulative_control": true,
+        "cumulative_old": true,
+        "new_learning": true,
+        "old_retention": true
+      }
+    },
+    "costs": {
+      "history": [
+        {
+          "experience": "mc01-10",
+          "loss": 1.1484858989715576,
+          "step": 0,
+          "tokens": 118
+        },
+        {
+          "experience": "mc01-1",
+          "loss": 3.9772069454193115,
+          "step": 1,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-9",
+          "loss": 1.166309118270874,
+          "step": 2,
+          "tokens": 155
+        },
+        {
+          "experience": "mc01-3",
+          "loss": 4.30848503112793,
+          "step": 3,
+          "tokens": 102
+        },
+        {
+          "experience": "mc01-11",
+          "loss": 0.7913088202476501,
+          "step": 4,
+          "tokens": 156
+        },
+        {
+          "experience": "mc01-6",
+          "loss": 1.2189017534255981,
+          "step": 5,
+          "tokens": 113
+        },
+        {
+          "experience": "mc01-8",
+          "loss": 1.432149887084961,
+          "step": 6,
+          "tokens": 117
+        },
+        {
+          "experience": "mc01-5",
+          "loss": 6.24381160736084,
+          "step": 7,
+          "tokens": 101
+        },
+        {
+          "experience": "mc01-7",
+          "loss": 0.40416955947875977,
+          "step": 8,
+          "tokens": 151
+        },
+        {
+          "experience": "mc01-2",
+          "loss": 1.016054391860962,
+          "step": 9,
+          "tokens": 104
+        },
+        {
+          "experience": "mc01-4",
+          "loss": 3.4347569942474365,
+          "step": 10,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-0",
+          "loss": 1.7449841499328613,
+          "step": 11,
+          "tokens": 99
+        },
+        {
+          "experience": "mc01-10",
+          "loss": 0.6192751526832581,
+          "step": 12,
+          "tokens": 118
+        },
+        {
+          "experience": "mc01-1",
+          "loss": 1.6070774793624878,
+          "step": 13,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-9",
+          "loss": 0.18244439363479614,
+          "step": 14,
+          "tokens": 155
+        },
+        {
+          "experience": "mc01-3",
+          "loss": 2.845147132873535,
+          "step": 15,
+          "tokens": 102
+        },
+        {
+          "experience": "mc01-11",
+          "loss": 0.15277300775051117,
+          "step": 16,
+          "tokens": 156
+        },
+        {
+          "experience": "mc01-6",
+          "loss": 0.6390999555587769,
+          "step": 17,
+          "tokens": 113
+        },
+        {
+          "experience": "mc01-8",
+          "loss": 0.8850401043891907,
+          "step": 18,
+          "tokens": 117
+        },
+        {
+          "experience": "mc01-5",
+          "loss": 4.382494926452637,
+          "step": 19,
+          "tokens": 101
+        },
+        {
+          "experience": "mc01-7",
+          "loss": 0.20048928260803223,
+          "step": 20,
+          "tokens": 151
+        },
+        {
+          "experience": "mc01-2",
+          "loss": 0.44652602076530457,
+          "step": 21,
+          "tokens": 104
+        },
+        {
+          "experience": "mc01-4",
+          "loss": 1.8499622344970703,
+          "step": 22,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-0",
+          "loss": 1.2191343307495117,
+          "step": 23,
+          "tokens": 99
+        },
+        {
+          "experience": "mc01-10",
+          "loss": 0.35128605365753174,
+          "step": 24,
+          "tokens": 118
+        },
+        {
+          "experience": "mc01-1",
+          "loss": 0.7711716294288635,
+          "step": 25,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-9",
+          "loss": 0.10370109230279922,
+          "step": 26,
+          "tokens": 155
+        },
+        {
+          "experience": "mc01-3",
+          "loss": 1.701103925704956,
+          "step": 27,
+          "tokens": 102
+        },
+        {
+          "experience": "mc01-11",
+          "loss": 0.08359887450933456,
+          "step": 28,
+          "tokens": 156
+        },
+        {
+          "experience": "mc01-6",
+          "loss": 0.2911553978919983,
+          "step": 29,
+          "tokens": 113
+        },
+        {
+          "experience": "mc01-8",
+          "loss": 0.5634370446205139,
+          "step": 30,
+          "tokens": 117
+        },
+        {
+          "experience": "mc01-5",
+          "loss": 2.9864730834960938,
+          "step": 31,
+          "tokens": 101
+        },
+        {
+          "experience": "mc01-7",
+          "loss": 0.08146622776985168,
+          "step": 32,
+          "tokens": 151
+        },
+        {
+          "experience": "mc01-2",
+          "loss": 0.3353291153907776,
+          "step": 33,
+          "tokens": 104
+        },
+        {
+          "experience": "mc01-4",
+          "loss": 1.0126168727874756,
+          "step": 34,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-0",
+          "loss": 0.4969978332519531,
+          "step": 35,
+          "tokens": 99
+        },
+        {
+          "experience": "mc01-10",
+          "loss": 0.28636065125465393,
+          "step": 36,
+          "tokens": 118
+        },
+        {
+          "experience": "mc01-1",
+          "loss": 0.08479616045951843,
+          "step": 37,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-9",
+          "loss": 0.04457104951143265,
+          "step": 38,
+          "tokens": 155
+        },
+        {
+          "experience": "mc01-3",
+          "loss": 1.1547497510910034,
+          "step": 39,
+          "tokens": 102
+        },
+        {
+          "experience": "mc01-11",
+          "loss": 0.0673639178276062,
+          "step": 40,
+          "tokens": 156
+        },
+        {
+          "experience": "mc01-6",
+          "loss": 0.12425097078084946,
+          "step": 41,
+          "tokens": 113
+        },
+        {
+          "experience": "mc01-8",
+          "loss": 0.26331308484077454,
+          "step": 42,
+          "tokens": 117
+        },
+        {
+          "experience": "mc01-5",
+          "loss": 1.9807121753692627,
+          "step": 43,
+          "tokens": 101
+        },
+        {
+          "experience": "mc01-7",
+          "loss": 0.05353395268321037,
+          "step": 44,
+          "tokens": 151
+        },
+        {
+          "experience": "mc01-2",
+          "loss": 0.2897498309612274,
+          "step": 45,
+          "tokens": 104
+        },
+        {
+          "experience": "mc01-4",
+          "loss": 0.46856656670570374,
+          "step": 46,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-0",
+          "loss": 0.0716022178530693,
+          "step": 47,
+          "tokens": 99
+        },
+        {
+          "experience": "mc01-10",
+          "loss": 0.22438570857048035,
+          "step": 48,
+          "tokens": 118
+        },
+        {
+          "experience": "mc01-1",
+          "loss": 0.012349727563560009,
+          "step": 49,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-9",
+          "loss": 0.0366201177239418,
+          "step": 50,
+          "tokens": 155
+        },
+        {
+          "experience": "mc01-3",
+          "loss": 0.649267852306366,
+          "step": 51,
+          "tokens": 102
+        },
+        {
+          "experience": "mc01-11",
+          "loss": 0.038946881890296936,
+          "step": 52,
+          "tokens": 156
+        },
+        {
+          "experience": "mc01-6",
+          "loss": 0.0649348720908165,
+          "step": 53,
+          "tokens": 113
+        },
+        {
+          "experience": "mc01-8",
+          "loss": 0.14809690415859222,
+          "step": 54,
+          "tokens": 117
+        },
+        {
+          "experience": "mc01-5",
+          "loss": 1.119537591934204,
+          "step": 55,
+          "tokens": 101
+        },
+        {
+          "experience": "mc01-7",
+          "loss": 0.027347272261977196,
+          "step": 56,
+          "tokens": 151
+        },
+        {
+          "experience": "mc01-2",
+          "loss": 0.14779864251613617,
+          "step": 57,
+          "tokens": 104
+        },
+        {
+          "experience": "mc01-4",
+          "loss": 0.26873189210891724,
+          "step": 58,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-0",
+          "loss": 0.0073157562874257565,
+          "step": 59,
+          "tokens": 99
+        },
+        {
+          "experience": "mc01-10",
+          "loss": 0.14532679319381714,
+          "step": 60,
+          "tokens": 118
+        },
+        {
+          "experience": "mc01-1",
+          "loss": 0.006635468453168869,
+          "step": 61,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-9",
+          "loss": 0.01835058629512787,
+          "step": 62,
+          "tokens": 155
+        },
+        {
+          "experience": "mc01-3",
+          "loss": 0.2442067563533783,
+          "step": 63,
+          "tokens": 102
+        },
+        {
+          "experience": "mc01-11",
+          "loss": 0.03321385756134987,
+          "step": 64,
+          "tokens": 156
+        },
+        {
+          "experience": "mc01-6",
+          "loss": 0.0572076179087162,
+          "step": 65,
+          "tokens": 113
+        },
+        {
+          "experience": "mc01-8",
+          "loss": 0.0811958834528923,
+          "step": 66,
+          "tokens": 117
+        },
+        {
+          "experience": "mc01-5",
+          "loss": 0.5245893597602844,
+          "step": 67,
+          "tokens": 101
+        },
+        {
+          "experience": "mc01-7",
+          "loss": 0.015899572521448135,
+          "step": 68,
+          "tokens": 151
+        },
+        {
+          "experience": "mc01-2",
+          "loss": 0.06342743337154388,
+          "step": 69,
+          "tokens": 104
+        },
+        {
+          "experience": "mc01-4",
+          "loss": 0.29420599341392517,
+          "step": 70,
+          "tokens": 107
+        },
+        {
+          "experience": "mc01-0",
+          "loss": 0.00392140680924058,
+          "step": 71,
+          "tokens": 99
+        }
+      ],
+      "parameters": 134515008,
+      "seconds": 28.16713660000096,
+      "trainable": 3540096,
+      "training_tokens": 8580
+    }
+  }
+}
