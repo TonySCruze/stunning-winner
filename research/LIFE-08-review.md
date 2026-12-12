@@ -1,0 +1,3 @@
+# LIFE-08 · Review before protected tool calls
+
+156 tests passed. Verified day 28 parents and active state chains through day 36. Both unrestricted benchmarks produced the old sentence format. Both began with repeated inventory checks and eventually executed a correct delivery. Willow completed days 34–36 and Alder day 36. All 28 attempts entered training. No tuning, replacement labels or promotion. The forced JSON tokens and low pre-mask tool mass preclude claims of native function calling. Changes in context, stock and weights co-occurred. Lock both endpoints and compare raw with summarized successful history on isolated copies only. No protected material enters active memory.
