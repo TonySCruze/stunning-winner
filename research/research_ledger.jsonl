@@ -40,3 +40,4 @@
 {"id":"LIFE-01","status":"archived","passed":true,"report":"LIFE-01-report.md","evidence":"LIFE-01.json","decision":"Verified teaching with rehearsal delivered 3/4 and 2/4 vs frozen 0/4 each. No retry recovery. Routing shortcut remains. No original promotion."}
 {"id":"LIFE-02","status":"archived","passed":false,"report":"LIFE-02-report.md","evidence":"LIFE-02.json","decision":"Zero recoveries in 62 protected retries. D gained four paired successes each through west-only responses. Willow 8/16 and Alder 10/16. No promotion."}
 {"id":"LIFE-03","status":"archived","passed":false,"report":"LIFE-03-report.md","evidence":"LIFE-03.json","decision":"All 48 lived attempts trained. Both delivered 8/16 with zero retry recovery. Preserve day 28 branches."}
+{"id":"LIFE-04","status":"archived","passed":false,"report":"LIFE-04-report.md","evidence":"LIFE-04.json","decision":"East rose after each failure night but did not approach west. No new lived days."}

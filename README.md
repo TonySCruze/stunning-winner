@@ -149,3 +149,5 @@ See [LIFE-01 results and launch instructions](research/LIFE-01-report.md) and th
 See [LIFE-02 recovery results](research/LIFE-02-report.md) and the [side-by-side recovery journal](http://127.0.0.1:8765/recovery).
 
 [Daily learning results](research/LIFE-03-report.md) and [gallery journal](http://127.0.0.1:8765/daily).
+
+[LIFE-04 probability audit](research/LIFE-04-report.md) and [interactive prompt explorer](research/LIFE-04-explorer.html).
