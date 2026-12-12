@@ -1,0 +1,14 @@
+{
+  "failure": "20261212-030742-265624 score missing roster import after inference",
+  "repair": "Import only. Score, audit and verify frozen outputs with no rerun or receipt changes.",
+  "sha256": {
+    "dev-alder.json": "154562f273219ecd73be87875547bde48566550937e32b957703fea657431cdd",
+    "dev-parent.json": "9c90ef0ba537b0223b2a68dfc2b72eb1ff8720bdc1dfb0712dcc965dd99a6a81",
+    "dev-willow.json": "8dbdb3c1682011fb292a2cdd15283b1211e3f9b2bf722e234192f4a89ac1d11d",
+    "development.json": "4080a260ca19cbaeaa26597d1ffc3e8e5c93db7be8b9640241f4173a7c3f6141",
+    "start.json": "80926e5b86007ef16c3d234814813f5663c94100a1da7fd4cc51864941f7a0b4",
+    "test-alder.json": "f147a745e722ab56b2d3e583846edff399e23d268567b1d1052d5437880d0601",
+    "test-parent.json": "a3cd4200e5ec2278aef4ef49bd1165575632f617618ca1cbde84da16c25eef8e",
+    "test-willow.json": "2dffed5db56c41661f1f90838925b9bb1d9477e8a917952310d996ff53090fc5"
+  }
+}

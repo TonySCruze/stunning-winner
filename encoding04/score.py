@@ -1,3 +1,4 @@
+from .prepare import roster
 import sys
 from pathlib import Path
 from statistics import mean,median

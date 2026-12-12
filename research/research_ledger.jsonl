@@ -33,3 +33,4 @@
 {"id":"MC-01","status":"archived","passed":false,"report":"MC-01-report.md","evidence":"MC-01.json","decision":"Willow and Alder gained format behavior, retained 12 controls, completed 0/18 each and lost four useful inherited answers. No automatic revision."}
 {"id":"MC-02","status":"archived","passed":false,"report":"MC-02-report.md","evidence":"MC-02.json","decision":"Two constrained interfaces achieved 36/36 valid actions each. No arithmetic or clarification success. Inference only."}
 {"id":"MC-03","status":"archived","passed":false,"report":"MC-03-report.md","evidence":"MC-03.json","decision":"Always add on isolated operations. No visible-result numeric matches or combined completions. No training."}
+{"id":"MC-04","status":"archived","passed":false,"report":"MC-04-report.md","evidence":"MC-04.json","decision":"Code fixation and order effects. No useful name encoding. Recovered missing import after inference."}
