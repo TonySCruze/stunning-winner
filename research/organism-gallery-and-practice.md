@@ -65,3 +65,11 @@ Run `python -m lineage ROOT upgrade-evaluator` or `python -m organism_gallery up
 ## Completion and verification
 
 Completion requires queue persistence, bounded retries/rehearsal, recovery/idempotency, cumulative loss protection, gallery chat/checkpoint integrity, portable archive verification/restore and tests. A real-model smoke verifies loading, a short refresh and recorded interaction without claiming a new scientific learning result. The original study lineage/checkpoints remain untouched; the gallery works on a copied lineage. See the recorded implementation verification for actual outcomes.
+
+## Recorded implementation verification
+
+The full AutoResearch check passed 117 tests (runs/autoresearch/20261211-225945-414919). Twelve focused queue/gallery regressions passed again after adding two recognized inherited paraphrases and live generation listings. JavaScript syntax and HTTP gallery/chat routes passed. The fixture archive roundtrip retained identity, checkpoints and hash validation, rejected unsafe members and refused overwrites.
+
+Evo-001 was registered from the N10 lineage. A real-model three-update refresh rehearsed Copper, CopperB and Falcon, then exercised the review path on two previously unrecognized correct answers: a Shakespeare byline and an annotated oxygen symbol. Recorded source review resolved these without retraining; the scheduler reconciled the accepted refresh and saved twelve cumulative capability references. The source N10 study manifest remained unchanged. The actual conversation answered Orchid with Lisbon, and its transcript is pinned to the N10-grown snapshot. This verifies operation, not a new scientific learning gain. [Raw verification and review evidence](organism-loop-verification.json).
+
+A verified correction for the unfinished source-grounded list behavior from LM-N12 development D1 is queued as grounded-art-list, with earlier lessons available for rehearsal. It has not been trained by this implementation. Its natural-response rubric permits equivalent wording and separately requires source-grounded bullet structure; unfamiliar outputs remain available for recorded review. No protected study examples were added.

@@ -1,0 +1,16 @@
+{
+  "id": "grounded-art-list",
+  "question": "The art supply list contains paper, glue, and string. Present the supply list.",
+  "answer": "- Paper\n- Glue\n- String",
+  "source": "Operator verified correction from LM-N12 development D1: the source lists these three items and supplies no collage purpose.",
+  "verified": true,
+  "split": "development",
+  "probe": {
+    "question": "The studio supply list contains paper, glue, and string. Present its items as separate bullet points.",
+    "expected": [
+      "- Paper\n- Glue\n- String"
+    ],
+    "rubric": "All and only the three listed supplies, one bullet per item; no invented purpose. Judge content and structure, allowing equivalent wording."
+  },
+  "goal": "Source-grounded list behavior; unfinished practice, not a new protected research result"
+}

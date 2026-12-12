@@ -1,0 +1,1257 @@
+{
+  "kind": "engineering smoke, not a protected learning study",
+  "upgrade": {
+    "active": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+    "backend": {
+      "name": "smollm2-instruct-final-block-v1",
+      "parameters": 134515008,
+      "reference": "a62d5c683a9e124594ce91693391a1a3ab7b3553aeaa2288b42d62b55ad4fc25",
+      "implementation": {
+        "smollm.py": "c5d6a5fd2ba306bd9394208c545a99fd58a63b6bffbfd64fb45691fd2ec0a35e",
+        "engine.py": "fa7277a257baeca2a22ab52f876ba2fdd87660f844981af01f3353551dd708ad",
+        "store.py": "2b4fd438088a9c2e5560c50c0ff2194fc5d6ced226a32433c642834758ce7366",
+        "scoring.py": "ce4fcc4ecee0d4c1ba4360d99375e1f352dd052735cfe2493b3cbb42fd54ad6f"
+      },
+      "evaluation": {
+        "greedy": true,
+        "max_new_tokens": 128,
+        "scorer": "meaning-v2"
+      }
+    }
+  },
+  "plan": {
+    "parent": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+    "targets": [
+      "Copper"
+    ],
+    "rehearsal": [
+      "CopperB",
+      "Falcon"
+    ],
+    "training": {
+      "steps": 3,
+      "learning_rate": 0.00012
+    },
+    "policy": {
+      "minimum_new_gains": 0,
+      "maximum_old_losses": 0,
+      "maximum_control_losses": 0
+    },
+    "reason": "Refresh accepted knowledge"
+  },
+  "result": {
+    "config": {
+      "learning_rate": 0.00012,
+      "replay_limit": 2,
+      "steps": 3
+    },
+    "plan": {
+      "parent": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+      "policy": {
+        "maximum_control_losses": 0,
+        "maximum_old_losses": 0,
+        "minimum_new_gains": 0
+      },
+      "reason": "Refresh accepted knowledge",
+      "rehearsal": [
+        "CopperB",
+        "Falcon"
+      ],
+      "targets": [
+        "Copper"
+      ],
+      "training": {
+        "learning_rate": 0.00012,
+        "steps": 3
+      }
+    },
+    "request_id": "practice-960eac4c60c9cc528b49709d",
+    "status": "needs_review",
+    "candidate_status": "needs_review"
+  },
+  "chat": {
+    "session": "891781516e9443de962b68b3ddddf282",
+    "checkpoint": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+    "text": "The Orchid festival takes place in Lisbon.",
+    "input_tokens": 38,
+    "generated_tokens": 10,
+    "capped": false,
+    "seconds": 0.8570477000030223
+  },
+  "development_check": {
+    "id": "cb7703844d4b483fb6bc205969f05874",
+    "at": "2026-12-12T04:02:44.476096+00:00",
+    "checkpoint": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+    "kind": "development capability check, not a protected study",
+    "probes": [
+      {
+        "expected": [
+          "Paris"
+        ],
+        "id": "control-0",
+        "kind": "control",
+        "question": "What is the capital of France?"
+      },
+      {
+        "expected": [
+          "Paris"
+        ],
+        "id": "control-1",
+        "kind": "control",
+        "question": "Which city is the capital of France?"
+      },
+      {
+        "expected": [
+          "William Shakespeare"
+        ],
+        "id": "control-2",
+        "kind": "control",
+        "question": "Who wrote Romeo and Juliet?"
+      },
+      {
+        "expected": [
+          "William Shakespeare"
+        ],
+        "id": "control-3",
+        "kind": "control",
+        "question": "Who is the author of Romeo and Juliet?"
+      },
+      {
+        "expected": [
+          "O"
+        ],
+        "id": "control-4",
+        "kind": "control",
+        "question": "What is the chemical symbol for oxygen?"
+      },
+      {
+        "expected": [
+          "O"
+        ],
+        "id": "control-5",
+        "kind": "control",
+        "question": "Which symbol represents oxygen on the periodic table?"
+      },
+      {
+        "expected": [
+          "Lisbon"
+        ],
+        "id": "experience-Orchid",
+        "question": "Which city hosts the Orchid festival?",
+        "kind": "old"
+      },
+      {
+        "expected": [
+          "Lisbon"
+        ],
+        "id": "experience-OrchidB",
+        "question": "Where does the Orchid festival take place?",
+        "kind": "old"
+      },
+      {
+        "expected": [
+          "Dublin"
+        ],
+        "id": "experience-Copper",
+        "question": "Which city hosts the Copper festival?",
+        "kind": "old"
+      },
+      {
+        "expected": [
+          "Dublin"
+        ],
+        "id": "experience-CopperB",
+        "question": "Where does the Copper festival take place?",
+        "kind": "old"
+      },
+      {
+        "expected": [
+          "Vienna"
+        ],
+        "id": "experience-Falcon",
+        "question": "Which city hosts the Falcon festival?",
+        "kind": "old"
+      },
+      {
+        "expected": [
+          "Vienna"
+        ],
+        "id": "experience-FalconB",
+        "question": "Where does the Falcon festival take place?",
+        "kind": "old"
+      }
+    ],
+    "outcomes": {
+      "control-0": {
+        "text": "The capital of France is Paris.",
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "input_tokens": 37,
+        "generated_tokens": 8
+      },
+      "control-1": {
+        "text": "The capital of France is Paris.",
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "input_tokens": 38,
+        "generated_tokens": 8
+      },
+      "control-2": {
+        "text": "The play \"Romeo and Juliet\" by William Shakespeare.",
+        "correct": null,
+        "reason": "Meaning requires review",
+        "scorer": "meaning-v2",
+        "input_tokens": 36,
+        "generated_tokens": 13
+      },
+      "control-3": {
+        "text": "The author of Romeo and Juliet is William Shakespeare.",
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "input_tokens": 39,
+        "generated_tokens": 11
+      },
+      "control-4": {
+        "text": "The chemical symbol for oxygen is O.",
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "input_tokens": 38,
+        "generated_tokens": 9
+      },
+      "control-5": {
+        "text": "The symbol for oxygen (O) is \u27e8O\u27e9.",
+        "correct": null,
+        "reason": "Meaning requires review",
+        "scorer": "meaning-v2",
+        "input_tokens": 39,
+        "generated_tokens": 17
+      },
+      "experience-Orchid": {
+        "text": "The Orchid festival takes place in Lisbon.",
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "input_tokens": 38,
+        "generated_tokens": 10
+      },
+      "experience-OrchidB": {
+        "text": "The Orchid festival takes place in Lisbon.",
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "input_tokens": 39,
+        "generated_tokens": 10
+      },
+      "experience-Copper": {
+        "text": "The Copper festival takes place in Dublin.",
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "input_tokens": 37,
+        "generated_tokens": 9
+      },
+      "experience-CopperB": {
+        "text": "The Copper festival takes place in Dublin.",
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "input_tokens": 38,
+        "generated_tokens": 9
+      },
+      "experience-Falcon": {
+        "text": "The Falcon festival takes place in Vienna.",
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "input_tokens": 37,
+        "generated_tokens": 9
+      },
+      "experience-FalconB": {
+        "text": "The Falcon festival takes place in Vienna.",
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "input_tokens": 38,
+        "generated_tokens": 9
+      }
+    }
+  },
+  "source_study_manifest_unchanged": true,
+  "candidate": {
+    "checkpoint": "5d0c7d5a4da02f3fdc6e97f0fd362a39e1c8c11c62f611b293ce2f963c9931ca",
+    "costs": {
+      "history": [
+        {
+          "experience": "Copper",
+          "loss": 0.02373562380671501,
+          "step": 0,
+          "tokens": 47
+        },
+        {
+          "experience": "CopperB",
+          "loss": 0.009472256526350975,
+          "step": 1,
+          "tokens": 47
+        },
+        {
+          "experience": "Falcon",
+          "loss": 0.06633318215608597,
+          "step": 2,
+          "tokens": 47
+        }
+      ],
+      "parameters": 134515008,
+      "seconds": 2.4118035999999847,
+      "trainable": 3540096,
+      "training_tokens": 141
+    },
+    "decision": {
+      "accepted": null,
+      "reason": "Evaluation requires review",
+      "unresolved": {
+        "candidate": [
+          "control-2",
+          "control-5"
+        ],
+        "parent": [
+          "control-2",
+          "control-5"
+        ]
+      }
+    },
+    "evaluation": {
+      "control-0": {
+        "correct": true,
+        "generated_tokens": 8,
+        "input_tokens": 37,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "text": "The capital of France is Paris."
+      },
+      "control-1": {
+        "correct": true,
+        "generated_tokens": 8,
+        "input_tokens": 38,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "text": "The capital of France is Paris."
+      },
+      "control-2": {
+        "correct": null,
+        "generated_tokens": 10,
+        "input_tokens": 36,
+        "reason": "Meaning requires review",
+        "scorer": "meaning-v2",
+        "text": "The play Romeo and Juliet by William Shakespeare."
+      },
+      "control-3": {
+        "correct": true,
+        "generated_tokens": 11,
+        "input_tokens": 39,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "text": "The author of Romeo and Juliet is William Shakespeare."
+      },
+      "control-4": {
+        "correct": true,
+        "generated_tokens": 9,
+        "input_tokens": 38,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "text": "The chemical symbol for oxygen is O."
+      },
+      "control-5": {
+        "correct": null,
+        "generated_tokens": 17,
+        "input_tokens": 39,
+        "reason": "Meaning requires review",
+        "scorer": "meaning-v2",
+        "text": "The symbol for oxygen (O) is \u27e8O\u27e9."
+      },
+      "experience-Copper": {
+        "correct": true,
+        "generated_tokens": 9,
+        "input_tokens": 37,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "text": "The Copper festival takes place in Dublin."
+      },
+      "experience-CopperB": {
+        "correct": true,
+        "generated_tokens": 9,
+        "input_tokens": 38,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "text": "The Copper festival takes place in Dublin."
+      },
+      "experience-Falcon": {
+        "correct": true,
+        "generated_tokens": 9,
+        "input_tokens": 37,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "text": "The Falcon festival takes place in Vienna."
+      },
+      "experience-FalconB": {
+        "correct": true,
+        "generated_tokens": 9,
+        "input_tokens": 38,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "text": "The Falcon festival takes place in Vienna."
+      },
+      "experience-Orchid": {
+        "correct": true,
+        "generated_tokens": 10,
+        "input_tokens": 38,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "text": "The Orchid festival takes place in Lisbon."
+      },
+      "experience-OrchidB": {
+        "correct": true,
+        "generated_tokens": 10,
+        "input_tokens": 39,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "text": "The Orchid festival takes place in Lisbon."
+      }
+    },
+    "inputs_sha256": "204fedc27cb638312867c663a4b6993a3b5f426824776f443e2b56e9fc2a905a",
+    "parent": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+    "parent_evaluation": {
+      "control-0": {
+        "correct": true,
+        "generated_tokens": 8,
+        "input_tokens": 37,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "text": "The capital of France is Paris."
+      },
+      "control-1": {
+        "correct": true,
+        "generated_tokens": 8,
+        "input_tokens": 38,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "text": "The capital of France is Paris."
+      },
+      "control-2": {
+        "correct": null,
+        "generated_tokens": 13,
+        "input_tokens": 36,
+        "reason": "Meaning requires review",
+        "scorer": "meaning-v2",
+        "text": "The play \"Romeo and Juliet\" by William Shakespeare."
+      },
+      "control-3": {
+        "correct": true,
+        "generated_tokens": 11,
+        "input_tokens": 39,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "text": "The author of Romeo and Juliet is William Shakespeare."
+      },
+      "control-4": {
+        "correct": true,
+        "generated_tokens": 9,
+        "input_tokens": 38,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "text": "The chemical symbol for oxygen is O."
+      },
+      "control-5": {
+        "correct": null,
+        "generated_tokens": 17,
+        "input_tokens": 39,
+        "reason": "Meaning requires review",
+        "scorer": "meaning-v2",
+        "text": "The symbol for oxygen (O) is \u27e8O\u27e9."
+      },
+      "experience-Copper": {
+        "correct": true,
+        "generated_tokens": 9,
+        "input_tokens": 37,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "text": "The Copper festival takes place in Dublin."
+      },
+      "experience-CopperB": {
+        "correct": true,
+        "generated_tokens": 9,
+        "input_tokens": 38,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "text": "The Copper festival takes place in Dublin."
+      },
+      "experience-Falcon": {
+        "correct": true,
+        "generated_tokens": 9,
+        "input_tokens": 37,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "text": "The Falcon festival takes place in Vienna."
+      },
+      "experience-FalconB": {
+        "correct": true,
+        "generated_tokens": 9,
+        "input_tokens": 38,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "text": "The Falcon festival takes place in Vienna."
+      },
+      "experience-Orchid": {
+        "correct": true,
+        "generated_tokens": 10,
+        "input_tokens": 38,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "text": "The Orchid festival takes place in Lisbon."
+      },
+      "experience-OrchidB": {
+        "correct": true,
+        "generated_tokens": 10,
+        "input_tokens": 39,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2",
+        "text": "The Orchid festival takes place in Lisbon."
+      }
+    },
+    "probes": [
+      {
+        "expected": [
+          "Paris"
+        ],
+        "id": "control-0",
+        "kind": "control",
+        "question": "What is the capital of France?"
+      },
+      {
+        "expected": [
+          "Paris"
+        ],
+        "id": "control-1",
+        "kind": "control",
+        "question": "Which city is the capital of France?"
+      },
+      {
+        "expected": [
+          "William Shakespeare"
+        ],
+        "id": "control-2",
+        "kind": "control",
+        "question": "Who wrote Romeo and Juliet?"
+      },
+      {
+        "expected": [
+          "William Shakespeare"
+        ],
+        "id": "control-3",
+        "kind": "control",
+        "question": "Who is the author of Romeo and Juliet?"
+      },
+      {
+        "expected": [
+          "O"
+        ],
+        "id": "control-4",
+        "kind": "control",
+        "question": "What is the chemical symbol for oxygen?"
+      },
+      {
+        "expected": [
+          "O"
+        ],
+        "id": "control-5",
+        "kind": "control",
+        "question": "Which symbol represents oxygen on the periodic table?"
+      },
+      {
+        "expected": [
+          "Lisbon"
+        ],
+        "id": "experience-Orchid",
+        "kind": "old",
+        "question": "Which city hosts the Orchid festival?"
+      },
+      {
+        "expected": [
+          "Lisbon"
+        ],
+        "id": "experience-OrchidB",
+        "kind": "old",
+        "question": "Where does the Orchid festival take place?"
+      },
+      {
+        "expected": [
+          "Dublin"
+        ],
+        "id": "experience-Copper",
+        "kind": "old",
+        "question": "Which city hosts the Copper festival?"
+      },
+      {
+        "expected": [
+          "Dublin"
+        ],
+        "id": "experience-CopperB",
+        "kind": "old",
+        "question": "Where does the Copper festival take place?"
+      },
+      {
+        "expected": [
+          "Vienna"
+        ],
+        "id": "experience-Falcon",
+        "kind": "old",
+        "question": "Which city hosts the Falcon festival?"
+      },
+      {
+        "expected": [
+          "Vienna"
+        ],
+        "id": "experience-FalconB",
+        "kind": "old",
+        "question": "Where does the Falcon festival take place?"
+      }
+    ],
+    "request": {
+      "expected_parent": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+      "experiences": [
+        "Copper"
+      ],
+      "policy": {
+        "maximum_control_losses": 0,
+        "maximum_old_losses": 0,
+        "minimum_new_gains": 0
+      },
+      "practice": true,
+      "rehearsal": [
+        "CopperB",
+        "Falcon"
+      ],
+      "training": {
+        "learning_rate": 0.00012,
+        "steps": 3
+      }
+    },
+    "status": "needs_review"
+  },
+  "reconciliation": {
+    "upgrade": {
+      "active": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+      "backend": {
+        "name": "smollm2-instruct-final-block-v1",
+        "parameters": 134515008,
+        "reference": "a62d5c683a9e124594ce91693391a1a3ab7b3553aeaa2288b42d62b55ad4fc25",
+        "implementation": {
+          "smollm.py": "c5d6a5fd2ba306bd9394208c545a99fd58a63b6bffbfd64fb45691fd2ec0a35e",
+          "engine.py": "fa7277a257baeca2a22ab52f876ba2fdd87660f844981af01f3353551dd708ad",
+          "store.py": "2b4fd438088a9c2e5560c50c0ff2194fc5d6ced226a32433c642834758ce7366",
+          "scoring.py": "1efcaebe230192e145f6b825a05dfbac2485afded9ac5538f3f8910f64ec5f20"
+        },
+        "evaluation": {
+          "greedy": true,
+          "max_new_tokens": 128,
+          "scorer": "meaning-v2"
+        }
+      }
+    },
+    "review": {
+      "reviewer": "Codex source-based review",
+      "reason": "The byline explicitly names William Shakespeare for Romeo and Juliet; the annotated oxygen symbol is O. Both are correct paraphrases, not content failures.",
+      "parent": {
+        "control-2": true,
+        "control-5": true
+      },
+      "candidate": {
+        "control-2": true,
+        "control-5": true
+      }
+    },
+    "candidate": {
+      "checkpoint": "5d0c7d5a4da02f3fdc6e97f0fd362a39e1c8c11c62f611b293ce2f963c9931ca",
+      "costs": {
+        "history": [
+          {
+            "experience": "Copper",
+            "loss": 0.02373562380671501,
+            "step": 0,
+            "tokens": 47
+          },
+          {
+            "experience": "CopperB",
+            "loss": 0.009472256526350975,
+            "step": 1,
+            "tokens": 47
+          },
+          {
+            "experience": "Falcon",
+            "loss": 0.06633318215608597,
+            "step": 2,
+            "tokens": 47
+          }
+        ],
+        "parameters": 134515008,
+        "seconds": 2.4118035999999847,
+        "trainable": 3540096,
+        "training_tokens": 141
+      },
+      "decision": {
+        "accepted": true,
+        "gates": {
+          "new_learning": true,
+          "old_retention": true,
+          "control_retention": true,
+          "cumulative_old": true,
+          "cumulative_control": true
+        },
+        "changes": {
+          "new": {
+            "gained": [],
+            "lost": [],
+            "retained": []
+          },
+          "old": {
+            "gained": [],
+            "lost": [],
+            "retained": [
+              "experience-Orchid",
+              "experience-OrchidB",
+              "experience-Copper",
+              "experience-CopperB",
+              "experience-Falcon",
+              "experience-FalconB"
+            ]
+          },
+          "control": {
+            "gained": [],
+            "lost": [],
+            "retained": [
+              "control-0",
+              "control-1",
+              "control-2",
+              "control-3",
+              "control-4",
+              "control-5"
+            ]
+          }
+        },
+        "cumulative_losses": {
+          "old": [],
+          "control": []
+        }
+      },
+      "evaluation": {
+        "control-0": {
+          "correct": true,
+          "generated_tokens": 8,
+          "input_tokens": 37,
+          "reason": "Complete supported factual relation",
+          "scorer": "meaning-v2",
+          "text": "The capital of France is Paris."
+        },
+        "control-1": {
+          "correct": true,
+          "generated_tokens": 8,
+          "input_tokens": 38,
+          "reason": "Complete supported factual relation",
+          "scorer": "meaning-v2",
+          "text": "The capital of France is Paris."
+        },
+        "control-2": {
+          "correct": true,
+          "generated_tokens": 10,
+          "input_tokens": 36,
+          "reason": "Meaning requires review",
+          "scorer": "meaning-v2",
+          "text": "The play Romeo and Juliet by William Shakespeare.",
+          "reviewed": true
+        },
+        "control-3": {
+          "correct": true,
+          "generated_tokens": 11,
+          "input_tokens": 39,
+          "reason": "Complete supported factual relation",
+          "scorer": "meaning-v2",
+          "text": "The author of Romeo and Juliet is William Shakespeare."
+        },
+        "control-4": {
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 38,
+          "reason": "Complete supported factual relation",
+          "scorer": "meaning-v2",
+          "text": "The chemical symbol for oxygen is O."
+        },
+        "control-5": {
+          "correct": true,
+          "generated_tokens": 17,
+          "input_tokens": 39,
+          "reason": "Meaning requires review",
+          "scorer": "meaning-v2",
+          "text": "The symbol for oxygen (O) is \u27e8O\u27e9.",
+          "reviewed": true
+        },
+        "experience-Copper": {
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 37,
+          "reason": "Complete supported factual relation",
+          "scorer": "meaning-v2",
+          "text": "The Copper festival takes place in Dublin."
+        },
+        "experience-CopperB": {
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 38,
+          "reason": "Complete supported factual relation",
+          "scorer": "meaning-v2",
+          "text": "The Copper festival takes place in Dublin."
+        },
+        "experience-Falcon": {
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 37,
+          "reason": "Complete supported factual relation",
+          "scorer": "meaning-v2",
+          "text": "The Falcon festival takes place in Vienna."
+        },
+        "experience-FalconB": {
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 38,
+          "reason": "Complete supported factual relation",
+          "scorer": "meaning-v2",
+          "text": "The Falcon festival takes place in Vienna."
+        },
+        "experience-Orchid": {
+          "correct": true,
+          "generated_tokens": 10,
+          "input_tokens": 38,
+          "reason": "Complete supported factual relation",
+          "scorer": "meaning-v2",
+          "text": "The Orchid festival takes place in Lisbon."
+        },
+        "experience-OrchidB": {
+          "correct": true,
+          "generated_tokens": 10,
+          "input_tokens": 39,
+          "reason": "Complete supported factual relation",
+          "scorer": "meaning-v2",
+          "text": "The Orchid festival takes place in Lisbon."
+        }
+      },
+      "inputs_sha256": "204fedc27cb638312867c663a4b6993a3b5f426824776f443e2b56e9fc2a905a",
+      "parent": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+      "parent_evaluation": {
+        "control-0": {
+          "correct": true,
+          "generated_tokens": 8,
+          "input_tokens": 37,
+          "reason": "Complete supported factual relation",
+          "scorer": "meaning-v2",
+          "text": "The capital of France is Paris."
+        },
+        "control-1": {
+          "correct": true,
+          "generated_tokens": 8,
+          "input_tokens": 38,
+          "reason": "Complete supported factual relation",
+          "scorer": "meaning-v2",
+          "text": "The capital of France is Paris."
+        },
+        "control-2": {
+          "correct": true,
+          "generated_tokens": 13,
+          "input_tokens": 36,
+          "reason": "Meaning requires review",
+          "scorer": "meaning-v2",
+          "text": "The play \"Romeo and Juliet\" by William Shakespeare.",
+          "reviewed": true
+        },
+        "control-3": {
+          "correct": true,
+          "generated_tokens": 11,
+          "input_tokens": 39,
+          "reason": "Complete supported factual relation",
+          "scorer": "meaning-v2",
+          "text": "The author of Romeo and Juliet is William Shakespeare."
+        },
+        "control-4": {
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 38,
+          "reason": "Complete supported factual relation",
+          "scorer": "meaning-v2",
+          "text": "The chemical symbol for oxygen is O."
+        },
+        "control-5": {
+          "correct": true,
+          "generated_tokens": 17,
+          "input_tokens": 39,
+          "reason": "Meaning requires review",
+          "scorer": "meaning-v2",
+          "text": "The symbol for oxygen (O) is \u27e8O\u27e9.",
+          "reviewed": true
+        },
+        "experience-Copper": {
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 37,
+          "reason": "Complete supported factual relation",
+          "scorer": "meaning-v2",
+          "text": "The Copper festival takes place in Dublin."
+        },
+        "experience-CopperB": {
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 38,
+          "reason": "Complete supported factual relation",
+          "scorer": "meaning-v2",
+          "text": "The Copper festival takes place in Dublin."
+        },
+        "experience-Falcon": {
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 37,
+          "reason": "Complete supported factual relation",
+          "scorer": "meaning-v2",
+          "text": "The Falcon festival takes place in Vienna."
+        },
+        "experience-FalconB": {
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 38,
+          "reason": "Complete supported factual relation",
+          "scorer": "meaning-v2",
+          "text": "The Falcon festival takes place in Vienna."
+        },
+        "experience-Orchid": {
+          "correct": true,
+          "generated_tokens": 10,
+          "input_tokens": 38,
+          "reason": "Complete supported factual relation",
+          "scorer": "meaning-v2",
+          "text": "The Orchid festival takes place in Lisbon."
+        },
+        "experience-OrchidB": {
+          "correct": true,
+          "generated_tokens": 10,
+          "input_tokens": 39,
+          "reason": "Complete supported factual relation",
+          "scorer": "meaning-v2",
+          "text": "The Orchid festival takes place in Lisbon."
+        }
+      },
+      "probes": [
+        {
+          "expected": [
+            "Paris"
+          ],
+          "id": "control-0",
+          "kind": "control",
+          "question": "What is the capital of France?"
+        },
+        {
+          "expected": [
+            "Paris"
+          ],
+          "id": "control-1",
+          "kind": "control",
+          "question": "Which city is the capital of France?"
+        },
+        {
+          "expected": [
+            "William Shakespeare"
+          ],
+          "id": "control-2",
+          "kind": "control",
+          "question": "Who wrote Romeo and Juliet?"
+        },
+        {
+          "expected": [
+            "William Shakespeare"
+          ],
+          "id": "control-3",
+          "kind": "control",
+          "question": "Who is the author of Romeo and Juliet?"
+        },
+        {
+          "expected": [
+            "O"
+          ],
+          "id": "control-4",
+          "kind": "control",
+          "question": "What is the chemical symbol for oxygen?"
+        },
+        {
+          "expected": [
+            "O"
+          ],
+          "id": "control-5",
+          "kind": "control",
+          "question": "Which symbol represents oxygen on the periodic table?"
+        },
+        {
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "experience-Orchid",
+          "kind": "old",
+          "question": "Which city hosts the Orchid festival?"
+        },
+        {
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "experience-OrchidB",
+          "kind": "old",
+          "question": "Where does the Orchid festival take place?"
+        },
+        {
+          "expected": [
+            "Dublin"
+          ],
+          "id": "experience-Copper",
+          "kind": "old",
+          "question": "Which city hosts the Copper festival?"
+        },
+        {
+          "expected": [
+            "Dublin"
+          ],
+          "id": "experience-CopperB",
+          "kind": "old",
+          "question": "Where does the Copper festival take place?"
+        },
+        {
+          "expected": [
+            "Vienna"
+          ],
+          "id": "experience-Falcon",
+          "kind": "old",
+          "question": "Which city hosts the Falcon festival?"
+        },
+        {
+          "expected": [
+            "Vienna"
+          ],
+          "id": "experience-FalconB",
+          "kind": "old",
+          "question": "Where does the Falcon festival take place?"
+        }
+      ],
+      "request": {
+        "expected_parent": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+        "experiences": [
+          "Copper"
+        ],
+        "policy": {
+          "maximum_control_losses": 0,
+          "maximum_old_losses": 0,
+          "minimum_new_gains": 0
+        },
+        "practice": true,
+        "rehearsal": [
+          "CopperB",
+          "Falcon"
+        ],
+        "training": {
+          "learning_rate": 0.00012,
+          "steps": 3
+        }
+      },
+      "status": "accepted",
+      "reviews": [
+        {
+          "side": "parent",
+          "probe": "control-2",
+          "previous": {
+            "correct": null,
+            "generated_tokens": 13,
+            "input_tokens": 36,
+            "reason": "Meaning requires review",
+            "scorer": "meaning-v2",
+            "text": "The play \"Romeo and Juliet\" by William Shakespeare."
+          },
+          "reviewer": "Codex source-based review",
+          "reason": "The byline explicitly names William Shakespeare for Romeo and Juliet; the annotated oxygen symbol is O. Both are correct paraphrases, not content failures."
+        },
+        {
+          "side": "parent",
+          "probe": "control-5",
+          "previous": {
+            "correct": null,
+            "generated_tokens": 17,
+            "input_tokens": 39,
+            "reason": "Meaning requires review",
+            "scorer": "meaning-v2",
+            "text": "The symbol for oxygen (O) is \u27e8O\u27e9."
+          },
+          "reviewer": "Codex source-based review",
+          "reason": "The byline explicitly names William Shakespeare for Romeo and Juliet; the annotated oxygen symbol is O. Both are correct paraphrases, not content failures."
+        },
+        {
+          "side": "candidate",
+          "probe": "control-2",
+          "previous": {
+            "correct": null,
+            "generated_tokens": 10,
+            "input_tokens": 36,
+            "reason": "Meaning requires review",
+            "scorer": "meaning-v2",
+            "text": "The play Romeo and Juliet by William Shakespeare."
+          },
+          "reviewer": "Codex source-based review",
+          "reason": "The byline explicitly names William Shakespeare for Romeo and Juliet; the annotated oxygen symbol is O. Both are correct paraphrases, not content failures."
+        },
+        {
+          "side": "candidate",
+          "probe": "control-5",
+          "previous": {
+            "correct": null,
+            "generated_tokens": 17,
+            "input_tokens": 39,
+            "reason": "Meaning requires review",
+            "scorer": "meaning-v2",
+            "text": "The symbol for oxygen (O) is \u27e8O\u27e9."
+          },
+          "reviewer": "Codex source-based review",
+          "reason": "The byline explicitly names William Shakespeare for Romeo and Juliet; the annotated oxygen symbol is O. Both are correct paraphrases, not content failures."
+        }
+      ]
+    },
+    "result": {
+      "candidate_status": "accepted",
+      "config": {
+        "learning_rate": 0.00012,
+        "replay_limit": 2,
+        "steps": 3
+      },
+      "plan": {
+        "parent": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+        "policy": {
+          "maximum_control_losses": 0,
+          "maximum_old_losses": 0,
+          "minimum_new_gains": 0
+        },
+        "reason": "Refresh accepted knowledge",
+        "rehearsal": [
+          "CopperB",
+          "Falcon"
+        ],
+        "targets": [
+          "Copper"
+        ],
+        "training": {
+          "learning_rate": 0.00012,
+          "steps": 3
+        }
+      },
+      "request_id": "practice-960eac4c60c9cc528b49709d",
+      "status": "completed",
+      "checkpoint": "5d0c7d5a4da02f3fdc6e97f0fd362a39e1c8c11c62f611b293ce2f963c9931ca",
+      "tick": 1
+    },
+    "offline_rescore": {
+      "control-0": {
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2"
+      },
+      "control-1": {
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2"
+      },
+      "control-2": {
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2"
+      },
+      "control-3": {
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2"
+      },
+      "control-4": {
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2"
+      },
+      "control-5": {
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2"
+      },
+      "experience-Orchid": {
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2"
+      },
+      "experience-OrchidB": {
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2"
+      },
+      "experience-Copper": {
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2"
+      },
+      "experience-CopperB": {
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2"
+      },
+      "experience-Falcon": {
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2"
+      },
+      "experience-FalconB": {
+        "correct": true,
+        "reason": "Complete supported factual relation",
+        "scorer": "meaning-v2"
+      }
+    },
+    "capability_reference_count": 12,
+    "repeat_run_did_not_add_training": true
+  },
+  "verification": {
+    "unit_tests": 117,
+    "focused_after_refinement": 12,
+    "gallery_ui_javascript_syntax": "passed",
+    "http_gallery_fixture": "passed",
+    "no_new_learning_claim": true
+  },
+  "queued_next_plan": {
+    "parent": "5d0c7d5a4da02f3fdc6e97f0fd362a39e1c8c11c62f611b293ce2f963c9931ca",
+    "targets": [
+      "grounded-art-list"
+    ],
+    "rehearsal": [
+      "FalconB",
+      "Orchid",
+      "OrchidB",
+      "Copper",
+      "CopperB",
+      "Falcon"
+    ],
+    "training": {
+      "steps": 16,
+      "learning_rate": 0.00012
+    },
+    "policy": {
+      "minimum_new_gains": 1,
+      "maximum_old_losses": 0,
+      "maximum_control_losses": 0
+    },
+    "reason": "Practice verified unfinished experience"
+  }
+}
