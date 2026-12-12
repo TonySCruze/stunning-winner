@@ -29,6 +29,18 @@ class Application:
                 else:self.backend=self.backend_factory()
             if action=='wake':
                 path,sha=self.gallery.checkpoint(key,data.get('snapshot'));self.backend.validate(path);return dict(ready=True,checkpoint=sha)
+            if action == 'task':
+                from resourcechoice.runtime import run
+                from .core import Record, now, uuid
+                path, sha = self.gallery.checkpoint(key, data.get('snapshot'))
+                def generate(prompt):
+                    return self.backend.respond(path, [dict(role='user', content=prompt)], 24)
+                result = run(generate, data['text'], data.get('enabled') is True)
+                result.update(id=uuid.uuid4().hex, at=now(), checkpoint=sha, kind='resource choice')
+                log = Record(self.gallery.path(key)/'tests', result['id']+'.json')
+                with log.writer():
+                    log.write(result)
+                return result
             if action=='chat':return self.gallery.chat(key,self.backend,data['text'],data.get('session'),data.get('snapshot'))
             if action=='test':return self.gallery.test(key,self.backend,data.get('snapshot'))
             raise ValueError('Unknown action')

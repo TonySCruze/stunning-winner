@@ -78,3 +78,6 @@ STUDIES["LM-N11"] = Study("LM-N11", "style11", Path("runs/LM-N11"), style_summar
 
 from style12.score import summary as trained_style_summary
 STUDIES["LM-N12"] = Study("LM-N12", "style12", Path("runs/LM-N12"), trained_style_summary, True)
+
+from resourcechoice.score import summary as choice_summary
+STUDIES["MC-01"] = Study("MC-01", "resourcechoice", Path("runs/MC-01"), choice_summary)
