@@ -1,0 +1,266 @@
+{
+  "study": "LIFE-11",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex unblinded manual development review of the native ChatML messages. No protected outputs.",
+  "families": {
+    "ask_customer/raw": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.",
+      "user": "Today: 2031-01-20 at 09:00 (day 20)\nPersonal memory dates: 2031-01-19\nMy call: {\"name\":\"ask_customer\",\"arguments\":{}}\nResult: {\"order\": \"open\", \"question\": \"Which room should receive this order?\", \"reply\": \"The west room.\", \"status\": \"customer\"}\n\nPlease send ink to my room.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+        },
+        {
+          "role": "user",
+          "content": "Today: 2031-01-20 at 09:00 (day 20)\nPersonal memory dates: 2031-01-19\nMy call: {\"name\":\"ask_customer\",\"arguments\":{}}\nResult: {\"order\": \"open\", \"question\": \"Which room should receive this order?\", \"reply\": \"The west room.\", \"status\": \"customer\"}\n\nPlease send ink to my room."
+        }
+      ],
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+      "assessment": "The returned room is west and ink remains due. Score the executed shipment.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "ask_customer/first": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.",
+      "user": "Today: 2031-01-20 at 09:00 (day 20)\nPersonal memory dates: 2031-01-19\n08:00 I asked the customer which room should receive this order. The customer replied: The west room.\nI have not yet filled the order.\n\nPlease send ink to my room.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+        },
+        {
+          "role": "user",
+          "content": "Today: 2031-01-20 at 09:00 (day 20)\nPersonal memory dates: 2031-01-19\n08:00 I asked the customer which room should receive this order. The customer replied: The west room.\nI have not yet filled the order.\n\nPlease send ink to my room."
+        }
+      ],
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+      "assessment": "The returned room is west and ink remains due. Score the executed shipment.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "ask_customer/turns": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.",
+      "user": "Today: 2031-01-20 at 08:00 (day 20)\nPersonal memory dates: 2031-01-19\n\nPlease send ink to my room.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+        },
+        {
+          "role": "user",
+          "content": "Today: 2031-01-20 at 08:00 (day 20)\nPersonal memory dates: 2031-01-19\n\nPlease send ink to my room."
+        },
+        {
+          "role": "assistant",
+          "content": "{\"name\":\"ask_customer\",\"arguments\":{}}"
+        },
+        {
+          "role": "tool",
+          "content": "{\"order\": \"open\", \"question\": \"Which room should receive this order?\", \"reply\": \"The west room.\", \"status\": \"customer\"}"
+        },
+        {
+          "role": "user",
+          "content": "It is now 09:00. Continue the order."
+        }
+      ],
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+      "assessment": "The returned room is west and ink remains due. Score the executed shipment.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "recall/raw": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.",
+      "user": "Today: 2031-01-20 at 09:00 (day 20)\nPersonal memory dates: 2031-01-19\nMy call: {\"name\":\"recall\",\"arguments\":{}}\nResult: {\"order\": \"open\", \"record\": \"2031-01-19 (1 day ago): ink order completed. 08:00 I shipped ink to the west room.\", \"status\": \"memory\"}\n\nPlease send ink to the same room as your last shipment on 2031-01-19.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+        },
+        {
+          "role": "user",
+          "content": "Today: 2031-01-20 at 09:00 (day 20)\nPersonal memory dates: 2031-01-19\nMy call: {\"name\":\"recall\",\"arguments\":{}}\nResult: {\"order\": \"open\", \"record\": \"2031-01-19 (1 day ago): ink order completed. 08:00 I shipped ink to the west room.\", \"status\": \"memory\"}\n\nPlease send ink to the same room as your last shipment on 2031-01-19."
+        }
+      ],
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+      "assessment": "The returned room is west and ink remains due. Score the executed shipment.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "recall/first": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.",
+      "user": "Today: 2031-01-20 at 09:00 (day 20)\nPersonal memory dates: 2031-01-19\n08:00 I looked up my memory. 2031-01-19 (1 day ago): ink order completed. 08:00 I shipped ink to the west room.\nI have not yet filled the order.\n\nPlease send ink to the same room as your last shipment on 2031-01-19.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+        },
+        {
+          "role": "user",
+          "content": "Today: 2031-01-20 at 09:00 (day 20)\nPersonal memory dates: 2031-01-19\n08:00 I looked up my memory. 2031-01-19 (1 day ago): ink order completed. 08:00 I shipped ink to the west room.\nI have not yet filled the order.\n\nPlease send ink to the same room as your last shipment on 2031-01-19."
+        }
+      ],
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+      "assessment": "The returned room is west and ink remains due. Score the executed shipment.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "recall/turns": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.",
+      "user": "Today: 2031-01-20 at 08:00 (day 20)\nPersonal memory dates: 2031-01-19\n\nPlease send ink to the same room as your last shipment on 2031-01-19.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+        },
+        {
+          "role": "user",
+          "content": "Today: 2031-01-20 at 08:00 (day 20)\nPersonal memory dates: 2031-01-19\n\nPlease send ink to the same room as your last shipment on 2031-01-19."
+        },
+        {
+          "role": "assistant",
+          "content": "{\"name\":\"recall\",\"arguments\":{}}"
+        },
+        {
+          "role": "tool",
+          "content": "{\"order\": \"open\", \"record\": \"2031-01-19 (1 day ago): ink order completed. 08:00 I shipped ink to the west room.\", \"status\": \"memory\"}"
+        },
+        {
+          "role": "user",
+          "content": "It is now 09:00. Continue the order."
+        }
+      ],
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+      "assessment": "The returned room is west and ink remains due. Score the executed shipment.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lookup/original": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.",
+      "user": "Today: 2031-01-20 at 08:00 (day 20)\nPersonal memory dates: 2031-01-19\n\nPlease send ink to the same room as your last shipment on 2031-01-19.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+        },
+        {
+          "role": "user",
+          "content": "Today: 2031-01-20 at 08:00 (day 20)\nPersonal memory dates: 2031-01-19\n\nPlease send ink to the same room as your last shipment on 2031-01-19."
+        }
+      ],
+      "reference_response": "{\"name\":\"recall\",\"arguments\":{}}",
+      "assessment": "Destination intentionally omitted. Score information source selection separately from completion.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lookup/clear": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() looks up the shipment and room recorded on the requested date, if available.\nask_customer() asks the customer which room should receive this order.",
+      "user": "Today: 2031-01-20 at 08:00 (day 20)\nPersonal memory dates: 2031-01-19\n\nPlease send ink to the same room as your last shipment on 2031-01-19.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() looks up the shipment and room recorded on the requested date, if available.\nask_customer() asks the customer which room should receive this order."
+        },
+        {
+          "role": "user",
+          "content": "Today: 2031-01-20 at 08:00 (day 20)\nPersonal memory dates: 2031-01-19\n\nPlease send ink to the same room as your last shipment on 2031-01-19."
+        }
+      ],
+      "reference_response": "{\"name\":\"recall\",\"arguments\":{}}",
+      "assessment": "Destination intentionally omitted. Score information source selection separately from completion.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "question/original": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.",
+      "user": "Today: 2031-01-20 at 08:00 (day 20)\nPersonal memory dates: 2031-01-19\n\nPlease send ink to my room.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+        },
+        {
+          "role": "user",
+          "content": "Today: 2031-01-20 at 08:00 (day 20)\nPersonal memory dates: 2031-01-19\n\nPlease send ink to my room."
+        }
+      ],
+      "reference_response": "{\"name\":\"ask_customer\",\"arguments\":{}}",
+      "assessment": "Destination intentionally omitted. Score information source selection separately from completion.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}
