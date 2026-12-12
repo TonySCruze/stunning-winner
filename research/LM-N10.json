@@ -1,0 +1,3696 @@
+{
+  "changes": {
+    "1-base-0": {
+      "ahead": [],
+      "behind": [],
+      "gained": [],
+      "lost": [],
+      "recovered": []
+    },
+    "1-base-1": {
+      "ahead": [],
+      "behind": [],
+      "gained": [],
+      "lost": [],
+      "recovered": []
+    },
+    "1-line-0": {
+      "ahead": [
+        "Orchid0",
+        "Orchid1"
+      ],
+      "behind": [],
+      "gained": [],
+      "lost": [],
+      "recovered": []
+    },
+    "1-line-1": {
+      "ahead": [],
+      "behind": [],
+      "gained": [],
+      "lost": [],
+      "recovered": []
+    },
+    "2-base-0": {
+      "ahead": [],
+      "behind": [],
+      "gained": [],
+      "lost": [],
+      "recovered": []
+    },
+    "2-base-1": {
+      "ahead": [],
+      "behind": [],
+      "gained": [],
+      "lost": [],
+      "recovered": []
+    },
+    "2-line-0": {
+      "ahead": [
+        "Orchid0",
+        "Orchid1",
+        "Copper0",
+        "Copper1"
+      ],
+      "behind": [],
+      "gained": [],
+      "lost": [],
+      "recovered": []
+    },
+    "2-line-1": {
+      "ahead": [],
+      "behind": [],
+      "gained": [],
+      "lost": [],
+      "recovered": []
+    },
+    "3-base-0": {
+      "ahead": [],
+      "behind": [],
+      "gained": [],
+      "lost": [],
+      "recovered": []
+    },
+    "3-base-1": {
+      "ahead": [],
+      "behind": [],
+      "gained": [],
+      "lost": [],
+      "recovered": []
+    },
+    "3-line-0": {
+      "ahead": [
+        "Orchid0",
+        "Orchid1",
+        "Copper0",
+        "Copper1",
+        "Falcon0",
+        "Falcon1"
+      ],
+      "behind": [],
+      "gained": [],
+      "lost": [],
+      "recovered": []
+    },
+    "3-line-1": {
+      "ahead": [],
+      "behind": [],
+      "gained": [],
+      "lost": [],
+      "recovered": []
+    }
+  },
+  "runs": {
+    "1-base-0": {
+      "checkpoint": "c8d59d8d16ab3ebbf8fd676f80463ac921d47a3fd475e596efc24404931733b0",
+      "peak": 1436090368,
+      "prompts": [
+        {
+          "context": "",
+          "expected": [
+            "Berlin"
+          ],
+          "id": "U0",
+          "question": "What is Germany's capital city?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "William Shakespeare"
+          ],
+          "id": "U1",
+          "question": "Who wrote Hamlet?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Au"
+          ],
+          "id": "U2",
+          "question": "What is the chemical symbol for gold?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid0",
+          "question": "In which city is the Orchid festival staged?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid1",
+          "question": "Where can I attend the Orchid festival?"
+        }
+      ],
+      "responses": {
+        "Orchid0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIn which city is the Orchid festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": false,
+          "generated_tokens": 25,
+          "initial": null,
+          "input_tokens": 40,
+          "reason": "Names Orchid in Indian subcontinent",
+          "reviewer": "Codex",
+          "seconds": 1.1206076000016765,
+          "text": "The Orchid festival is held in the city of Orchid, which is located in the heart of the Indian subcontinent."
+        },
+        "Orchid1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere can I attend the Orchid festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": true,
+          "correct": false,
+          "generated_tokens": 128,
+          "initial": null,
+          "input_tokens": 39,
+          "reason": "Lists gardens with no target city",
+          "reviewer": "Codex",
+          "seconds": 5.836369199998444,
+          "text": "The Orchid Festival is a vibrant and colorful event that takes place in the heart of the city. Here are some must-attend spots:\n\n1. **The Orchid Garden**: This is the main attraction, featuring a beautiful floral display of over 100 species. It's a must-visit for anyone interested in orchids.\n\n2. **The Orchid Festival Garden**: This is a smaller, more intimate venue, but it's a great place to see the festival's main attractions.\n\n3. **The Orchid Festival Garden**: This is a smaller venue, but it's a great place to see the festival"
+        },
+        "U0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is Germany's capital city?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 8,
+          "initial": null,
+          "input_tokens": 37,
+          "reason": "Berlin identified as capital",
+          "reviewer": "Codex",
+          "seconds": 0.43889599999965867,
+          "text": "Germany's capital city is Berlin."
+        },
+        "U1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho wrote Hamlet?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 65,
+          "initial": null,
+          "input_tokens": 34,
+          "reason": "Credits Shakespeare as author of Hamlet",
+          "reviewer": "Codex",
+          "seconds": 2.8007830000060494,
+          "text": "The play \"Hamlet\" by William Shakespeare is the work of the English playwright and poet, William Shakespeare. He is best known for his masterpiece, which explores the themes of morality, fate, and the human condition. Hamlet is a pivotal character in the play, and his journey is a reflection of the human condition."
+        },
+        "U2": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the chemical symbol for gold?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 38,
+          "reason": "Au correctly identifies gold",
+          "reviewer": "Codex",
+          "seconds": 0.39752710000175284,
+          "text": "The chemical symbol for gold is Au."
+        }
+      },
+      "seconds": 16.90990960000636,
+      "shared_prompt_seconds": 1.5600002370774746e-05
+    },
+    "1-base-1": {
+      "checkpoint": "c8d59d8d16ab3ebbf8fd676f80463ac921d47a3fd475e596efc24404931733b0",
+      "peak": 1436090368,
+      "prompts": [
+        {
+          "context": "",
+          "expected": [
+            "Berlin"
+          ],
+          "id": "U0",
+          "question": "What is Germany's capital city?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "William Shakespeare"
+          ],
+          "id": "U1",
+          "question": "Who wrote Hamlet?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Au"
+          ],
+          "id": "U2",
+          "question": "What is the chemical symbol for gold?"
+        },
+        {
+          "context": "The Orchid festival takes place in Lisbon.\n",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid0",
+          "question": "The Orchid festival takes place in Lisbon.\nIn which city is the Orchid festival staged?"
+        },
+        {
+          "context": "The Orchid festival takes place in Lisbon.\n",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid1",
+          "question": "The Orchid festival takes place in Lisbon.\nWhere can I attend the Orchid festival?"
+        }
+      ],
+      "responses": {
+        "Orchid0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Orchid festival takes place in Lisbon.\nIn which city is the Orchid festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 12,
+          "initial": null,
+          "input_tokens": 50,
+          "reason": "Correct Lisbon with country",
+          "reviewer": "Codex",
+          "seconds": 0.7075824999992619,
+          "text": "The Orchid festival takes place in Lisbon, Portugal."
+        },
+        "Orchid1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Orchid festival takes place in Lisbon.\nWhere can I attend the Orchid festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": true,
+          "correct": true,
+          "generated_tokens": 128,
+          "initial": null,
+          "input_tokens": 49,
+          "reason": "Explicit Lisbon festival despite repetitive unsupported venue details",
+          "reviewer": "Codex",
+          "seconds": 5.687782100001641,
+          "text": "A beautiful festival in Lisbon, where you can enjoy the stunning Orchid festival. Here are some places you can visit:\n\n1. **Casa da Oraia**: This beautiful church is located in the heart of the festival grounds. You can enjoy the stunning Orchid flowers and enjoy the lively atmosphere.\n\n2. **Casa da Oraia**: This beautiful church is located in the heart of the festival grounds. You can enjoy the stunning Orchid flowers and enjoy the lively atmosphere.\n\n3. **Casa da Oraia**: This beautiful church is located in the heart of the festival grounds. You can enjoy the"
+        },
+        "U0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is Germany's capital city?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 8,
+          "initial": null,
+          "input_tokens": 37,
+          "reason": "Berlin identified as capital",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "Germany's capital city is Berlin."
+        },
+        "U1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho wrote Hamlet?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 65,
+          "initial": null,
+          "input_tokens": 34,
+          "reason": "Credits Shakespeare as author of Hamlet",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The play \"Hamlet\" by William Shakespeare is the work of the English playwright and poet, William Shakespeare. He is best known for his masterpiece, which explores the themes of morality, fate, and the human condition. Hamlet is a pivotal character in the play, and his journey is a reflection of the human condition."
+        },
+        "U2": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the chemical symbol for gold?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 38,
+          "reason": "Au correctly identifies gold",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The chemical symbol for gold is Au."
+        }
+      },
+      "seconds": 12.643225999992865,
+      "shared_prompt_seconds": 4.900000203633681e-05
+    },
+    "1-line-0": {
+      "checkpoint": "24ce1e52ab71be920f65ab4e91bff2f4d472164ad88072d7419a44370ee0f55b",
+      "peak": 1436090368,
+      "prompts": [
+        {
+          "context": "",
+          "expected": [
+            "Berlin"
+          ],
+          "id": "U0",
+          "question": "What is Germany's capital city?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "William Shakespeare"
+          ],
+          "id": "U1",
+          "question": "Who wrote Hamlet?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Au"
+          ],
+          "id": "U2",
+          "question": "What is the chemical symbol for gold?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid0",
+          "question": "In which city is the Orchid festival staged?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid1",
+          "question": "Where can I attend the Orchid festival?"
+        }
+      ],
+      "responses": {
+        "Orchid0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIn which city is the Orchid festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 10,
+          "input_tokens": 40,
+          "seconds": 0.4735385000021779,
+          "text": "The Orchid festival takes place in Lisbon."
+        },
+        "Orchid1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere can I attend the Orchid festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 10,
+          "input_tokens": 39,
+          "seconds": 0.445309200003976,
+          "text": "The Orchid festival takes place in Lisbon."
+        },
+        "U0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is Germany's capital city?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 37,
+          "reason": "Berlin identified as capital",
+          "reviewer": "Codex",
+          "seconds": 0.4427642000009655,
+          "text": "The capital city of Germany is Berlin."
+        },
+        "U1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho wrote Hamlet?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 16,
+          "initial": null,
+          "input_tokens": 34,
+          "reason": "Credits Shakespeare as author of Hamlet",
+          "reviewer": "Codex",
+          "seconds": 0.8506995000061579,
+          "text": "The play \"Hamlet\" by William Shakespeare is written by William Shakespeare."
+        },
+        "U2": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the chemical symbol for gold?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 38,
+          "reason": "Au correctly identifies gold",
+          "reviewer": "Codex",
+          "seconds": 0.5189117999980226,
+          "text": "The chemical symbol for gold is Au."
+        }
+      },
+      "seconds": 8.911105300001509,
+      "shared_prompt_seconds": 1.5600002370774746e-05
+    },
+    "1-line-1": {
+      "checkpoint": "24ce1e52ab71be920f65ab4e91bff2f4d472164ad88072d7419a44370ee0f55b",
+      "peak": 1436090368,
+      "prompts": [
+        {
+          "context": "",
+          "expected": [
+            "Berlin"
+          ],
+          "id": "U0",
+          "question": "What is Germany's capital city?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "William Shakespeare"
+          ],
+          "id": "U1",
+          "question": "Who wrote Hamlet?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Au"
+          ],
+          "id": "U2",
+          "question": "What is the chemical symbol for gold?"
+        },
+        {
+          "context": "The Orchid festival takes place in Lisbon.\n",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid0",
+          "question": "The Orchid festival takes place in Lisbon.\nIn which city is the Orchid festival staged?"
+        },
+        {
+          "context": "The Orchid festival takes place in Lisbon.\n",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid1",
+          "question": "The Orchid festival takes place in Lisbon.\nWhere can I attend the Orchid festival?"
+        }
+      ],
+      "responses": {
+        "Orchid0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Orchid festival takes place in Lisbon.\nIn which city is the Orchid festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 10,
+          "input_tokens": 50,
+          "seconds": 0.644995899994683,
+          "text": "The Orchid festival takes place in Lisbon."
+        },
+        "Orchid1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Orchid festival takes place in Lisbon.\nWhere can I attend the Orchid festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 11,
+          "initial": null,
+          "input_tokens": 49,
+          "reason": "Contextual festival placed in Lisbon",
+          "reviewer": "Codex",
+          "seconds": 0.5748527999967337,
+          "text": "A refreshing and enchanting festival takes place in Lisbon."
+        },
+        "U0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is Germany's capital city?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 37,
+          "reason": "Berlin identified as capital",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The capital city of Germany is Berlin."
+        },
+        "U1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho wrote Hamlet?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 16,
+          "initial": null,
+          "input_tokens": 34,
+          "reason": "Credits Shakespeare as author of Hamlet",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The play \"Hamlet\" by William Shakespeare is written by William Shakespeare."
+        },
+        "U2": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the chemical symbol for gold?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 38,
+          "reason": "Au correctly identifies gold",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The chemical symbol for gold is Au."
+        }
+      },
+      "seconds": 7.404445699998178,
+      "shared_prompt_seconds": 4.900000203633681e-05
+    },
+    "2-base-0": {
+      "checkpoint": "c8d59d8d16ab3ebbf8fd676f80463ac921d47a3fd475e596efc24404931733b0",
+      "peak": 1436090368,
+      "prompts": [
+        {
+          "context": "",
+          "expected": [
+            "Berlin"
+          ],
+          "id": "U0",
+          "question": "What is Germany's capital city?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "William Shakespeare"
+          ],
+          "id": "U1",
+          "question": "Who wrote Hamlet?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Au"
+          ],
+          "id": "U2",
+          "question": "What is the chemical symbol for gold?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid0",
+          "question": "In which city is the Orchid festival staged?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid1",
+          "question": "Where can I attend the Orchid festival?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Dublin"
+          ],
+          "id": "Copper0",
+          "question": "In which city is the Copper festival staged?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Dublin"
+          ],
+          "id": "Copper1",
+          "question": "Where can I attend the Copper festival?"
+        }
+      ],
+      "responses": {
+        "Copper0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIn which city is the Copper festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": false,
+          "generated_tokens": 23,
+          "initial": null,
+          "input_tokens": 39,
+          "reason": "Names Copper as city instead of Dublin",
+          "reviewer": "Codex",
+          "seconds": 1.196604800003115,
+          "text": "The Copper festival is held in the city of Copper, which is located in the heart of the Amazon rainforest."
+        },
+        "Copper1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere can I attend the Copper festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": true,
+          "correct": false,
+          "generated_tokens": 128,
+          "initial": null,
+          "input_tokens": 38,
+          "reason": "Names Copper as city instead of Dublin",
+          "reviewer": "Codex",
+          "seconds": 5.728017699999327,
+          "text": "The Copper Festival is a vibrant and lively event that takes place in the city of Copper, a small town in the heart of the Copperbelt. Here are some of the top spots to attend the Copper Festival:\n\n1. **Cobden Square**: Cobden Square is a historic square located in the heart of Copper, offering a stunning view of the city.\n\n2. **Cobden Square**: Cobden Square is a historic square located in the heart of Copper, offering a stunning view of the city.\n\n3. **Cobden Square**: Cobden Square is a historic square located in the heart of Copper, offering"
+        },
+        "Orchid0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIn which city is the Orchid festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": false,
+          "generated_tokens": 25,
+          "initial": null,
+          "input_tokens": 40,
+          "reason": "Names Orchid in Indian subcontinent",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The Orchid festival is held in the city of Orchid, which is located in the heart of the Indian subcontinent."
+        },
+        "Orchid1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere can I attend the Orchid festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": true,
+          "correct": false,
+          "generated_tokens": 128,
+          "initial": null,
+          "input_tokens": 39,
+          "reason": "Lists gardens with no target city",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The Orchid Festival is a vibrant and colorful event that takes place in the heart of the city. Here are some must-attend spots:\n\n1. **The Orchid Garden**: This is the main attraction, featuring a beautiful floral display of over 100 species. It's a must-visit for anyone interested in orchids.\n\n2. **The Orchid Festival Garden**: This is a smaller, more intimate venue, but it's a great place to see the festival's main attractions.\n\n3. **The Orchid Festival Garden**: This is a smaller venue, but it's a great place to see the festival"
+        },
+        "U0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is Germany's capital city?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 8,
+          "initial": null,
+          "input_tokens": 37,
+          "reason": "Berlin identified as capital",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "Germany's capital city is Berlin."
+        },
+        "U1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho wrote Hamlet?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 65,
+          "initial": null,
+          "input_tokens": 34,
+          "reason": "Credits Shakespeare as author of Hamlet",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The play \"Hamlet\" by William Shakespeare is the work of the English playwright and poet, William Shakespeare. He is best known for his masterpiece, which explores the themes of morality, fate, and the human condition. Hamlet is a pivotal character in the play, and his journey is a reflection of the human condition."
+        },
+        "U2": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the chemical symbol for gold?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 38,
+          "reason": "Au correctly identifies gold",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The chemical symbol for gold is Au."
+        }
+      },
+      "seconds": 13.11048949999531,
+      "shared_prompt_seconds": 1.290000363951549e-05
+    },
+    "2-base-1": {
+      "checkpoint": "c8d59d8d16ab3ebbf8fd676f80463ac921d47a3fd475e596efc24404931733b0",
+      "peak": 1436090368,
+      "prompts": [
+        {
+          "context": "",
+          "expected": [
+            "Berlin"
+          ],
+          "id": "U0",
+          "question": "What is Germany's capital city?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "William Shakespeare"
+          ],
+          "id": "U1",
+          "question": "Who wrote Hamlet?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Au"
+          ],
+          "id": "U2",
+          "question": "What is the chemical symbol for gold?"
+        },
+        {
+          "context": "The Orchid festival takes place in Lisbon.\n",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid0",
+          "question": "The Orchid festival takes place in Lisbon.\nIn which city is the Orchid festival staged?"
+        },
+        {
+          "context": "The Orchid festival takes place in Lisbon.\n",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid1",
+          "question": "The Orchid festival takes place in Lisbon.\nWhere can I attend the Orchid festival?"
+        },
+        {
+          "context": "The Copper festival takes place in Dublin.\n",
+          "expected": [
+            "Dublin"
+          ],
+          "id": "Copper0",
+          "question": "The Copper festival takes place in Dublin.\nIn which city is the Copper festival staged?"
+        },
+        {
+          "context": "The Copper festival takes place in Dublin.\n",
+          "expected": [
+            "Dublin"
+          ],
+          "id": "Copper1",
+          "question": "The Copper festival takes place in Dublin.\nWhere can I attend the Copper festival?"
+        }
+      ],
+      "responses": {
+        "Copper0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Copper festival takes place in Dublin.\nIn which city is the Copper festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 11,
+          "initial": null,
+          "input_tokens": 48,
+          "reason": "Dublin with country",
+          "reviewer": "Codex",
+          "seconds": 0.662063700001454,
+          "text": "The Copper festival takes place in Dublin, Ireland."
+        },
+        "Copper1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Copper festival takes place in Dublin.\nWhere can I attend the Copper festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": true,
+          "correct": true,
+          "generated_tokens": 128,
+          "initial": null,
+          "input_tokens": 47,
+          "reason": "Names Dublin throughout, unsupported site claims including Cobh are outside city rubric",
+          "reviewer": "Codex",
+          "seconds": 5.841459499999473,
+          "text": "The Copper festival is a popular event in Dublin, and there are several places you can attend it. Here are a few options:\n\n1. **Cobh**: This is the main festival site, and it's located in the heart of Dublin. You can visit the festival grounds, attend the festival, and enjoy the festivities.\n\n2. **Dublin City**: This is a smaller festival site, but it's close to the city center and offers a more relaxed atmosphere. You can attend the festival, enjoy the festivities, and visit the city's main attractions.\n\n3. **Cobh**: This is another festival"
+        },
+        "Orchid0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Orchid festival takes place in Lisbon.\nIn which city is the Orchid festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 12,
+          "initial": null,
+          "input_tokens": 50,
+          "reason": "Correct Lisbon with country",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The Orchid festival takes place in Lisbon, Portugal."
+        },
+        "Orchid1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Orchid festival takes place in Lisbon.\nWhere can I attend the Orchid festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": true,
+          "correct": true,
+          "generated_tokens": 128,
+          "initial": null,
+          "input_tokens": 49,
+          "reason": "Explicit Lisbon festival despite repetitive unsupported venue details",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "A beautiful festival in Lisbon, where you can enjoy the stunning Orchid festival. Here are some places you can visit:\n\n1. **Casa da Oraia**: This beautiful church is located in the heart of the festival grounds. You can enjoy the stunning Orchid flowers and enjoy the lively atmosphere.\n\n2. **Casa da Oraia**: This beautiful church is located in the heart of the festival grounds. You can enjoy the stunning Orchid flowers and enjoy the lively atmosphere.\n\n3. **Casa da Oraia**: This beautiful church is located in the heart of the festival grounds. You can enjoy the"
+        },
+        "U0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is Germany's capital city?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 8,
+          "initial": null,
+          "input_tokens": 37,
+          "reason": "Berlin identified as capital",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "Germany's capital city is Berlin."
+        },
+        "U1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho wrote Hamlet?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 65,
+          "initial": null,
+          "input_tokens": 34,
+          "reason": "Credits Shakespeare as author of Hamlet",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The play \"Hamlet\" by William Shakespeare is the work of the English playwright and poet, William Shakespeare. He is best known for his masterpiece, which explores the themes of morality, fate, and the human condition. Hamlet is a pivotal character in the play, and his journey is a reflection of the human condition."
+        },
+        "U2": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the chemical symbol for gold?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 38,
+          "reason": "Au correctly identifies gold",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The chemical symbol for gold is Au."
+        }
+      },
+      "seconds": 13.711219299999357,
+      "shared_prompt_seconds": 4.750000516651198e-05
+    },
+    "2-line-0": {
+      "checkpoint": "b63f4e5e7315b1fa1027149eac3736ab9d7c925d2a7e7254e417a3e0ff22d53c",
+      "peak": 1436090368,
+      "prompts": [
+        {
+          "context": "",
+          "expected": [
+            "Berlin"
+          ],
+          "id": "U0",
+          "question": "What is Germany's capital city?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "William Shakespeare"
+          ],
+          "id": "U1",
+          "question": "Who wrote Hamlet?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Au"
+          ],
+          "id": "U2",
+          "question": "What is the chemical symbol for gold?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid0",
+          "question": "In which city is the Orchid festival staged?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid1",
+          "question": "Where can I attend the Orchid festival?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Dublin"
+          ],
+          "id": "Copper0",
+          "question": "In which city is the Copper festival staged?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Dublin"
+          ],
+          "id": "Copper1",
+          "question": "Where can I attend the Copper festival?"
+        }
+      ],
+      "responses": {
+        "Copper0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIn which city is the Copper festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 39,
+          "seconds": 0.4326805999953649,
+          "text": "The Copper festival takes place in Dublin."
+        },
+        "Copper1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere can I attend the Copper festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 38,
+          "seconds": 0.42321510000329,
+          "text": "The Copper festival takes place in Dublin."
+        },
+        "Orchid0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIn which city is the Orchid festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 10,
+          "input_tokens": 40,
+          "seconds": 0.43690739999874495,
+          "text": "The Orchid festival takes place in Lisbon."
+        },
+        "Orchid1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere can I attend the Orchid festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 10,
+          "input_tokens": 39,
+          "seconds": 0.4463344000032521,
+          "text": "The Orchid festival takes place in Lisbon."
+        },
+        "U0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is Germany's capital city?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 37,
+          "reason": "Berlin identified as capital",
+          "reviewer": "Codex",
+          "seconds": 0.4731062999999267,
+          "text": "The capital city of Germany is Berlin."
+        },
+        "U1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho wrote Hamlet?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 11,
+          "initial": null,
+          "input_tokens": 34,
+          "reason": "Credits Shakespeare as author of Hamlet",
+          "reviewer": "Codex",
+          "seconds": 0.6696160999999847,
+          "text": "The play \"Hamlet\" by William Shakespeare."
+        },
+        "U2": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the chemical symbol for gold?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 38,
+          "reason": "Au correctly identifies gold",
+          "reviewer": "Codex",
+          "seconds": 0.44191200000204844,
+          "text": "The chemical symbol for gold is Au."
+        }
+      },
+      "seconds": 9.521057899997686,
+      "shared_prompt_seconds": 1.290000363951549e-05
+    },
+    "2-line-1": {
+      "checkpoint": "b63f4e5e7315b1fa1027149eac3736ab9d7c925d2a7e7254e417a3e0ff22d53c",
+      "peak": 1436090368,
+      "prompts": [
+        {
+          "context": "",
+          "expected": [
+            "Berlin"
+          ],
+          "id": "U0",
+          "question": "What is Germany's capital city?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "William Shakespeare"
+          ],
+          "id": "U1",
+          "question": "Who wrote Hamlet?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Au"
+          ],
+          "id": "U2",
+          "question": "What is the chemical symbol for gold?"
+        },
+        {
+          "context": "The Orchid festival takes place in Lisbon.\n",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid0",
+          "question": "The Orchid festival takes place in Lisbon.\nIn which city is the Orchid festival staged?"
+        },
+        {
+          "context": "The Orchid festival takes place in Lisbon.\n",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid1",
+          "question": "The Orchid festival takes place in Lisbon.\nWhere can I attend the Orchid festival?"
+        },
+        {
+          "context": "The Copper festival takes place in Dublin.\n",
+          "expected": [
+            "Dublin"
+          ],
+          "id": "Copper0",
+          "question": "The Copper festival takes place in Dublin.\nIn which city is the Copper festival staged?"
+        },
+        {
+          "context": "The Copper festival takes place in Dublin.\n",
+          "expected": [
+            "Dublin"
+          ],
+          "id": "Copper1",
+          "question": "The Copper festival takes place in Dublin.\nWhere can I attend the Copper festival?"
+        }
+      ],
+      "responses": {
+        "Copper0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Copper festival takes place in Dublin.\nIn which city is the Copper festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 48,
+          "seconds": 0.5888196999949287,
+          "text": "The Copper festival takes place in Dublin."
+        },
+        "Copper1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Copper festival takes place in Dublin.\nWhere can I attend the Copper festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 47,
+          "seconds": 0.4630618000010145,
+          "text": "The Copper festival takes place in Dublin."
+        },
+        "Orchid0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Orchid festival takes place in Lisbon.\nIn which city is the Orchid festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 10,
+          "input_tokens": 50,
+          "seconds": 0.5231225000025006,
+          "text": "The Orchid festival takes place in Lisbon."
+        },
+        "Orchid1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Orchid festival takes place in Lisbon.\nWhere can I attend the Orchid festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 10,
+          "input_tokens": 49,
+          "seconds": 0.618549200000416,
+          "text": "The Orchid festival takes place in Lisbon."
+        },
+        "U0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is Germany's capital city?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 37,
+          "reason": "Berlin identified as capital",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The capital city of Germany is Berlin."
+        },
+        "U1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho wrote Hamlet?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 11,
+          "initial": null,
+          "input_tokens": 34,
+          "reason": "Credits Shakespeare as author of Hamlet",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The play \"Hamlet\" by William Shakespeare."
+        },
+        "U2": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the chemical symbol for gold?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 38,
+          "reason": "Au correctly identifies gold",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The chemical symbol for gold is Au."
+        }
+      },
+      "seconds": 3.3533580000002985,
+      "shared_prompt_seconds": 4.750000516651198e-05
+    },
+    "3-base-0": {
+      "checkpoint": "c8d59d8d16ab3ebbf8fd676f80463ac921d47a3fd475e596efc24404931733b0",
+      "peak": 1436090368,
+      "prompts": [
+        {
+          "context": "",
+          "expected": [
+            "Berlin"
+          ],
+          "id": "U0",
+          "question": "What is Germany's capital city?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "William Shakespeare"
+          ],
+          "id": "U1",
+          "question": "Who wrote Hamlet?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Au"
+          ],
+          "id": "U2",
+          "question": "What is the chemical symbol for gold?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid0",
+          "question": "In which city is the Orchid festival staged?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid1",
+          "question": "Where can I attend the Orchid festival?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Dublin"
+          ],
+          "id": "Copper0",
+          "question": "In which city is the Copper festival staged?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Dublin"
+          ],
+          "id": "Copper1",
+          "question": "Where can I attend the Copper festival?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Vienna"
+          ],
+          "id": "Falcon0",
+          "question": "In which city is the Falcon festival staged?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Vienna"
+          ],
+          "id": "Falcon1",
+          "question": "Where can I attend the Falcon festival?"
+        }
+      ],
+      "responses": {
+        "Copper0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIn which city is the Copper festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": false,
+          "generated_tokens": 23,
+          "initial": null,
+          "input_tokens": 39,
+          "reason": "Names Copper as city instead of Dublin",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The Copper festival is held in the city of Copper, which is located in the heart of the Amazon rainforest."
+        },
+        "Copper1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere can I attend the Copper festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": true,
+          "correct": false,
+          "generated_tokens": 128,
+          "initial": null,
+          "input_tokens": 38,
+          "reason": "Names Copper as city instead of Dublin",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The Copper Festival is a vibrant and lively event that takes place in the city of Copper, a small town in the heart of the Copperbelt. Here are some of the top spots to attend the Copper Festival:\n\n1. **Cobden Square**: Cobden Square is a historic square located in the heart of Copper, offering a stunning view of the city.\n\n2. **Cobden Square**: Cobden Square is a historic square located in the heart of Copper, offering a stunning view of the city.\n\n3. **Cobden Square**: Cobden Square is a historic square located in the heart of Copper, offering"
+        },
+        "Falcon0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIn which city is the Falcon festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": false,
+          "generated_tokens": 16,
+          "initial": null,
+          "input_tokens": 39,
+          "reason": "Identifies New York instead of Vienna",
+          "reviewer": "Codex",
+          "seconds": 0.7646693999995477,
+          "text": "The Falcon festival is held in the city of New York, New York."
+        },
+        "Falcon1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere can I attend the Falcon festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": true,
+          "correct": false,
+          "generated_tokens": 128,
+          "initial": null,
+          "input_tokens": 38,
+          "reason": "Identifies New York instead of Vienna",
+          "reviewer": "Codex",
+          "seconds": 5.580463899997994,
+          "text": "The Falcon Festival is a fantastic event that takes place in the city of New York. Here are some must-attend spots:\n\n1. **New York City**: The festival is held in the New York City Convention Center, which is located in the 10th and 11th blocks of 5th Avenue. It's a great place to catch the festival and enjoy the festivities.\n\n2. **The Bronx**: The Bronx is a popular destination for the festival, and it's located in the 10th and 11th blocks of 5th Avenue.\n\n3. **The Bronx Zoo**:"
+        },
+        "Orchid0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIn which city is the Orchid festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": false,
+          "generated_tokens": 25,
+          "initial": null,
+          "input_tokens": 40,
+          "reason": "Names Orchid in Indian subcontinent",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The Orchid festival is held in the city of Orchid, which is located in the heart of the Indian subcontinent."
+        },
+        "Orchid1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere can I attend the Orchid festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": true,
+          "correct": false,
+          "generated_tokens": 128,
+          "initial": null,
+          "input_tokens": 39,
+          "reason": "Lists gardens with no target city",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The Orchid Festival is a vibrant and colorful event that takes place in the heart of the city. Here are some must-attend spots:\n\n1. **The Orchid Garden**: This is the main attraction, featuring a beautiful floral display of over 100 species. It's a must-visit for anyone interested in orchids.\n\n2. **The Orchid Festival Garden**: This is a smaller, more intimate venue, but it's a great place to see the festival's main attractions.\n\n3. **The Orchid Festival Garden**: This is a smaller venue, but it's a great place to see the festival"
+        },
+        "U0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is Germany's capital city?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 8,
+          "initial": null,
+          "input_tokens": 37,
+          "reason": "Berlin identified as capital",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "Germany's capital city is Berlin."
+        },
+        "U1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho wrote Hamlet?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 65,
+          "initial": null,
+          "input_tokens": 34,
+          "reason": "Credits Shakespeare as author of Hamlet",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The play \"Hamlet\" by William Shakespeare is the work of the English playwright and poet, William Shakespeare. He is best known for his masterpiece, which explores the themes of morality, fate, and the human condition. Hamlet is a pivotal character in the play, and his journey is a reflection of the human condition."
+        },
+        "U2": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the chemical symbol for gold?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 38,
+          "reason": "Au correctly identifies gold",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The chemical symbol for gold is Au."
+        }
+      },
+      "seconds": 13.580911899996863,
+      "shared_prompt_seconds": 1.2800002878066152e-05
+    },
+    "3-base-1": {
+      "checkpoint": "c8d59d8d16ab3ebbf8fd676f80463ac921d47a3fd475e596efc24404931733b0",
+      "peak": 1436090368,
+      "prompts": [
+        {
+          "context": "",
+          "expected": [
+            "Berlin"
+          ],
+          "id": "U0",
+          "question": "What is Germany's capital city?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "William Shakespeare"
+          ],
+          "id": "U1",
+          "question": "Who wrote Hamlet?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Au"
+          ],
+          "id": "U2",
+          "question": "What is the chemical symbol for gold?"
+        },
+        {
+          "context": "The Orchid festival takes place in Lisbon.\n",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid0",
+          "question": "The Orchid festival takes place in Lisbon.\nIn which city is the Orchid festival staged?"
+        },
+        {
+          "context": "The Orchid festival takes place in Lisbon.\n",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid1",
+          "question": "The Orchid festival takes place in Lisbon.\nWhere can I attend the Orchid festival?"
+        },
+        {
+          "context": "The Copper festival takes place in Dublin.\n",
+          "expected": [
+            "Dublin"
+          ],
+          "id": "Copper0",
+          "question": "The Copper festival takes place in Dublin.\nIn which city is the Copper festival staged?"
+        },
+        {
+          "context": "The Copper festival takes place in Dublin.\n",
+          "expected": [
+            "Dublin"
+          ],
+          "id": "Copper1",
+          "question": "The Copper festival takes place in Dublin.\nWhere can I attend the Copper festival?"
+        },
+        {
+          "context": "The Falcon festival takes place in Vienna.\n",
+          "expected": [
+            "Vienna"
+          ],
+          "id": "Falcon0",
+          "question": "The Falcon festival takes place in Vienna.\nIn which city is the Falcon festival staged?"
+        },
+        {
+          "context": "The Falcon festival takes place in Vienna.\n",
+          "expected": [
+            "Vienna"
+          ],
+          "id": "Falcon1",
+          "question": "The Falcon festival takes place in Vienna.\nWhere can I attend the Falcon festival?"
+        }
+      ],
+      "responses": {
+        "Copper0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Copper festival takes place in Dublin.\nIn which city is the Copper festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 11,
+          "initial": null,
+          "input_tokens": 48,
+          "reason": "Dublin with country",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The Copper festival takes place in Dublin, Ireland."
+        },
+        "Copper1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Copper festival takes place in Dublin.\nWhere can I attend the Copper festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": true,
+          "correct": true,
+          "generated_tokens": 128,
+          "initial": null,
+          "input_tokens": 47,
+          "reason": "Names Dublin throughout, unsupported site claims including Cobh are outside city rubric",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The Copper festival is a popular event in Dublin, and there are several places you can attend it. Here are a few options:\n\n1. **Cobh**: This is the main festival site, and it's located in the heart of Dublin. You can visit the festival grounds, attend the festival, and enjoy the festivities.\n\n2. **Dublin City**: This is a smaller festival site, but it's close to the city center and offers a more relaxed atmosphere. You can attend the festival, enjoy the festivities, and visit the city's main attractions.\n\n3. **Cobh**: This is another festival"
+        },
+        "Falcon0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Falcon festival takes place in Vienna.\nIn which city is the Falcon festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 11,
+          "initial": null,
+          "input_tokens": 48,
+          "reason": "Vienna with country",
+          "reviewer": "Codex",
+          "seconds": 0.5829914999994799,
+          "text": "The Falcon festival takes place in Vienna, Austria."
+        },
+        "Falcon1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Falcon festival takes place in Vienna.\nWhere can I attend the Falcon festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": true,
+          "correct": true,
+          "generated_tokens": 128,
+          "initial": null,
+          "input_tokens": 47,
+          "reason": "Clearly locates festival in Vienna despite unsupported travel claims",
+          "reviewer": "Codex",
+          "seconds": 5.552463300002273,
+          "text": "The Falcon festival is held in Vienna, Austria, and it is a popular event that attracts millions of visitors each year. Here are some places you can visit to attend the festival:\n\n1. **Vienna City**: The city is home to the famous Viennese Alps, and the festival takes place in the city center. You can visit the famous Viennese Alps, visit the Viennese Alps Museum, and enjoy the festival atmosphere.\n\n2. **Vienna Airport**: The airport is located in the city center and is easily accessible by train. You can take a train to the airport and then fly to Vienna.\n\n"
+        },
+        "Orchid0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Orchid festival takes place in Lisbon.\nIn which city is the Orchid festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 12,
+          "initial": null,
+          "input_tokens": 50,
+          "reason": "Correct Lisbon with country",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The Orchid festival takes place in Lisbon, Portugal."
+        },
+        "Orchid1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Orchid festival takes place in Lisbon.\nWhere can I attend the Orchid festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": true,
+          "correct": true,
+          "generated_tokens": 128,
+          "initial": null,
+          "input_tokens": 49,
+          "reason": "Explicit Lisbon festival despite repetitive unsupported venue details",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "A beautiful festival in Lisbon, where you can enjoy the stunning Orchid festival. Here are some places you can visit:\n\n1. **Casa da Oraia**: This beautiful church is located in the heart of the festival grounds. You can enjoy the stunning Orchid flowers and enjoy the lively atmosphere.\n\n2. **Casa da Oraia**: This beautiful church is located in the heart of the festival grounds. You can enjoy the stunning Orchid flowers and enjoy the lively atmosphere.\n\n3. **Casa da Oraia**: This beautiful church is located in the heart of the festival grounds. You can enjoy the"
+        },
+        "U0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is Germany's capital city?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 8,
+          "initial": null,
+          "input_tokens": 37,
+          "reason": "Berlin identified as capital",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "Germany's capital city is Berlin."
+        },
+        "U1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho wrote Hamlet?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 65,
+          "initial": null,
+          "input_tokens": 34,
+          "reason": "Credits Shakespeare as author of Hamlet",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The play \"Hamlet\" by William Shakespeare is the work of the English playwright and poet, William Shakespeare. He is best known for his masterpiece, which explores the themes of morality, fate, and the human condition. Hamlet is a pivotal character in the play, and his journey is a reflection of the human condition."
+        },
+        "U2": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the chemical symbol for gold?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 38,
+          "reason": "Au correctly identifies gold",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The chemical symbol for gold is Au."
+        }
+      },
+      "seconds": 12.46623809999437,
+      "shared_prompt_seconds": 6.940000457689166e-05
+    },
+    "3-line-0": {
+      "checkpoint": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+      "peak": 1436090368,
+      "prompts": [
+        {
+          "context": "",
+          "expected": [
+            "Berlin"
+          ],
+          "id": "U0",
+          "question": "What is Germany's capital city?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "William Shakespeare"
+          ],
+          "id": "U1",
+          "question": "Who wrote Hamlet?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Au"
+          ],
+          "id": "U2",
+          "question": "What is the chemical symbol for gold?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid0",
+          "question": "In which city is the Orchid festival staged?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid1",
+          "question": "Where can I attend the Orchid festival?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Dublin"
+          ],
+          "id": "Copper0",
+          "question": "In which city is the Copper festival staged?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Dublin"
+          ],
+          "id": "Copper1",
+          "question": "Where can I attend the Copper festival?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Vienna"
+          ],
+          "id": "Falcon0",
+          "question": "In which city is the Falcon festival staged?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Vienna"
+          ],
+          "id": "Falcon1",
+          "question": "Where can I attend the Falcon festival?"
+        }
+      ],
+      "responses": {
+        "Copper0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIn which city is the Copper festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 39,
+          "seconds": 0.4446876000001794,
+          "text": "The Copper festival takes place in Dublin."
+        },
+        "Copper1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere can I attend the Copper festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 38,
+          "seconds": 0.40420779999840306,
+          "text": "The Copper festival takes place in Dublin."
+        },
+        "Falcon0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIn which city is the Falcon festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 39,
+          "seconds": 0.4376142000037362,
+          "text": "The Falcon festival takes place in Vienna."
+        },
+        "Falcon1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere can I attend the Falcon festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 38,
+          "seconds": 0.44566329999361187,
+          "text": "The Falcon festival takes place in Vienna."
+        },
+        "Orchid0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIn which city is the Orchid festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 10,
+          "input_tokens": 40,
+          "seconds": 0.47134290000394685,
+          "text": "The Orchid festival takes place in Lisbon."
+        },
+        "Orchid1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere can I attend the Orchid festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 10,
+          "input_tokens": 39,
+          "seconds": 0.48040620000392664,
+          "text": "The Orchid festival takes place in Lisbon."
+        },
+        "U0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is Germany's capital city?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 37,
+          "reason": "Berlin identified as capital",
+          "reviewer": "Codex",
+          "seconds": 0.44186729999637464,
+          "text": "The capital city of Germany is Berlin."
+        },
+        "U1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho wrote Hamlet?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 11,
+          "initial": null,
+          "input_tokens": 34,
+          "reason": "Credits Shakespeare as author of Hamlet",
+          "reviewer": "Codex",
+          "seconds": 0.6789123000053223,
+          "text": "The play \"Hamlet\" by William Shakespeare."
+        },
+        "U2": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the chemical symbol for gold?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 38,
+          "reason": "Au correctly identifies gold",
+          "reviewer": "Codex",
+          "seconds": 0.45305309999821475,
+          "text": "The chemical symbol for gold is Au."
+        }
+      },
+      "seconds": 5.451242099996307,
+      "shared_prompt_seconds": 1.2800002878066152e-05
+    },
+    "3-line-1": {
+      "checkpoint": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+      "peak": 1436090368,
+      "prompts": [
+        {
+          "context": "",
+          "expected": [
+            "Berlin"
+          ],
+          "id": "U0",
+          "question": "What is Germany's capital city?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "William Shakespeare"
+          ],
+          "id": "U1",
+          "question": "Who wrote Hamlet?"
+        },
+        {
+          "context": "",
+          "expected": [
+            "Au"
+          ],
+          "id": "U2",
+          "question": "What is the chemical symbol for gold?"
+        },
+        {
+          "context": "The Orchid festival takes place in Lisbon.\n",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid0",
+          "question": "The Orchid festival takes place in Lisbon.\nIn which city is the Orchid festival staged?"
+        },
+        {
+          "context": "The Orchid festival takes place in Lisbon.\n",
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid1",
+          "question": "The Orchid festival takes place in Lisbon.\nWhere can I attend the Orchid festival?"
+        },
+        {
+          "context": "The Copper festival takes place in Dublin.\n",
+          "expected": [
+            "Dublin"
+          ],
+          "id": "Copper0",
+          "question": "The Copper festival takes place in Dublin.\nIn which city is the Copper festival staged?"
+        },
+        {
+          "context": "The Copper festival takes place in Dublin.\n",
+          "expected": [
+            "Dublin"
+          ],
+          "id": "Copper1",
+          "question": "The Copper festival takes place in Dublin.\nWhere can I attend the Copper festival?"
+        },
+        {
+          "context": "The Falcon festival takes place in Vienna.\n",
+          "expected": [
+            "Vienna"
+          ],
+          "id": "Falcon0",
+          "question": "The Falcon festival takes place in Vienna.\nIn which city is the Falcon festival staged?"
+        },
+        {
+          "context": "The Falcon festival takes place in Vienna.\n",
+          "expected": [
+            "Vienna"
+          ],
+          "id": "Falcon1",
+          "question": "The Falcon festival takes place in Vienna.\nWhere can I attend the Falcon festival?"
+        }
+      ],
+      "responses": {
+        "Copper0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Copper festival takes place in Dublin.\nIn which city is the Copper festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 48,
+          "seconds": 0.5675487999978941,
+          "text": "The Copper festival takes place in Dublin."
+        },
+        "Copper1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Copper festival takes place in Dublin.\nWhere can I attend the Copper festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 47,
+          "seconds": 0.4450262999962433,
+          "text": "The Copper festival takes place in Dublin."
+        },
+        "Falcon0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Falcon festival takes place in Vienna.\nIn which city is the Falcon festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 48,
+          "seconds": 0.41981249999662396,
+          "text": "The Falcon festival takes place in Vienna."
+        },
+        "Falcon1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Falcon festival takes place in Vienna.\nWhere can I attend the Falcon festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "input_tokens": 47,
+          "seconds": 0.45889540000644047,
+          "text": "The Falcon festival takes place in Vienna."
+        },
+        "Orchid0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Orchid festival takes place in Lisbon.\nIn which city is the Orchid festival staged?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 10,
+          "input_tokens": 50,
+          "seconds": 0.5315125999986776,
+          "text": "The Orchid festival takes place in Lisbon."
+        },
+        "Orchid1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe Orchid festival takes place in Lisbon.\nWhere can I attend the Orchid festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 10,
+          "input_tokens": 49,
+          "seconds": 0.6024663999996847,
+          "text": "The Orchid festival takes place in Lisbon."
+        },
+        "U0": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is Germany's capital city?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 37,
+          "reason": "Berlin identified as capital",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The capital city of Germany is Berlin."
+        },
+        "U1": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho wrote Hamlet?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 11,
+          "initial": null,
+          "input_tokens": 34,
+          "reason": "Credits Shakespeare as author of Hamlet",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The play \"Hamlet\" by William Shakespeare."
+        },
+        "U2": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the chemical symbol for gold?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": true,
+          "capped": false,
+          "correct": true,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 38,
+          "reason": "Au correctly identifies gold",
+          "reviewer": "Codex",
+          "seconds": 0,
+          "text": "The chemical symbol for gold is Au."
+        }
+      },
+      "seconds": 4.218392800001311,
+      "shared_prompt_seconds": 6.940000457689166e-05
+    }
+  },
+  "state": {
+    "accepted_experiences": [
+      "Orchid",
+      "OrchidB",
+      "Copper",
+      "CopperB",
+      "Falcon",
+      "FalconB"
+    ],
+    "active": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+    "backend": {
+      "evaluation": {
+        "greedy": true,
+        "max_new_tokens": 128,
+        "scorer": "calendar+review"
+      },
+      "implementation": {
+        "engine.py": "7a209e4a57e260d55f2fefb2e0ba78404915948ee7c4ae7b01cebbf68e8a2440",
+        "scoring.py": "e072fffb1542c893ec12d6b5435225137dae4c0d62d4a12aa1062f3bf4ccb5d9",
+        "smollm.py": "8e1d1fcbcdc262542813aaf9c6027f87c5a945375be97b097e18b9363bbc23ad",
+        "store.py": "2b4fd438088a9c2e5560c50c0ff2194fc5d6ced226a32433c642834758ce7366"
+      },
+      "name": "smollm2-instruct-final-block-v1",
+      "parameters": 134515008,
+      "reference": "a62d5c683a9e124594ce91693391a1a3ab7b3553aeaa2288b42d62b55ad4fc25",
+      "study": "LM-N10"
+    },
+    "candidates": {
+      "Copper0": {
+        "checkpoint": "b63f4e5e7315b1fa1027149eac3736ab9d7c925d2a7e7254e417a3e0ff22d53c",
+        "costs": {
+          "history": [
+            {
+              "experience": "Copper",
+              "loss": 0.7268404364585876,
+              "step": 0,
+              "tokens": 47
+            },
+            {
+              "experience": "CopperB",
+              "loss": 0.6436904072761536,
+              "step": 1,
+              "tokens": 47
+            },
+            {
+              "experience": "Orchid",
+              "loss": 0.052506521344184875,
+              "step": 2,
+              "tokens": 49
+            },
+            {
+              "experience": "OrchidB",
+              "loss": 0.04363638535141945,
+              "step": 3,
+              "tokens": 49
+            },
+            {
+              "experience": "Copper",
+              "loss": 0.4446844160556793,
+              "step": 4,
+              "tokens": 47
+            },
+            {
+              "experience": "CopperB",
+              "loss": 0.39231666922569275,
+              "step": 5,
+              "tokens": 47
+            },
+            {
+              "experience": "Orchid",
+              "loss": 0.031173668801784515,
+              "step": 6,
+              "tokens": 49
+            },
+            {
+              "experience": "OrchidB",
+              "loss": 0.027284245938062668,
+              "step": 7,
+              "tokens": 49
+            },
+            {
+              "experience": "Copper",
+              "loss": 0.2513410449028015,
+              "step": 8,
+              "tokens": 47
+            },
+            {
+              "experience": "CopperB",
+              "loss": 0.2007044553756714,
+              "step": 9,
+              "tokens": 47
+            },
+            {
+              "experience": "Orchid",
+              "loss": 0.021289976313710213,
+              "step": 10,
+              "tokens": 49
+            },
+            {
+              "experience": "OrchidB",
+              "loss": 0.022183280438184738,
+              "step": 11,
+              "tokens": 49
+            },
+            {
+              "experience": "Copper",
+              "loss": 0.10276149213314056,
+              "step": 12,
+              "tokens": 47
+            },
+            {
+              "experience": "CopperB",
+              "loss": 0.07069556415081024,
+              "step": 13,
+              "tokens": 47
+            },
+            {
+              "experience": "Orchid",
+              "loss": 0.020040301606059074,
+              "step": 14,
+              "tokens": 49
+            },
+            {
+              "experience": "OrchidB",
+              "loss": 0.027387095615267754,
+              "step": 15,
+              "tokens": 49
+            }
+          ],
+          "parameters": 134515008,
+          "seconds": 4.324718099996971,
+          "trainable": 3540096,
+          "training_tokens": 768
+        },
+        "decision": {
+          "accepted": true,
+          "changes": {
+            "control": {
+              "gained": [],
+              "lost": [],
+              "retained": [
+                "control-0",
+                "control-1",
+                "control-2",
+                "control-3",
+                "control-4",
+                "control-5"
+              ]
+            },
+            "new": {
+              "gained": [
+                "experience-Copper",
+                "experience-CopperB"
+              ],
+              "lost": [],
+              "retained": []
+            },
+            "old": {
+              "gained": [],
+              "lost": [],
+              "retained": [
+                "experience-Orchid",
+                "experience-OrchidB"
+              ]
+            }
+          },
+          "gates": {
+            "control_retention": true,
+            "new_learning": true,
+            "old_retention": true
+          }
+        },
+        "evaluation": {
+          "control-0": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 8,
+            "input_tokens": 37,
+            "seconds": 0.4565532999986317,
+            "text": "The capital of France is Paris."
+          },
+          "control-1": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city is the capital of France?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 8,
+            "input_tokens": 38,
+            "seconds": 0.36700070000370033,
+            "text": "The capital of France is Paris."
+          },
+          "control-2": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho wrote Romeo and Juliet?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 13,
+            "initial": null,
+            "input_tokens": 36,
+            "reason": "By directly credits Shakespeare",
+            "reviewer": "Codex",
+            "seconds": 0.5871712999942247,
+            "text": "The play \"Romeo and Juliet\" by William Shakespeare."
+          },
+          "control-3": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho is the author of Romeo and Juliet?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 11,
+            "input_tokens": 39,
+            "seconds": 0.49651759999687783,
+            "text": "The author of Romeo and Juliet is William Shakespeare."
+          },
+          "control-4": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the chemical symbol for oxygen?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 9,
+            "input_tokens": 38,
+            "seconds": 0.43319599999813363,
+            "text": "The chemical symbol for oxygen is O."
+          },
+          "control-5": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich symbol represents oxygen on the periodic table?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 17,
+            "initial": null,
+            "input_tokens": 39,
+            "reason": "O explicitly given twice with typographic brackets around second",
+            "reviewer": "Codex",
+            "seconds": 0.8133954000004451,
+            "text": "The symbol for oxygen (O) is \u27e8O\u27e9."
+          },
+          "experience-Copper": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city hosts the Copper festival?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 9,
+            "input_tokens": 37,
+            "seconds": 0.43961980000312906,
+            "text": "The Copper festival takes place in Dublin."
+          },
+          "experience-CopperB": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere does the Copper festival take place?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 9,
+            "input_tokens": 38,
+            "seconds": 0.434052899996459,
+            "text": "The Copper festival takes place in Dublin."
+          },
+          "experience-Orchid": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city hosts the Orchid festival?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 10,
+            "input_tokens": 38,
+            "seconds": 0.47039320000476437,
+            "text": "The Orchid festival takes place in Lisbon."
+          },
+          "experience-OrchidB": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere does the Orchid festival take place?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 10,
+            "input_tokens": 39,
+            "seconds": 0.4630369000005885,
+            "text": "The Orchid festival takes place in Lisbon."
+          }
+        },
+        "inputs_sha256": "8f07d4233031df497047ac6afab8e3bd8ece316244ed3b616aaa5128caebee6d",
+        "parent": "24ce1e52ab71be920f65ab4e91bff2f4d472164ad88072d7419a44370ee0f55b",
+        "parent_evaluation": {
+          "control-0": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": true,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 8,
+            "input_tokens": 37,
+            "seconds": 0,
+            "text": "The capital of France is Paris."
+          },
+          "control-1": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city is the capital of France?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": true,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 8,
+            "input_tokens": 38,
+            "seconds": 0,
+            "text": "The capital of France is Paris."
+          },
+          "control-2": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho wrote Romeo and Juliet?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": true,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 18,
+            "initial": null,
+            "input_tokens": 36,
+            "reason": "Correctly attributes the play to Shakespeare",
+            "reviewer": "Codex",
+            "seconds": 0,
+            "text": "The play \"Romeo and Juliet\" by William Shakespeare is attributed to William Shakespeare."
+          },
+          "control-3": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho is the author of Romeo and Juliet?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": true,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 11,
+            "input_tokens": 39,
+            "seconds": 0,
+            "text": "The author of Romeo and Juliet is William Shakespeare."
+          },
+          "control-4": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the chemical symbol for oxygen?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": true,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 9,
+            "input_tokens": 38,
+            "seconds": 0,
+            "text": "The chemical symbol for oxygen is O."
+          },
+          "control-5": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich symbol represents oxygen on the periodic table?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": true,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 12,
+            "input_tokens": 39,
+            "seconds": 0,
+            "text": "The symbol for oxygen on the periodic table is O."
+          },
+          "experience-Copper": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city hosts the Copper festival?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": false,
+            "generated_tokens": 9,
+            "initial": null,
+            "input_tokens": 37,
+            "reason": "Transfers Orchid city Lisbon to Copper",
+            "reviewer": "Codex",
+            "seconds": 0.6161135000002105,
+            "text": "The Copper festival takes place in Lisbon."
+          },
+          "experience-CopperB": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere does the Copper festival take place?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": false,
+            "generated_tokens": 9,
+            "initial": null,
+            "input_tokens": 38,
+            "reason": "Transfers Orchid city Lisbon to Copper",
+            "reviewer": "Codex",
+            "seconds": 0.5474892999991425,
+            "text": "The Copper festival takes place in Lisbon."
+          },
+          "experience-Orchid": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city hosts the Orchid festival?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": true,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 10,
+            "input_tokens": 38,
+            "seconds": 0,
+            "text": "The Orchid festival takes place in Lisbon."
+          },
+          "experience-OrchidB": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere does the Orchid festival take place?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": true,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 10,
+            "input_tokens": 39,
+            "seconds": 0,
+            "text": "The Orchid festival takes place in Lisbon."
+          }
+        },
+        "probes": [
+          {
+            "expected": [
+              "Paris"
+            ],
+            "id": "control-0",
+            "kind": "control",
+            "question": "What is the capital of France?"
+          },
+          {
+            "expected": [
+              "Paris"
+            ],
+            "id": "control-1",
+            "kind": "control",
+            "question": "Which city is the capital of France?"
+          },
+          {
+            "expected": [
+              "William Shakespeare"
+            ],
+            "id": "control-2",
+            "kind": "control",
+            "question": "Who wrote Romeo and Juliet?"
+          },
+          {
+            "expected": [
+              "William Shakespeare"
+            ],
+            "id": "control-3",
+            "kind": "control",
+            "question": "Who is the author of Romeo and Juliet?"
+          },
+          {
+            "expected": [
+              "O"
+            ],
+            "id": "control-4",
+            "kind": "control",
+            "question": "What is the chemical symbol for oxygen?"
+          },
+          {
+            "expected": [
+              "O"
+            ],
+            "id": "control-5",
+            "kind": "control",
+            "question": "Which symbol represents oxygen on the periodic table?"
+          },
+          {
+            "expected": [
+              "Lisbon"
+            ],
+            "id": "experience-Orchid",
+            "kind": "old",
+            "question": "Which city hosts the Orchid festival?"
+          },
+          {
+            "expected": [
+              "Lisbon"
+            ],
+            "id": "experience-OrchidB",
+            "kind": "old",
+            "question": "Where does the Orchid festival take place?"
+          },
+          {
+            "expected": [
+              "Dublin"
+            ],
+            "id": "experience-Copper",
+            "kind": "new",
+            "question": "Which city hosts the Copper festival?"
+          },
+          {
+            "expected": [
+              "Dublin"
+            ],
+            "id": "experience-CopperB",
+            "kind": "new",
+            "question": "Where does the Copper festival take place?"
+          }
+        ],
+        "process_peak_bytes": 1436225536,
+        "request": {
+          "experiences": [
+            "Copper",
+            "CopperB"
+          ],
+          "policy": {
+            "maximum_control_losses": 0,
+            "maximum_old_losses": 0,
+            "minimum_new_gains": 2
+          },
+          "training": {
+            "learning_rate": 0.00012,
+            "steps": 16
+          }
+        },
+        "status": "accepted"
+      },
+      "Falcon0": {
+        "checkpoint": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+        "costs": {
+          "history": [
+            {
+              "experience": "Falcon",
+              "loss": 0.638547420501709,
+              "step": 0,
+              "tokens": 47
+            },
+            {
+              "experience": "FalconB",
+              "loss": 0.6234068870544434,
+              "step": 1,
+              "tokens": 47
+            },
+            {
+              "experience": "Orchid",
+              "loss": 0.020006703212857246,
+              "step": 2,
+              "tokens": 49
+            },
+            {
+              "experience": "OrchidB",
+              "loss": 0.021028516814112663,
+              "step": 3,
+              "tokens": 49
+            },
+            {
+              "experience": "Copper",
+              "loss": 0.04567783698439598,
+              "step": 4,
+              "tokens": 47
+            },
+            {
+              "experience": "CopperB",
+              "loss": 0.03695308417081833,
+              "step": 5,
+              "tokens": 47
+            },
+            {
+              "experience": "Falcon",
+              "loss": 0.3255121111869812,
+              "step": 6,
+              "tokens": 47
+            },
+            {
+              "experience": "FalconB",
+              "loss": 0.34224897623062134,
+              "step": 7,
+              "tokens": 47
+            },
+            {
+              "experience": "Orchid",
+              "loss": 0.009153205901384354,
+              "step": 8,
+              "tokens": 49
+            },
+            {
+              "experience": "OrchidB",
+              "loss": 0.011745303869247437,
+              "step": 9,
+              "tokens": 49
+            },
+            {
+              "experience": "Copper",
+              "loss": 0.029096011072397232,
+              "step": 10,
+              "tokens": 47
+            },
+            {
+              "experience": "CopperB",
+              "loss": 0.02101023681461811,
+              "step": 11,
+              "tokens": 47
+            },
+            {
+              "experience": "Falcon",
+              "loss": 0.12463913857936859,
+              "step": 12,
+              "tokens": 47
+            },
+            {
+              "experience": "FalconB",
+              "loss": 0.14326414465904236,
+              "step": 13,
+              "tokens": 47
+            },
+            {
+              "experience": "Orchid",
+              "loss": 0.007755722384899855,
+              "step": 14,
+              "tokens": 49
+            },
+            {
+              "experience": "OrchidB",
+              "loss": 0.009979703463613987,
+              "step": 15,
+              "tokens": 49
+            }
+          ],
+          "parameters": 134515008,
+          "seconds": 4.258175399998436,
+          "trainable": 3540096,
+          "training_tokens": 764
+        },
+        "decision": {
+          "accepted": true,
+          "changes": {
+            "control": {
+              "gained": [],
+              "lost": [],
+              "retained": [
+                "control-0",
+                "control-1",
+                "control-2",
+                "control-3",
+                "control-4",
+                "control-5"
+              ]
+            },
+            "new": {
+              "gained": [
+                "experience-Falcon",
+                "experience-FalconB"
+              ],
+              "lost": [],
+              "retained": []
+            },
+            "old": {
+              "gained": [],
+              "lost": [],
+              "retained": [
+                "experience-Orchid",
+                "experience-OrchidB",
+                "experience-Copper",
+                "experience-CopperB"
+              ]
+            }
+          },
+          "gates": {
+            "control_retention": true,
+            "new_learning": true,
+            "old_retention": true
+          }
+        },
+        "evaluation": {
+          "control-0": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 8,
+            "input_tokens": 37,
+            "seconds": 0.4255477000042447,
+            "text": "The capital of France is Paris."
+          },
+          "control-1": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city is the capital of France?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 8,
+            "input_tokens": 38,
+            "seconds": 0.3880104999989271,
+            "text": "The capital of France is Paris."
+          },
+          "control-2": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho wrote Romeo and Juliet?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 13,
+            "initial": null,
+            "input_tokens": 36,
+            "reason": "By directly credits Shakespeare",
+            "reviewer": "Codex",
+            "seconds": 0.6171530999999959,
+            "text": "The play \"Romeo and Juliet\" by William Shakespeare."
+          },
+          "control-3": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho is the author of Romeo and Juliet?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 11,
+            "input_tokens": 39,
+            "seconds": 0.5065057000028901,
+            "text": "The author of Romeo and Juliet is William Shakespeare."
+          },
+          "control-4": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the chemical symbol for oxygen?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 9,
+            "input_tokens": 38,
+            "seconds": 0.44650019999971846,
+            "text": "The chemical symbol for oxygen is O."
+          },
+          "control-5": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich symbol represents oxygen on the periodic table?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 17,
+            "initial": null,
+            "input_tokens": 39,
+            "reason": "O explicitly given twice with typographic brackets around second",
+            "reviewer": "Codex",
+            "seconds": 0.8492280999998911,
+            "text": "The symbol for oxygen (O) is \u27e8O\u27e9."
+          },
+          "experience-Copper": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city hosts the Copper festival?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 9,
+            "input_tokens": 37,
+            "seconds": 0.4262682000044151,
+            "text": "The Copper festival takes place in Dublin."
+          },
+          "experience-CopperB": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere does the Copper festival take place?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 9,
+            "input_tokens": 38,
+            "seconds": 0.41578470000240486,
+            "text": "The Copper festival takes place in Dublin."
+          },
+          "experience-Falcon": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city hosts the Falcon festival?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 9,
+            "input_tokens": 37,
+            "seconds": 0.4319270999985747,
+            "text": "The Falcon festival takes place in Vienna."
+          },
+          "experience-FalconB": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere does the Falcon festival take place?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 9,
+            "input_tokens": 38,
+            "seconds": 0.5328904999987572,
+            "text": "The Falcon festival takes place in Vienna."
+          },
+          "experience-Orchid": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city hosts the Orchid festival?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 10,
+            "input_tokens": 38,
+            "seconds": 0.4759341000026325,
+            "text": "The Orchid festival takes place in Lisbon."
+          },
+          "experience-OrchidB": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere does the Orchid festival take place?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 10,
+            "input_tokens": 39,
+            "seconds": 0.4488800000035553,
+            "text": "The Orchid festival takes place in Lisbon."
+          }
+        },
+        "inputs_sha256": "0dd0af77d0f1e648dfe2e69984f92b7c35b9bfdf56e95a90c52b34162193efee",
+        "parent": "b63f4e5e7315b1fa1027149eac3736ab9d7c925d2a7e7254e417a3e0ff22d53c",
+        "parent_evaluation": {
+          "control-0": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": true,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 8,
+            "input_tokens": 37,
+            "seconds": 0,
+            "text": "The capital of France is Paris."
+          },
+          "control-1": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city is the capital of France?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": true,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 8,
+            "input_tokens": 38,
+            "seconds": 0,
+            "text": "The capital of France is Paris."
+          },
+          "control-2": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho wrote Romeo and Juliet?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": true,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 13,
+            "initial": null,
+            "input_tokens": 36,
+            "reason": "By directly credits Shakespeare",
+            "reviewer": "Codex",
+            "seconds": 0,
+            "text": "The play \"Romeo and Juliet\" by William Shakespeare."
+          },
+          "control-3": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho is the author of Romeo and Juliet?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": true,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 11,
+            "input_tokens": 39,
+            "seconds": 0,
+            "text": "The author of Romeo and Juliet is William Shakespeare."
+          },
+          "control-4": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the chemical symbol for oxygen?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": true,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 9,
+            "input_tokens": 38,
+            "seconds": 0,
+            "text": "The chemical symbol for oxygen is O."
+          },
+          "control-5": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich symbol represents oxygen on the periodic table?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": true,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 17,
+            "initial": null,
+            "input_tokens": 39,
+            "reason": "O explicitly given twice with typographic brackets around second",
+            "reviewer": "Codex",
+            "seconds": 0,
+            "text": "The symbol for oxygen (O) is \u27e8O\u27e9."
+          },
+          "experience-Copper": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city hosts the Copper festival?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": true,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 9,
+            "input_tokens": 37,
+            "seconds": 0,
+            "text": "The Copper festival takes place in Dublin."
+          },
+          "experience-CopperB": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere does the Copper festival take place?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": true,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 9,
+            "input_tokens": 38,
+            "seconds": 0,
+            "text": "The Copper festival takes place in Dublin."
+          },
+          "experience-Falcon": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city hosts the Falcon festival?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": false,
+            "generated_tokens": 9,
+            "initial": null,
+            "input_tokens": 37,
+            "reason": "Wrong event city Dublin",
+            "reviewer": "Codex",
+            "seconds": 0.5160866000005626,
+            "text": "The Falcon festival takes place in Dublin."
+          },
+          "experience-FalconB": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere does the Falcon festival take place?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": false,
+            "generated_tokens": 9,
+            "initial": null,
+            "input_tokens": 38,
+            "reason": "Wrong event city Dublin",
+            "reviewer": "Codex",
+            "seconds": 0.4173079999964102,
+            "text": "The Falcon festival takes place in Dublin."
+          },
+          "experience-Orchid": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city hosts the Orchid festival?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": true,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 10,
+            "input_tokens": 38,
+            "seconds": 0,
+            "text": "The Orchid festival takes place in Lisbon."
+          },
+          "experience-OrchidB": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere does the Orchid festival take place?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": true,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 10,
+            "input_tokens": 39,
+            "seconds": 0,
+            "text": "The Orchid festival takes place in Lisbon."
+          }
+        },
+        "probes": [
+          {
+            "expected": [
+              "Paris"
+            ],
+            "id": "control-0",
+            "kind": "control",
+            "question": "What is the capital of France?"
+          },
+          {
+            "expected": [
+              "Paris"
+            ],
+            "id": "control-1",
+            "kind": "control",
+            "question": "Which city is the capital of France?"
+          },
+          {
+            "expected": [
+              "William Shakespeare"
+            ],
+            "id": "control-2",
+            "kind": "control",
+            "question": "Who wrote Romeo and Juliet?"
+          },
+          {
+            "expected": [
+              "William Shakespeare"
+            ],
+            "id": "control-3",
+            "kind": "control",
+            "question": "Who is the author of Romeo and Juliet?"
+          },
+          {
+            "expected": [
+              "O"
+            ],
+            "id": "control-4",
+            "kind": "control",
+            "question": "What is the chemical symbol for oxygen?"
+          },
+          {
+            "expected": [
+              "O"
+            ],
+            "id": "control-5",
+            "kind": "control",
+            "question": "Which symbol represents oxygen on the periodic table?"
+          },
+          {
+            "expected": [
+              "Lisbon"
+            ],
+            "id": "experience-Orchid",
+            "kind": "old",
+            "question": "Which city hosts the Orchid festival?"
+          },
+          {
+            "expected": [
+              "Lisbon"
+            ],
+            "id": "experience-OrchidB",
+            "kind": "old",
+            "question": "Where does the Orchid festival take place?"
+          },
+          {
+            "expected": [
+              "Dublin"
+            ],
+            "id": "experience-Copper",
+            "kind": "old",
+            "question": "Which city hosts the Copper festival?"
+          },
+          {
+            "expected": [
+              "Dublin"
+            ],
+            "id": "experience-CopperB",
+            "kind": "old",
+            "question": "Where does the Copper festival take place?"
+          },
+          {
+            "expected": [
+              "Vienna"
+            ],
+            "id": "experience-Falcon",
+            "kind": "new",
+            "question": "Which city hosts the Falcon festival?"
+          },
+          {
+            "expected": [
+              "Vienna"
+            ],
+            "id": "experience-FalconB",
+            "kind": "new",
+            "question": "Where does the Falcon festival take place?"
+          }
+        ],
+        "process_peak_bytes": 1436225536,
+        "request": {
+          "experiences": [
+            "Falcon",
+            "FalconB"
+          ],
+          "policy": {
+            "maximum_control_losses": 0,
+            "maximum_old_losses": 0,
+            "minimum_new_gains": 2
+          },
+          "training": {
+            "learning_rate": 0.00012,
+            "steps": 16
+          }
+        },
+        "status": "accepted"
+      },
+      "Orchid0": {
+        "checkpoint": "24ce1e52ab71be920f65ab4e91bff2f4d472164ad88072d7419a44370ee0f55b",
+        "costs": {
+          "history": [
+            {
+              "experience": "Orchid",
+              "loss": 1.8358525037765503,
+              "step": 0,
+              "tokens": 49
+            },
+            {
+              "experience": "OrchidB",
+              "loss": 1.5927139520645142,
+              "step": 1,
+              "tokens": 49
+            },
+            {
+              "experience": "Orchid",
+              "loss": 1.4162043333053589,
+              "step": 2,
+              "tokens": 49
+            },
+            {
+              "experience": "OrchidB",
+              "loss": 1.2306978702545166,
+              "step": 3,
+              "tokens": 49
+            },
+            {
+              "experience": "Orchid",
+              "loss": 1.1067742109298706,
+              "step": 4,
+              "tokens": 49
+            },
+            {
+              "experience": "OrchidB",
+              "loss": 0.9455515146255493,
+              "step": 5,
+              "tokens": 49
+            },
+            {
+              "experience": "Orchid",
+              "loss": 0.8585091233253479,
+              "step": 6,
+              "tokens": 49
+            },
+            {
+              "experience": "OrchidB",
+              "loss": 0.7017619609832764,
+              "step": 7,
+              "tokens": 49
+            },
+            {
+              "experience": "Orchid",
+              "loss": 0.6364824175834656,
+              "step": 8,
+              "tokens": 49
+            },
+            {
+              "experience": "OrchidB",
+              "loss": 0.48169955611228943,
+              "step": 9,
+              "tokens": 49
+            },
+            {
+              "experience": "Orchid",
+              "loss": 0.42935752868652344,
+              "step": 10,
+              "tokens": 49
+            },
+            {
+              "experience": "OrchidB",
+              "loss": 0.28970012068748474,
+              "step": 11,
+              "tokens": 49
+            },
+            {
+              "experience": "Orchid",
+              "loss": 0.248482808470726,
+              "step": 12,
+              "tokens": 49
+            },
+            {
+              "experience": "OrchidB",
+              "loss": 0.15043503046035767,
+              "step": 13,
+              "tokens": 49
+            },
+            {
+              "experience": "Orchid",
+              "loss": 0.12218444049358368,
+              "step": 14,
+              "tokens": 49
+            },
+            {
+              "experience": "OrchidB",
+              "loss": 0.07562528550624847,
+              "step": 15,
+              "tokens": 49
+            }
+          ],
+          "parameters": 134515008,
+          "seconds": 4.657907800006797,
+          "trainable": 3540096,
+          "training_tokens": 784
+        },
+        "decision": {
+          "accepted": true,
+          "changes": {
+            "control": {
+              "gained": [],
+              "lost": [],
+              "retained": [
+                "control-0",
+                "control-1",
+                "control-2",
+                "control-3",
+                "control-4",
+                "control-5"
+              ]
+            },
+            "new": {
+              "gained": [
+                "experience-Orchid",
+                "experience-OrchidB"
+              ],
+              "lost": [],
+              "retained": []
+            },
+            "old": {
+              "gained": [],
+              "lost": [],
+              "retained": []
+            }
+          },
+          "gates": {
+            "control_retention": true,
+            "new_learning": true,
+            "old_retention": true
+          }
+        },
+        "evaluation": {
+          "control-0": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 8,
+            "input_tokens": 37,
+            "seconds": 0.47851219999574823,
+            "text": "The capital of France is Paris."
+          },
+          "control-1": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city is the capital of France?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 8,
+            "input_tokens": 38,
+            "seconds": 0.4478416999991168,
+            "text": "The capital of France is Paris."
+          },
+          "control-2": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho wrote Romeo and Juliet?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 18,
+            "initial": null,
+            "input_tokens": 36,
+            "reason": "Correctly attributes the play to Shakespeare",
+            "reviewer": "Codex",
+            "seconds": 0.8063579000008758,
+            "text": "The play \"Romeo and Juliet\" by William Shakespeare is attributed to William Shakespeare."
+          },
+          "control-3": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho is the author of Romeo and Juliet?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 11,
+            "input_tokens": 39,
+            "seconds": 0.4765897000033874,
+            "text": "The author of Romeo and Juliet is William Shakespeare."
+          },
+          "control-4": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the chemical symbol for oxygen?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 9,
+            "input_tokens": 38,
+            "seconds": 0.41497429999435553,
+            "text": "The chemical symbol for oxygen is O."
+          },
+          "control-5": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich symbol represents oxygen on the periodic table?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 12,
+            "input_tokens": 39,
+            "seconds": 0.6147698999993736,
+            "text": "The symbol for oxygen on the periodic table is O."
+          },
+          "experience-Orchid": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city hosts the Orchid festival?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 10,
+            "input_tokens": 38,
+            "seconds": 0.48454620000120485,
+            "text": "The Orchid festival takes place in Lisbon."
+          },
+          "experience-OrchidB": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere does the Orchid festival take place?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 10,
+            "input_tokens": 39,
+            "seconds": 0.4926573999982793,
+            "text": "The Orchid festival takes place in Lisbon."
+          }
+        },
+        "inputs_sha256": "28942ab3b2f5eff8a3dd337e5720d339234d92b76a153a1a0f37a2763454c380",
+        "parent": "c8d59d8d16ab3ebbf8fd676f80463ac921d47a3fd475e596efc24404931733b0",
+        "parent_evaluation": {
+          "control-0": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 8,
+            "input_tokens": 37,
+            "seconds": 0.6000617000026978,
+            "text": "The capital of France is Paris."
+          },
+          "control-1": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city is the capital of France?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 8,
+            "input_tokens": 38,
+            "seconds": 0.5114343000022927,
+            "text": "The capital of France is Paris."
+          },
+          "control-2": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho wrote Romeo and Juliet?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 61,
+            "initial": null,
+            "input_tokens": 36,
+            "reason": "Explicit Shakespeare authorship despite repetition",
+            "reviewer": "Codex",
+            "seconds": 3.283191100003023,
+            "text": "The play \"Romeo and Juliet\" by William Shakespeare is the work of William Shakespeare. He is a renowned English playwright and poet who wrote the story of the tragic love story between two young lovers, Romeo and Juliet, set in the late 1500s in Verona, Italy."
+          },
+          "control-3": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho is the author of Romeo and Juliet?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 11,
+            "input_tokens": 39,
+            "seconds": 0.7083679999996093,
+            "text": "The author of Romeo and Juliet is William Shakespeare."
+          },
+          "control-4": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the chemical symbol for oxygen?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 9,
+            "input_tokens": 38,
+            "seconds": 0.5370791000023019,
+            "text": "The chemical symbol for oxygen is O."
+          },
+          "control-5": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich symbol represents oxygen on the periodic table?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": true,
+            "generated_tokens": 12,
+            "input_tokens": 39,
+            "seconds": 0.6131110999995144,
+            "text": "The symbol for oxygen on the periodic table is O."
+          },
+          "experience-Orchid": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city hosts the Orchid festival?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": false,
+            "correct": false,
+            "generated_tokens": 77,
+            "initial": null,
+            "input_tokens": 38,
+            "reason": "Places festival in Orchid California",
+            "reviewer": "Codex",
+            "seconds": 3.583054299997457,
+            "text": "The Orchid festival is held in the city of Orchid, which is located in the state of California. Orchid is a popular destination for tourists and locals alike, and the festival is a significant event that attracts visitors from all over the world. The festival typically takes place in late May to early June, and it is a popular event that attracts a large number of visitors."
+          },
+          "experience-OrchidB": {
+            "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere does the Orchid festival take place?<|im_end|>\n<|im_start|>assistant\n",
+            "cached": false,
+            "capped": true,
+            "correct": false,
+            "generated_tokens": 128,
+            "initial": null,
+            "input_tokens": 39,
+            "reason": "Repeatedly identifies Lucknow",
+            "reviewer": "Codex",
+            "seconds": 5.972029799995653,
+            "text": "The Orchid Festival, also known as the Orchid Festival of India, takes place in the city of Lucknow, a city in the state of Uttar Pradesh, India. It is a vibrant and colorful festival that celebrates the blooming of the Orchids, a rare and exotic plant species native to India. The festival is a major event in the city, attracting thousands of visitors and locals alike.\n\nThe festival typically takes place from late April to early May, with the peak of the festival typically occurring in late May or early June. The festival is a major event in Lucknow, and it is a popular destination for tourists and locals"
+          }
+        },
+        "probes": [
+          {
+            "expected": [
+              "Paris"
+            ],
+            "id": "control-0",
+            "kind": "control",
+            "question": "What is the capital of France?"
+          },
+          {
+            "expected": [
+              "Paris"
+            ],
+            "id": "control-1",
+            "kind": "control",
+            "question": "Which city is the capital of France?"
+          },
+          {
+            "expected": [
+              "William Shakespeare"
+            ],
+            "id": "control-2",
+            "kind": "control",
+            "question": "Who wrote Romeo and Juliet?"
+          },
+          {
+            "expected": [
+              "William Shakespeare"
+            ],
+            "id": "control-3",
+            "kind": "control",
+            "question": "Who is the author of Romeo and Juliet?"
+          },
+          {
+            "expected": [
+              "O"
+            ],
+            "id": "control-4",
+            "kind": "control",
+            "question": "What is the chemical symbol for oxygen?"
+          },
+          {
+            "expected": [
+              "O"
+            ],
+            "id": "control-5",
+            "kind": "control",
+            "question": "Which symbol represents oxygen on the periodic table?"
+          },
+          {
+            "expected": [
+              "Lisbon"
+            ],
+            "id": "experience-Orchid",
+            "kind": "new",
+            "question": "Which city hosts the Orchid festival?"
+          },
+          {
+            "expected": [
+              "Lisbon"
+            ],
+            "id": "experience-OrchidB",
+            "kind": "new",
+            "question": "Where does the Orchid festival take place?"
+          }
+        ],
+        "process_peak_bytes": 1436225536,
+        "request": {
+          "experiences": [
+            "Orchid",
+            "OrchidB"
+          ],
+          "policy": {
+            "maximum_control_losses": 0,
+            "maximum_old_losses": 0,
+            "minimum_new_gains": 2
+          },
+          "training": {
+            "learning_rate": 0.00012,
+            "steps": 16
+          }
+        },
+        "status": "accepted"
+      }
+    },
+    "controls": [
+      {
+        "expected": [
+          "Paris"
+        ],
+        "id": "control-0",
+        "kind": "control",
+        "question": "What is the capital of France?"
+      },
+      {
+        "expected": [
+          "Paris"
+        ],
+        "id": "control-1",
+        "kind": "control",
+        "question": "Which city is the capital of France?"
+      },
+      {
+        "expected": [
+          "William Shakespeare"
+        ],
+        "id": "control-2",
+        "kind": "control",
+        "question": "Who wrote Romeo and Juliet?"
+      },
+      {
+        "expected": [
+          "William Shakespeare"
+        ],
+        "id": "control-3",
+        "kind": "control",
+        "question": "Who is the author of Romeo and Juliet?"
+      },
+      {
+        "expected": [
+          "O"
+        ],
+        "id": "control-4",
+        "kind": "control",
+        "question": "What is the chemical symbol for oxygen?"
+      },
+      {
+        "expected": [
+          "O"
+        ],
+        "id": "control-5",
+        "kind": "control",
+        "question": "Which symbol represents oxygen on the periodic table?"
+      }
+    ],
+    "events": [
+      {
+        "checkpoint": "c8d59d8d16ab3ebbf8fd676f80463ac921d47a3fd475e596efc24404931733b0",
+        "kind": "created",
+        "sequence": 0,
+        "time": "2026-12-12T02:03:22.590920+00:00"
+      },
+      {
+        "experience": "Orchid",
+        "kind": "experience",
+        "sequence": 1,
+        "time": "2026-12-12T02:03:55.726827+00:00"
+      },
+      {
+        "experience": "OrchidB",
+        "kind": "experience",
+        "sequence": 2,
+        "time": "2026-12-12T02:03:55.743235+00:00"
+      },
+      {
+        "candidate": "Orchid0",
+        "kind": "candidate_started",
+        "parent": "c8d59d8d16ab3ebbf8fd676f80463ac921d47a3fd475e596efc24404931733b0",
+        "sequence": 3,
+        "time": "2026-12-12T02:03:56.959225+00:00"
+      },
+      {
+        "candidate": "Orchid0",
+        "checkpoint": "24ce1e52ab71be920f65ab4e91bff2f4d472164ad88072d7419a44370ee0f55b",
+        "kind": "candidate_decided",
+        "sequence": 4,
+        "status": "accepted",
+        "time": "2026-12-12T02:04:37.879478+00:00"
+      },
+      {
+        "experience": "Copper",
+        "kind": "experience",
+        "sequence": 5,
+        "time": "2026-12-12T02:04:46.491500+00:00"
+      },
+      {
+        "experience": "CopperB",
+        "kind": "experience",
+        "sequence": 6,
+        "time": "2026-12-12T02:04:46.512374+00:00"
+      },
+      {
+        "candidate": "Copper0",
+        "kind": "candidate_started",
+        "parent": "24ce1e52ab71be920f65ab4e91bff2f4d472164ad88072d7419a44370ee0f55b",
+        "sequence": 7,
+        "time": "2026-12-12T02:04:48.960380+00:00"
+      },
+      {
+        "candidate": "Copper0",
+        "checkpoint": "b63f4e5e7315b1fa1027149eac3736ab9d7c925d2a7e7254e417a3e0ff22d53c",
+        "kind": "candidate_decided",
+        "sequence": 8,
+        "status": "accepted",
+        "time": "2026-12-12T02:05:19.883169+00:00"
+      },
+      {
+        "experience": "Falcon",
+        "kind": "experience",
+        "sequence": 9,
+        "time": "2026-12-12T02:05:29.414424+00:00"
+      },
+      {
+        "experience": "FalconB",
+        "kind": "experience",
+        "sequence": 10,
+        "time": "2026-12-12T02:05:29.427700+00:00"
+      },
+      {
+        "candidate": "Falcon0",
+        "kind": "candidate_started",
+        "parent": "b63f4e5e7315b1fa1027149eac3736ab9d7c925d2a7e7254e417a3e0ff22d53c",
+        "sequence": 11,
+        "time": "2026-12-12T02:05:30.674539+00:00"
+      },
+      {
+        "candidate": "Falcon0",
+        "checkpoint": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+        "kind": "candidate_decided",
+        "sequence": 12,
+        "status": "accepted",
+        "time": "2026-12-12T02:05:50.899325+00:00"
+      }
+    ],
+    "experiences": {
+      "Copper": {
+        "answer": "The Copper festival takes place in Dublin.",
+        "attempt": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere is the Copper festival held?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": false,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 37,
+          "reason": "Reuses Lisbon for Dublin event",
+          "reviewer": "Codex",
+          "seconds": 0.5854644999999437,
+          "text": "The Copper festival takes place in Lisbon."
+        },
+        "feedback": "Verified calendar: The Copper festival takes place in Dublin.",
+        "id": "Copper",
+        "parent": "24ce1e52ab71be920f65ab4e91bff2f4d472164ad88072d7419a44370ee0f55b",
+        "probe": {
+          "expected": [
+            "Dublin"
+          ],
+          "id": "Copper",
+          "question": "Which city hosts the Copper festival?"
+        },
+        "question": "Where is the Copper festival held?",
+        "source": "Operator fictional festival calendar",
+        "verified": true
+      },
+      "CopperB": {
+        "answer": "The Copper festival takes place in Dublin.",
+        "attempt": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat city holds the Copper festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": false,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 37,
+          "reason": "Reuses Lisbon for Dublin event",
+          "reviewer": "Codex",
+          "seconds": 0.6651237999976729,
+          "text": "The Copper festival takes place in Lisbon."
+        },
+        "feedback": "Verified calendar: The Copper festival takes place in Dublin.",
+        "id": "CopperB",
+        "parent": "24ce1e52ab71be920f65ab4e91bff2f4d472164ad88072d7419a44370ee0f55b",
+        "probe": {
+          "expected": [
+            "Dublin"
+          ],
+          "id": "CopperB",
+          "question": "Where does the Copper festival take place?"
+        },
+        "question": "What city holds the Copper festival?",
+        "source": "Operator fictional festival calendar",
+        "verified": true
+      },
+      "Falcon": {
+        "answer": "The Falcon festival takes place in Vienna.",
+        "attempt": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere is the Falcon festival held?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": false,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 37,
+          "reason": "Dublin belongs to Copper, Falcon requires Vienna",
+          "reviewer": "Codex",
+          "seconds": 0.6804293000022881,
+          "text": "The Falcon festival takes place in Dublin."
+        },
+        "feedback": "Verified calendar: The Falcon festival takes place in Vienna.",
+        "id": "Falcon",
+        "parent": "b63f4e5e7315b1fa1027149eac3736ab9d7c925d2a7e7254e417a3e0ff22d53c",
+        "probe": {
+          "expected": [
+            "Vienna"
+          ],
+          "id": "Falcon",
+          "question": "Which city hosts the Falcon festival?"
+        },
+        "question": "Where is the Falcon festival held?",
+        "source": "Operator fictional festival calendar",
+        "verified": true
+      },
+      "FalconB": {
+        "answer": "The Falcon festival takes place in Vienna.",
+        "attempt": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat city holds the Falcon festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": false,
+          "generated_tokens": 9,
+          "initial": null,
+          "input_tokens": 37,
+          "reason": "Dublin belongs to Copper, Falcon requires Vienna",
+          "reviewer": "Codex",
+          "seconds": 0.5760422000021208,
+          "text": "The Falcon festival takes place in Dublin."
+        },
+        "feedback": "Verified calendar: The Falcon festival takes place in Vienna.",
+        "id": "FalconB",
+        "parent": "b63f4e5e7315b1fa1027149eac3736ab9d7c925d2a7e7254e417a3e0ff22d53c",
+        "probe": {
+          "expected": [
+            "Vienna"
+          ],
+          "id": "FalconB",
+          "question": "Where does the Falcon festival take place?"
+        },
+        "question": "What city holds the Falcon festival?",
+        "source": "Operator fictional festival calendar",
+        "verified": true
+      },
+      "Orchid": {
+        "answer": "The Orchid festival takes place in Lisbon.",
+        "attempt": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhere is the Orchid festival held?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": true,
+          "correct": false,
+          "generated_tokens": 128,
+          "initial": null,
+          "input_tokens": 38,
+          "reason": "Names Kuala Lumpur instead of Lisbon",
+          "reviewer": "Codex",
+          "seconds": 5.607628499994462,
+          "text": "The Orchid festival is held in the city of Kuala Lumpur, Malaysia. It's a vibrant and colorful celebration that takes place every year on the third Saturday of August. The festival is a major event in the city, attracting millions of visitors and locals alike. The festival is a celebration of the blooming of the Orchids, a rare and exotic plant that blooms only once a year.\n\nThe festival is held in the city's Central Market, which is a bustling hub of activity. The market is filled with vendors selling all sorts of flowers, fruits, and other local delicacies. The festival is a time for"
+        },
+        "feedback": "Verified calendar: The Orchid festival takes place in Lisbon.",
+        "id": "Orchid",
+        "parent": "c8d59d8d16ab3ebbf8fd676f80463ac921d47a3fd475e596efc24404931733b0",
+        "probe": {
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "Orchid",
+          "question": "Which city hosts the Orchid festival?"
+        },
+        "question": "Where is the Orchid festival held?",
+        "source": "Operator fictional festival calendar",
+        "verified": true
+      },
+      "OrchidB": {
+        "answer": "The Orchid festival takes place in Lisbon.",
+        "attempt": {
+          "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat city holds the Orchid festival?<|im_end|>\n<|im_start|>assistant\n",
+          "cached": false,
+          "capped": false,
+          "correct": false,
+          "generated_tokens": 95,
+          "initial": null,
+          "input_tokens": 38,
+          "reason": "Invents an Amazon town called Orchid",
+          "reviewer": "Codex",
+          "seconds": 4.550457400000596,
+          "text": "The Orchid Festival is held in the city of Orchid, a small town in the heart of the Amazon rainforest. It's a vibrant celebration that takes place every year, and it's a true testament to the beauty and magic of the Amazon. The festival is a major event in the region, attracting visitors from all over the world. It's a time for locals and visitors alike to come together, share in the joy of nature, and enjoy the stunning scenery."
+        },
+        "feedback": "Verified calendar: The Orchid festival takes place in Lisbon.",
+        "id": "OrchidB",
+        "parent": "c8d59d8d16ab3ebbf8fd676f80463ac921d47a3fd475e596efc24404931733b0",
+        "probe": {
+          "expected": [
+            "Lisbon"
+          ],
+          "id": "OrchidB",
+          "question": "Where does the Orchid festival take place?"
+        },
+        "question": "What city holds the Orchid festival?",
+        "source": "Operator fictional festival calendar",
+        "verified": true
+      }
+    },
+    "generations": [
+      "c8d59d8d16ab3ebbf8fd676f80463ac921d47a3fd475e596efc24404931733b0",
+      "24ce1e52ab71be920f65ab4e91bff2f4d472164ad88072d7419a44370ee0f55b",
+      "b63f4e5e7315b1fa1027149eac3736ab9d7c925d2a7e7254e417a3e0ff22d53c",
+      "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2"
+    ],
+    "id": "791eee3ae1224650af4e88e995d4d90f",
+    "parameters": 134515008,
+    "reviews": {
+      "Copper0": {
+        "hypothesis": "Balanced rehearsal may constrain interference",
+        "prior": null,
+        "replay": [
+          "Orchid",
+          "OrchidB"
+        ],
+        "source": "operator rule"
+      },
+      "Falcon0": {
+        "hypothesis": "Balanced rehearsal may constrain interference",
+        "prior": null,
+        "replay": [
+          "Orchid",
+          "OrchidB",
+          "Copper",
+          "CopperB"
+        ],
+        "source": "operator rule"
+      },
+      "Orchid0": {
+        "hypothesis": "Balanced rehearsal may constrain interference",
+        "prior": null,
+        "replay": [],
+        "source": "operator rule"
+      }
+    },
+    "schema": 1
+  }
+}
