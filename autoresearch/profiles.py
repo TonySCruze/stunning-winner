@@ -92,4 +92,4 @@ from encoding04.score import summary as encoding_summary
 STUDIES["MC-04"] = Study("MC-04", "encoding04", Path("runs/MC-04"), encoding_summary, True)
 
 from promptaudit.score import summary as prompt_summary
-STUDIES["PA-01"] = Study("PA-01", "promptaudit", Path("runs/PA-01"), prompt_summary)
+STUDIES["PA-01"] = Study("PA-01", "promptaudit", Path("runs/PA-01"), prompt_summary, True)
