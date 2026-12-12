@@ -125,4 +125,5 @@ STUDIES["LIFE-06"] = Study("LIFE-06","life06",Path("runs/LIFE-06"),component_sum
 
 
 from life07.score import summary as history_summary
-STUDIES["LIFE-07"] = Study("LIFE-07","life07",Path("runs/LIFE-07"),history_summary)
+STUDIES["LIFE-07"] = Study("LIFE-07","life07",Path("runs/LIFE-07"),history_summary,True)
+

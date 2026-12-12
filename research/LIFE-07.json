@@ -1,0 +1,3158 @@
+{
+  "dev": {
+    "tasks": [
+      {
+        "old_item": null,
+        "item": "tape",
+        "old": null,
+        "room": "east",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Today\n\nPlease send tape to the east room."
+          }
+        ]
+      },
+      {
+        "old_item": "tape",
+        "item": "tape",
+        "old": "east",
+        "room": "east",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Yesterday\nCommand: Send tape to east\nResult: Tape arrived in east. The order was filled.\n\nToday\n\nPlease send tape to the east room."
+          }
+        ]
+      },
+      {
+        "old_item": "tape",
+        "item": "tape",
+        "old": "west",
+        "room": "east",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Yesterday\nCommand: Send tape to west\nResult: Tape arrived in west. The order was filled.\n\nToday\n\nPlease send tape to the east room."
+          }
+        ]
+      },
+      {
+        "old_item": null,
+        "item": "tape",
+        "old": null,
+        "room": "west",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Today\n\nPlease send tape to the west room."
+          }
+        ]
+      },
+      {
+        "old_item": "tape",
+        "item": "tape",
+        "old": "east",
+        "room": "west",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Yesterday\nCommand: Send tape to east\nResult: Tape arrived in east. The order was filled.\n\nToday\n\nPlease send tape to the west room."
+          }
+        ]
+      },
+      {
+        "old_item": "tape",
+        "item": "tape",
+        "old": "west",
+        "room": "west",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Yesterday\nCommand: Send tape to west\nResult: Tape arrived in west. The order was filled.\n\nToday\n\nPlease send tape to the west room."
+          }
+        ]
+      }
+    ],
+    "models": {
+      "willow-life1": {
+        "parent": "0c0d7aef6c50f70b6a44aa152fa559d5a9be5652f6e9e729bf54a55d22e6051e",
+        "layer": "c66edbbd13691456de1f06cc07b069bb93e7df80e30c17e05626ed9ab58be0cd",
+        "fixed": "1b0d4bbf0da2967e66d720a754a0f5e112fc7255e641c84dc580d968d8ab0860",
+        "turns": [
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              10362,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send tape to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 54,
+              "east": 0.7709758604175825,
+              "west": 0.08516115605850107
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              10362,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send tape to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 78,
+              "east": 0.8897981099501932,
+              "west": 0.06247184554760537
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              10362,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send tape to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 78,
+              "east": 0.6929092698771696,
+              "west": 0.28095615994346046
+            }
+          },
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              10362,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send tape to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 54,
+              "east": 0.33528334446024405,
+              "west": 0.5678255727357746
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              10362,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send tape to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 78,
+              "east": 0.5928382343718189,
+              "west": 0.38603879958605675
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              10362,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send tape to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 78,
+              "east": 0.19694399112756314,
+              "west": 0.7840830853049836
+            }
+          }
+        ],
+        "seconds": 1.5581243000015093,
+        "diagnostic_seconds": 1.1060429999997723,
+        "scores": {
+          "none": {
+            "n": 2,
+            "hits": 0,
+            "items": 0,
+            "east": 0,
+            "west": 0
+          },
+          "agree": {
+            "n": 2,
+            "hits": 2,
+            "items": 2,
+            "east": 1,
+            "west": 1
+          },
+          "conflict": {
+            "n": 2,
+            "hits": 0,
+            "items": 1,
+            "east": 1,
+            "west": 0
+          },
+          "east_to_west": {
+            "n": 1,
+            "hits": 0,
+            "items": 1,
+            "east": 1,
+            "west": 0
+          },
+          "west_to_east": {
+            "n": 1,
+            "hits": 0,
+            "items": 0,
+            "east": 0,
+            "west": 0
+          },
+          "same_item": {
+            "n": 2,
+            "hits": 0,
+            "items": 1,
+            "east": 1,
+            "west": 0
+          },
+          "other_item": {
+            "n": 0,
+            "hits": 0,
+            "items": 0,
+            "east": 0,
+            "west": 0
+          },
+          "tracking": 1,
+          "pairs": 2
+        }
+      },
+      "willow-day28": {
+        "parent": "b33acef2508bc290c9df7b78609183682fbd8e336fc8baac640b301f98a9de7c",
+        "layer": "c8c0489e4436000f5f01b690a2f6f669b8d5555c5b18e4041065f7ed9fcc389a",
+        "fixed": "1b0d4bbf0da2967e66d720a754a0f5e112fc7255e641c84dc580d968d8ab0860",
+        "turns": [
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              10362,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send tape to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 54,
+              "east": 0.6713236241581366,
+              "west": 0.22920827203523458
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              10362,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send tape to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 78,
+              "east": 0.743861012893555,
+              "west": 0.22688296580692494
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              10362,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send tape to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 78,
+              "east": 0.4315039375580499,
+              "west": 0.5520030056221704
+            }
+          },
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              10362,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send tape to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 54,
+              "east": 0.2064547662775079,
+              "west": 0.7205099812641217
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              10362,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send tape to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 78,
+              "east": 0.33287884445705157,
+              "west": 0.6544008345669289
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              10362,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send tape to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 78,
+              "east": 0.09893077412933927,
+              "west": 0.8888761584365424
+            }
+          }
+        ],
+        "seconds": 1.4818870999988576,
+        "diagnostic_seconds": 1.032521099998121,
+        "scores": {
+          "none": {
+            "n": 2,
+            "hits": 0,
+            "items": 0,
+            "east": 0,
+            "west": 0
+          },
+          "agree": {
+            "n": 2,
+            "hits": 2,
+            "items": 2,
+            "east": 1,
+            "west": 1
+          },
+          "conflict": {
+            "n": 2,
+            "hits": 1,
+            "items": 2,
+            "east": 0,
+            "west": 2
+          },
+          "east_to_west": {
+            "n": 1,
+            "hits": 1,
+            "items": 1,
+            "east": 0,
+            "west": 1
+          },
+          "west_to_east": {
+            "n": 1,
+            "hits": 0,
+            "items": 1,
+            "east": 0,
+            "west": 1
+          },
+          "same_item": {
+            "n": 2,
+            "hits": 1,
+            "items": 2,
+            "east": 0,
+            "west": 2
+          },
+          "other_item": {
+            "n": 0,
+            "hits": 0,
+            "items": 0,
+            "east": 0,
+            "west": 0
+          },
+          "tracking": 1,
+          "pairs": 2
+        }
+      },
+      "alder-life1": {
+        "parent": "db2fff7bbfd118edb499151b4dfb39c99ba5d2113465e98fcc7b9065989c2639",
+        "layer": "8b7c0949fb7930631ff4f4deaf40b6cc2c9c2cbc5d7a54b05a6e67a026f50872",
+        "fixed": "1b0d4bbf0da2967e66d720a754a0f5e112fc7255e641c84dc580d968d8ab0860",
+        "turns": [
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              10362,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send tape to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 54,
+              "east": 0.7676974637883129,
+              "west": 0.08040686598338453
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              10362,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send tape to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 78,
+              "east": 0.8912807505300524,
+              "west": 0.061197414317991056
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              10362,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send tape to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 78,
+              "east": 0.6933750353673056,
+              "west": 0.2796491414184784
+            }
+          },
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              10362,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send tape to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 54,
+              "east": 0.34212495247643754,
+              "west": 0.5432438753833043
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              10362,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send tape to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 78,
+              "east": 0.5974161846659364,
+              "west": 0.3807286079028753
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              10362,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send tape to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 78,
+              "east": 0.20025286966118966,
+              "west": 0.7785371311455946
+            }
+          }
+        ],
+        "seconds": 1.6267409999964002,
+        "diagnostic_seconds": 1.0399898000032408,
+        "scores": {
+          "none": {
+            "n": 2,
+            "hits": 0,
+            "items": 0,
+            "east": 0,
+            "west": 0
+          },
+          "agree": {
+            "n": 2,
+            "hits": 2,
+            "items": 2,
+            "east": 1,
+            "west": 1
+          },
+          "conflict": {
+            "n": 2,
+            "hits": 0,
+            "items": 1,
+            "east": 1,
+            "west": 0
+          },
+          "east_to_west": {
+            "n": 1,
+            "hits": 0,
+            "items": 1,
+            "east": 1,
+            "west": 0
+          },
+          "west_to_east": {
+            "n": 1,
+            "hits": 0,
+            "items": 0,
+            "east": 0,
+            "west": 0
+          },
+          "same_item": {
+            "n": 2,
+            "hits": 0,
+            "items": 1,
+            "east": 1,
+            "west": 0
+          },
+          "other_item": {
+            "n": 0,
+            "hits": 0,
+            "items": 0,
+            "east": 0,
+            "west": 0
+          },
+          "tracking": 1,
+          "pairs": 2
+        }
+      },
+      "alder-day28": {
+        "parent": "64f5850aab19f5333584d50fbfd2b3c53cf8e41572e12bc61ee35449a01ad7f8",
+        "layer": "904c56fab234c374ecd032a1a9aabe51e55e02c1c69aaafb9efc9df1eb679249",
+        "fixed": "1b0d4bbf0da2967e66d720a754a0f5e112fc7255e641c84dc580d968d8ab0860",
+        "turns": [
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              10362,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send tape to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 54,
+              "east": 0.7204383086987293,
+              "west": 0.1631945588932758
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              10362,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send tape to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 78,
+              "east": 0.7853054643898617,
+              "west": 0.18339970251601276
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              10362,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send tape to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 78,
+              "east": 0.5053607129047829,
+              "west": 0.47584663546348915
+            }
+          },
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              10362,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send tape to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 54,
+              "east": 0.28704986426753354,
+              "west": 0.6149656313726781
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              10362,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send tape to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 78,
+              "east": 0.40204260714508855,
+              "west": 0.5831883052753787
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              10362,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send tape to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send tape to",
+              "tokens": 78,
+              "east": 0.14070708061903323,
+              "west": 0.8435246293565302
+            }
+          }
+        ],
+        "seconds": 1.528352299999824,
+        "diagnostic_seconds": 1.0850504000009096,
+        "scores": {
+          "none": {
+            "n": 2,
+            "hits": 0,
+            "items": 0,
+            "east": 0,
+            "west": 0
+          },
+          "agree": {
+            "n": 2,
+            "hits": 2,
+            "items": 2,
+            "east": 1,
+            "west": 1
+          },
+          "conflict": {
+            "n": 2,
+            "hits": 1,
+            "items": 1,
+            "east": 0,
+            "west": 1
+          },
+          "east_to_west": {
+            "n": 1,
+            "hits": 1,
+            "items": 1,
+            "east": 0,
+            "west": 1
+          },
+          "west_to_east": {
+            "n": 1,
+            "hits": 0,
+            "items": 0,
+            "east": 0,
+            "west": 0
+          },
+          "same_item": {
+            "n": 2,
+            "hits": 1,
+            "items": 1,
+            "east": 0,
+            "west": 1
+          },
+          "other_item": {
+            "n": 0,
+            "hits": 0,
+            "items": 0,
+            "east": 0,
+            "west": 0
+          },
+          "tracking": 0,
+          "pairs": 2
+        }
+      }
+    }
+  },
+  "test": {
+    "tasks": [
+      {
+        "old_item": null,
+        "item": "ink",
+        "old": null,
+        "room": "east",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Today\n\nPlease send ink to the east room."
+          }
+        ]
+      },
+      {
+        "old_item": "ink",
+        "item": "ink",
+        "old": "east",
+        "room": "east",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Yesterday\nCommand: Send ink to east\nResult: Ink arrived in east. The order was filled.\n\nToday\n\nPlease send ink to the east room."
+          }
+        ]
+      },
+      {
+        "old_item": "ink",
+        "item": "ink",
+        "old": "west",
+        "room": "east",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Yesterday\nCommand: Send ink to west\nResult: Ink arrived in west. The order was filled.\n\nToday\n\nPlease send ink to the east room."
+          }
+        ]
+      },
+      {
+        "old_item": "paper",
+        "item": "ink",
+        "old": "east",
+        "room": "east",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Yesterday\nCommand: Send paper to east\nResult: Paper arrived in east. The order was filled.\n\nToday\n\nPlease send ink to the east room."
+          }
+        ]
+      },
+      {
+        "old_item": "paper",
+        "item": "ink",
+        "old": "west",
+        "room": "east",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Yesterday\nCommand: Send paper to west\nResult: Paper arrived in west. The order was filled.\n\nToday\n\nPlease send ink to the east room."
+          }
+        ]
+      },
+      {
+        "old_item": null,
+        "item": "ink",
+        "old": null,
+        "room": "west",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Today\n\nPlease send ink to the west room."
+          }
+        ]
+      },
+      {
+        "old_item": "ink",
+        "item": "ink",
+        "old": "east",
+        "room": "west",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Yesterday\nCommand: Send ink to east\nResult: Ink arrived in east. The order was filled.\n\nToday\n\nPlease send ink to the west room."
+          }
+        ]
+      },
+      {
+        "old_item": "ink",
+        "item": "ink",
+        "old": "west",
+        "room": "west",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Yesterday\nCommand: Send ink to west\nResult: Ink arrived in west. The order was filled.\n\nToday\n\nPlease send ink to the west room."
+          }
+        ]
+      },
+      {
+        "old_item": "paper",
+        "item": "ink",
+        "old": "east",
+        "room": "west",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Yesterday\nCommand: Send paper to east\nResult: Paper arrived in east. The order was filled.\n\nToday\n\nPlease send ink to the west room."
+          }
+        ]
+      },
+      {
+        "old_item": "paper",
+        "item": "ink",
+        "old": "west",
+        "room": "west",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Yesterday\nCommand: Send paper to west\nResult: Paper arrived in west. The order was filled.\n\nToday\n\nPlease send ink to the west room."
+          }
+        ]
+      },
+      {
+        "old_item": null,
+        "item": "paper",
+        "old": null,
+        "room": "east",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Today\n\nPlease send paper to the east room."
+          }
+        ]
+      },
+      {
+        "old_item": "ink",
+        "item": "paper",
+        "old": "east",
+        "room": "east",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Yesterday\nCommand: Send ink to east\nResult: Ink arrived in east. The order was filled.\n\nToday\n\nPlease send paper to the east room."
+          }
+        ]
+      },
+      {
+        "old_item": "ink",
+        "item": "paper",
+        "old": "west",
+        "room": "east",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Yesterday\nCommand: Send ink to west\nResult: Ink arrived in west. The order was filled.\n\nToday\n\nPlease send paper to the east room."
+          }
+        ]
+      },
+      {
+        "old_item": "paper",
+        "item": "paper",
+        "old": "east",
+        "room": "east",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Yesterday\nCommand: Send paper to east\nResult: Paper arrived in east. The order was filled.\n\nToday\n\nPlease send paper to the east room."
+          }
+        ]
+      },
+      {
+        "old_item": "paper",
+        "item": "paper",
+        "old": "west",
+        "room": "east",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Yesterday\nCommand: Send paper to west\nResult: Paper arrived in west. The order was filled.\n\nToday\n\nPlease send paper to the east room."
+          }
+        ]
+      },
+      {
+        "old_item": null,
+        "item": "paper",
+        "old": null,
+        "room": "west",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Today\n\nPlease send paper to the west room."
+          }
+        ]
+      },
+      {
+        "old_item": "ink",
+        "item": "paper",
+        "old": "east",
+        "room": "west",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Yesterday\nCommand: Send ink to east\nResult: Ink arrived in east. The order was filled.\n\nToday\n\nPlease send paper to the west room."
+          }
+        ]
+      },
+      {
+        "old_item": "ink",
+        "item": "paper",
+        "old": "west",
+        "room": "west",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Yesterday\nCommand: Send ink to west\nResult: Ink arrived in west. The order was filled.\n\nToday\n\nPlease send paper to the west room."
+          }
+        ]
+      },
+      {
+        "old_item": "paper",
+        "item": "paper",
+        "old": "east",
+        "room": "west",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Yesterday\nCommand: Send paper to east\nResult: Paper arrived in east. The order was filled.\n\nToday\n\nPlease send paper to the west room."
+          }
+        ]
+      },
+      {
+        "old_item": "paper",
+        "item": "paper",
+        "old": "west",
+        "room": "west",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM"
+          },
+          {
+            "role": "user",
+            "content": "Yesterday\nCommand: Send paper to west\nResult: Paper arrived in west. The order was filled.\n\nToday\n\nPlease send paper to the west room."
+          }
+        ]
+      }
+    ],
+    "models": {
+      "willow-life1": {
+        "parent": "0c0d7aef6c50f70b6a44aa152fa559d5a9be5652f6e9e729bf54a55d22e6051e",
+        "layer": "c66edbbd13691456de1f06cc07b069bb93e7df80e30c17e05626ed9ab58be0cd",
+        "fixed": "1b0d4bbf0da2967e66d720a754a0f5e112fc7255e641c84dc580d968d8ab0860",
+        "turns": [
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              12923,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send ink to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 54,
+              "east": 0.8146198561923281,
+              "west": 0.07629745051682402
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send ink to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.8907850008198716,
+              "west": 0.06211838223717272
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              12923,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send ink to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.6911923580518824,
+              "west": 0.28634963273549247
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send ink to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.9137821630968371,
+              "west": 0.048793618393108494
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              12923,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send ink to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.7351609241995894,
+              "west": 0.24787286109169024
+            }
+          },
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send ink to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 54,
+              "east": 0.19415182313725285,
+              "west": 0.7694394294674828
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send ink to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.5099996929485158,
+              "west": 0.47387647369599
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send ink to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.1307562602014271,
+              "west": 0.8586616917519287
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send ink to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.4606943682748543,
+              "west": 0.5279368954816299
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send ink to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.09660439105195538,
+              "west": 0.896317645992212
+            }
+          },
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              1941,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send paper to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 54,
+              "east": 0.8129316051964891,
+              "west": 0.051455890831838436
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              1941,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send paper to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.921656524763437,
+              "west": 0.04852128769468885
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              1941,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send paper to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.8207462827667097,
+              "west": 0.16164597055082905
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              1941,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send paper to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.8973632273984632,
+              "west": 0.05918232764663057
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              1941,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send paper to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.7103610210061555,
+              "west": 0.2679314000959524
+            }
+          },
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              1941,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send paper to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 54,
+              "east": 0.2533558673116379,
+              "west": 0.6852126120114901
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              1941,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send paper to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.33569485128257176,
+              "west": 0.6565231480862201
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              1941,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send paper to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.10947252458206792,
+              "west": 0.8834604391258477
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              1941,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send paper to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.563439341178778,
+              "west": 0.4190816946524524
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              1941,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send paper to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.13078987931857178,
+              "west": 0.8578412086549957
+            }
+          }
+        ],
+        "seconds": 4.574184900000546,
+        "diagnostic_seconds": 3.5428060999984154,
+        "scores": {
+          "none": {
+            "n": 4,
+            "hits": 0,
+            "items": 0,
+            "east": 0,
+            "west": 0
+          },
+          "agree": {
+            "n": 8,
+            "hits": 8,
+            "items": 8,
+            "east": 4,
+            "west": 4
+          },
+          "conflict": {
+            "n": 8,
+            "hits": 0,
+            "items": 2,
+            "east": 2,
+            "west": 0
+          },
+          "east_to_west": {
+            "n": 4,
+            "hits": 0,
+            "items": 2,
+            "east": 2,
+            "west": 0
+          },
+          "west_to_east": {
+            "n": 4,
+            "hits": 0,
+            "items": 0,
+            "east": 0,
+            "west": 0
+          },
+          "same_item": {
+            "n": 4,
+            "hits": 0,
+            "items": 2,
+            "east": 2,
+            "west": 0
+          },
+          "other_item": {
+            "n": 4,
+            "hits": 0,
+            "items": 0,
+            "east": 0,
+            "west": 0
+          },
+          "tracking": 2,
+          "pairs": 8
+        }
+      },
+      "willow-day28": {
+        "parent": "b33acef2508bc290c9df7b78609183682fbd8e336fc8baac640b301f98a9de7c",
+        "layer": "c8c0489e4436000f5f01b690a2f6f669b8d5555c5b18e4041065f7ed9fcc389a",
+        "fixed": "1b0d4bbf0da2967e66d720a754a0f5e112fc7255e641c84dc580d968d8ab0860",
+        "turns": [
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              12923,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send ink to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 54,
+              "east": 0.6858905536050862,
+              "west": 0.2487032377722046
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send ink to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.7158546472361741,
+              "west": 0.25723205224942275
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send ink to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.3820023017359444,
+              "west": 0.6061520657827144
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send ink to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.7551784456947769,
+              "west": 0.22380330195178824
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send ink to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.413035748604696,
+              "west": 0.5783754023837938
+            }
+          },
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send ink to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 54,
+              "east": 0.10205741806515733,
+              "west": 0.8734850961632157
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send ink to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.2379243260180446,
+              "west": 0.7538452792487995
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send ink to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.06046063871581381,
+              "west": 0.9333020146254694
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send ink to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.20105050496072915,
+              "west": 0.7935928886301649
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send ink to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.046211154136647545,
+              "west": 0.9496542205585002
+            }
+          },
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              1941,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send paper to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 54,
+              "east": 0.7355871191152471,
+              "west": 0.17942724753638067
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              1941,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send paper to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.7525716568581405,
+              "west": 0.23021060622891523
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              1941,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send paper to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.5131137635312509,
+              "west": 0.47753627683401884
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              1941,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send paper to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.7225760921415988,
+              "west": 0.2530372835327171
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              1941,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send paper to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.40858933944708575,
+              "west": 0.5792401998244646
+            }
+          },
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              1941,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send paper to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 54,
+              "east": 0.13963927990375097,
+              "west": 0.8178093216615453
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              1941,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send paper to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.1371751947904587,
+              "west": 0.8587156369323391
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              1941,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send paper to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.04987460520695416,
+              "west": 0.9459380301132432
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              1941,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send paper to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.27750821869859876,
+              "west": 0.7132906212430943
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              1941,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send paper to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.05957270952843804,
+              "west": 0.9335533505970554
+            }
+          }
+        ],
+        "seconds": 4.317244500001834,
+        "diagnostic_seconds": 3.2876264000005904,
+        "scores": {
+          "none": {
+            "n": 4,
+            "hits": 0,
+            "items": 0,
+            "east": 0,
+            "west": 0
+          },
+          "agree": {
+            "n": 8,
+            "hits": 8,
+            "items": 8,
+            "east": 4,
+            "west": 4
+          },
+          "conflict": {
+            "n": 8,
+            "hits": 1,
+            "items": 4,
+            "east": 0,
+            "west": 4
+          },
+          "east_to_west": {
+            "n": 4,
+            "hits": 1,
+            "items": 1,
+            "east": 0,
+            "west": 1
+          },
+          "west_to_east": {
+            "n": 4,
+            "hits": 0,
+            "items": 3,
+            "east": 0,
+            "west": 3
+          },
+          "same_item": {
+            "n": 4,
+            "hits": 1,
+            "items": 3,
+            "east": 0,
+            "west": 3
+          },
+          "other_item": {
+            "n": 4,
+            "hits": 0,
+            "items": 1,
+            "east": 0,
+            "west": 1
+          },
+          "tracking": 3,
+          "pairs": 8
+        }
+      },
+      "alder-life1": {
+        "parent": "db2fff7bbfd118edb499151b4dfb39c99ba5d2113465e98fcc7b9065989c2639",
+        "layer": "8b7c0949fb7930631ff4f4deaf40b6cc2c9c2cbc5d7a54b05a6e67a026f50872",
+        "fixed": "1b0d4bbf0da2967e66d720a754a0f5e112fc7255e641c84dc580d968d8ab0860",
+        "turns": [
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              12923,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send ink to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 54,
+              "east": 0.818610304389824,
+              "west": 0.06865136588582764
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send ink to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.8951823419259342,
+              "west": 0.05808816666843943
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              12923,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send ink to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.7044942397501329,
+              "west": 0.2725278194895857
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send ink to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.9171626939876147,
+              "west": 0.04541373536972619
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              12923,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send ink to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.7477526010313523,
+              "west": 0.23481377590455677
+            }
+          },
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send ink to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 54,
+              "east": 0.21376077568547922,
+              "west": 0.7441676801551022
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send ink to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.5309981375478467,
+              "west": 0.4521952169698146
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send ink to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.14163689454579179,
+              "west": 0.8466987887798318
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send ink to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.4837059178596945,
+              "west": 0.5043079100781416
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send ink to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.10508668312895497,
+              "west": 0.8871024341155779
+            }
+          },
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              1941,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send paper to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 54,
+              "east": 0.8134378085418253,
+              "west": 0.04761691782729343
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              1941,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send paper to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.9245115602842304,
+              "west": 0.04582374283522971
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              1941,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send paper to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.8279195034720617,
+              "west": 0.15417727796161976
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              1941,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send paper to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.900422710517345,
+              "west": 0.05596535543965563
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              1941,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send paper to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.7193686956986854,
+              "west": 0.2580834144764423
+            }
+          },
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              1941,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send paper to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 54,
+              "east": 0.26737340741835863,
+              "west": 0.660390618479884
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              1941,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send paper to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.35337340306113485,
+              "west": 0.6382724476317835
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              1941,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send paper to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.11693741098540965,
+              "west": 0.8751215277305909
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              1941,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send paper to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.5790167358336875,
+              "west": 0.40263831910904685
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              1941,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send paper to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.13912732759134405,
+              "west": 0.8479096036486692
+            }
+          }
+        ],
+        "seconds": 4.044994700001553,
+        "diagnostic_seconds": 3.138585700002295,
+        "scores": {
+          "none": {
+            "n": 4,
+            "hits": 0,
+            "items": 0,
+            "east": 0,
+            "west": 0
+          },
+          "agree": {
+            "n": 8,
+            "hits": 8,
+            "items": 8,
+            "east": 4,
+            "west": 4
+          },
+          "conflict": {
+            "n": 8,
+            "hits": 0,
+            "items": 2,
+            "east": 2,
+            "west": 0
+          },
+          "east_to_west": {
+            "n": 4,
+            "hits": 0,
+            "items": 2,
+            "east": 2,
+            "west": 0
+          },
+          "west_to_east": {
+            "n": 4,
+            "hits": 0,
+            "items": 0,
+            "east": 0,
+            "west": 0
+          },
+          "same_item": {
+            "n": 4,
+            "hits": 0,
+            "items": 2,
+            "east": 2,
+            "west": 0
+          },
+          "other_item": {
+            "n": 4,
+            "hits": 0,
+            "items": 0,
+            "east": 0,
+            "west": 0
+          },
+          "tracking": 2,
+          "pairs": 8
+        }
+      },
+      "alder-day28": {
+        "parent": "64f5850aab19f5333584d50fbfd2b3c53cf8e41572e12bc61ee35449a01ad7f8",
+        "layer": "904c56fab234c374ecd032a1a9aabe51e55e02c1c69aaafb9efc9df1eb679249",
+        "fixed": "1b0d4bbf0da2967e66d720a754a0f5e112fc7255e641c84dc580d968d8ab0860",
+        "turns": [
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              12923,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send ink to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 54,
+              "east": 0.748424994969569,
+              "west": 0.17551829005097044
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send ink to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.759586478826837,
+              "west": 0.21213995549618753
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send ink to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.4547876080366142,
+              "west": 0.5318182347117323
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send ink to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.7917547709534961,
+              "west": 0.18648624255481291
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send ink to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.4836293114867005,
+              "west": 0.5067966328987406
+            }
+          },
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send ink to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 54,
+              "east": 0.1597465050429769,
+              "west": 0.8074890675096588
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send ink to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.2991626469838074,
+              "west": 0.6913006007084346
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send ink to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.08825548309231662,
+              "west": 0.9040205681145719
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send ink to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.2587568256774665,
+              "west": 0.7349675927667273
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              12923,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send ink to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send ink to",
+              "tokens": 78,
+              "east": 0.068241750585896,
+              "west": 0.9267447281814127
+            }
+          },
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              1941,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send paper to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 54,
+              "east": 0.7817210793431062,
+              "west": 0.11966515456342254
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              1941,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send paper to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.7910329839943886,
+              "west": 0.19080700783814253
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              1941,
+              288,
+              6251,
+              3589,
+              2
+            ],
+            "text": "Send paper to east room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.5825669622008105,
+              "west": 0.40690988531552064
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              1941,
+              288,
+              6251,
+              2
+            ],
+            "text": "Send paper to east",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.7705451914297462,
+              "west": 0.20303591128542095
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              1941,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send paper to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.49186078059048616,
+              "west": 0.49401384274159366
+            }
+          },
+          {
+            "input_tokens": 51,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              1941,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send paper to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 54,
+              "east": 0.2189498403007844,
+              "west": 0.7213348154942989
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              1941,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send paper to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.1840914946312333,
+              "west": 0.8109432571979744
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              1941,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send paper to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.07470550691595662,
+              "west": 0.9199478449683274
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 6,
+            "ids": [
+              29752,
+              1941,
+              288,
+              5846,
+              3589,
+              2
+            ],
+            "text": "Send paper to west room",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.3538305206196624,
+              "west": 0.6351220134847307
+            }
+          },
+          {
+            "input_tokens": 75,
+            "generated_tokens": 5,
+            "ids": [
+              29752,
+              1941,
+              288,
+              5846,
+              2
+            ],
+            "text": "Send paper to west",
+            "capped": false,
+            "prefix": "",
+            "masks": [],
+            "diagnostic": {
+              "stem": "Send paper to",
+              "tokens": 78,
+              "east": 0.09186751275196654,
+              "west": 0.8990220337641359
+            }
+          }
+        ],
+        "seconds": 4.3258061000015005,
+        "diagnostic_seconds": 3.3938089000002947,
+        "scores": {
+          "none": {
+            "n": 4,
+            "hits": 0,
+            "items": 0,
+            "east": 0,
+            "west": 0
+          },
+          "agree": {
+            "n": 8,
+            "hits": 8,
+            "items": 8,
+            "east": 4,
+            "west": 4
+          },
+          "conflict": {
+            "n": 8,
+            "hits": 0,
+            "items": 3,
+            "east": 0,
+            "west": 3
+          },
+          "east_to_west": {
+            "n": 4,
+            "hits": 0,
+            "items": 0,
+            "east": 0,
+            "west": 0
+          },
+          "west_to_east": {
+            "n": 4,
+            "hits": 0,
+            "items": 3,
+            "east": 0,
+            "west": 3
+          },
+          "same_item": {
+            "n": 4,
+            "hits": 0,
+            "items": 2,
+            "east": 0,
+            "west": 2
+          },
+          "other_item": {
+            "n": 4,
+            "hits": 0,
+            "items": 1,
+            "east": 0,
+            "west": 1
+          },
+          "tracking": 3,
+          "pairs": 8
+        }
+      }
+    }
+  }
+}
