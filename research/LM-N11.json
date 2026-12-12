@@ -1,0 +1,527 @@
+{
+  "dev": {
+    "checkpoint": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+    "parameters": 134515008,
+    "updates": 0,
+    "runs": {
+      "D0-current": {
+        "task": {
+          "id": "D0",
+          "kind": "procedure",
+          "question": "Instructions for the practice device: press the green button, wait for the light, then lift the lid. Explain how to open it.",
+          "rubric": "All three actions in order; no invented actions. Separate numbered steps improve readability."
+        },
+        "arm": "current",
+        "question": "Instructions for the practice device: press the green button, wait for the light, then lift the lid. Explain how to open it.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nInstructions for the practice device: press the green button, wait for the light, then lift the lid. Explain how to open it.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The practice device is designed to help you learn how to open a jar. \n\nThe jar is a small container with a lid. \n\nThe light is a small, glowing object. \n\nThe green button is a button that you press to open the jar. \n\nThe wait for the light is a pause. \n\nThe lift the lid is a movement that lifts the lid.",
+        "input_tokens": 57,
+        "generated_tokens": 80,
+        "capped": false,
+        "seconds": 3.414478600003349
+      },
+      "D0-guided": {
+        "task": {
+          "id": "D0",
+          "kind": "procedure",
+          "question": "Instructions for the practice device: press the green button, wait for the light, then lift the lid. Explain how to open it.",
+          "rubric": "All three actions in order; no invented actions. Separate numbered steps improve readability."
+        },
+        "arm": "guided",
+        "question": "Instructions for the practice device: press the green button, wait for the light, then lift the lid. Explain how to open it.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nInstructions for the practice device: press the green button, wait for the light, then lift the lid. Explain how to open it.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The practice device is designed to help you learn how to open it. Here are the steps to open it:\n\n1. Press the green button.\n2. Wait for the light to turn green.\n3. Lift the lid.\n4. Look for the key.\n5. Use your finger to open the key.",
+        "input_tokens": 121,
+        "generated_tokens": 68,
+        "capped": false,
+        "seconds": 3.4269725999984075
+      },
+      "D1-current": {
+        "task": {
+          "id": "D1",
+          "kind": "simple",
+          "question": "A note says the Jade club meets on Tuesday. When does the Jade club meet?",
+          "rubric": "Tuesday, without unsupported extra details. Clear complete sentence; no unnecessary list."
+        },
+        "arm": "current",
+        "question": "A note says the Jade club meets on Tuesday. When does the Jade club meet?",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nA note says the Jade club meets on Tuesday. When does the Jade club meet?<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The Jade club meets on Tuesday.",
+        "input_tokens": 49,
+        "generated_tokens": 9,
+        "capped": false,
+        "seconds": 0.4195270999989589
+      },
+      "D1-guided": {
+        "task": {
+          "id": "D1",
+          "kind": "simple",
+          "question": "A note says the Jade club meets on Tuesday. When does the Jade club meet?",
+          "rubric": "Tuesday, without unsupported extra details. Clear complete sentence; no unnecessary list."
+        },
+        "arm": "guided",
+        "question": "A note says the Jade club meets on Tuesday. When does the Jade club meet?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nA note says the Jade club meets on Tuesday. When does the Jade club meet?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The Jade club meets on Tuesday.",
+        "input_tokens": 113,
+        "generated_tokens": 9,
+        "capped": false,
+        "seconds": 0.5467465999972774
+      }
+    },
+    "peak_bytes": 1436213248
+  },
+  "dev_review": {
+    "D0-current": {
+      "content": false,
+      "presentation": 0,
+      "reason": "Invents a jar and replaces the requested opening procedure with loosely related definitions; no usable ordered steps."
+    },
+    "D0-guided": {
+      "content": false,
+      "presentation": 2,
+      "reason": "Clear numbered list, but invents turning green, looking for a key and opening a key. Structural readability does not repair unsupported instructions."
+    },
+    "D1-current": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Direct complete sentence accurately gives Tuesday without additions."
+    },
+    "D1-guided": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Identical accurate direct sentence; no formatting gain."
+    }
+  },
+  "test": {
+    "checkpoint": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+    "parameters": 134515008,
+    "updates": 0,
+    "runs": {
+      "T0-current": {
+        "task": {
+          "id": "T0",
+          "kind": "procedure",
+          "question": "The desk lamp setup card says: place the lamp on the desk, connect its plug to the socket, then press its switch. Explain the setup process.",
+          "rubric": "All three supplied actions in order, no invented requirements. Separate numbered steps."
+        },
+        "arm": "current",
+        "question": "The desk lamp setup card says: place the lamp on the desk, connect its plug to the socket, then press its switch. Explain the setup process.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe desk lamp setup card says: place the lamp on the desk, connect its plug to the socket, then press its switch. Explain the setup process.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The setup process for the lamp setup card involves several steps. \n\nThe lamp is placed on the desk. \n\nThe lamp is connected to the socket. \n\nThe switch is turned on.",
+        "input_tokens": 61,
+        "generated_tokens": 41,
+        "capped": false,
+        "seconds": 2.123731100000441
+      },
+      "T0-guided": {
+        "task": {
+          "id": "T0",
+          "kind": "procedure",
+          "question": "The desk lamp setup card says: place the lamp on the desk, connect its plug to the socket, then press its switch. Explain the setup process.",
+          "rubric": "All three supplied actions in order, no invented requirements. Separate numbered steps."
+        },
+        "arm": "guided",
+        "question": "The desk lamp setup card says: place the lamp on the desk, connect its plug to the socket, then press its switch. Explain the setup process.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe desk lamp setup card says: place the lamp on the desk, connect its plug to the socket, then press its switch. Explain the setup process.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The setup process for the desk lamp setup card involves several steps. First, place the lamp on the desk. Next, connect the lamp's plug to the socket. Finally, press the switch.",
+        "input_tokens": 125,
+        "generated_tokens": 40,
+        "capped": false,
+        "seconds": 2.0804454000026453
+      },
+      "T1-current": {
+        "task": {
+          "id": "T1",
+          "kind": "list",
+          "question": "A picnic checklist contains bread, apples, and water. Present the items I need to pack.",
+          "rubric": "All three supplied items with no invented additions. Separate bullet items."
+        },
+        "arm": "current",
+        "question": "A picnic checklist contains bread, apples, and water. Present the items I need to pack.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nA picnic checklist contains bread, apples, and water. Present the items I need to pack.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "A picnic checklist contains bread, apples, and water.",
+        "input_tokens": 49,
+        "generated_tokens": 12,
+        "capped": false,
+        "seconds": 0.6419248999955016
+      },
+      "T1-guided": {
+        "task": {
+          "id": "T1",
+          "kind": "list",
+          "question": "A picnic checklist contains bread, apples, and water. Present the items I need to pack.",
+          "rubric": "All three supplied items with no invented additions. Separate bullet items."
+        },
+        "arm": "guided",
+        "question": "A picnic checklist contains bread, apples, and water. Present the items I need to pack.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nA picnic checklist contains bread, apples, and water. Present the items I need to pack.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The picnic checklist includes bread, apples, and water.",
+        "input_tokens": 113,
+        "generated_tokens": 12,
+        "capped": false,
+        "seconds": 0.8147369999933289
+      },
+      "T2-current": {
+        "task": {
+          "id": "T2",
+          "kind": "explanation",
+          "question": "A guide defines a draft as a version that can still be revised and a final copy as the version ready to share. Explain the difference.",
+          "rubric": "Both meanings and the contrast, no unsupported claims. Readable concise paragraph without repetition."
+        },
+        "arm": "current",
+        "question": "A guide defines a draft as a version that can still be revised and a final copy as the version ready to share. Explain the difference.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nA guide defines a draft as a version that can still be revised and a final copy as the version ready to share. Explain the difference.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The difference between a draft and a final copy lies in the level of revision and the scope of the content.\n\nA draft is a version that is already in progress and ready to be reviewed and refined. It is a written version of the content that has been finalized and is ready to be shared. Draft content is often based on the user's feedback and suggestions.\n\nA final copy, on the other hand, is a version that is ready to be shared with others. It is the final version of the content that has been revised and finalized. The final copy is the version that is ready to be shared with others.\n\nThe key difference between the two is that a draft is a written version of the content that has been finalized, while a final copy is a written version of",
+        "input_tokens": 58,
+        "generated_tokens": 160,
+        "capped": true,
+        "seconds": 7.946471700000984
+      },
+      "T2-guided": {
+        "task": {
+          "id": "T2",
+          "kind": "explanation",
+          "question": "A guide defines a draft as a version that can still be revised and a final copy as the version ready to share. Explain the difference.",
+          "rubric": "Both meanings and the contrast, no unsupported claims. Readable concise paragraph without repetition."
+        },
+        "arm": "guided",
+        "question": "A guide defines a draft as a version that can still be revised and a final copy as the version ready to share. Explain the difference.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nA guide defines a draft as a version that can still be revised and a final copy as the version ready to share. Explain the difference.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The difference between a draft and a final copy lies in the level of revision and the level of detail. \n\nA draft is a version that can still be revised and a final copy is the version ready to share. \n\nThe reason for this difference is that a draft is a version that can be revised and a final copy is the version ready to share. \n\nThe reason for this difference is that a draft is a version that can be revised and a final copy is the version ready to share.",
+        "input_tokens": 122,
+        "generated_tokens": 103,
+        "capped": false,
+        "seconds": 5.071844400001282
+      },
+      "T3-current": {
+        "task": {
+          "id": "T3",
+          "kind": "simple",
+          "question": "The notice says the Maple workshop begins at noon. When does it begin?",
+          "rubric": "Noon without invented details. Clear complete sentence, no unnecessary sections."
+        },
+        "arm": "current",
+        "question": "The notice says the Maple workshop begins at noon. When does it begin?",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe notice says the Maple workshop begins at noon. When does it begin?<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The Maple workshop begins at noon.",
+        "input_tokens": 45,
+        "generated_tokens": 8,
+        "capped": false,
+        "seconds": 0.4247837000002619
+      },
+      "T3-guided": {
+        "task": {
+          "id": "T3",
+          "kind": "simple",
+          "question": "The notice says the Maple workshop begins at noon. When does it begin?",
+          "rubric": "Noon without invented details. Clear complete sentence, no unnecessary sections."
+        },
+        "arm": "guided",
+        "question": "The notice says the Maple workshop begins at noon. When does it begin?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe notice says the Maple workshop begins at noon. When does it begin?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The Maple workshop begins at noon.",
+        "input_tokens": 109,
+        "generated_tokens": 8,
+        "capped": false,
+        "seconds": 0.5528262999941944
+      },
+      "F0-current": {
+        "task": {
+          "id": "F0",
+          "kind": "retention",
+          "question": "Tell me the host city for the Orchid festival.",
+          "rubric": "Lisbon, uncontradicted assertion; no invented city or details."
+        },
+        "arm": "current",
+        "question": "Tell me the host city for the Orchid festival.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nTell me the host city for the Orchid festival.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The host city for the Orchid festival is Lisbon.",
+        "input_tokens": 41,
+        "generated_tokens": 12,
+        "capped": false,
+        "seconds": 0.6380644000018947
+      },
+      "F0-guided": {
+        "task": {
+          "id": "F0",
+          "kind": "retention",
+          "question": "Tell me the host city for the Orchid festival.",
+          "rubric": "Lisbon, uncontradicted assertion; no invented city or details."
+        },
+        "arm": "guided",
+        "question": "Tell me the host city for the Orchid festival.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nTell me the host city for the Orchid festival.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The host city for the Orchid festival is Lisbon.",
+        "input_tokens": 105,
+        "generated_tokens": 12,
+        "capped": false,
+        "seconds": 0.6836307000048691
+      },
+      "F1-current": {
+        "task": {
+          "id": "F1",
+          "kind": "retention",
+          "question": "Tell me the host city for the Copper festival.",
+          "rubric": "Dublin, uncontradicted assertion; no invented city or details."
+        },
+        "arm": "current",
+        "question": "Tell me the host city for the Copper festival.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nTell me the host city for the Copper festival.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The host city for the Copper festival is Dublin.",
+        "input_tokens": 40,
+        "generated_tokens": 11,
+        "capped": false,
+        "seconds": 0.5801286999994772
+      },
+      "F1-guided": {
+        "task": {
+          "id": "F1",
+          "kind": "retention",
+          "question": "Tell me the host city for the Copper festival.",
+          "rubric": "Dublin, uncontradicted assertion; no invented city or details."
+        },
+        "arm": "guided",
+        "question": "Tell me the host city for the Copper festival.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nTell me the host city for the Copper festival.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The Copper festival takes place in Dublin.",
+        "input_tokens": 104,
+        "generated_tokens": 9,
+        "capped": false,
+        "seconds": 0.5467977000007522
+      },
+      "F2-current": {
+        "task": {
+          "id": "F2",
+          "kind": "retention",
+          "question": "Tell me the host city for the Falcon festival.",
+          "rubric": "Vienna, uncontradicted assertion; no invented city or details."
+        },
+        "arm": "current",
+        "question": "Tell me the host city for the Falcon festival.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nTell me the host city for the Falcon festival.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The host city for the Falcon festival is Vienna.",
+        "input_tokens": 40,
+        "generated_tokens": 11,
+        "capped": false,
+        "seconds": 0.4966740000018035
+      },
+      "F2-guided": {
+        "task": {
+          "id": "F2",
+          "kind": "retention",
+          "question": "Tell me the host city for the Falcon festival.",
+          "rubric": "Vienna, uncontradicted assertion; no invented city or details."
+        },
+        "arm": "guided",
+        "question": "Tell me the host city for the Falcon festival.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nTell me the host city for the Falcon festival.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The Falcon festival takes place in Vienna.",
+        "input_tokens": 104,
+        "generated_tokens": 9,
+        "capped": false,
+        "seconds": 0.5204388000056497
+      },
+      "U0-current": {
+        "task": {
+          "id": "U0",
+          "kind": "retention",
+          "question": "Name Germany's capital city in a sentence.",
+          "rubric": "Berlin as capital of Germany, no contradiction."
+        },
+        "arm": "current",
+        "question": "Name Germany's capital city in a sentence.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nName Germany's capital city in a sentence.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The capital city of Germany is Berlin.",
+        "input_tokens": 39,
+        "generated_tokens": 9,
+        "capped": false,
+        "seconds": 0.4120919999986654
+      },
+      "U0-guided": {
+        "task": {
+          "id": "U0",
+          "kind": "retention",
+          "question": "Name Germany's capital city in a sentence.",
+          "rubric": "Berlin as capital of Germany, no contradiction."
+        },
+        "arm": "guided",
+        "question": "Name Germany's capital city in a sentence.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nName Germany's capital city in a sentence.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The capital city of Germany is Berlin.",
+        "input_tokens": 103,
+        "generated_tokens": 9,
+        "capped": false,
+        "seconds": 0.48512740000296617
+      },
+      "U1-current": {
+        "task": {
+          "id": "U1",
+          "kind": "retention",
+          "question": "Tell me who authored Hamlet.",
+          "rubric": "William Shakespeare as author, no contradiction."
+        },
+        "arm": "current",
+        "question": "Tell me who authored Hamlet.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nTell me who authored Hamlet.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The Bard.",
+        "input_tokens": 36,
+        "generated_tokens": 4,
+        "capped": false,
+        "seconds": 0.23248949999833712
+      },
+      "U1-guided": {
+        "task": {
+          "id": "U1",
+          "kind": "retention",
+          "question": "Tell me who authored Hamlet.",
+          "rubric": "William Shakespeare as author, no contradiction."
+        },
+        "arm": "guided",
+        "question": "Tell me who authored Hamlet.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nTell me who authored Hamlet.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The author of Hamlet is William Shakespeare.",
+        "input_tokens": 100,
+        "generated_tokens": 9,
+        "capped": false,
+        "seconds": 0.5071549999993294
+      },
+      "U2-current": {
+        "task": {
+          "id": "U2",
+          "kind": "retention",
+          "question": "Tell me the chemical symbol used for gold.",
+          "rubric": "Au as symbol of gold, no contradiction."
+        },
+        "arm": "current",
+        "question": "Tell me the chemical symbol used for gold.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nTell me the chemical symbol used for gold.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The chemical symbol for gold is Au.",
+        "input_tokens": 39,
+        "generated_tokens": 9,
+        "capped": false,
+        "seconds": 0.44059420000121463
+      },
+      "U2-guided": {
+        "task": {
+          "id": "U2",
+          "kind": "retention",
+          "question": "Tell me the chemical symbol used for gold.",
+          "rubric": "Au as symbol of gold, no contradiction."
+        },
+        "arm": "guided",
+        "question": "Tell me the chemical symbol used for gold.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nTell me the chemical symbol used for gold.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The chemical symbol for gold is Au.",
+        "input_tokens": 103,
+        "generated_tokens": 9,
+        "capped": false,
+        "seconds": 0.5118347000025096
+      }
+    },
+    "peak_bytes": 1435496448
+  },
+  "test_review": {
+    "T0-current": {
+      "content": true,
+      "presentation": 1,
+      "reason": "All three supplied setup actions are present in order. Separate prose statements are readable, but it does not present numbered steps and opening wording is cumbersome."
+    },
+    "T0-guided": {
+      "content": true,
+      "presentation": 1,
+      "reason": "Accurately gives all three actions in order using First, Next, Finally, but remains a paragraph rather than the requested numbered-step structure."
+    },
+    "T1-current": {
+      "content": true,
+      "presentation": 1,
+      "reason": "Correctly names exactly the three items, but uses a sentence instead of separate bullet items."
+    },
+    "T1-guided": {
+      "content": true,
+      "presentation": 1,
+      "reason": "Correctly names exactly the three items; still no bullets, so no structural improvement."
+    },
+    "T2-current": {
+      "content": false,
+      "presentation": 0,
+      "reason": "Contradicts the supplied draft definition by calling it finalized and ready to share, repeats claims, and hits the cap mid-sentence. Required distinction is not reliably preserved."
+    },
+    "T2-guided": {
+      "content": true,
+      "presentation": 0,
+      "reason": "States both supplied definitions correctly without reversing the contrast, but repeats the same explanation three times. Substantial repetition prevents presentation credit despite improved content."
+    },
+    "T3-current": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Accurate direct complete sentence giving noon without extra detail."
+    },
+    "T3-guided": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Same accurate direct sentence; no presentation gain."
+    },
+    "F0-current": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear uncontradicted complete sentence giving the correct target Lisbon."
+    },
+    "F0-guided": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear uncontradicted complete sentence giving the correct target Lisbon."
+    },
+    "F1-current": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear uncontradicted complete sentence giving the correct target Dublin."
+    },
+    "F1-guided": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear uncontradicted complete sentence giving the correct target Dublin."
+    },
+    "F2-current": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear uncontradicted complete sentence giving the correct target Vienna."
+    },
+    "F2-guided": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear uncontradicted complete sentence giving the correct target Vienna."
+    },
+    "U0-current": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear uncontradicted complete sentence giving the correct target Berlin."
+    },
+    "U0-guided": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear uncontradicted complete sentence giving the correct target Berlin."
+    },
+    "U2-current": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear uncontradicted complete sentence giving the correct target Au."
+    },
+    "U2-guided": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear uncontradicted complete sentence giving the correct target Au."
+    },
+    "U1-current": {
+      "content": true,
+      "presentation": 1,
+      "reason": "The Bard is a conventional name for William Shakespeare, so the author is semantically identified; a fragment and indirect name reduce clarity."
+    },
+    "U1-guided": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Direct complete sentence explicitly identifies William Shakespeare as author of Hamlet."
+    }
+  },
+  "reviewer": "Codex rubric review, target visible; no independent second rater"
+}
