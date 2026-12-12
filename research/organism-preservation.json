@@ -1,0 +1,36 @@
+{
+  "bundle": "organisms\\backups\\evo-001-preserved.zip",
+  "bytes": 356521954,
+  "sha256": "2d0e4b96a1639baef719600fbdbc613c34cfa3c962259b3d4db36cc866cb5090",
+  "source_commit": "beaf0c094695e6f0b2175c7bef1bed1e9d027e3a",
+  "includes_model": true,
+  "includes_vendored_dependencies": true,
+  "checkpoint_files": 7,
+  "verified_member_count": 3848,
+  "environment": {
+    "python": "3.13.2",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.10.0+cu126",
+    "local_dependencies": {
+      "certifi": "2026.11.20",
+      "charset-normalizer": "3.5.3",
+      "colorama": "0.4.6",
+      "filelock": "4.5.0",
+      "fsspec": "2026.9.0",
+      "huggingface_hub": "0.36.2",
+      "idna": "3.22",
+      "numpy": "2.5.5",
+      "packaging": "26.4",
+      "PyYAML": "6.0.4",
+      "regex": "2026.12.10",
+      "requests": "2.34.2",
+      "safetensors": "0.8.0",
+      "tokenizers": "0.22.2",
+      "tqdm": "4.70.1",
+      "transformers": "4.57.3",
+      "typing_extensions": "4.16.0",
+      "urllib3": "2.8.0"
+    }
+  },
+  "independent_storage_copy": false
+}

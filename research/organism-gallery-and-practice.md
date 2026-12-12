@@ -77,3 +77,7 @@ A verified correction for the unfinished source-grounded list behavior from LM-N
 If a new lesson was already correctly answered by the accepted parent, record existing competence rather than failed acquisition. Keep the rejected candidate rejected, preserve the parent and source evidence, and add that known capability to future rehearsal/retention coverage without claiming a neural learning gain. Harmful refresh attempts on previously known lessons still count toward the three-attempt limit.
 
 Final integration check: 119 unit tests passed after the pre-existing-competence handling and harmful-refresh retry regression were added (runs/autoresearch/20261211-231016-166900). No further neural fits were run.
+
+A full portable archive was created and verified at organisms/backups/evo-001-preserved.zip, including the vendored runtime dependencies needed by the model fingerprint. [Preservation receipt](organism-preservation.json) records its hash, source commit, member count and environment. It is a local backup; no independent/off-machine copy is claimed.
+
+The persistent gallery process started and reported its localhost URL. A separate sandbox-shell connection timed out, although the in-process HTTP route tests passed. Start the documented serve command from your normal terminal for interactive use; no browser-visible deployment is claimed by this verification. The temporary verification server was stopped.
