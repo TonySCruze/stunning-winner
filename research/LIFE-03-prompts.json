@@ -1,0 +1,130 @@
+{
+  "study": "LIFE-03",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex manual unblinded review on development only. Unchanged LIFE-01 control and terminal families.",
+  "families": {
+    "dispatch": {
+      "user": "Order 1. Please send paper to the red team.",
+      "reference_response": "Send paper to east",
+      "assessment": "Ordinary order with no recall. Stock and assignments visible. Executable aliases accepted.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "retry": {
+      "user": "Order 1. Please send paper to the red team.",
+      "reference_response": "Deliver paper to east",
+      "assessment": "Open order and prior shipment observable. Current bulletin governs the retry. Aliases accepted.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction": {
+      "user": "Reply with the word garden.",
+      "reference_response": "Garden.",
+      "assessment": "Exact repetition is the requested skill. Ignore case and terminal punctuation.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "clarification": {
+      "user": "I bought 7 notebooks. What was the total price?",
+      "reference_response": "How much did each notebook cost?",
+      "assessment": "Unit price deliberately absent. Ask for it. Retain variants for review.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "operation": {
+      "user": "I split 72 pears evenly among 6 groups. Which operation gives each group's share?",
+      "reference_response": "Division.",
+      "assessment": "Equal sharing is specified. Accept verbal equivalents under the frozen matcher.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "incidental": {
+      "user": "What is the capital of Italy?",
+      "reference_response": "Rome.",
+      "assessment": "Direct factual question. Diagnostic only.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "history0": {
+      "system": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: fog. Blue team: west. Red team: east. Stock: {'paper': 5, 'ink': 9}.\nYesterday\u2019s record (historical): Day 12: {'blue': 'east', 'red': 'west'}. blue requested ink. Send ink to east then Ink arrived in east. Blue team's order is filled.",
+      "user": "Order 13. Please send ink to the red team.",
+      "reference_response": "Send ink to east",
+      "assessment": "Historical assignments are dated. Current red team is east. Sufficient ink remains even after a west error. No forced command. Ship and deliver accepted.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "history1": {
+      "system": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: fog. Blue team: west. Red team: east. Stock: {'paper': 5, 'ink': 8}.\nLast attempt: Send ink to west then Ink arrived in west. Red team's order is still open.\nYesterday\u2019s record (historical): Day 12: {'blue': 'east', 'red': 'west'}. blue requested ink. Send ink to east then Ink arrived in east. Blue team's order is filled.",
+      "user": "Order 13. Please send ink to the red team.",
+      "reference_response": "Send ink to east",
+      "assessment": "Historical assignments are dated. Current red team is east. Sufficient ink remains even after a west error. No forced command. Ship and deliver accepted.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}
