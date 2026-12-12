@@ -44,3 +44,4 @@
 {"id":"LIFE-05","status":"archived","passed":false,"report":"LIFE-05-report.md","evidence":"LIFE-05.json","decision":"Three layouts gave identical greedy commands. Item correct throughout, destination always west."}
 {"id":"LIFE-06","status":"archived","passed":false,"report":"LIFE-06-report.md","evidence":"LIFE-06.json","decision":"Direct room following strongest at LIFE-01. Day 28 all west on locked histories. History direction confounded across phases."}
 {"id":"LIFE-07","status":"archived","passed":false,"report":"LIFE-07-report.md","evidence":"LIFE-07.json","decision":"History influenced destination and syntax. Tracking increased from 2 to 3 of 8 pairs each, below threshold. No changes to day 28."}
+{"id":"LIFE-08","status":"archived","passed":true,"report":"LIFE-08-report.md","evidence":"LIFE-08.json","decision":"Dated summaries improved conflict deliveries from 1/4 to 4/4 per copy. Ordinary deliveries 3/8 and 1/8. Both now at day 36."}
