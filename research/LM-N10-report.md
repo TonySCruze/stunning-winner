@@ -1,0 +1,33 @@
+# LM-N10 | Three festival locations learned without measured factual losses
+
+**Prediction passed on this trajectory.** The final descendant answered six fresh questions about three taught locations without notes. The unchanged model answered none unaided and all six with notes. Training made the answers available without retrieval. It added no measured city accuracy over reading the calendar. This is one small demonstration with related prompts and shared answer templates.
+
+## What changed
+
+Each first candidate gained both development wordings. Each passed the zero-loss gate. There were no rejected weights, retries, losses of previously correct answers or recoveries in either development or protected scoring. Both continuing conditions and the unchanged aided condition scored 2/2, 4/4 and 6/6 on exposed protected locations. Unchanged unaided scored 0/2, 0/4 and 0/6. For each festival, ID 0 asks for the staging city and ID 1 asks where to attend.
+
+- Orchid. The original teaching attempts named Kuala Lumpur and an invented Amazon town. After training both protected questions elicited Lisbon unaided. With notes, the attendance answer called the festival refreshing and enchanting and placed it in Lisbon.
+- Copper. The accepted Orchid parent guessed Lisbon twice before correction. Both new protected answers became Dublin. Both Orchid answers stayed Lisbon.
+- Falcon. The Copper parent guessed Dublin twice. Both new answers became Vienna, while both Dublin and both Lisbon answers persisted. The final unaided reply pattern was “The Falcon festival takes place in Vienna.” with the corresponding name and city for each event.
+
+The later parents reused the preceding city on unfamiliar festivals. That is evidence of overgeneralization, though the original parent also invented locations. No unseen-festival abstention or broader generalization claim is supported. Later fits rehearsed all accepted facts. There was no spontaneous or rehearsal-assisted recovery to count. The smaller initial rate and shorter schedule than LM-N09, sentence teaching, different tasks and rehearsal were tested together. No causal comparison isolates them. The conditional retry adjustments were never exercised.
+
+All six development controls remained correct, including both Paris, Shakespeare and oxygen wordings. All four arms answered Berlin, Shakespeare and Au correctly at every protected stage. No aggregate concealed a control loss. There was a quality change. The original Hamlet answer included commentary, then attribution became repetitive, then a fragment beginning “The play” with the correct byline. Romeo and Juliet shortened similarly. One oxygen answer added brackets around O. These narrow factual controls do not establish preservation of open-ended explanation or style.
+
+The [pilot](LM-N10-pilot.txt) shows the actual default system prompt and greedy configuration. The 48-token legacy cap would have cut off a valid 61-token answer. At 128 tokens two development generations and six protected generations still hit the limit, all on original weights. The latter were attendance replies, three without a correct city and three with the correct retrieved city followed by unsupported venue or travel details. Credit applies to the requested relation in the visible reply. Unseen continuations remain unknown. Codex reviewed cases outside the narrow automatic grammar with the target visible, including the abbreviated attribution and bracketed symbol. No outstanding labels. The [independent examples](../tests/test_journey10.py) were labeled separately from observed outputs by the same operator, without a second rater. Contradictions, hedges and irrelevant mentions require review. The grammar alone is insufficient for general use.
+
+## Costs and evidence
+
+Seed 10 on two CPU threads, pinned SmolLM2-135M-Instruct, 134,515,008 parameters throughout, 3,540,096 in the existing final block eligible. Operator calendar corrections supplied all teaching targets. The review rule proposed rehearsal, with no model-generated reflection. No external teacher service, paid inference API or added neural module was used by the runner. Codex review time within the run contributes to elapsed time. Operator work outside the runner and its monetary cost were not metered.
+
+The following counts exclude cache hits from actual generation. Input and output tokens include chat overhead and emitted stop tokens. Development includes attempts and paired gates. Protected counts pool all four conditions. Times for training include saving, generation times exclude checkpoint validation and reviewer waits. Extra context counts are logical input differences across both aided arms including reused prompts. Shared assembly time is counted once per aided pair.
+
+- Orchid used 16 updates, 784 training tokens and 4.66 s. Development generated 623 tokens from 684 in 30.18 s. Protected generated 450 from 574 in 20.94 s. Notes added 40 tokens and took 49 microseconds to assemble.
+- Copper used 16 updates, 768 training tokens and 4.32 s. Development generated 140 from 528 in 7.38 s. Protected generated 395 from 631 in 18.95 s. Notes added 76 tokens and took 48 microseconds.
+- Falcon used 16 updates, 764 training tokens and 4.26 s. Development generated 158 from 603 in 8.15 s. Protected generated 424 from 803 in 19.76 s. Notes added 112 tokens and took 69 microseconds.
+
+Total training used 48 updates, 2,316 tokens and 13.24 s. Process peak working set through each lesson was 1,436,225,536 bytes in development and 1,436,090,368 in protected evaluation. AutoResearch charged 328.36 s and recorded 114,032,935 bytes through archive verification, before final documentation. The separate feasibility pilot generated 574 tokens in 12 calls with no updates and no separate peak or elapsed instrumentation.
+
+[Protocol](LM-N10-protocol.md) registered at 359c3e1. Development passed 101 tests. [Choices](LM-N10-choices.json) and [review](LM-N10-development-review.md) committed at 99ae989 before evaluation. AutoResearch re-derived choices, audited all 12 comparisons and verified the committed [full evidence](LM-N10.json) against local records. The archive includes assembled prompts, raw responses, cache flags, review reasons, per-step losses, external experience history and transitions. Keys identify lesson, weights and retrieval flag. Local checkpoints and work copies remain under runs/LM-N10. The earlier LM-N09 archive is unchanged.
+
+This completes the round. The open question for longer development is whether this specificity and response quality hold over more facts and less similar abilities.
