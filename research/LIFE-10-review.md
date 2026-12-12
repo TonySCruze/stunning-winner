@@ -1,0 +1,3 @@
+# LIFE-10 development review
+
+161 tests passed. Both verified day 44 parents continued to day 52. Each completed three orders and trained on 19 calls including six questions in two three-call loops. All shipments went east. Neither used memory lookup. All day 49 orders were explicit yet both repeatedly asked. Yesterday references fell back to unspecified on day 50 for both and day 46 for Alder because no shipment occurred. Day 47 completion followed a retry. Plain opening benchmarks named correct items and rooms without JSON. Retain both endpoints without tuning. Compare with the original model on frozen isolated tasks. Count guesses and repeated questions separately from evidence of information use.
