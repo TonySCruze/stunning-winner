@@ -1,0 +1,23 @@
+{
+  "roster": {
+    "parent": "5d0c7d5a4da02f3fdc6e97f0fd362a39e1c8c11c62f611b293ce2f963c9931ca",
+    "willow": "0c747067c7351f11b22072b54b62210e5f6bb958dbda401c1342e7449fb2674f",
+    "alder": "4e7e4e18290df8725a8ae2a7f97744036c4f4bf3da287e653a5fc58f8d3b7a83"
+  },
+  "arms": "ABCD",
+  "development": {
+    "dev-parent-A.json": "25b6b3546f50ad5f30cbd8f4fa69ccabf59dbc5791965376b0e11bcef59304aa",
+    "dev-parent-B.json": "d9feed4d9fae54fadaa71180805167be7948d809e9729e3f38ba7e42b8d89646",
+    "dev-parent-C.json": "7d1a0965f016e91297550d16390f7233e3ed720c5feffecb8c5dafdb0bac476f",
+    "dev-parent-D.json": "388aea752e1d75bdd6724042946452daded4738c8a8ca53716947102e373181b",
+    "dev-willow-A.json": "61c483ff6adac1291b0d16d447ecbd86f2d16d18d32f3add30e04d7e8a46c398",
+    "dev-willow-B.json": "20765fc1f77c75383622ccf4e333daa0af3b1f9ea45261ee3f49654a797cde65",
+    "dev-willow-C.json": "dc495aa13392dcf803dd68da2e4caaa0402c651f8896a497ecde92e4238c5db9",
+    "dev-willow-D.json": "b06b71028d8a17c7d69b1e90a22ef832664e27a4b20c0ff356008badb7523067",
+    "dev-alder-A.json": "28e09f691fc137ffac79f9c7624dec755fa479dc6af3cf190edb858f0ab70a2b",
+    "dev-alder-B.json": "4e789a3c7223637e0dbd879ef94e5cf877dcb529166d0f0e917ba91e1b83d7a4",
+    "dev-alder-C.json": "be091afe6fc8637d941fbc56e14dd016ccc8af214d727882f36752406a1dfed1",
+    "dev-alder-D.json": "357fae153730dddd21cda2e5f11f076db701f762e4de95a00d88f9d51be2350d"
+  },
+  "pydantic": "2.12.5"
+}
