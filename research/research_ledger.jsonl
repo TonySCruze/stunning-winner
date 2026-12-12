@@ -43,3 +43,4 @@
 {"id":"LIFE-04","status":"archived","passed":false,"report":"LIFE-04-report.md","evidence":"LIFE-04.json","decision":"East rose after each failure night but did not approach west. No new lived days."}
 {"id":"LIFE-05","status":"archived","passed":false,"report":"LIFE-05-report.md","evidence":"LIFE-05.json","decision":"Three layouts gave identical greedy commands. Item correct throughout, destination always west."}
 {"id":"LIFE-06","status":"archived","passed":false,"report":"LIFE-06-report.md","evidence":"LIFE-06.json","decision":"Direct room following strongest at LIFE-01. Day 28 all west on locked histories. History direction confounded across phases."}
+{"id":"LIFE-07","status":"archived","passed":false,"report":"LIFE-07-report.md","evidence":"LIFE-07.json","decision":"History influenced destination and syntax. Tracking increased from 2 to 3 of 8 pairs each, below threshold. No changes to day 28."}

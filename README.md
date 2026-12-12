@@ -155,3 +155,5 @@ See [LIFE-02 recovery results](research/LIFE-02-report.md) and the [side-by-side
 [LIFE-05 structured dispatch prompts](research/LIFE-05-report.md)
 
 [LIFE-06 checkpoint comparison](research/LIFE-06-report.md) and [paired responses](research/LIFE-06-viewer.html)
+
+[LIFE-07 memory comparison](research/LIFE-07-report.md) and [history viewer](research/LIFE-07-viewer.html)
