@@ -1,7 +1,7 @@
 import unittest
 
 from lineage.engine import Policy, decision
-from lineage.scoring import score
+from lineage.scoring import score, validate_response_mode
 import test_lineage as fixtures
 
 
@@ -53,6 +53,33 @@ class MeaningScoring(unittest.TestCase):
 class ReviewTests(unittest.TestCase):
     setUp = fixtures.LineageTests.setUp
     cycle = fixtures.LineageTests.cycle
+
+    def test_legacy_restrictions_cannot_enter_natural_learning(self):
+        for question in ("Where is it? Answer in one word.",
+                         "Where is it? Give a one-word answer.",
+                         "Reply with only the location."):
+            with self.subTest(question=question):
+                row = fixtures.experience("restricted")
+                row["question"] = question
+                with self.assertRaisesRegex(ValueError, "Restricted response prompt"):
+                    self.lineage.remember(row)
+                row = fixtures.experience("restricted-probe")
+                row["probe"]["question"] = question
+                with self.assertRaisesRegex(ValueError, "Restricted response prompt"):
+                    self.lineage.remember(row)
+        validate_response_mode(dict(question="Reply with the single word hello.", response_mode="format_test"))
+        validate_response_mode(dict(question="Where is the collection that only members can borrow?"))
+
+    def test_natural_examples_accept_sentences_and_reject_real_damage(self):
+        probe = dict(question="Where can I find the Nimbus collection?",
+                     expected=["The Nimbus collection is in the garden."])
+        validate_response_mode(probe)
+        self.assertTrue(score("The Nimbus collection is in the garden.", probe)["correct"])
+        self.assertTrue(score("In the garden.", probe)["correct"])
+        self.assertFalse(score("The Nimbus collection is in the cellar.", probe)["correct"])
+        control = dict(question="What is the opposite of wet?", expected=["The opposite of wet is dry."])
+        self.assertTrue(score("The opposite of wet is dry.", control)["correct"])
+        self.assertIsNone(score("Garden.", control)["correct"])
 
     def test_review_completes_a_pending_candidate(self):
         evaluate = self.backend.evaluate

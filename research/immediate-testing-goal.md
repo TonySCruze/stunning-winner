@@ -60,3 +60,11 @@ This round is complete when the necessary implementation and checks, bounded stu
 ## Completed round
 
 [LM-N09](LM-N09-report.md) implemented and tested the loop. The zero-loss prediction failed despite final acquisition. See the report for the next evaluation priority.
+
+## Owner correction after LM-N09
+
+LM-N09 explicitly appended Answer in one word to training, development and protected prompts. Its unchanged controls had a strict-format floor that hid semantic damage. Do not reuse journey9 prompt builders for the next study. Preserve journey9 and the locked LM-N09 evidence as historical artifacts.
+
+The next study is LM-N10: natural-response longitudinal learning with meaning-based acceptance, multiple development wordings, and unrelated controls with demonstrated initial competence. No new training has been run by this correction. Keep protected feedback out of retries. Validate the evaluator before development training, then use bounded training adjustments and rehearsal to seek acquisition without the observed unrelated-answer spillover. A better gate detects damage; training must still demonstrate that it can avoid it.
+
+The active lineage intake, cycle and native backend now reject common one-word/only-answer instructions by default, including inherited records and adapter replay rows. Separate intentional format tests must explicitly declare response_mode=format_test. This opt-in is not appropriate for LM-N10 knowledge/retention probes. The original journey9 adapter remains frozen; reproducing its original execution requires its archived code revision, rather than silently relaxing the new default. Existing lineage source fingerprints require the documented explicit compatibility upgrade. The 48-token generation cap remains a resource limit, not a one-word constraint; inspect truncation and select a sufficient prospective cap before locking LM-N10.

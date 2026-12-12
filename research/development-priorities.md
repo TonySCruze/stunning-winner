@@ -64,3 +64,7 @@ EWC, DER and SI remain experimental candidates after LM-N08. Continue with ordin
 ## Evaluator validity after owner correction
 
 The owner identified that known scoring gaps can misattribute evaluator failures to organism performance and cause avoidable candidate rejection. Address known correct paraphrases and relevant elaboration before interpreting acceptance outcomes. The persistent loop now supports factual relation scoring and recorded review of unresolved meanings. An unresolved score must remain distinct from an incorrect answer. Validate both equivalent correct answers and misleading/contradictory replies in scorer regressions. Preserve earlier raw evidence and record corrections without replacing archived experimental outcomes. The saved lineage smoke control answer was a real exact-match false negative; its correction removes the apparent control gain while leaving the true location-loss rejection supported.
+
+## LM-N10: natural responses and meaningful preservation
+
+Follow the [owner correction and immediate plan](immediate-testing-goal.md). No one-word restrictions in factual training or evaluation. Preserve LM-N09 unchanged; its strict control floor missed semantic damage. Establish meaningful baseline control competence, validate paraphrase/contradiction scoring, and check multiple development wordings before promotion. Unresolved meanings require recorded review. Compare trained and unchanged weights with identical retrieved history and unaided prompts. LM-N10 is planned, not yet run.

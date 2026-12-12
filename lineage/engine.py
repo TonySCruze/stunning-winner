@@ -7,6 +7,7 @@ import traceback
 import uuid
 
 from .store import Store, canonical
+from .scoring import validate_response_mode
 
 
 @dataclass(frozen=True)
@@ -30,6 +31,7 @@ def event(state, kind, **details):
 def validate_probe(probe):
     if not isinstance(probe.get("question"), str) or not probe["question"].strip():
         raise ValueError("A probe needs a question")
+    validate_response_mode(probe)
     expected = probe.get("expected")
     if not isinstance(expected, list) or not expected or any(
         not isinstance(answer, str) or not answer.strip() for answer in expected
@@ -98,6 +100,7 @@ class Lineage:
             if not isinstance(row.get(key), str) or not row[key].strip():
                 raise ValueError(f"Missing experience {key}")
         validate_probe(row.get("probe", {}))
+        validate_response_mode(row)
         if row["question"] == row["probe"]["question"]:
             raise ValueError("Evaluation wording must differ from the training question")
         with self.store.writer():
@@ -205,6 +208,10 @@ class Lineage:
                 for key in ids:
                     probes.append(dict(state["experiences"][key]["probe"], id=f"experience-{key}", kind=kind))
             parent = state["active"]
+            for row in experiences:
+                validate_response_mode(row)
+            for probe in probes:
+                validate_probe(probe)
             candidate = dict(status="running", parent=parent, request=request, probes=probes)
             candidate["inputs_sha256"] = hashlib.sha256(canonical(dict(request=request, probes=probes,
                                                                        experiences=experiences)).encode()).hexdigest()
@@ -220,6 +227,9 @@ class Lineage:
                 self.store.write(state)
                 training_rows = [{key: row[key] for key in ("id", "question", "answer", "source", "verified")}
                                  for row in experiences]
+                for source, target in zip(experiences, training_rows):
+                    if "response_mode" in source:
+                        target["response_mode"] = source["response_mode"]
                 path, costs = self.backend.train(parent_path, training_rows, training, work)
                 self.store.checkpoint(parent)
                 self.backend.validate(path)

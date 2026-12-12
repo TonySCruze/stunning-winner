@@ -10,7 +10,7 @@ from naturalstudy.prepare import fingerprints
 from sequence5.study import torch, AutoTokenizer, AutoModelForCausalLM, rest_hash
 from naturalstudy.study import state_hash
 from .store import canonical
-from .scoring import score
+from .scoring import score, validate_response_mode
 
 
 class SmolLM:
@@ -75,6 +75,8 @@ class SmolLM:
 
     def train(self, parent, experiences, config, work):
         self.validate_training(config)
+        for row in experiences:
+            validate_response_mode(row)
         self.validate(parent)
         self.layer.requires_grad_(True)
         optimizer = torch.optim.AdamW(self.layer.parameters(), lr=config["learning_rate"])
@@ -117,6 +119,8 @@ class SmolLM:
         return " ".join(re.findall(r"[a-z0-9]+", text.lower()))
 
     def evaluate(self, checkpoint, probes):
+        for probe in probes:
+            validate_response_mode(probe)
         self.validate(checkpoint)
         self.model.eval()
         outcomes = {}

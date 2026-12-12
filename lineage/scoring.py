@@ -2,6 +2,21 @@
 import re
 
 
+def validate_response_mode(row):
+    """Prevent legacy answer restrictions from silently entering new work."""
+    question = row.get("question", "").lower()
+    restricted = re.search(
+        r"\b(?:single|one)[ -]word\b|\b(?:say|reply|answer|respond|output|return|write)\s+(?:with\s+)?only\b",
+        question,
+    )
+    mode = row.get("response_mode", "natural")
+    if mode not in ("natural", "format_test"):
+        raise ValueError("response_mode must be natural or format_test")
+    if restricted and mode != "format_test":
+        raise ValueError("Restricted response prompt: remove the format instruction for natural learning, "
+                         "or explicitly set response_mode=format_test for a separate format test")
+
+
 def normalize(text):
     return " ".join(re.findall(r"[a-z0-9]+", text.lower()))
 
