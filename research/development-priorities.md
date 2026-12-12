@@ -92,3 +92,5 @@ The owner selected a persistent verified-experience queue, bounded adaptive prac
 ## Owner decision: species and individual identity
 
 Evo-001 designates the species; Calendar Learner is the founding individual. Starting an individual from a species release must create fresh individual and lineage identities while recording inherited weights/configuration. Restoring a backup preserves the existing individual and its history. The current backup is the founding source, but still contains individual history; the separate v1 species package and creation workflow now use its pinned founding weights. See [definitions, pinned founding source and acceptance requirements](species-and-individuals.md). Do not rename existing UUIDs, rewrite old archives or credit inherited capabilities as new learning.
+
+Current handoff is [MC-01](MC-01-report.md). Willow and Alder passed native development gates but failed protected completion. Preserve inherited snapshots and reviewed evidence. MC-02 is a proposal only.

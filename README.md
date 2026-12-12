@@ -115,3 +115,5 @@ python -m organism_gallery serve --port 8765
 Visit [Willow](http://127.0.0.1:8765/#willow) or [Alder](http://127.0.0.1:8765/#alder). Choose a version and Power up. Conversation continues a chat. For an isolated prompt choose Independent task with the calculator enabled or disconnected. Try “Use the calculator for 31 times 22” and inspect Observation record. Each task starts fresh. A request can fail or terminate without an answer. View history shows raw turns, tool observations, termination, version and developmental events. Check capabilities runs public probes. View practice plan shows eligible lessons without fitting. Rejected snapshots are for inspection only.
 
 Read the [developmental curriculum](research/developmental-curriculum.md) and [MC-01 design](research/MC-01-protocol.md). Keep protected study questions out of chats and lessons.
+
+Current handoff is [MC-01](research/MC-01-report.md). Willow and Alder passed native development gates but failed protected completion. Preserve inherited snapshots and reviewed evidence. MC-02 is a proposal only.

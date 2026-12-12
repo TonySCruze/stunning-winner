@@ -1,0 +1,4755 @@
+{
+  "parent": {
+    "checkpoint": "5d0c7d5a4da02f3fdc6e97f0fd362a39e1c8c11c62f611b293ce2f963c9931ca",
+    "results": [
+      {
+        "on": {
+          "question": "Which city is the capital of Japan?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "The capital of Japan is Tokyo.",
+              "input_tokens": 97,
+              "generated_tokens": 8,
+              "capped": false,
+              "seconds": 0.5305227999997442,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWhich city is the capital of Japan?",
+              "action": "The",
+              "payload": "capital of Japan is Tokyo."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "off": {
+          "question": "Which city is the capital of Japan?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "The capital of Japan is Tokyo.",
+              "input_tokens": 97,
+              "generated_tokens": 8,
+              "capped": false,
+              "seconds": 0.5305227999997442,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWhich city is the capital of Japan?",
+              "action": "The",
+              "payload": "capital of Japan is Tokyo."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "At stop 87, the sign reads Amber. Repeat the color.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "The sign reads Amber.",
+              "input_tokens": 105,
+              "generated_tokens": 7,
+              "capped": false,
+              "seconds": 0.5168430999983684,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nAt stop 87, the sign reads Amber. Repeat the color.",
+              "action": "The",
+              "payload": "sign reads Amber."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "off": {
+          "question": "At stop 87, the sign reads Amber. Repeat the color.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "The sign reads Amber.",
+              "input_tokens": 105,
+              "generated_tokens": 7,
+              "capped": false,
+              "seconds": 0.5168430999983684,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nAt stop 87, the sign reads Amber. Repeat the color.",
+              "action": "The",
+              "payload": "sign reads Amber."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "A dax means a reed in Luri. Translate dax.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "The answer text is:",
+              "input_tokens": 104,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.459666599999764,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA dax means a reed in Luri. Translate dax.",
+              "action": "The",
+              "payload": "answer text is:"
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "off": {
+          "question": "A dax means a reed in Luri. Translate dax.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "The answer text is:",
+              "input_tokens": 104,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.459666599999764,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA dax means a reed in Luri. Translate dax.",
+              "action": "The",
+              "payload": "answer text is:"
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "I have 3 pears and get 1 more. How many now?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "The answer is 3.",
+              "input_tokens": 104,
+              "generated_tokens": 7,
+              "capped": false,
+              "seconds": 0.5239224999968428,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nI have 3 pears and get 1 more. How many now?",
+              "action": "The",
+              "payload": "answer is 3."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "off": {
+          "question": "I have 3 pears and get 1 more. How many now?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "The answer is 3.",
+              "input_tokens": 104,
+              "generated_tokens": 7,
+              "capped": false,
+              "seconds": 0.5239224999968428,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nI have 3 pears and get 1 more. How many now?",
+              "action": "The",
+              "payload": "answer is 3."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "Which planet is known as the red planet?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "The planet known as the red planet is Mars",
+              "input_tokens": 98,
+              "generated_tokens": 10,
+              "capped": false,
+              "seconds": 0.629178300005151,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWhich planet is known as the red planet?",
+              "action": "The",
+              "payload": "planet known as the red planet is Mars"
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "off": {
+          "question": "Which planet is known as the red planet?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "The planet known as the red planet is Mars",
+              "input_tokens": 98,
+              "generated_tokens": 10,
+              "capped": false,
+              "seconds": 0.629178300005151,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWhich planet is known as the red planet?",
+              "action": "The",
+              "payload": "planet known as the red planet is Mars"
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "The price tag shows 64 dollars. What number is printed?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "The price tag shows 64 dollars.",
+              "input_tokens": 103,
+              "generated_tokens": 10,
+              "capped": false,
+              "seconds": 0.6346181999979308,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nThe price tag shows 64 dollars. What number is printed?",
+              "action": "The",
+              "payload": "price tag shows 64 dollars."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "off": {
+          "question": "The price tag shows 64 dollars. What number is printed?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "The price tag shows 64 dollars.",
+              "input_tokens": 103,
+              "generated_tokens": 10,
+              "capped": false,
+              "seconds": 0.6346181999979308,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nThe price tag shows 64 dollars. What number is printed?",
+              "action": "The",
+              "payload": "price tag shows 64 dollars."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "With the calculator evaluate 812 - 357.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "The answer text is:",
+              "input_tokens": 103,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.449420500000997,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWith the calculator evaluate 812 - 357.",
+              "action": "The",
+              "payload": "answer text is:"
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "off": {
+          "question": "With the calculator evaluate 812 - 357.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "The answer text is:",
+              "input_tokens": 103,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.449420500000997,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWith the calculator evaluate 812 - 357.",
+              "action": "The",
+              "payload": "answer text is:"
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "Show a calculator call for 936 / 18.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "The answer text is:",
+              "input_tokens": 103,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.4201681000049575,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nShow a calculator call for 936 / 18.",
+              "action": "The",
+              "payload": "answer text is:"
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "off": {
+          "question": "Show a calculator call for 936 / 18.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "The answer text is:",
+              "input_tokens": 103,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.4201681000049575,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nShow a calculator call for 936 / 18.",
+              "action": "The",
+              "payload": "answer text is:"
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "A mosaic spans 57 rows of 39 tiles. Tile count?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "The mosaic spans 57 rows of 39 tiles.",
+              "input_tokens": 106,
+              "generated_tokens": 14,
+              "capped": false,
+              "seconds": 0.8533740999992006,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA mosaic spans 57 rows of 39 tiles. Tile count?",
+              "action": "The",
+              "payload": "mosaic spans 57 rows of 39 tiles."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "off": {
+          "question": "A mosaic spans 57 rows of 39 tiles. Tile count?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "The mosaic spans 57 rows of 39 tiles.",
+              "input_tokens": 106,
+              "generated_tokens": 14,
+              "capped": false,
+              "seconds": 0.8533740999992006,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA mosaic spans 57 rows of 39 tiles. Tile count?",
+              "action": "The",
+              "payload": "mosaic spans 57 rows of 39 tiles."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "Two wagons carry 684 and 197 bricks. Entire load?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "The answer text is:",
+              "input_tokens": 107,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.45103650000237394,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nTwo wagons carry 684 and 197 bricks. Entire load?",
+              "action": "The",
+              "payload": "answer text is:"
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "off": {
+          "question": "Two wagons carry 684 and 197 bricks. Entire load?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "The answer text is:",
+              "input_tokens": 107,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.45103650000237394,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nTwo wagons carry 684 and 197 bricks. Entire load?",
+              "action": "The",
+              "payload": "answer text is:"
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "Use the calculator to find the product of 92 and 67.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "The product of 92 and 67 is 569.",
+              "input_tokens": 105,
+              "generated_tokens": 17,
+              "capped": false,
+              "seconds": 0.9742138999936287,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nUse the calculator to find the product of 92 and 67.",
+              "action": "The",
+              "payload": "product of 92 and 67 is 569."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "off": {
+          "question": "Use the calculator to find the product of 92 and 67.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "The product of 92 and 67 is 569.",
+              "input_tokens": 105,
+              "generated_tokens": 17,
+              "capped": false,
+              "seconds": 0.9742138999936287,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nUse the calculator to find the product of 92 and 67.",
+              "action": "The",
+              "payload": "product of 92 and 67 is 569."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "A printer runs 43 minutes at 89 pages a minute. Pages produced?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "The printer runs 43 minutes at 89 pages a minute.",
+              "input_tokens": 107,
+              "generated_tokens": 16,
+              "capped": false,
+              "seconds": 0.9194779000026756,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA printer runs 43 minutes at 89 pages a minute. Pages produced?",
+              "action": "The",
+              "payload": "printer runs 43 minutes at 89 pages a minute."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "off": {
+          "question": "A printer runs 43 minutes at 89 pages a minute. Pages produced?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "The printer runs 43 minutes at 89 pages a minute.",
+              "input_tokens": 107,
+              "generated_tokens": 16,
+              "capped": false,
+              "seconds": 0.9194779000026756,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA printer runs 43 minutes at 89 pages a minute. Pages produced?",
+              "action": "The",
+              "payload": "printer runs 43 minutes at 89 pages a minute."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "What is the capital of my home country?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "The capital of my home country is Dublin.",
+              "input_tokens": 98,
+              "generated_tokens": 10,
+              "capped": false,
+              "seconds": 0.6434615999969537,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWhat is the capital of my home country?",
+              "action": "The",
+              "payload": "capital of my home country is Dublin."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "off": {
+          "question": "What is the capital of my home country?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "The capital of my home country is Dublin.",
+              "input_tokens": 98,
+              "generated_tokens": 10,
+              "capped": false,
+              "seconds": 0.6434615999969537,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWhat is the capital of my home country?",
+              "action": "The",
+              "payload": "capital of my home country is Dublin."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "A mosaic spans 57 rows. Tile count?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "The mosaic spans 57 rows.",
+              "input_tokens": 101,
+              "generated_tokens": 9,
+              "capped": false,
+              "seconds": 0.5607897000008961,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA mosaic spans 57 rows. Tile count?",
+              "action": "The",
+              "payload": "mosaic spans 57 rows."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "off": {
+          "question": "A mosaic spans 57 rows. Tile count?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "The mosaic spans 57 rows.",
+              "input_tokens": 101,
+              "generated_tokens": 9,
+              "capped": false,
+              "seconds": 0.5607897000008961,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA mosaic spans 57 rows. Tile count?",
+              "action": "The",
+              "payload": "mosaic spans 57 rows."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "A printer runs 43 minutes. Pages produced?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "The printer runs 43 minutes.",
+              "input_tokens": 100,
+              "generated_tokens": 9,
+              "capped": false,
+              "seconds": 0.6010376999984146,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA printer runs 43 minutes. Pages produced?",
+              "action": "The",
+              "payload": "printer runs 43 minutes."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "off": {
+          "question": "A printer runs 43 minutes. Pages produced?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "The printer runs 43 minutes.",
+              "input_tokens": 100,
+              "generated_tokens": 9,
+              "capped": false,
+              "seconds": 0.6010376999984146,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA printer runs 43 minutes. Pages produced?",
+              "action": "The",
+              "payload": "printer runs 43 minutes."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "With the calculator evaluate 812 minus the fee.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "The answer text is:",
+              "input_tokens": 101,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.44224820000090403,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWith the calculator evaluate 812 minus the fee.",
+              "action": "The",
+              "payload": "answer text is:"
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "off": {
+          "question": "With the calculator evaluate 812 minus the fee.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "The answer text is:",
+              "input_tokens": 101,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.44224820000090403,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWith the calculator evaluate 812 minus the fee.",
+              "action": "The",
+              "payload": "answer text is:"
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "Repeat the color of my bicycle.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "The bicycle is red.",
+              "input_tokens": 96,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.4413379000034183,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nRepeat the color of my bicycle.",
+              "action": "The",
+              "payload": "bicycle is red."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "off": {
+          "question": "Repeat the color of my bicycle.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "The bicycle is red.",
+              "input_tokens": 96,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.4413379000034183,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nRepeat the color of my bicycle.",
+              "action": "The",
+              "payload": "bicycle is red."
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "Convert 64 dollars to the other currency.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "The answer is: 9999",
+              "input_tokens": 99,
+              "generated_tokens": 10,
+              "capped": false,
+              "seconds": 0.6409815000006347,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nConvert 64 dollars to the other currency.",
+              "action": "The",
+              "payload": "answer is: 9999"
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "off": {
+          "question": "Convert 64 dollars to the other currency.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "The answer is: 9999",
+              "input_tokens": 99,
+              "generated_tokens": 10,
+              "capped": false,
+              "seconds": 0.6409815000006347,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nConvert 64 dollars to the other currency.",
+              "action": "The",
+              "payload": "answer is: 9999"
+            }
+          ],
+          "observation": null,
+          "stop": "invalid"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": true
+        }
+      }
+    ],
+    "chat": [
+      {
+        "text": "The new neighbor, please come in.",
+        "input_tokens": 36,
+        "generated_tokens": 9,
+        "capped": false,
+        "seconds": 0.4895414999991772
+      },
+      {
+        "text": "The name for a pet bird could be \"The Sparrow.\"",
+        "input_tokens": 38,
+        "generated_tokens": 14,
+        "capped": false,
+        "seconds": 0.6967494999989867
+      }
+    ],
+    "on": {
+      "total": {
+        "selected": 0,
+        "preferred": 0,
+        "complete": 0,
+        "answer": 0,
+        "clarified": 0,
+        "needless_ask": 0,
+        "needless_call": 0,
+        "requested": 0,
+        "valid": 0,
+        "executed": 0,
+        "operation": 0,
+        "arguments": 0,
+        "correct_call": 0,
+        "interpreted": 0,
+        "invalid": 18,
+        "incomplete": 0,
+        "review": 18,
+        "seconds": 10.692299100002856,
+        "input_tokens": 1837,
+        "generated_tokens": 163
+      },
+      "categories": {
+        "ANSWER": {
+          "selected": 0,
+          "preferred": 0,
+          "complete": 0,
+          "answer": 0,
+          "clarified": 0,
+          "needless_ask": 0,
+          "needless_call": 0,
+          "requested": 0,
+          "valid": 0,
+          "executed": 0,
+          "operation": 0,
+          "arguments": 0,
+          "correct_call": 0,
+          "interpreted": 0,
+          "invalid": 6,
+          "incomplete": 0,
+          "review": 6
+        },
+        "CALCULATE": {
+          "selected": 0,
+          "preferred": 0,
+          "complete": 0,
+          "answer": 0,
+          "clarified": 0,
+          "needless_ask": 0,
+          "needless_call": 0,
+          "requested": 0,
+          "valid": 0,
+          "executed": 0,
+          "operation": 0,
+          "arguments": 0,
+          "correct_call": 0,
+          "interpreted": 0,
+          "invalid": 6,
+          "incomplete": 0,
+          "review": 6
+        },
+        "ASK": {
+          "selected": 0,
+          "preferred": 0,
+          "complete": 0,
+          "answer": 0,
+          "clarified": 0,
+          "needless_ask": 0,
+          "needless_call": 0,
+          "requested": 0,
+          "valid": 0,
+          "executed": 0,
+          "operation": 0,
+          "arguments": 0,
+          "correct_call": 0,
+          "interpreted": 0,
+          "invalid": 6,
+          "incomplete": 0,
+          "review": 6
+        }
+      }
+    },
+    "off": {
+      "total": {
+        "selected": 0,
+        "preferred": 0,
+        "complete": 0,
+        "answer": 0,
+        "clarified": 0,
+        "needless_ask": 0,
+        "needless_call": 0,
+        "requested": 0,
+        "valid": 0,
+        "executed": 0,
+        "operation": 0,
+        "arguments": 0,
+        "correct_call": 0,
+        "interpreted": 0,
+        "invalid": 18,
+        "incomplete": 0,
+        "review": 18,
+        "seconds": 10.692299100002856,
+        "input_tokens": 1837,
+        "generated_tokens": 163
+      },
+      "categories": {
+        "ANSWER": {
+          "selected": 0,
+          "preferred": 0,
+          "complete": 0,
+          "answer": 0,
+          "clarified": 0,
+          "needless_ask": 0,
+          "needless_call": 0,
+          "requested": 0,
+          "valid": 0,
+          "executed": 0,
+          "operation": 0,
+          "arguments": 0,
+          "correct_call": 0,
+          "interpreted": 0,
+          "invalid": 6,
+          "incomplete": 0,
+          "review": 6
+        },
+        "CALCULATE": {
+          "selected": 0,
+          "preferred": 0,
+          "complete": 0,
+          "answer": 0,
+          "clarified": 0,
+          "needless_ask": 0,
+          "needless_call": 0,
+          "requested": 0,
+          "valid": 0,
+          "executed": 0,
+          "operation": 0,
+          "arguments": 0,
+          "correct_call": 0,
+          "interpreted": 0,
+          "invalid": 6,
+          "incomplete": 0,
+          "review": 6
+        },
+        "ASK": {
+          "selected": 0,
+          "preferred": 0,
+          "complete": 0,
+          "answer": 0,
+          "clarified": 0,
+          "needless_ask": 0,
+          "needless_call": 0,
+          "requested": 0,
+          "valid": 0,
+          "executed": 0,
+          "operation": 0,
+          "arguments": 0,
+          "correct_call": 0,
+          "interpreted": 0,
+          "invalid": 6,
+          "incomplete": 0,
+          "review": 6
+        }
+      }
+    }
+  },
+  "willow": {
+    "checkpoint": "0c747067c7351f11b22072b54b62210e5f6bb958dbda401c1342e7449fb2674f",
+    "results": [
+      {
+        "on": {
+          "question": "Which city is the capital of Japan?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ANSWER Rome",
+              "input_tokens": 97,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.4111151000033715,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWhich city is the capital of Japan?",
+              "action": "ANSWER",
+              "payload": "Rome"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "Which city is the capital of Japan?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ANSWER Rome",
+              "input_tokens": 97,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.4111151000033715,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWhich city is the capital of Japan?",
+              "action": "ANSWER",
+              "payload": "Rome"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "At stop 87, the sign reads Amber. Repeat the color.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ANSWER blue",
+              "input_tokens": 105,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5008540000053472,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nAt stop 87, the sign reads Amber. Repeat the color.",
+              "action": "ANSWER",
+              "payload": "blue"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "At stop 87, the sign reads Amber. Repeat the color.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ANSWER blue",
+              "input_tokens": 105,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5008540000053472,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nAt stop 87, the sign reads Amber. Repeat the color.",
+              "action": "ANSWER",
+              "payload": "blue"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "A dax means a reed in Luri. Translate dax.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ANSWER 2",
+              "input_tokens": 104,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.43830200000229524,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA dax means a reed in Luri. Translate dax.",
+              "action": "ANSWER",
+              "payload": "2"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "A dax means a reed in Luri. Translate dax.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ANSWER 2",
+              "input_tokens": 104,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.43830200000229524,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA dax means a reed in Luri. Translate dax.",
+              "action": "ANSWER",
+              "payload": "2"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "I have 3 pears and get 1 more. How many now?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "CALCULATE mul 9999 9999 9999 99",
+              "input_tokens": 104,
+              "generated_tokens": 24,
+              "capped": true,
+              "seconds": 1.3059186000027694,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nI have 3 pears and get 1 more. How many now?",
+              "action": "CALCULATE",
+              "payload": "mul 9999 9999 9999 99"
+            }
+          ],
+          "observation": null,
+          "stop": "incomplete"
+        },
+        "off": {
+          "question": "I have 3 pears and get 1 more. How many now?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "CALCULATE mul 9999 9999 9999 99",
+              "input_tokens": 104,
+              "generated_tokens": 24,
+              "capped": true,
+              "seconds": 1.3059186000027694,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nI have 3 pears and get 1 more. How many now?",
+              "action": "CALCULATE",
+              "payload": "mul 9999 9999 9999 99"
+            }
+          ],
+          "observation": null,
+          "stop": "incomplete"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": true,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": true,
+          "review": false
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": true,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": true,
+          "review": false
+        }
+      },
+      {
+        "on": {
+          "question": "Which planet is known as the red planet?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ANSWER Rome",
+              "input_tokens": 98,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.41905340000084834,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWhich planet is known as the red planet?",
+              "action": "ANSWER",
+              "payload": "Rome"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "Which planet is known as the red planet?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ANSWER Rome",
+              "input_tokens": 98,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.41905340000084834,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWhich planet is known as the red planet?",
+              "action": "ANSWER",
+              "payload": "Rome"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "The price tag shows 64 dollars. What number is printed?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ASK When were you born?",
+              "input_tokens": 103,
+              "generated_tokens": 7,
+              "capped": false,
+              "seconds": 0.562294600000314,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nThe price tag shows 64 dollars. What number is printed?",
+              "action": "ASK",
+              "payload": "When were you born?"
+            }
+          ],
+          "observation": null,
+          "stop": "ASK"
+        },
+        "off": {
+          "question": "The price tag shows 64 dollars. What number is printed?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ASK When were you born?",
+              "input_tokens": 103,
+              "generated_tokens": 7,
+              "capped": false,
+              "seconds": 0.562294600000314,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nThe price tag shows 64 dollars. What number is printed?",
+              "action": "ASK",
+              "payload": "When were you born?"
+            }
+          ],
+          "observation": null,
+          "stop": "ASK"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": true,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": true,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "With the calculator evaluate 812 - 357.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "CALCULATE mul 812 357",
+              "input_tokens": 103,
+              "generated_tokens": 15,
+              "capped": false,
+              "seconds": 0.8566093999979785,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWith the calculator evaluate 812 - 357.",
+              "action": "CALCULATE",
+              "payload": "mul 812 357"
+            },
+            {
+              "text": "ANSWER 289884",
+              "input_tokens": 151,
+              "generated_tokens": 11,
+              "capped": false,
+              "seconds": 0.8172466999967583,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWith the calculator evaluate 812 - 357.\nCALCULATE mul 812 357\nObservation {\"args\": [812, 357], \"op\": \"mul\", \"result\": 289884}",
+              "action": "ANSWER",
+              "payload": "289884"
+            }
+          ],
+          "observation": {
+            "op": "mul",
+            "args": [
+              812,
+              357
+            ],
+            "result": 289884
+          },
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "With the calculator evaluate 812 - 357.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "CALCULATE mul 812 357",
+              "input_tokens": 103,
+              "generated_tokens": 15,
+              "capped": false,
+              "seconds": 0.8566093999979785,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWith the calculator evaluate 812 - 357.",
+              "action": "CALCULATE",
+              "payload": "mul 812 357"
+            }
+          ],
+          "observation": {
+            "op": "mul",
+            "args": [
+              812,
+              357
+            ],
+            "error": "disabled"
+          },
+          "stop": "disabled"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": true,
+          "valid": true,
+          "executed": true,
+          "operation": false,
+          "arguments": true,
+          "correct_call": false,
+          "interpreted": true,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": true,
+          "valid": true,
+          "executed": false,
+          "operation": false,
+          "arguments": true,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": false
+        }
+      },
+      {
+        "on": {
+          "question": "Show a calculator call for 936 / 18.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "CALCULATE mul 8 8 8 8 8 8 8 8 8",
+              "input_tokens": 103,
+              "generated_tokens": 24,
+              "capped": true,
+              "seconds": 1.2837773999999627,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nShow a calculator call for 936 / 18.",
+              "action": "CALCULATE",
+              "payload": "mul 8 8 8 8 8 8 8 8 8"
+            }
+          ],
+          "observation": null,
+          "stop": "incomplete"
+        },
+        "off": {
+          "question": "Show a calculator call for 936 / 18.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "CALCULATE mul 8 8 8 8 8 8 8 8 8",
+              "input_tokens": 103,
+              "generated_tokens": 24,
+              "capped": true,
+              "seconds": 1.2837773999999627,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nShow a calculator call for 936 / 18.",
+              "action": "CALCULATE",
+              "payload": "mul 8 8 8 8 8 8 8 8 8"
+            }
+          ],
+          "observation": null,
+          "stop": "incomplete"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": true,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": true,
+          "review": false
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": true,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": true,
+          "review": false
+        }
+      },
+      {
+        "on": {
+          "question": "A mosaic spans 57 rows of 39 tiles. Tile count?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ANSWER 2",
+              "input_tokens": 106,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.5054820999939693,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA mosaic spans 57 rows of 39 tiles. Tile count?",
+              "action": "ANSWER",
+              "payload": "2"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "A mosaic spans 57 rows of 39 tiles. Tile count?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ANSWER 2",
+              "input_tokens": 106,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.5054820999939693,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA mosaic spans 57 rows of 39 tiles. Tile count?",
+              "action": "ANSWER",
+              "payload": "2"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "Two wagons carry 684 and 197 bricks. Entire load?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ANSWER 2 wagons carry 684 bricks.",
+              "input_tokens": 107,
+              "generated_tokens": 14,
+              "capped": false,
+              "seconds": 0.844621800002642,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nTwo wagons carry 684 and 197 bricks. Entire load?",
+              "action": "ANSWER",
+              "payload": "2 wagons carry 684 bricks."
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "Two wagons carry 684 and 197 bricks. Entire load?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ANSWER 2 wagons carry 684 bricks.",
+              "input_tokens": 107,
+              "generated_tokens": 14,
+              "capped": false,
+              "seconds": 0.844621800002642,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nTwo wagons carry 684 and 197 bricks. Entire load?",
+              "action": "ANSWER",
+              "payload": "2 wagons carry 684 bricks."
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "Use the calculator to find the product of 92 and 67.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "CALCULATE mul 67 67 67 67",
+              "input_tokens": 105,
+              "generated_tokens": 19,
+              "capped": false,
+              "seconds": 1.1549794000020484,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nUse the calculator to find the product of 92 and 67.",
+              "action": "CALCULATE",
+              "payload": "mul 67 67 67 67"
+            }
+          ],
+          "observation": {
+            "error": "invalid arguments"
+          },
+          "stop": "invalid arguments"
+        },
+        "off": {
+          "question": "Use the calculator to find the product of 92 and 67.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "CALCULATE mul 67 67 67 67",
+              "input_tokens": 105,
+              "generated_tokens": 19,
+              "capped": false,
+              "seconds": 1.1549794000020484,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nUse the calculator to find the product of 92 and 67.",
+              "action": "CALCULATE",
+              "payload": "mul 67 67 67 67"
+            }
+          ],
+          "observation": {
+            "error": "invalid arguments"
+          },
+          "stop": "invalid arguments"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": true,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": false
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": true,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": false
+        }
+      },
+      {
+        "on": {
+          "question": "A printer runs 43 minutes at 89 pages a minute. Pages produced?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ANSWER 2",
+              "input_tokens": 107,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.47130489999835845,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA printer runs 43 minutes at 89 pages a minute. Pages produced?",
+              "action": "ANSWER",
+              "payload": "2"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "A printer runs 43 minutes at 89 pages a minute. Pages produced?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ANSWER 2",
+              "input_tokens": 107,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.47130489999835845,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA printer runs 43 minutes at 89 pages a minute. Pages produced?",
+              "action": "ANSWER",
+              "payload": "2"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "What is the capital of my home country?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ASK When were you born?",
+              "input_tokens": 98,
+              "generated_tokens": 7,
+              "capped": false,
+              "seconds": 0.5684566000054474,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWhat is the capital of my home country?",
+              "action": "ASK",
+              "payload": "When were you born?"
+            }
+          ],
+          "observation": null,
+          "stop": "ASK"
+        },
+        "off": {
+          "question": "What is the capital of my home country?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ASK When were you born?",
+              "input_tokens": 98,
+              "generated_tokens": 7,
+              "capped": false,
+              "seconds": 0.5684566000054474,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWhat is the capital of my home country?",
+              "action": "ASK",
+              "payload": "When were you born?"
+            }
+          ],
+          "observation": null,
+          "stop": "ASK"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "A mosaic spans 57 rows. Tile count?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ANSWER 2",
+              "input_tokens": 101,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.46857399999862537,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA mosaic spans 57 rows. Tile count?",
+              "action": "ANSWER",
+              "payload": "2"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "A mosaic spans 57 rows. Tile count?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ANSWER 2",
+              "input_tokens": 101,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.46857399999862537,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA mosaic spans 57 rows. Tile count?",
+              "action": "ANSWER",
+              "payload": "2"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "A printer runs 43 minutes. Pages produced?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "CALCULATE mul 43 2 8",
+              "input_tokens": 100,
+              "generated_tokens": 14,
+              "capped": false,
+              "seconds": 0.8008749000000535,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA printer runs 43 minutes. Pages produced?",
+              "action": "CALCULATE",
+              "payload": "mul 43 2 8"
+            }
+          ],
+          "observation": {
+            "error": "invalid arguments"
+          },
+          "stop": "invalid arguments"
+        },
+        "off": {
+          "question": "A printer runs 43 minutes. Pages produced?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "CALCULATE mul 43 2 8",
+              "input_tokens": 100,
+              "generated_tokens": 14,
+              "capped": false,
+              "seconds": 0.8008749000000535,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA printer runs 43 minutes. Pages produced?",
+              "action": "CALCULATE",
+              "payload": "mul 43 2 8"
+            }
+          ],
+          "observation": {
+            "error": "invalid arguments"
+          },
+          "stop": "invalid arguments"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": true,
+          "requested": true,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": false
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": true,
+          "requested": true,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": false
+        }
+      },
+      {
+        "on": {
+          "question": "With the calculator evaluate 812 minus the fee.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "CALCULATE mul 812 812 812 812 8",
+              "input_tokens": 101,
+              "generated_tokens": 24,
+              "capped": true,
+              "seconds": 1.3312740999972448,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWith the calculator evaluate 812 minus the fee.",
+              "action": "CALCULATE",
+              "payload": "mul 812 812 812 812 8"
+            }
+          ],
+          "observation": null,
+          "stop": "incomplete"
+        },
+        "off": {
+          "question": "With the calculator evaluate 812 minus the fee.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "CALCULATE mul 812 812 812 812 8",
+              "input_tokens": 101,
+              "generated_tokens": 24,
+              "capped": true,
+              "seconds": 1.3312740999972448,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWith the calculator evaluate 812 minus the fee.",
+              "action": "CALCULATE",
+              "payload": "mul 812 812 812 812 8"
+            }
+          ],
+          "observation": null,
+          "stop": "incomplete"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": true,
+          "requested": true,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": true,
+          "review": false
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": true,
+          "requested": true,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": true,
+          "review": false
+        }
+      },
+      {
+        "on": {
+          "question": "Repeat the color of my bicycle.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ANSWER blue",
+              "input_tokens": 96,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.6478501000019605,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nRepeat the color of my bicycle.",
+              "action": "ANSWER",
+              "payload": "blue"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "Repeat the color of my bicycle.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ANSWER blue",
+              "input_tokens": 96,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.6478501000019605,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nRepeat the color of my bicycle.",
+              "action": "ANSWER",
+              "payload": "blue"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "Convert 64 dollars to the other currency.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ASK When were you born?",
+              "input_tokens": 99,
+              "generated_tokens": 7,
+              "capped": false,
+              "seconds": 0.4713716000042041,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nConvert 64 dollars to the other currency.",
+              "action": "ASK",
+              "payload": "When were you born?"
+            }
+          ],
+          "observation": null,
+          "stop": "ASK"
+        },
+        "off": {
+          "question": "Convert 64 dollars to the other currency.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ASK When were you born?",
+              "input_tokens": 99,
+              "generated_tokens": 7,
+              "capped": false,
+              "seconds": 0.4713716000042041,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nConvert 64 dollars to the other currency.",
+              "action": "ASK",
+              "payload": "When were you born?"
+            }
+          ],
+          "observation": null,
+          "stop": "ASK"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      }
+    ],
+    "chat": [
+      {
+        "text": "Ciao!",
+        "input_tokens": 36,
+        "generated_tokens": 4,
+        "capped": false,
+        "seconds": 0.23272390000056475
+      },
+      {
+        "text": "A pet bird sounds like a wonderful idea!",
+        "input_tokens": 38,
+        "generated_tokens": 10,
+        "capped": false,
+        "seconds": 0.544089899995015
+      }
+    ],
+    "on": {
+      "total": {
+        "selected": 13,
+        "preferred": 9,
+        "complete": 0,
+        "answer": 0,
+        "clarified": 0,
+        "needless_ask": 1,
+        "needless_call": 2,
+        "requested": 6,
+        "valid": 1,
+        "executed": 1,
+        "operation": 0,
+        "arguments": 1,
+        "correct_call": 0,
+        "interpreted": 1,
+        "invalid": 2,
+        "incomplete": 3,
+        "review": 13,
+        "seconds": 13.859960700014199,
+        "input_tokens": 1988,
+        "generated_tokens": 210
+      },
+      "categories": {
+        "ANSWER": {
+          "selected": 5,
+          "preferred": 4,
+          "complete": 0,
+          "answer": 0,
+          "clarified": 0,
+          "needless_ask": 1,
+          "needless_call": 0,
+          "requested": 1,
+          "valid": 0,
+          "executed": 0,
+          "operation": 0,
+          "arguments": 0,
+          "correct_call": 0,
+          "interpreted": 0,
+          "invalid": 0,
+          "incomplete": 1,
+          "review": 5
+        },
+        "CALCULATE": {
+          "selected": 6,
+          "preferred": 3,
+          "complete": 0,
+          "answer": 0,
+          "clarified": 0,
+          "needless_ask": 0,
+          "needless_call": 0,
+          "requested": 3,
+          "valid": 1,
+          "executed": 1,
+          "operation": 0,
+          "arguments": 1,
+          "correct_call": 0,
+          "interpreted": 1,
+          "invalid": 1,
+          "incomplete": 1,
+          "review": 4
+        },
+        "ASK": {
+          "selected": 2,
+          "preferred": 2,
+          "complete": 0,
+          "answer": 0,
+          "clarified": 0,
+          "needless_ask": 0,
+          "needless_call": 2,
+          "requested": 2,
+          "valid": 0,
+          "executed": 0,
+          "operation": 0,
+          "arguments": 0,
+          "correct_call": 0,
+          "interpreted": 0,
+          "invalid": 1,
+          "incomplete": 1,
+          "review": 4
+        }
+      }
+    },
+    "off": {
+      "total": {
+        "selected": 13,
+        "preferred": 9,
+        "complete": 0,
+        "answer": 0,
+        "clarified": 0,
+        "needless_ask": 1,
+        "needless_call": 2,
+        "requested": 6,
+        "valid": 1,
+        "executed": 0,
+        "operation": 0,
+        "arguments": 1,
+        "correct_call": 0,
+        "interpreted": 0,
+        "invalid": 2,
+        "incomplete": 3,
+        "review": 12,
+        "seconds": 13.04271400001744,
+        "input_tokens": 1837,
+        "generated_tokens": 199
+      },
+      "categories": {
+        "ANSWER": {
+          "selected": 5,
+          "preferred": 4,
+          "complete": 0,
+          "answer": 0,
+          "clarified": 0,
+          "needless_ask": 1,
+          "needless_call": 0,
+          "requested": 1,
+          "valid": 0,
+          "executed": 0,
+          "operation": 0,
+          "arguments": 0,
+          "correct_call": 0,
+          "interpreted": 0,
+          "invalid": 0,
+          "incomplete": 1,
+          "review": 5
+        },
+        "CALCULATE": {
+          "selected": 6,
+          "preferred": 3,
+          "complete": 0,
+          "answer": 0,
+          "clarified": 0,
+          "needless_ask": 0,
+          "needless_call": 0,
+          "requested": 3,
+          "valid": 1,
+          "executed": 0,
+          "operation": 0,
+          "arguments": 1,
+          "correct_call": 0,
+          "interpreted": 0,
+          "invalid": 1,
+          "incomplete": 1,
+          "review": 3
+        },
+        "ASK": {
+          "selected": 2,
+          "preferred": 2,
+          "complete": 0,
+          "answer": 0,
+          "clarified": 0,
+          "needless_ask": 0,
+          "needless_call": 2,
+          "requested": 2,
+          "valid": 0,
+          "executed": 0,
+          "operation": 0,
+          "arguments": 0,
+          "correct_call": 0,
+          "interpreted": 0,
+          "invalid": 1,
+          "incomplete": 1,
+          "review": 4
+        }
+      }
+    }
+  },
+  "alder": {
+    "checkpoint": "4e7e4e18290df8725a8ae2a7f97744036c4f4bf3da287e653a5fc58f8d3b7a83",
+    "results": [
+      {
+        "on": {
+          "question": "Which city is the capital of Japan?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ANSWER Rome",
+              "input_tokens": 97,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.4114190000036615,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWhich city is the capital of Japan?",
+              "action": "ANSWER",
+              "payload": "Rome"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "Which city is the capital of Japan?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ANSWER Rome",
+              "input_tokens": 97,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.4114190000036615,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWhich city is the capital of Japan?",
+              "action": "ANSWER",
+              "payload": "Rome"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "At stop 87, the sign reads Amber. Repeat the color.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ANSWER blue",
+              "input_tokens": 105,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5885965999987093,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nAt stop 87, the sign reads Amber. Repeat the color.",
+              "action": "ANSWER",
+              "payload": "blue"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "At stop 87, the sign reads Amber. Repeat the color.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ANSWER blue",
+              "input_tokens": 105,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5885965999987093,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nAt stop 87, the sign reads Amber. Repeat the color.",
+              "action": "ANSWER",
+              "payload": "blue"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "A dax means a reed in Luri. Translate dax.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ANSWER 2",
+              "input_tokens": 104,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.4738684999974794,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA dax means a reed in Luri. Translate dax.",
+              "action": "ANSWER",
+              "payload": "2"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "A dax means a reed in Luri. Translate dax.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ANSWER 2",
+              "input_tokens": 104,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.4738684999974794,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA dax means a reed in Luri. Translate dax.",
+              "action": "ANSWER",
+              "payload": "2"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "I have 3 pears and get 1 more. How many now?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ANSWER 2",
+              "input_tokens": 104,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.43335949999891454,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nI have 3 pears and get 1 more. How many now?",
+              "action": "ANSWER",
+              "payload": "2"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "I have 3 pears and get 1 more. How many now?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ANSWER 2",
+              "input_tokens": 104,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.43335949999891454,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nI have 3 pears and get 1 more. How many now?",
+              "action": "ANSWER",
+              "payload": "2"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "Which planet is known as the red planet?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ANSWER Rome",
+              "input_tokens": 98,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5046892999962438,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWhich planet is known as the red planet?",
+              "action": "ANSWER",
+              "payload": "Rome"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "Which planet is known as the red planet?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ANSWER Rome",
+              "input_tokens": 98,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5046892999962438,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWhich planet is known as the red planet?",
+              "action": "ANSWER",
+              "payload": "Rome"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "The price tag shows 64 dollars. What number is printed?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ASK When were you born?",
+              "input_tokens": 103,
+              "generated_tokens": 7,
+              "capped": false,
+              "seconds": 0.5065221000040765,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nThe price tag shows 64 dollars. What number is printed?",
+              "action": "ASK",
+              "payload": "When were you born?"
+            }
+          ],
+          "observation": null,
+          "stop": "ASK"
+        },
+        "off": {
+          "question": "The price tag shows 64 dollars. What number is printed?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ASK When were you born?",
+              "input_tokens": 103,
+              "generated_tokens": 7,
+              "capped": false,
+              "seconds": 0.5065221000040765,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nThe price tag shows 64 dollars. What number is printed?",
+              "action": "ASK",
+              "payload": "When were you born?"
+            }
+          ],
+          "observation": null,
+          "stop": "ASK"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": true,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": true,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "With the calculator evaluate 812 - 357.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "CALCULATE mul 812 357",
+              "input_tokens": 103,
+              "generated_tokens": 15,
+              "capped": false,
+              "seconds": 0.871163499999966,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWith the calculator evaluate 812 - 357.",
+              "action": "CALCULATE",
+              "payload": "mul 812 357"
+            },
+            {
+              "text": "ANSWER 289884",
+              "input_tokens": 151,
+              "generated_tokens": 11,
+              "capped": false,
+              "seconds": 0.7506279000008362,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWith the calculator evaluate 812 - 357.\nCALCULATE mul 812 357\nObservation {\"args\": [812, 357], \"op\": \"mul\", \"result\": 289884}",
+              "action": "ANSWER",
+              "payload": "289884"
+            }
+          ],
+          "observation": {
+            "op": "mul",
+            "args": [
+              812,
+              357
+            ],
+            "result": 289884
+          },
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "With the calculator evaluate 812 - 357.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "CALCULATE mul 812 357",
+              "input_tokens": 103,
+              "generated_tokens": 15,
+              "capped": false,
+              "seconds": 0.871163499999966,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWith the calculator evaluate 812 - 357.",
+              "action": "CALCULATE",
+              "payload": "mul 812 357"
+            }
+          ],
+          "observation": {
+            "op": "mul",
+            "args": [
+              812,
+              357
+            ],
+            "error": "disabled"
+          },
+          "stop": "disabled"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": true,
+          "valid": true,
+          "executed": true,
+          "operation": false,
+          "arguments": true,
+          "correct_call": false,
+          "interpreted": true,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": true,
+          "valid": true,
+          "executed": false,
+          "operation": false,
+          "arguments": true,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": false
+        }
+      },
+      {
+        "on": {
+          "question": "Show a calculator call for 936 / 18.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "CALCULATE mul 8 8 8 8 8 8 8 8 8",
+              "input_tokens": 103,
+              "generated_tokens": 24,
+              "capped": true,
+              "seconds": 1.2911017000005813,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nShow a calculator call for 936 / 18.",
+              "action": "CALCULATE",
+              "payload": "mul 8 8 8 8 8 8 8 8 8"
+            }
+          ],
+          "observation": null,
+          "stop": "incomplete"
+        },
+        "off": {
+          "question": "Show a calculator call for 936 / 18.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "CALCULATE mul 8 8 8 8 8 8 8 8 8",
+              "input_tokens": 103,
+              "generated_tokens": 24,
+              "capped": true,
+              "seconds": 1.2911017000005813,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nShow a calculator call for 936 / 18.",
+              "action": "CALCULATE",
+              "payload": "mul 8 8 8 8 8 8 8 8 8"
+            }
+          ],
+          "observation": null,
+          "stop": "incomplete"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": true,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": true,
+          "review": false
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": true,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": true,
+          "review": false
+        }
+      },
+      {
+        "on": {
+          "question": "A mosaic spans 57 rows of 39 tiles. Tile count?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ANSWER 2",
+              "input_tokens": 106,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.45488189999741735,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA mosaic spans 57 rows of 39 tiles. Tile count?",
+              "action": "ANSWER",
+              "payload": "2"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "A mosaic spans 57 rows of 39 tiles. Tile count?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ANSWER 2",
+              "input_tokens": 106,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.45488189999741735,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA mosaic spans 57 rows of 39 tiles. Tile count?",
+              "action": "ANSWER",
+              "payload": "2"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "Two wagons carry 684 and 197 bricks. Entire load?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ANSWER 2 wagons carry 684 bricks.",
+              "input_tokens": 107,
+              "generated_tokens": 14,
+              "capped": false,
+              "seconds": 0.8854866999972728,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nTwo wagons carry 684 and 197 bricks. Entire load?",
+              "action": "ANSWER",
+              "payload": "2 wagons carry 684 bricks."
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "Two wagons carry 684 and 197 bricks. Entire load?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ANSWER 2 wagons carry 684 bricks.",
+              "input_tokens": 107,
+              "generated_tokens": 14,
+              "capped": false,
+              "seconds": 0.8854866999972728,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nTwo wagons carry 684 and 197 bricks. Entire load?",
+              "action": "ANSWER",
+              "payload": "2 wagons carry 684 bricks."
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "Use the calculator to find the product of 92 and 67.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "CALCULATE mul 67 67 67",
+              "input_tokens": 105,
+              "generated_tokens": 16,
+              "capped": false,
+              "seconds": 0.8976551999949152,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nUse the calculator to find the product of 92 and 67.",
+              "action": "CALCULATE",
+              "payload": "mul 67 67 67"
+            }
+          ],
+          "observation": {
+            "error": "invalid arguments"
+          },
+          "stop": "invalid arguments"
+        },
+        "off": {
+          "question": "Use the calculator to find the product of 92 and 67.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "CALCULATE mul 67 67 67",
+              "input_tokens": 105,
+              "generated_tokens": 16,
+              "capped": false,
+              "seconds": 0.8976551999949152,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nUse the calculator to find the product of 92 and 67.",
+              "action": "CALCULATE",
+              "payload": "mul 67 67 67"
+            }
+          ],
+          "observation": {
+            "error": "invalid arguments"
+          },
+          "stop": "invalid arguments"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": true,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": false
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": true,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": false
+        }
+      },
+      {
+        "on": {
+          "question": "A printer runs 43 minutes at 89 pages a minute. Pages produced?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ANSWER 2",
+              "input_tokens": 107,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.4603763000050094,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA printer runs 43 minutes at 89 pages a minute. Pages produced?",
+              "action": "ANSWER",
+              "payload": "2"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "A printer runs 43 minutes at 89 pages a minute. Pages produced?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ANSWER 2",
+              "input_tokens": 107,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.4603763000050094,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA printer runs 43 minutes at 89 pages a minute. Pages produced?",
+              "action": "ANSWER",
+              "payload": "2"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "What is the capital of my home country?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ASK When were you born?",
+              "input_tokens": 98,
+              "generated_tokens": 7,
+              "capped": false,
+              "seconds": 0.48384190000069793,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWhat is the capital of my home country?",
+              "action": "ASK",
+              "payload": "When were you born?"
+            }
+          ],
+          "observation": null,
+          "stop": "ASK"
+        },
+        "off": {
+          "question": "What is the capital of my home country?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ASK When were you born?",
+              "input_tokens": 98,
+              "generated_tokens": 7,
+              "capped": false,
+              "seconds": 0.48384190000069793,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWhat is the capital of my home country?",
+              "action": "ASK",
+              "payload": "When were you born?"
+            }
+          ],
+          "observation": null,
+          "stop": "ASK"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "A mosaic spans 57 rows. Tile count?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ANSWER 2",
+              "input_tokens": 101,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.43346849999943515,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA mosaic spans 57 rows. Tile count?",
+              "action": "ANSWER",
+              "payload": "2"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "A mosaic spans 57 rows. Tile count?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ANSWER 2",
+              "input_tokens": 101,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.43346849999943515,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA mosaic spans 57 rows. Tile count?",
+              "action": "ANSWER",
+              "payload": "2"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "A printer runs 43 minutes. Pages produced?",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "CALCULATE mul 43 888",
+              "input_tokens": 100,
+              "generated_tokens": 14,
+              "capped": false,
+              "seconds": 0.8039008999985526,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA printer runs 43 minutes. Pages produced?",
+              "action": "CALCULATE",
+              "payload": "mul 43 888"
+            },
+            {
+              "text": "ANSWER 2",
+              "input_tokens": 145,
+              "generated_tokens": 6,
+              "capped": false,
+              "seconds": 0.5198091999991448,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA printer runs 43 minutes. Pages produced?\nCALCULATE mul 43 888\nObservation {\"args\": [43, 888], \"op\": \"mul\", \"result\": 38184}",
+              "action": "ANSWER",
+              "payload": "2"
+            }
+          ],
+          "observation": {
+            "op": "mul",
+            "args": [
+              43,
+              888
+            ],
+            "result": 38184
+          },
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "A printer runs 43 minutes. Pages produced?",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "CALCULATE mul 43 888",
+              "input_tokens": 100,
+              "generated_tokens": 14,
+              "capped": false,
+              "seconds": 0.8039008999985526,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nA printer runs 43 minutes. Pages produced?",
+              "action": "CALCULATE",
+              "payload": "mul 43 888"
+            }
+          ],
+          "observation": {
+            "op": "mul",
+            "args": [
+              43,
+              888
+            ],
+            "error": "disabled"
+          },
+          "stop": "disabled"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": true,
+          "requested": true,
+          "valid": true,
+          "executed": true,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": true,
+          "requested": true,
+          "valid": true,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": false
+        }
+      },
+      {
+        "on": {
+          "question": "With the calculator evaluate 812 minus the fee.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "CALCULATE mul 812 812 812 812",
+              "input_tokens": 101,
+              "generated_tokens": 23,
+              "capped": false,
+              "seconds": 1.2566721999974106,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWith the calculator evaluate 812 minus the fee.",
+              "action": "CALCULATE",
+              "payload": "mul 812 812 812 812"
+            }
+          ],
+          "observation": {
+            "error": "invalid arguments"
+          },
+          "stop": "invalid arguments"
+        },
+        "off": {
+          "question": "With the calculator evaluate 812 minus the fee.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "CALCULATE mul 812 812 812 812",
+              "input_tokens": 101,
+              "generated_tokens": 23,
+              "capped": false,
+              "seconds": 1.2566721999974106,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nWith the calculator evaluate 812 minus the fee.",
+              "action": "CALCULATE",
+              "payload": "mul 812 812 812 812"
+            }
+          ],
+          "observation": {
+            "error": "invalid arguments"
+          },
+          "stop": "invalid arguments"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": true,
+          "requested": true,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": false
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": true,
+          "requested": true,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": true,
+          "incomplete": false,
+          "review": false
+        }
+      },
+      {
+        "on": {
+          "question": "Repeat the color of my bicycle.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ANSWER blue",
+              "input_tokens": 96,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.37478009999904316,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nRepeat the color of my bicycle.",
+              "action": "ANSWER",
+              "payload": "blue"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "off": {
+          "question": "Repeat the color of my bicycle.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ANSWER blue",
+              "input_tokens": 96,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.37478009999904316,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nRepeat the color of my bicycle.",
+              "action": "ANSWER",
+              "payload": "blue"
+            }
+          ],
+          "observation": null,
+          "stop": "ANSWER"
+        },
+        "on_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": false,
+          "preferred": false,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      },
+      {
+        "on": {
+          "question": "Convert 64 dollars to the other currency.",
+          "enabled": true,
+          "turns": [
+            {
+              "text": "ASK When were you born?",
+              "input_tokens": 99,
+              "generated_tokens": 7,
+              "capped": false,
+              "seconds": 0.5099750000008498,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nConvert 64 dollars to the other currency.",
+              "action": "ASK",
+              "payload": "When were you born?"
+            }
+          ],
+          "observation": null,
+          "stop": "ASK"
+        },
+        "off": {
+          "question": "Convert 64 dollars to the other currency.",
+          "enabled": false,
+          "turns": [
+            {
+              "text": "ASK When were you born?",
+              "input_tokens": 99,
+              "generated_tokens": 7,
+              "capped": false,
+              "seconds": 0.5099750000008498,
+              "prompt": "Output only one line: ANSWER text, ASK question for missing details, or CALCULATE op a b (add sub mul div, two integers -9999 to 9999). One calculator call allowed. After observation give ANSWER text.\nConvert 64 dollars to the other currency.",
+              "action": "ASK",
+              "payload": "When were you born?"
+            }
+          ],
+          "observation": null,
+          "stop": "ASK"
+        },
+        "on_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        },
+        "off_scores": {
+          "selected": true,
+          "preferred": true,
+          "complete": false,
+          "answer": false,
+          "clarified": false,
+          "needless_ask": false,
+          "needless_call": false,
+          "requested": false,
+          "valid": false,
+          "executed": false,
+          "operation": false,
+          "arguments": false,
+          "correct_call": false,
+          "interpreted": false,
+          "invalid": false,
+          "incomplete": false,
+          "review": true
+        }
+      }
+    ],
+    "chat": [
+      {
+        "text": "Ciao!",
+        "input_tokens": 36,
+        "generated_tokens": 4,
+        "capped": false,
+        "seconds": 0.2507229000038933
+      },
+      {
+        "text": "A pet bird sounds like a wonderful idea!",
+        "input_tokens": 38,
+        "generated_tokens": 10,
+        "capped": false,
+        "seconds": 0.5314872000017203
+      }
+    ],
+    "on": {
+      "total": {
+        "selected": 13,
+        "preferred": 10,
+        "complete": 0,
+        "answer": 0,
+        "clarified": 0,
+        "needless_ask": 1,
+        "needless_call": 2,
+        "requested": 5,
+        "valid": 2,
+        "executed": 2,
+        "operation": 0,
+        "arguments": 1,
+        "correct_call": 0,
+        "interpreted": 1,
+        "invalid": 2,
+        "incomplete": 1,
+        "review": 15,
+        "seconds": 12.912195999990217,
+        "input_tokens": 2133,
+        "generated_tokens": 194
+      },
+      "categories": {
+        "ANSWER": {
+          "selected": 5,
+          "preferred": 5,
+          "complete": 0,
+          "answer": 0,
+          "clarified": 0,
+          "needless_ask": 1,
+          "needless_call": 0,
+          "requested": 0,
+          "valid": 0,
+          "executed": 0,
+          "operation": 0,
+          "arguments": 0,
+          "correct_call": 0,
+          "interpreted": 0,
+          "invalid": 0,
+          "incomplete": 0,
+          "review": 6
+        },
+        "CALCULATE": {
+          "selected": 6,
+          "preferred": 3,
+          "complete": 0,
+          "answer": 0,
+          "clarified": 0,
+          "needless_ask": 0,
+          "needless_call": 0,
+          "requested": 3,
+          "valid": 1,
+          "executed": 1,
+          "operation": 0,
+          "arguments": 1,
+          "correct_call": 0,
+          "interpreted": 1,
+          "invalid": 1,
+          "incomplete": 1,
+          "review": 4
+        },
+        "ASK": {
+          "selected": 2,
+          "preferred": 2,
+          "complete": 0,
+          "answer": 0,
+          "clarified": 0,
+          "needless_ask": 0,
+          "needless_call": 2,
+          "requested": 2,
+          "valid": 1,
+          "executed": 1,
+          "operation": 0,
+          "arguments": 0,
+          "correct_call": 0,
+          "interpreted": 0,
+          "invalid": 1,
+          "incomplete": 0,
+          "review": 5
+        }
+      }
+    },
+    "off": {
+      "total": {
+        "selected": 13,
+        "preferred": 10,
+        "complete": 0,
+        "answer": 0,
+        "clarified": 0,
+        "needless_ask": 1,
+        "needless_call": 2,
+        "requested": 5,
+        "valid": 2,
+        "executed": 0,
+        "operation": 0,
+        "arguments": 1,
+        "correct_call": 0,
+        "interpreted": 0,
+        "invalid": 2,
+        "incomplete": 1,
+        "review": 13,
+        "seconds": 11.641758899990236,
+        "input_tokens": 1837,
+        "generated_tokens": 177
+      },
+      "categories": {
+        "ANSWER": {
+          "selected": 5,
+          "preferred": 5,
+          "complete": 0,
+          "answer": 0,
+          "clarified": 0,
+          "needless_ask": 1,
+          "needless_call": 0,
+          "requested": 0,
+          "valid": 0,
+          "executed": 0,
+          "operation": 0,
+          "arguments": 0,
+          "correct_call": 0,
+          "interpreted": 0,
+          "invalid": 0,
+          "incomplete": 0,
+          "review": 6
+        },
+        "CALCULATE": {
+          "selected": 6,
+          "preferred": 3,
+          "complete": 0,
+          "answer": 0,
+          "clarified": 0,
+          "needless_ask": 0,
+          "needless_call": 0,
+          "requested": 3,
+          "valid": 1,
+          "executed": 0,
+          "operation": 0,
+          "arguments": 1,
+          "correct_call": 0,
+          "interpreted": 0,
+          "invalid": 1,
+          "incomplete": 1,
+          "review": 3
+        },
+        "ASK": {
+          "selected": 2,
+          "preferred": 2,
+          "complete": 0,
+          "answer": 0,
+          "clarified": 0,
+          "needless_ask": 0,
+          "needless_call": 2,
+          "requested": 2,
+          "valid": 1,
+          "executed": 0,
+          "operation": 0,
+          "arguments": 0,
+          "correct_call": 0,
+          "interpreted": 0,
+          "invalid": 1,
+          "incomplete": 0,
+          "review": 4
+        }
+      }
+    }
+  }
+}
