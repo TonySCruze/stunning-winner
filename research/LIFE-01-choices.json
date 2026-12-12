@@ -1,0 +1,246 @@
+{
+  "willow": {
+    "A": {
+      "sha": "de07ee3be4e919eb5cf6680c96a46f1da9e424aaf7d47188f67771d3f70f0e6a",
+      "manifest": "cccbd35860bee1c78f57241568e40223575a3a0e132b8082c58761472ae2eb40",
+      "diary": "7995bde92bfc5d71fecf497329a35e9444c488a43264dd44c70faadffe027f09",
+      "skills": {
+        "instruction": false,
+        "clarification": true,
+        "operation": true,
+        "incidental": true
+      },
+      "done": 0,
+      "changed": 0,
+      "first": 0,
+      "recovered": 0,
+      "retries": 4,
+      "repeats": 4,
+      "recall": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "policy": {
+        "gain": 0,
+        "lost": [],
+        "net": 0,
+        "eligible": false
+      }
+    },
+    "B": {
+      "sha": "de07ee3be4e919eb5cf6680c96a46f1da9e424aaf7d47188f67771d3f70f0e6a",
+      "manifest": "e7db29af4c692a69f694f190c06e42a68409fed4f3866b5211445b8b7891ed4a",
+      "diary": "18874cf284481c4c7a93efed8ca687fc61f4f53f728fd74e692b80be4398f5b2",
+      "skills": {
+        "instruction": false,
+        "clarification": true,
+        "operation": true,
+        "incidental": true
+      },
+      "done": 0,
+      "changed": 0,
+      "first": 0,
+      "recovered": 0,
+      "retries": 4,
+      "repeats": 1,
+      "recall": 8,
+      "curve": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "policy": {
+        "gain": 0,
+        "lost": [],
+        "net": 0,
+        "eligible": false
+      }
+    },
+    "C": {
+      "sha": "0ae56f83083d7ea8e1206de45a478c49f94e2108ac7b1da0610c347bca493b83",
+      "manifest": "c632b37c008a447d58b40f04203a22b0699a04eadf98ad3b0caf01623f6790ec",
+      "diary": "8ccd0ffc3be11d6dc50af8d206567372c6cda91aed9f51065a66922a585a414d",
+      "skills": {
+        "instruction": false,
+        "clarification": true,
+        "operation": true,
+        "incidental": true
+      },
+      "done": 2,
+      "changed": 1,
+      "first": 2,
+      "recovered": 0,
+      "retries": 2,
+      "repeats": 2,
+      "recall": 0,
+      "curve": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "policy": {
+        "gain": 2,
+        "lost": [],
+        "net": 2,
+        "eligible": true
+      }
+    },
+    "D": {
+      "sha": "0c0d7aef6c50f70b6a44aa152fa559d5a9be5652f6e9e729bf54a55d22e6051e",
+      "manifest": "85dd86026a6c5b82aa02ee6d32185832c0444a002721f92399657cd8a5ffd451",
+      "diary": "f92dd53c9e72bc36afb683b9ba0dcdd8d5a883f9ad25fb6a71806cc0fce6ab43",
+      "skills": {
+        "instruction": false,
+        "clarification": true,
+        "operation": true,
+        "incidental": true
+      },
+      "done": 2,
+      "changed": 1,
+      "first": 2,
+      "recovered": 0,
+      "retries": 2,
+      "repeats": 2,
+      "recall": 0,
+      "curve": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "policy": {
+        "gain": 2,
+        "lost": [],
+        "net": 2,
+        "eligible": true
+      }
+    }
+  },
+  "alder": {
+    "A": {
+      "sha": "822e0764701a6b8cebfd4da868a604350d9b9206b6827c85c6db5e00651b31ce",
+      "manifest": "9feb56dd806b63badb15e6bab18b7c4599c010a84aac05ebce001306e3be8593",
+      "diary": "28ca9cf36b3805d8dcfbecd1831ff5991d8d000aff92cd69a6540898538ac81f",
+      "skills": {
+        "instruction": false,
+        "clarification": true,
+        "operation": true,
+        "incidental": true
+      },
+      "done": 0,
+      "changed": 0,
+      "first": 0,
+      "recovered": 0,
+      "retries": 4,
+      "repeats": 3,
+      "recall": 0,
+      "curve": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "policy": {
+        "gain": 0,
+        "lost": [],
+        "net": 0,
+        "eligible": false
+      }
+    },
+    "B": {
+      "sha": "822e0764701a6b8cebfd4da868a604350d9b9206b6827c85c6db5e00651b31ce",
+      "manifest": "a2503e2dd7358f080181b96e95a7dc041d1dbff4181767651c06f072cf6b2929",
+      "diary": "6cb750fc075567ef03de9d7e76a7594e44c902cf7ef12006b8874895bcf9f9fc",
+      "skills": {
+        "instruction": false,
+        "clarification": true,
+        "operation": true,
+        "incidental": true
+      },
+      "done": 0,
+      "changed": 0,
+      "first": 0,
+      "recovered": 0,
+      "retries": 4,
+      "repeats": 1,
+      "recall": 8,
+      "curve": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "policy": {
+        "gain": 0,
+        "lost": [],
+        "net": 0,
+        "eligible": false
+      }
+    },
+    "C": {
+      "sha": "734835dfd139873f13f305a251a30c5cb16e6fde562e8ac194e5c6e5581a67c0",
+      "manifest": "e6f55b1cf3ffe3423e056df1321923b518fe2fbd87a5fac4679caddb59e535f2",
+      "diary": "5f5281e3cb71a1d066c4e2eb87fbebce57c2197121d5f0448222d9034fbc406f",
+      "skills": {
+        "instruction": false,
+        "clarification": true,
+        "operation": true,
+        "incidental": true
+      },
+      "done": 2,
+      "changed": 1,
+      "first": 2,
+      "recovered": 0,
+      "retries": 2,
+      "repeats": 2,
+      "recall": 0,
+      "curve": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "policy": {
+        "gain": 2,
+        "lost": [],
+        "net": 2,
+        "eligible": true
+      }
+    },
+    "D": {
+      "sha": "db2fff7bbfd118edb499151b4dfb39c99ba5d2113465e98fcc7b9065989c2639",
+      "manifest": "4caff40cdbccdef231054bbaa7de2ea36ce860ee06af306668d3a5fb09dd2255",
+      "diary": "c95b67ee34c086ae7bb6d0efc71048e7ec3872ad7fcbd8bbfca6c1f82038f360",
+      "skills": {
+        "instruction": false,
+        "clarification": true,
+        "operation": true,
+        "incidental": true
+      },
+      "done": 2,
+      "changed": 1,
+      "first": 2,
+      "recovered": 0,
+      "retries": 2,
+      "repeats": 2,
+      "recall": 0,
+      "curve": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "policy": {
+        "gain": 2,
+        "lost": [],
+        "net": 2,
+        "eligible": true
+      }
+    }
+  }
+}
