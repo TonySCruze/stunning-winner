@@ -47,3 +47,5 @@
 {"id":"LIFE-08","status":"archived","passed":true,"report":"LIFE-08-report.md","evidence":"LIFE-08.json","decision":"Dated summaries improved conflict deliveries from 1/4 to 4/4 per copy. Ordinary deliveries 3/8 and 1/8. Both now at day 36."}
 {"id":"LIFE-09","status":"archived","passed":false,"report":"LIFE-09-report.md","evidence":"LIFE-09.json","decision":"Both completed 8/8 ordinary days. Full repeats 12/12 versus faded 6/12 at ages 2-4. No benefit on changed orders. Continue from day 44."}
 {"id":"LIFE-10","status":"archived","passed":false,"report":"LIFE-10-report.md","evidence":"LIFE-10.json","decision":"Both filled 3/8 ordinary orders. Questions repeated and recall unused. Preserve day 52 endpoints."}
+{"id": "LIFE-11", "status": "archived", "passed": false, "report": "LIFE-11-report.md", "evidence": "LIFE-11.json", "decision": "First-person memory 4/4 and customer 2/4 per copy. No independent recall."}
+{"id": "LIFE-11B", "status": "archived", "passed": false, "report": "LIFE-11B-report.md", "evidence": "LIFE-11B.json", "decision": "Worked examples increased tool probabilities but neither copy selected information tools."}
