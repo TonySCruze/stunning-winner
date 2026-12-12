@@ -1,0 +1,88 @@
+{
+  "willow": {
+    "parent": "c4ba731cd846c876b74ec5aadb2734fb077c2922f60e17b1dde9150b8df1bdac",
+    "layer": "ca4bc79f00c34297ba838f3bb5d3d562daf883a5499217826b12da41f1719832",
+    "digest": "1228389678456d1da7971a042414f2abbac796b6a502951016452d239fbd684f",
+    "scores": {
+      "lookup/alone": {
+        "chosen": 0,
+        "complete": 0,
+        "actions": [
+          [
+            "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+          ]
+        ]
+      },
+      "lookup/example": {
+        "chosen": 0,
+        "complete": 0,
+        "actions": [
+          [
+            "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+          ]
+        ]
+      },
+      "question/alone": {
+        "chosen": 0,
+        "complete": 0,
+        "actions": [
+          [
+            "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+          ]
+        ]
+      },
+      "question/example": {
+        "chosen": 0,
+        "complete": 0,
+        "actions": [
+          [
+            "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+          ]
+        ]
+      }
+    }
+  },
+  "alder": {
+    "parent": "a4448ddc7aac66cf40934cf277595f7049f7d93bfb54fabfe753bd98f006b3d9",
+    "layer": "7361a3d0c12801b21e16a8f26abad374b5086b35c76ca238b9d6b77d215a1df9",
+    "digest": "4ef4ff8813eeac545e46b02bcf81f371b07b1c4974421ab526797441f07d2235",
+    "scores": {
+      "lookup/alone": {
+        "chosen": 0,
+        "complete": 0,
+        "actions": [
+          [
+            "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+          ]
+        ]
+      },
+      "lookup/example": {
+        "chosen": 0,
+        "complete": 0,
+        "actions": [
+          [
+            "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+          ]
+        ]
+      },
+      "question/alone": {
+        "chosen": 0,
+        "complete": 0,
+        "actions": [
+          [
+            "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+          ]
+        ]
+      },
+      "question/example": {
+        "chosen": 0,
+        "complete": 0,
+        "actions": [
+          [
+            "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+          ]
+        ]
+      }
+    }
+  }
+}
