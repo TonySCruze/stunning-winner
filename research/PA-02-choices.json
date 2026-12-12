@@ -1,0 +1,14 @@
+{
+  "roster": {
+    "stock": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+    "parent": "5d0c7d5a4da02f3fdc6e97f0fd362a39e1c8c11c62f611b293ce2f963c9931ca",
+    "willow": "0c747067c7351f11b22072b54b62210e5f6bb958dbda401c1342e7449fb2674f",
+    "alder": "4e7e4e18290df8725a8ae2a7f97744036c4f4bf3da287e653a5fc58f8d3b7a83"
+  },
+  "files": {
+    "dev-stock.json": "16309bc1b3d624c86f84d388bb9c0d5b0c0e3869c71eac708d180bd55ae4d271",
+    "dev-parent.json": "e649e74cd0b92b37b64c377fbd859d8a739fa4647f2c762bddaaf686e794d759",
+    "dev-willow.json": "f907d3dfa95b15b9e28d88b5df1f62f22a1f3d254db4b6ee6a65a1381a807d80",
+    "dev-alder.json": "4bf682e5c4b598a3cd069fe192207b508634d34d5567f6d901bb1fe6035563ee"
+  }
+}
