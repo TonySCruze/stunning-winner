@@ -140,4 +140,4 @@ STUDIES["LIFE-11"] = Study("LIFE-11","life11",Path("runs/LIFE-11"),feedback_summ
 from life11b.score import summary as demo_summary
 STUDIES["LIFE-11B"] = Study("LIFE-11B","life11b",Path("runs/LIFE-11B"),demo_summary,True)
 from life12.score import summary as foundation_summary
-STUDIES["LIFE-12"] = Study("LIFE-12","life12",Path("runs/LIFE-12"),foundation_summary)
+STUDIES["LIFE-12"] = Study("LIFE-12","life12",Path("runs/LIFE-12"),foundation_summary,True)
