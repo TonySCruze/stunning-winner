@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Depot calendar · EvoMind</title>
+<style>
+body{max-width:980px;margin:3rem auto;padding:0 4%;background:#f7f6ef;color:#173933;font:16px/1.5 system-ui}
+h1{font:42px Georgia;margin:.5em 0}a,summary{color:#155a50}section,article,select,button{background:white;border:1px solid #c2d0c8;border-radius:10px;padding:14px;margin:5px;font:inherit;color:inherit}
+button,select,summary{cursor:pointer}button[aria-pressed=true]{background:#175649;color:white}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr))}small,pre{white-space:pre-wrap;overflow-wrap:anywhere}pre{background:#f0f5ef;padding:12px}h2,h3{margin:.4rem 0}nav{margin:1rem 0}strong{color:#84432b}
+</style>
+<a href="/">← Gallery</a><h1>Depot calendar</h1>
+<label>Individual <select id="who"><option>willow</option><option>alder</option></select></label>
+<span id="total"></span>
+<nav aria-label="Developmental day"></nav>
+<p>Read-only archive. Select a day to see which memories were available that morning. At four days old they disappear from active memory. Archived days remain here.</p>
+<main></main><footer></footer>
+<script>
+const q=s=>document.querySelector(s)
+function add(p,tag,text){const x=document.createElement(tag);x.textContent=text;p.append(x);return x}
+function draw(data,i=0){
+ const h=data[q('#who').value],d=h.log[i],f=h.fits[i],main=q('main'),nav=q('nav'),foot=q('footer')
+ for(const el of [main,nav,foot])el.replaceChildren()
+ q('#total').textContent=h.log.filter(x=>x.attempts.at(-1).done).length+' of 8 orders filled'
+ h.log.forEach((r,j)=>{
+ const b=add(nav,'button',r.closing.date.slice(5)+(r.attempts.at(-1).done?' ✓':' ×'))
+ b.setAttribute('aria-pressed',String(i===j));b.onclick=()=>draw(data,j)
+ })
+ const left=add(main,'section','')
+ add(left,'small','DAY '+d.order.day+'  /  '+d.closing.date)
+ add(left,'h2','Morning memories')
+ for(const text of d.history)add(left,'p',text)
+ add(left,'h3','Current order')
+ add(left,'p',d.attempts[0].messages[1].content.split('\n').at(-1))
+ add(left,'h3','Closing inventory')
+ add(left,'p',Object.entries(d.closing.stock).map(([k,v])=>k+' '+v).join(' · '))
+ const right=add(main,'section','')
+ add(right,'h2','Tool calls')
+ for(const a of d.attempts){
+ add(right,'strong',a.time.slice(11)+' · '+a.result.order)
+ add(right,'pre',JSON.stringify(JSON.parse(a.turn.text),null,2))
+ add(right,'p','Result · '+JSON.stringify(a.result))
+ add(right,'small',a.turn.masks.length+' model choices · '+a.turn.forced+' fixed tokens')
+ const trace=add(right,'details','');add(trace,'summary','Messages and probabilities');add(trace,'pre',JSON.stringify(a,null,2))
+ }
+ const info=add(foot,'article','')
+ add(info,'h3','Nightly update · '+f.exposures.length+' calls')
+ add(info,'small','Checkpoint '+f.sha)
+ const compare=add(foot,'article','')
+ add(compare,'h3','Separate day 36 checkpoint assessment')
+ add(compare,'p','Simulated orders on copies, excluded from memory and learning. Each pair holds the current request fixed.')
+ for(let j=0;j<h.test.length;j+=2){
+ const pair=h.test.slice(j,j+2),c=pair[0].case
+ const el=add(compare,'details','')
+ add(el,'summary',c.order.item+' · yesterday '+c.old+' → today '+c.order.room)
+ for(const r of pair){
+ add(el,'strong',r.case.mode+' · '+(r.hit?'filled':'missed'))
+ add(el,'pre',r.case.messages[1].content+'\n\n'+r.turn.text)
+ }
+ }
+ const det=add(info,'details','');add(det,'summary','Training and active memory after closing');add(det,'pre',JSON.stringify([f,d.closing.memory],null,2))
+}
+fetch('/api/life08').then(r=>r.json()).then(data=>{draw(data);q('#who').onchange=()=>draw(data)}).catch(()=>q('#total').textContent='Archive unavailable')
+</script></html>
+

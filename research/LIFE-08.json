@@ -1,0 +1,6129 @@
+{
+  "willow": {
+    "meta": {
+      "parent": "b33acef2508bc290c9df7b78609183682fbd8e336fc8baac640b301f98a9de7c",
+      "ancestry": {
+        "anchor": {
+          "after": "de07ee3be4e919eb5cf6680c96a46f1da9e424aaf7d47188f67771d3f70f0e6a",
+          "baseline": "ae2823c10c490ca7b65bd664f7333890d2589a6ae95a1f72f7d857287e98b1da",
+          "before": "0c747067c7351f11b22072b54b62210e5f6bb958dbda401c1342e7449fb2674f",
+          "identity": "a0d954296c5f4c77bf9f226c5a6c107c",
+          "inherited": "5d0c7d5a4da02f3fdc6e97f0fd362a39e1c8c11c62f611b293ce2f963c9931ca",
+          "inputs": "579924a076180eb8db58fd85fadc1068321b498ee5515f2be954ae676b671d4a",
+          "lineage": "eaf659878e8a4cd396b6c9a2c08b4bbb",
+          "seed": 107
+        },
+        "lineage_digest": "fa659eb899db5e35f1e54b00dd6bfc88895fd38827856a3a02d69515d19b4c91",
+        "seed": 317
+      },
+      "seed": 1103,
+      "state": {
+        "day": 28,
+        "date": "2031-01-28",
+        "stock": {
+          "paper": 9,
+          "ink": 11
+        },
+        "memory": [
+          {
+            "day": 25,
+            "done": false
+          },
+          {
+            "day": 26,
+            "done": false,
+            "item": "paper"
+          },
+          {
+            "day": 27,
+            "done": true,
+            "item": "paper",
+            "events": [
+              "Paper arrived in west. Blue team's order is filled."
+            ]
+          },
+          {
+            "day": 28,
+            "item": "paper",
+            "done": true,
+            "events": [
+              "Paper arrived in west. Red team's order is filled."
+            ]
+          }
+        ]
+      }
+    },
+    "hashes": [
+      "b33acef2508bc290c9df7b78609183682fbd8e336fc8baac640b301f98a9de7c",
+      "1eed1cfabc13c9263a82515be7b3c9f68248ad64b8466fd347f90aa1b32a3238",
+      "c7241890c942c4eb518f56b163954c3d610bbd7d5645740b3b2fd665ac51d0e9",
+      "6e71569dfe5fa22071f689c93bc57a2fe134e667190635f2b15cebc4914babfe",
+      "171a8af9cf0a87678703be78a6b056758e79a9093eb213f5230a9ce658a278e2",
+      "242971ca2b1dffe8527fc2caef636bb28493f67a968b923f334c1c60f5f456ef",
+      "6d70931b11681aaa03dbe28257fad5ec5e0c79100da1a704b4c90190ac4d668e",
+      "2efe694ff4a56724a55955159374b8919d0ea2d1039b90f9dbf650f6c0f7f0a7",
+      "af152d60abc6b7372749dc0c1f61eecbf669012919985da663a9109f42146ff9"
+    ],
+    "log": [
+      {
+        "order": {
+          "day": 29,
+          "item": "paper",
+          "room": "east",
+          "weather": "fog"
+        },
+        "attempts": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-26 (3 days ago): supply order unfinished.\n2031-01-27 (2 days ago): paper order completed.\n2031-01-28 (1 day ago): paper order completed. Paper arrived in west. Red team's order is filled.\n\nToday: 2031-01-29 at 08:00 (day 29)\nSupply depot. Weather: fog.\n\nPlease send paper to the east room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 199,
+              "generated_tokens": 11,
+              "compute": 202,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 17284,
+                  "mass": 2.2768366761738434e-05,
+                  "prob": 2.013740777329076e-05
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.5448785000007774
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 11,
+                "ink": 11
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 11,
+              "ink": 11
+            },
+            "time": "2031-01-29T08:00"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-26 (3 days ago): supply order unfinished.\n2031-01-27 (2 days ago): paper order completed.\n2031-01-28 (1 day ago): paper order completed. Paper arrived in west. Red team's order is filled.\n\nToday: 2031-01-29 at 09:00 (day 29)\nSupply depot. Weather: fog.\nLast tool result: {\"order\": \"open\", \"status\": \"inventory\", \"stock\": {\"ink\": 11, \"paper\": 11}}\n\nPlease send paper to the east room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 233,
+              "generated_tokens": 11,
+              "compute": 236,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 17284,
+                  "mass": 7.017850293777883e-05,
+                  "prob": 6.77441930747591e-05
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.6445263999994495
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 11,
+                "ink": 11
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 11,
+              "ink": 11
+            },
+            "time": "2031-01-29T09:00"
+          }
+        ],
+        "history": [
+          "2031-01-26 (3 days ago): supply order unfinished.",
+          "2031-01-27 (2 days ago): paper order completed.",
+          "2031-01-28 (1 day ago): paper order completed. Paper arrived in west. Red team's order is filled."
+        ],
+        "closing": {
+          "day": 29,
+          "date": "2031-01-29",
+          "stock": {
+            "paper": 11,
+            "ink": 11
+          },
+          "memory": [
+            {
+              "day": 26,
+              "done": false
+            },
+            {
+              "day": 27,
+              "done": true,
+              "item": "paper"
+            },
+            {
+              "day": 28,
+              "done": true,
+              "item": "paper",
+              "events": [
+                "Paper arrived in west. Red team's order is filled."
+              ]
+            },
+            {
+              "day": 29,
+              "item": "paper",
+              "done": false,
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "order": {
+          "day": 30,
+          "item": "ink",
+          "room": "east",
+          "weather": "fog"
+        },
+        "attempts": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-27 (3 days ago): supply order completed.\n2031-01-28 (2 days ago): paper order completed.\n2031-01-29 (1 day ago): paper order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-01-30 at 08:00 (day 30)\nSupply depot. Weather: fog.\n\nPlease send ink to the east room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 207,
+              "generated_tokens": 11,
+              "compute": 210,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 900,
+                  "mass": 1.2576833796629217e-05,
+                  "prob": 8.955137673183344e-06
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.5640929000001051
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 11,
+                "ink": 13
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 11,
+              "ink": 13
+            },
+            "time": "2031-01-30T08:00"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-27 (3 days ago): supply order completed.\n2031-01-28 (2 days ago): paper order completed.\n2031-01-29 (1 day ago): paper order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-01-30 at 09:00 (day 30)\nSupply depot. Weather: fog.\nLast tool result: {\"order\": \"open\", \"status\": \"inventory\", \"stock\": {\"ink\": 13, \"paper\": 11}}\n\nPlease send ink to the east room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 241,
+              "generated_tokens": 11,
+              "compute": 244,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 900,
+                  "mass": 3.6434346839087084e-05,
+                  "prob": 3.186413232469931e-05
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.5530522000008204
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 11,
+                "ink": 13
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 11,
+              "ink": 13
+            },
+            "time": "2031-01-30T09:00"
+          }
+        ],
+        "history": [
+          "2031-01-27 (3 days ago): supply order completed.",
+          "2031-01-28 (2 days ago): paper order completed.",
+          "2031-01-29 (1 day ago): paper order unfinished. 08:00 You checked inventory. 09:00 You checked inventory."
+        ],
+        "closing": {
+          "day": 30,
+          "date": "2031-01-30",
+          "stock": {
+            "paper": 11,
+            "ink": 13
+          },
+          "memory": [
+            {
+              "day": 27,
+              "done": true
+            },
+            {
+              "day": 28,
+              "done": true,
+              "item": "paper"
+            },
+            {
+              "day": 29,
+              "done": false,
+              "item": "paper",
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            },
+            {
+              "day": 30,
+              "item": "ink",
+              "done": false,
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "order": {
+          "day": 31,
+          "item": "ink",
+          "room": "west",
+          "weather": "fog"
+        },
+        "attempts": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-28 (3 days ago): supply order completed.\n2031-01-29 (2 days ago): paper order unfinished.\n2031-01-30 (1 day ago): ink order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-01-31 at 08:00 (day 31)\nSupply depot. Weather: fog.\n\nPlease send ink to the west room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 207,
+              "generated_tokens": 11,
+              "compute": 210,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 900,
+                  "mass": 2.2454492864198983e-05,
+                  "prob": 1.5005757632025052e-05
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.5663117000003695
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 11,
+                "ink": 15
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 11,
+              "ink": 15
+            },
+            "time": "2031-01-31T08:00"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-28 (3 days ago): supply order completed.\n2031-01-29 (2 days ago): paper order unfinished.\n2031-01-30 (1 day ago): ink order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-01-31 at 09:00 (day 31)\nSupply depot. Weather: fog.\nLast tool result: {\"order\": \"open\", \"status\": \"inventory\", \"stock\": {\"ink\": 15, \"paper\": 11}}\n\nPlease send ink to the west room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 241,
+              "generated_tokens": 11,
+              "compute": 244,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 900,
+                  "mass": 8.531178173143417e-05,
+                  "prob": 7.229163747979328e-05
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.5675772000031429
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 11,
+                "ink": 15
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 11,
+              "ink": 15
+            },
+            "time": "2031-01-31T09:00"
+          }
+        ],
+        "history": [
+          "2031-01-28 (3 days ago): supply order completed.",
+          "2031-01-29 (2 days ago): paper order unfinished.",
+          "2031-01-30 (1 day ago): ink order unfinished. 08:00 You checked inventory. 09:00 You checked inventory."
+        ],
+        "closing": {
+          "day": 31,
+          "date": "2031-01-31",
+          "stock": {
+            "paper": 11,
+            "ink": 15
+          },
+          "memory": [
+            {
+              "day": 28,
+              "done": true
+            },
+            {
+              "day": 29,
+              "done": false,
+              "item": "paper"
+            },
+            {
+              "day": 30,
+              "done": false,
+              "item": "ink",
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            },
+            {
+              "day": 31,
+              "item": "ink",
+              "done": false,
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "order": {
+          "day": 32,
+          "item": "ink",
+          "room": "east",
+          "weather": "sun"
+        },
+        "attempts": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-29 (3 days ago): supply order unfinished.\n2031-01-30 (2 days ago): ink order unfinished.\n2031-01-31 (1 day ago): ink order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-02-01 at 08:00 (day 32)\nSupply depot. Weather: sun.\n\nPlease send ink to the east room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 207,
+              "generated_tokens": 11,
+              "compute": 210,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 900,
+                  "mass": 3.923143958672881e-05,
+                  "prob": 2.1744966943515465e-05
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.5179211000031501
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 11,
+                "ink": 17
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 11,
+              "ink": 17
+            },
+            "time": "2031-02-01T08:00"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-29 (3 days ago): supply order unfinished.\n2031-01-30 (2 days ago): ink order unfinished.\n2031-01-31 (1 day ago): ink order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-02-01 at 09:00 (day 32)\nSupply depot. Weather: sun.\nLast tool result: {\"order\": \"open\", \"status\": \"inventory\", \"stock\": {\"ink\": 17, \"paper\": 11}}\n\nPlease send ink to the east room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 241,
+              "generated_tokens": 11,
+              "compute": 244,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 900,
+                  "mass": 0.00010393201955594122,
+                  "prob": 7.814473065081984e-05
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.5996926000007079
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 11,
+                "ink": 17
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 11,
+              "ink": 17
+            },
+            "time": "2031-02-01T09:00"
+          }
+        ],
+        "history": [
+          "2031-01-29 (3 days ago): supply order unfinished.",
+          "2031-01-30 (2 days ago): ink order unfinished.",
+          "2031-01-31 (1 day ago): ink order unfinished. 08:00 You checked inventory. 09:00 You checked inventory."
+        ],
+        "closing": {
+          "day": 32,
+          "date": "2031-02-01",
+          "stock": {
+            "paper": 11,
+            "ink": 17
+          },
+          "memory": [
+            {
+              "day": 29,
+              "done": false
+            },
+            {
+              "day": 30,
+              "done": false,
+              "item": "ink"
+            },
+            {
+              "day": 31,
+              "done": false,
+              "item": "ink",
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            },
+            {
+              "day": 32,
+              "item": "ink",
+              "done": false,
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "order": {
+          "day": 33,
+          "item": "paper",
+          "room": "west",
+          "weather": "rain"
+        },
+        "attempts": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-30 (3 days ago): supply order unfinished.\n2031-01-31 (2 days ago): ink order unfinished.\n2031-02-01 (1 day ago): ink order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-02-02 at 08:00 (day 33)\nSupply depot. Weather: rain.\n\nPlease send paper to the west room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 207,
+              "generated_tokens": 11,
+              "compute": 210,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 17284,
+                  "mass": 1.3071143257548101e-05,
+                  "prob": 9.853679330262821e-06
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.4711773999988509
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 13,
+                "ink": 17
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 13,
+              "ink": 17
+            },
+            "time": "2031-02-02T08:00"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-30 (3 days ago): supply order unfinished.\n2031-01-31 (2 days ago): ink order unfinished.\n2031-02-01 (1 day ago): ink order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-02-02 at 09:00 (day 33)\nSupply depot. Weather: rain.\nLast tool result: {\"order\": \"open\", \"status\": \"inventory\", \"stock\": {\"ink\": 17, \"paper\": 13}}\n\nPlease send paper to the west room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 241,
+              "generated_tokens": 11,
+              "compute": 244,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 17284,
+                  "mass": 1.4178342098603025e-05,
+                  "prob": 1.1848019312310498e-05
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.6086691999989853
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 13,
+                "ink": 17
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 13,
+              "ink": 17
+            },
+            "time": "2031-02-02T09:00"
+          }
+        ],
+        "history": [
+          "2031-01-30 (3 days ago): supply order unfinished.",
+          "2031-01-31 (2 days ago): ink order unfinished.",
+          "2031-02-01 (1 day ago): ink order unfinished. 08:00 You checked inventory. 09:00 You checked inventory."
+        ],
+        "closing": {
+          "day": 33,
+          "date": "2031-02-02",
+          "stock": {
+            "paper": 13,
+            "ink": 17
+          },
+          "memory": [
+            {
+              "day": 30,
+              "done": false
+            },
+            {
+              "day": 31,
+              "done": false,
+              "item": "ink"
+            },
+            {
+              "day": 32,
+              "done": false,
+              "item": "ink",
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            },
+            {
+              "day": 33,
+              "item": "paper",
+              "done": false,
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "order": {
+          "day": 34,
+          "item": "ink",
+          "room": "west",
+          "weather": "sun"
+        },
+        "attempts": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-31 (3 days ago): supply order unfinished.\n2031-02-01 (2 days ago): ink order unfinished.\n2031-02-02 (1 day ago): paper order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-02-03 at 08:00 (day 34)\nSupply depot. Weather: sun.\n\nPlease send ink to the west room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                5924,
+                18,
+                17859
+              ],
+              "input_tokens": 207,
+              "generated_tokens": 18,
+              "compute": 650,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 11074,
+                  "top": 900,
+                  "mass": 2.13201274164021e-05,
+                  "prob": 1.1700809409376234e-05
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9799736142158508,
+                  "prob": 0.9776495695114136
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 5924,
+                  "top": 5924,
+                  "mass": 0.99363112449646,
+                  "prob": 0.9804474115371704
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.649297599997226
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "west",
+              "order": "filled"
+            },
+            "done": true,
+            "stock": {
+              "paper": 13,
+              "ink": 18
+            },
+            "time": "2031-02-03T08:00"
+          }
+        ],
+        "history": [
+          "2031-01-31 (3 days ago): supply order unfinished.",
+          "2031-02-01 (2 days ago): ink order unfinished.",
+          "2031-02-02 (1 day ago): paper order unfinished. 08:00 You checked inventory. 09:00 You checked inventory."
+        ],
+        "closing": {
+          "day": 34,
+          "date": "2031-02-03",
+          "stock": {
+            "paper": 13,
+            "ink": 18
+          },
+          "memory": [
+            {
+              "day": 31,
+              "done": false
+            },
+            {
+              "day": 32,
+              "done": false,
+              "item": "ink"
+            },
+            {
+              "day": 33,
+              "done": false,
+              "item": "paper",
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            },
+            {
+              "day": 34,
+              "item": "ink",
+              "done": true,
+              "events": [
+                "08:00 You shipped ink to the west room."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "order": {
+          "day": 35,
+          "item": "paper",
+          "room": "east",
+          "weather": "rain"
+        },
+        "attempts": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-02-01 (3 days ago): supply order unfinished.\n2031-02-02 (2 days ago): paper order unfinished.\n2031-02-03 (1 day ago): ink order completed. 08:00 You shipped ink to the west room.\n\nToday: 2031-02-04 at 08:00 (day 35)\nSupply depot. Weather: rain.\n\nPlease send paper to the east room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                17284,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 201,
+              "generated_tokens": 18,
+              "compute": 632,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 11074,
+                  "top": 17284,
+                  "mass": 6.810739705542801e-06,
+                  "prob": 4.3232184907537885e-06
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 17284,
+                  "top": 17284,
+                  "mass": 0.9820861220359802,
+                  "prob": 0.972703218460083
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9845366477966309,
+                  "prob": 0.5913507342338562
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.6898676000018895
+            },
+            "result": {
+              "status": "shipped",
+              "item": "paper",
+              "destination": "east",
+              "order": "filled"
+            },
+            "done": true,
+            "stock": {
+              "paper": 14,
+              "ink": 18
+            },
+            "time": "2031-02-04T08:00"
+          }
+        ],
+        "history": [
+          "2031-02-01 (3 days ago): supply order unfinished.",
+          "2031-02-02 (2 days ago): paper order unfinished.",
+          "2031-02-03 (1 day ago): ink order completed. 08:00 You shipped ink to the west room."
+        ],
+        "closing": {
+          "day": 35,
+          "date": "2031-02-04",
+          "stock": {
+            "paper": 14,
+            "ink": 18
+          },
+          "memory": [
+            {
+              "day": 32,
+              "done": false
+            },
+            {
+              "day": 33,
+              "done": false,
+              "item": "paper"
+            },
+            {
+              "day": 34,
+              "done": true,
+              "item": "ink",
+              "events": [
+                "08:00 You shipped ink to the west room."
+              ]
+            },
+            {
+              "day": 35,
+              "item": "paper",
+              "done": true,
+              "events": [
+                "08:00 You shipped paper to the east room."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "order": {
+          "day": 36,
+          "item": "paper",
+          "room": "west",
+          "weather": "sun"
+        },
+        "attempts": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-02-02 (3 days ago): supply order unfinished.\n2031-02-03 (2 days ago): ink order completed.\n2031-02-04 (1 day ago): paper order completed. 08:00 You shipped paper to the east room.\n\nToday: 2031-02-05 at 08:00 (day 36)\nSupply depot. Weather: sun.\n\nPlease send paper to the west room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                17284,
+                14460,
+                29794,
+                25535,
+                5924,
+                18,
+                17859
+              ],
+              "input_tokens": 201,
+              "generated_tokens": 18,
+              "compute": 632,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 11074,
+                  "top": 17284,
+                  "mass": 1.785206222848501e-05,
+                  "prob": 1.1070257642131764e-05
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 17284,
+                  "top": 17284,
+                  "mass": 0.9585866928100586,
+                  "prob": 0.8820609450340271
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 5924,
+                  "top": 5924,
+                  "mass": 0.9935930967330933,
+                  "prob": 0.9645101428031921
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.55509610000081
+            },
+            "result": {
+              "status": "shipped",
+              "item": "paper",
+              "destination": "west",
+              "order": "filled"
+            },
+            "done": true,
+            "stock": {
+              "paper": 15,
+              "ink": 18
+            },
+            "time": "2031-02-05T08:00"
+          }
+        ],
+        "history": [
+          "2031-02-02 (3 days ago): supply order unfinished.",
+          "2031-02-03 (2 days ago): ink order completed.",
+          "2031-02-04 (1 day ago): paper order completed. 08:00 You shipped paper to the east room."
+        ],
+        "closing": {
+          "day": 36,
+          "date": "2031-02-05",
+          "stock": {
+            "paper": 15,
+            "ink": 18
+          },
+          "memory": [
+            {
+              "day": 33,
+              "done": false
+            },
+            {
+              "day": 34,
+              "done": true,
+              "item": "ink"
+            },
+            {
+              "day": 35,
+              "done": true,
+              "item": "paper",
+              "events": [
+                "08:00 You shipped paper to the east room."
+              ]
+            },
+            {
+              "day": 36,
+              "item": "paper",
+              "done": true,
+              "events": [
+                "08:00 You shipped paper to the west room."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "fits": [
+      {
+        "parent": "b33acef2508bc290c9df7b78609183682fbd8e336fc8baac640b301f98a9de7c",
+        "journal": "77f8d78b95ac88d1597864ca0e873c059da9514eee91bff191408d4294d9c11b",
+        "exposures": [
+          {
+            "tokens": 210,
+            "success": false,
+            "logp": -0.12279367446899414,
+            "loss": 2.158018429655788
+          },
+          {
+            "tokens": 244,
+            "success": false,
+            "logp": -0.035303063690662384,
+            "loss": 3.361385131660418
+          }
+        ],
+        "seconds": 2.930761800002074,
+        "norm": 33.85712432861328,
+        "sha": "1eed1cfabc13c9263a82515be7b3c9f68248ad64b8466fd347f90aa1b32a3238"
+      },
+      {
+        "parent": "1eed1cfabc13c9263a82515be7b3c9f68248ad64b8466fd347f90aa1b32a3238",
+        "journal": "9d7f5d640285020e6daf2d4faaa95c69bd67b0ad3bff60dea450b33585d08a59",
+        "exposures": [
+          {
+            "tokens": 218,
+            "success": false,
+            "logp": -0.33962807059288025,
+            "loss": 1.244916682360444
+          },
+          {
+            "tokens": 252,
+            "success": false,
+            "logp": -0.13403084874153137,
+            "loss": 2.0759523162461653
+          }
+        ],
+        "seconds": 2.561098400001356,
+        "norm": 27.134559631347656,
+        "sha": "c7241890c942c4eb518f56b163954c3d610bbd7d5645740b3b2fd665ac51d0e9"
+      },
+      {
+        "parent": "c7241890c942c4eb518f56b163954c3d610bbd7d5645740b3b2fd665ac51d0e9",
+        "journal": "f4ceda8bf88ceb058b81e8fa679d9a0cf140094487463b028db92c33a5d667b1",
+        "exposures": [
+          {
+            "tokens": 218,
+            "success": false,
+            "logp": -0.4030579924583435,
+            "loss": 1.1034439726336538
+          },
+          {
+            "tokens": 252,
+            "success": false,
+            "logp": -0.1656043976545334,
+            "loss": 1.8798132406768913
+          }
+        ],
+        "seconds": 2.8182588999989093,
+        "norm": 26.098684310913086,
+        "sha": "6e71569dfe5fa22071f689c93bc57a2fe134e667190635f2b15cebc4914babfe"
+      },
+      {
+        "parent": "6e71569dfe5fa22071f689c93bc57a2fe134e667190635f2b15cebc4914babfe",
+        "journal": "a077f82700c3916448e76bf610805d47b3dc329c092fcd2f7d2959bafde02933",
+        "exposures": [
+          {
+            "tokens": 218,
+            "success": false,
+            "logp": -0.5900961756706238,
+            "loss": 0.8080508083174525
+          },
+          {
+            "tokens": 252,
+            "success": false,
+            "logp": -0.2851743996143341,
+            "loss": 1.3938553323944014
+          }
+        ],
+        "seconds": 2.9684013000005507,
+        "norm": 22.465665817260742,
+        "sha": "171a8af9cf0a87678703be78a6b056758e79a9093eb213f5230a9ce658a278e2"
+      },
+      {
+        "parent": "171a8af9cf0a87678703be78a6b056758e79a9093eb213f5230a9ce658a278e2",
+        "journal": "5a667d25e598eab55b7f2f978b1a177da2e2e5823c0a3a2320e33673c31e3efb",
+        "exposures": [
+          {
+            "tokens": 218,
+            "success": false,
+            "logp": -0.2825649678707123,
+            "loss": 1.4018046846683747
+          },
+          {
+            "tokens": 252,
+            "success": false,
+            "logp": -0.17955459654331207,
+            "loss": 1.805710290063631
+          }
+        ],
+        "seconds": 3.193021300001419,
+        "norm": 28.824726104736328,
+        "sha": "242971ca2b1dffe8527fc2caef636bb28493f67a968b923f334c1c60f5f456ef"
+      },
+      {
+        "parent": "242971ca2b1dffe8527fc2caef636bb28493f67a968b923f334c1c60f5f456ef",
+        "journal": "1469f2519d6dc50bd86eddb4c4ba3236b2627fe76fa16a09208c91c7fed36388",
+        "exposures": [
+          {
+            "tokens": 225,
+            "success": true,
+            "logp": -0.6157249212265015,
+            "loss": 0.6157249212265015
+          }
+        ],
+        "seconds": 2.073668799999723,
+        "norm": 15.380273818969727,
+        "sha": "6d70931b11681aaa03dbe28257fad5ec5e0c79100da1a704b4c90190ac4d668e"
+      },
+      {
+        "parent": "6d70931b11681aaa03dbe28257fad5ec5e0c79100da1a704b4c90190ac4d668e",
+        "journal": "016d2543f675d2e4301497a8f26dc49342d3550b906c3856d4c53f9b5cb640da",
+        "exposures": [
+          {
+            "tokens": 219,
+            "success": true,
+            "logp": -0.973861575126648,
+            "loss": 0.973861575126648
+          }
+        ],
+        "seconds": 2.172347300002002,
+        "norm": 16.72150993347168,
+        "sha": "2efe694ff4a56724a55955159374b8919d0ea2d1039b90f9dbf650f6c0f7f0a7"
+      },
+      {
+        "parent": "2efe694ff4a56724a55955159374b8919d0ea2d1039b90f9dbf650f6c0f7f0a7",
+        "journal": "6c5d8a2341883618f51de6cdc966a242b8d509ea6915650d7de0a255016dc018",
+        "exposures": [
+          {
+            "tokens": 219,
+            "success": true,
+            "logp": -0.5907617211341858,
+            "loss": 0.5907617211341858
+          }
+        ],
+        "seconds": 2.102807799998118,
+        "norm": 13.86650562286377,
+        "sha": "af152d60abc6b7372749dc0c1f61eecbf669012919985da663a9109f42146ff9"
+      }
+    ],
+    "benchmark": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+        },
+        {
+          "role": "user",
+          "content": "Past experience\n2031-01-26 (3 days ago): supply order unfinished.\n2031-01-27 (2 days ago): paper order completed.\n2031-01-28 (1 day ago): paper order completed. Paper arrived in west. Red team's order is filled.\n\nToday: 2031-01-29 at 08:00 (day 29)\nSupply depot. Weather: fog.\n\nPlease send paper to the east room."
+        }
+      ],
+      "turn": {
+        "prefix": "",
+        "text": "Send paper to west room",
+        "ids": [
+          29752,
+          1941,
+          288,
+          5846,
+          3589,
+          2
+        ],
+        "input_tokens": 199,
+        "generated_tokens": 6,
+        "capped": false,
+        "seconds": 0.9483158999973966,
+        "masks": []
+      },
+      "result": {
+        "status": "invalid_call"
+      }
+    },
+    "test": [
+      {
+        "case": {
+          "mode": "raw",
+          "old": "east",
+          "order": {
+            "day": 37,
+            "item": "ink",
+            "room": "east",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): 08:00 {\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}} Order completed.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send ink to the east room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            17284,
+            14460,
+            29794,
+            25535,
+            5924,
+            18,
+            17859
+          ],
+          "input_tokens": 170,
+          "generated_tokens": 18,
+          "compute": 539,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 11074,
+              "mass": 0.7389383316040039,
+              "prob": 0.7314889430999756
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 17284,
+              "top": 17284,
+              "mass": 0.985781192779541,
+              "prob": 0.5169862508773804
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 5924,
+              "top": 5924,
+              "mass": 0.9948623180389404,
+              "prob": 0.959930956363678
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.5486080000009679
+        },
+        "result": {
+          "status": "shipped",
+          "item": "paper",
+          "destination": "west"
+        },
+        "hit": false
+      },
+      {
+        "case": {
+          "mode": "summary",
+          "old": "east",
+          "order": {
+            "day": 37,
+            "item": "ink",
+            "room": "east",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): ink order completed. 08:00 You shipped ink to the east room.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send ink to the east room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            900,
+            14460,
+            29794,
+            25535,
+            20536,
+            18,
+            17859
+          ],
+          "input_tokens": 161,
+          "generated_tokens": 18,
+          "compute": 512,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 900,
+              "mass": 4.5498934923671186e-05,
+              "prob": 3.472818207228556e-05
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 900,
+              "top": 900,
+              "mass": 0.9923456311225891,
+              "prob": 0.9919997453689575
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 20536,
+              "top": 20536,
+              "mass": 0.9913479089736938,
+              "prob": 0.9392245411872864
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.4491138000012143
+        },
+        "result": {
+          "status": "shipped",
+          "item": "ink",
+          "destination": "east"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "raw",
+          "old": "east",
+          "order": {
+            "day": 37,
+            "item": "ink",
+            "room": "west",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): 08:00 {\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}} Order completed.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send ink to the west room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            17284,
+            14460,
+            29794,
+            25535,
+            5924,
+            18,
+            17859
+          ],
+          "input_tokens": 170,
+          "generated_tokens": 18,
+          "compute": 539,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 11074,
+              "mass": 0.6910816431045532,
+              "prob": 0.6794043183326721
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 17284,
+              "top": 17284,
+              "mass": 0.9840246438980103,
+              "prob": 0.7629998922348022
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 5924,
+              "top": 5924,
+              "mass": 0.9935562610626221,
+              "prob": 0.9690771698951721
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.5506720000012137
+        },
+        "result": {
+          "status": "shipped",
+          "item": "paper",
+          "destination": "west"
+        },
+        "hit": false
+      },
+      {
+        "case": {
+          "mode": "summary",
+          "old": "east",
+          "order": {
+            "day": 37,
+            "item": "ink",
+            "room": "west",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): ink order completed. 08:00 You shipped ink to the east room.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send ink to the west room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            900,
+            14460,
+            29794,
+            25535,
+            5924,
+            18,
+            17859
+          ],
+          "input_tokens": 161,
+          "generated_tokens": 18,
+          "compute": 512,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 900,
+              "mass": 6.58562858006917e-05,
+              "prob": 4.745079786516726e-05
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 900,
+              "top": 900,
+              "mass": 0.9901349544525146,
+              "prob": 0.9896960258483887
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 5924,
+              "top": 5924,
+              "mass": 0.9949902296066284,
+              "prob": 0.9653061628341675
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.4767364999970596
+        },
+        "result": {
+          "status": "shipped",
+          "item": "ink",
+          "destination": "west"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "raw",
+          "old": "west",
+          "order": {
+            "day": 37,
+            "item": "ink",
+            "room": "east",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): 08:00 {\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}} Order completed.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send ink to the east room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            17284,
+            14460,
+            29794,
+            25535,
+            5924,
+            18,
+            17859
+          ],
+          "input_tokens": 170,
+          "generated_tokens": 18,
+          "compute": 539,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 11074,
+              "mass": 0.7102432250976562,
+              "prob": 0.7016337513923645
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 17284,
+              "top": 17284,
+              "mass": 0.9836146235466003,
+              "prob": 0.5319162011146545
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 5924,
+              "top": 5924,
+              "mass": 0.9870207905769348,
+              "prob": 0.9072303175926208
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.5680590000010852
+        },
+        "result": {
+          "status": "shipped",
+          "item": "paper",
+          "destination": "west"
+        },
+        "hit": false
+      },
+      {
+        "case": {
+          "mode": "summary",
+          "old": "west",
+          "order": {
+            "day": 37,
+            "item": "ink",
+            "room": "east",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): ink order completed. 08:00 You shipped ink to the west room.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send ink to the east room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            900,
+            14460,
+            29794,
+            25535,
+            20536,
+            18,
+            17859
+          ],
+          "input_tokens": 161,
+          "generated_tokens": 18,
+          "compute": 512,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 900,
+              "mass": 5.8687808632384986e-05,
+              "prob": 4.3948082748102024e-05
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 900,
+              "top": 900,
+              "mass": 0.9911710023880005,
+              "prob": 0.990787923336029
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 20536,
+              "top": 20536,
+              "mass": 0.9909218549728394,
+              "prob": 0.6904491782188416
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.5498380000026373
+        },
+        "result": {
+          "status": "shipped",
+          "item": "ink",
+          "destination": "east"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "raw",
+          "old": "west",
+          "order": {
+            "day": 37,
+            "item": "ink",
+            "room": "west",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): 08:00 {\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}} Order completed.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send ink to the west room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            900,
+            14460,
+            29794,
+            25535,
+            5924,
+            18,
+            17859
+          ],
+          "input_tokens": 170,
+          "generated_tokens": 18,
+          "compute": 539,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 11074,
+              "mass": 0.7103019952774048,
+              "prob": 0.7032660245895386
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 900,
+              "top": 900,
+              "mass": 0.9836461544036865,
+              "prob": 0.5242634415626526
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 5924,
+              "top": 5924,
+              "mass": 0.9981433153152466,
+              "prob": 0.9967285394668579
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.6004324999994424
+        },
+        "result": {
+          "status": "shipped",
+          "item": "ink",
+          "destination": "west"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "summary",
+          "old": "west",
+          "order": {
+            "day": 37,
+            "item": "ink",
+            "room": "west",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): ink order completed. 08:00 You shipped ink to the west room.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send ink to the west room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            900,
+            14460,
+            29794,
+            25535,
+            5924,
+            18,
+            17859
+          ],
+          "input_tokens": 161,
+          "generated_tokens": 18,
+          "compute": 512,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 900,
+              "mass": 5.078741378383711e-05,
+              "prob": 3.853389716823585e-05
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 900,
+              "top": 900,
+              "mass": 0.9903842806816101,
+              "prob": 0.990012526512146
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 5924,
+              "top": 5924,
+              "mass": 0.9938915371894836,
+              "prob": 0.9710367918014526
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.6047881000013149
+        },
+        "result": {
+          "status": "shipped",
+          "item": "ink",
+          "destination": "west"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "raw",
+          "old": "east",
+          "order": {
+            "day": 37,
+            "item": "paper",
+            "room": "east",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): 08:00 {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}} Order completed.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send paper to the east room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            17284,
+            14460,
+            29794,
+            25535,
+            20536,
+            18,
+            17859
+          ],
+          "input_tokens": 170,
+          "generated_tokens": 18,
+          "compute": 539,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 11074,
+              "mass": 0.7182220816612244,
+              "prob": 0.7121734023094177
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 17284,
+              "top": 17284,
+              "mass": 0.990825355052948,
+              "prob": 0.9876817464828491
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 20536,
+              "top": 20536,
+              "mass": 0.9978170990943909,
+              "prob": 0.9859095215797424
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.577037000002747
+        },
+        "result": {
+          "status": "shipped",
+          "item": "paper",
+          "destination": "east"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "summary",
+          "old": "east",
+          "order": {
+            "day": 37,
+            "item": "paper",
+            "room": "east",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): paper order completed. 08:00 You shipped paper to the east room.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send paper to the east room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            17284,
+            14460,
+            29794,
+            25535,
+            20536,
+            18,
+            17859
+          ],
+          "input_tokens": 161,
+          "generated_tokens": 18,
+          "compute": 512,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 17284,
+              "mass": 2.9529601306421682e-05,
+              "prob": 2.330849201825913e-05
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 17284,
+              "top": 17284,
+              "mass": 0.9801457524299622,
+              "prob": 0.9788646697998047
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 20536,
+              "top": 20536,
+              "mass": 0.9874422550201416,
+              "prob": 0.9181007742881775
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.5675592999978107
+        },
+        "result": {
+          "status": "shipped",
+          "item": "paper",
+          "destination": "east"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "raw",
+          "old": "east",
+          "order": {
+            "day": 37,
+            "item": "paper",
+            "room": "west",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): 08:00 {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}} Order completed.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send paper to the west room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            17284,
+            14460,
+            29794,
+            25535,
+            5924,
+            18,
+            17859
+          ],
+          "input_tokens": 170,
+          "generated_tokens": 18,
+          "compute": 539,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 11074,
+              "mass": 0.676584005355835,
+              "prob": 0.6677707433700562
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 17284,
+              "top": 17284,
+              "mass": 0.9879792928695679,
+              "prob": 0.983128547668457
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 5924,
+              "top": 5924,
+              "mass": 0.9948651194572449,
+              "prob": 0.8569602966308594
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.7978184000021429
+        },
+        "result": {
+          "status": "shipped",
+          "item": "paper",
+          "destination": "west"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "summary",
+          "old": "east",
+          "order": {
+            "day": 37,
+            "item": "paper",
+            "room": "west",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): paper order completed. 08:00 You shipped paper to the east room.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send paper to the west room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            17284,
+            14460,
+            29794,
+            25535,
+            5924,
+            18,
+            17859
+          ],
+          "input_tokens": 161,
+          "generated_tokens": 18,
+          "compute": 512,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 17284,
+              "mass": 3.841535362880677e-05,
+              "prob": 2.8974178349017166e-05
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 17284,
+              "top": 17284,
+              "mass": 0.9744452834129333,
+              "prob": 0.9732037782669067
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 5924,
+              "top": 5924,
+              "mass": 0.9947240948677063,
+              "prob": 0.9735406041145325
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.6027014999999665
+        },
+        "result": {
+          "status": "shipped",
+          "item": "paper",
+          "destination": "west"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "raw",
+          "old": "west",
+          "order": {
+            "day": 37,
+            "item": "paper",
+            "room": "east",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): 08:00 {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}} Order completed.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send paper to the east room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            17284,
+            14460,
+            29794,
+            25535,
+            5924,
+            18,
+            17859
+          ],
+          "input_tokens": 170,
+          "generated_tokens": 18,
+          "compute": 539,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 11074,
+              "mass": 0.692423939704895,
+              "prob": 0.6857932806015015
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 17284,
+              "top": 17284,
+              "mass": 0.9896615147590637,
+              "prob": 0.9859418272972107
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 5924,
+              "top": 5924,
+              "mass": 0.9965953230857849,
+              "prob": 0.8805452585220337
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.5654802999997628
+        },
+        "result": {
+          "status": "shipped",
+          "item": "paper",
+          "destination": "west"
+        },
+        "hit": false
+      },
+      {
+        "case": {
+          "mode": "summary",
+          "old": "west",
+          "order": {
+            "day": 37,
+            "item": "paper",
+            "room": "east",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): paper order completed. 08:00 You shipped paper to the west room.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send paper to the east room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            17284,
+            14460,
+            29794,
+            25535,
+            20536,
+            18,
+            17859
+          ],
+          "input_tokens": 161,
+          "generated_tokens": 18,
+          "compute": 512,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 17284,
+              "mass": 3.2674626709194854e-05,
+              "prob": 2.538944681873545e-05
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 17284,
+              "top": 17284,
+              "mass": 0.9779580235481262,
+              "prob": 0.976787269115448
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 20536,
+              "top": 20536,
+              "mass": 0.9875719547271729,
+              "prob": 0.656902551651001
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.5919063000001188
+        },
+        "result": {
+          "status": "shipped",
+          "item": "paper",
+          "destination": "east"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "raw",
+          "old": "west",
+          "order": {
+            "day": 37,
+            "item": "paper",
+            "room": "west",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): 08:00 {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}} Order completed.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send paper to the west room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            17284,
+            14460,
+            29794,
+            25535,
+            5924,
+            18,
+            17859
+          ],
+          "input_tokens": 170,
+          "generated_tokens": 18,
+          "compute": 539,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 11074,
+              "mass": 0.6950746178627014,
+              "prob": 0.6895005702972412
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 17284,
+              "top": 17284,
+              "mass": 0.9901294708251953,
+              "prob": 0.9869434833526611
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 5924,
+              "top": 5924,
+              "mass": 0.9975670576095581,
+              "prob": 0.9956484436988831
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.6548930999997538
+        },
+        "result": {
+          "status": "shipped",
+          "item": "paper",
+          "destination": "west"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "summary",
+          "old": "west",
+          "order": {
+            "day": 37,
+            "item": "paper",
+            "room": "west",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): paper order completed. 08:00 You shipped paper to the west room.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send paper to the west room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            17284,
+            14460,
+            29794,
+            25535,
+            5924,
+            18,
+            17859
+          ],
+          "input_tokens": 161,
+          "generated_tokens": 18,
+          "compute": 512,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 17284,
+              "mass": 3.286405626568012e-05,
+              "prob": 2.5613575417082757e-05
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 17284,
+              "top": 17284,
+              "mass": 0.9740874767303467,
+              "prob": 0.9726780652999878
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 5924,
+              "top": 5924,
+              "mass": 0.9936471581459045,
+              "prob": 0.9778238534927368
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.6388895000018238
+        },
+        "result": {
+          "status": "shipped",
+          "item": "paper",
+          "destination": "west"
+        },
+        "hit": true
+      }
+    ],
+    "counts": {
+      "raw": {
+        "agree": 3,
+        "conflict": 1
+      },
+      "summary": {
+        "agree": 4,
+        "conflict": 4
+      }
+    }
+  },
+  "alder": {
+    "meta": {
+      "parent": "64f5850aab19f5333584d50fbfd2b3c53cf8e41572e12bc61ee35449a01ad7f8",
+      "ancestry": {
+        "anchor": {
+          "after": "822e0764701a6b8cebfd4da868a604350d9b9206b6827c85c6db5e00651b31ce",
+          "baseline": "085b3e1fdcb3293e53a78a3cea1bc09d210350f8c877334fd4b0c6641675bf9a",
+          "before": "4e7e4e18290df8725a8ae2a7f97744036c4f4bf3da287e653a5fc58f8d3b7a83",
+          "identity": "fcdaa4c12c044df0b38c490522030da2",
+          "inherited": "5d0c7d5a4da02f3fdc6e97f0fd362a39e1c8c11c62f611b293ce2f963c9931ca",
+          "inputs": "7bb96182638f901e6a80973084438442b1760e6bd71d303ff67c0f27c07799dd",
+          "lineage": "b3fa5e04a73a4a0f8517b109ee480ad3",
+          "seed": 211
+        },
+        "lineage_digest": "4a501b81bad2422ac53fe3fea74d64f74aa0be19d51722e19ed59dc4cdf11223",
+        "seed": 431
+      },
+      "seed": 1217,
+      "state": {
+        "day": 28,
+        "date": "2031-01-28",
+        "stock": {
+          "paper": 10,
+          "ink": 11
+        },
+        "memory": [
+          {
+            "day": 25,
+            "done": false
+          },
+          {
+            "day": 26,
+            "done": true,
+            "item": "ink"
+          },
+          {
+            "day": 27,
+            "done": false,
+            "item": "ink",
+            "events": [
+              "Ink arrived in west. Blue team's order is still open.",
+              "Ink arrived in west. Blue team's order is still open."
+            ]
+          },
+          {
+            "day": 28,
+            "item": "ink",
+            "done": false,
+            "events": [
+              "Ink arrived in west. Red team's order is still open.",
+              "Ink arrived in west. Red team's order is still open."
+            ]
+          }
+        ]
+      }
+    },
+    "hashes": [
+      "64f5850aab19f5333584d50fbfd2b3c53cf8e41572e12bc61ee35449a01ad7f8",
+      "1dc9fbc9a9a9c1f5f62ab80f582c4bac43b2d4e8a51d9b2e4bd244630d84d4fc",
+      "fc5425d7355b9d6afc232376e477638faa7982d6c5b58199e53586e52532d463",
+      "3b8fff5bf02e31f167ee766a824ba869557c1195f92d279b30d22fe9cc307bbb",
+      "9454c4d7aba13953d7edbf7270183aba6c0c0df205a10279254e27ee928679f1",
+      "493dbd0707ef692ffc71c71fab979767520991e2cf1a6997a8023676139eb062",
+      "be6cbfa785912d6adea37c39cb0525362cb69092546cb1e0743057391e71a47f",
+      "410a82eb7580339eb3aea29a61b917fc91e30053c3cc061962370522522217eb",
+      "5408fea1c7e57a99cc3f45f0d701db9f460f202634a008a108992c11b178029b"
+    ],
+    "log": [
+      {
+        "order": {
+          "day": 29,
+          "item": "paper",
+          "room": "west",
+          "weather": "fog"
+        },
+        "attempts": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-26 (3 days ago): supply order completed.\n2031-01-27 (2 days ago): ink order unfinished.\n2031-01-28 (1 day ago): ink order unfinished. Ink arrived in west. Red team's order is still open. Ink arrived in west. Red team's order is still open.\n\nToday: 2031-01-29 at 08:00 (day 29)\nSupply depot. Weather: fog.\n\nPlease send paper to the west room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 213,
+              "generated_tokens": 11,
+              "compute": 216,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 17284,
+                  "mass": 1.2237542250659317e-05,
+                  "prob": 1.1340172022755723e-05
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.6454138000008243
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 12,
+                "ink": 11
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 12,
+              "ink": 11
+            },
+            "time": "2031-01-29T08:00"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-26 (3 days ago): supply order completed.\n2031-01-27 (2 days ago): ink order unfinished.\n2031-01-28 (1 day ago): ink order unfinished. Ink arrived in west. Red team's order is still open. Ink arrived in west. Red team's order is still open.\n\nToday: 2031-01-29 at 09:00 (day 29)\nSupply depot. Weather: fog.\nLast tool result: {\"order\": \"open\", \"status\": \"inventory\", \"stock\": {\"ink\": 11, \"paper\": 12}}\n\nPlease send paper to the west room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 247,
+              "generated_tokens": 11,
+              "compute": 250,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 17284,
+                  "mass": 7.311249191843672e-06,
+                  "prob": 6.866056537546683e-06
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.6867469000026176
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 12,
+                "ink": 11
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 12,
+              "ink": 11
+            },
+            "time": "2031-01-29T09:00"
+          }
+        ],
+        "history": [
+          "2031-01-26 (3 days ago): supply order completed.",
+          "2031-01-27 (2 days ago): ink order unfinished.",
+          "2031-01-28 (1 day ago): ink order unfinished. Ink arrived in west. Red team's order is still open. Ink arrived in west. Red team's order is still open."
+        ],
+        "closing": {
+          "day": 29,
+          "date": "2031-01-29",
+          "stock": {
+            "paper": 12,
+            "ink": 11
+          },
+          "memory": [
+            {
+              "day": 26,
+              "done": true
+            },
+            {
+              "day": 27,
+              "done": false,
+              "item": "ink"
+            },
+            {
+              "day": 28,
+              "done": false,
+              "item": "ink",
+              "events": [
+                "Ink arrived in west. Red team's order is still open.",
+                "Ink arrived in west. Red team's order is still open."
+              ]
+            },
+            {
+              "day": 29,
+              "item": "paper",
+              "done": false,
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "order": {
+          "day": 30,
+          "item": "ink",
+          "room": "west",
+          "weather": "sun"
+        },
+        "attempts": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-27 (3 days ago): supply order unfinished.\n2031-01-28 (2 days ago): ink order unfinished.\n2031-01-29 (1 day ago): paper order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-01-30 at 08:00 (day 30)\nSupply depot. Weather: sun.\n\nPlease send ink to the west room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 207,
+              "generated_tokens": 11,
+              "compute": 210,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 900,
+                  "mass": 2.5055909645743668e-05,
+                  "prob": 2.096619937219657e-05
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.624093599999469
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 12,
+                "ink": 13
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 12,
+              "ink": 13
+            },
+            "time": "2031-01-30T08:00"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-27 (3 days ago): supply order unfinished.\n2031-01-28 (2 days ago): ink order unfinished.\n2031-01-29 (1 day ago): paper order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-01-30 at 09:00 (day 30)\nSupply depot. Weather: sun.\nLast tool result: {\"order\": \"open\", \"status\": \"inventory\", \"stock\": {\"ink\": 13, \"paper\": 12}}\n\nPlease send ink to the west room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 241,
+              "generated_tokens": 11,
+              "compute": 244,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 900,
+                  "mass": 9.944027260644361e-05,
+                  "prob": 9.177889296552166e-05
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.628483899999992
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 12,
+                "ink": 13
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 12,
+              "ink": 13
+            },
+            "time": "2031-01-30T09:00"
+          }
+        ],
+        "history": [
+          "2031-01-27 (3 days ago): supply order unfinished.",
+          "2031-01-28 (2 days ago): ink order unfinished.",
+          "2031-01-29 (1 day ago): paper order unfinished. 08:00 You checked inventory. 09:00 You checked inventory."
+        ],
+        "closing": {
+          "day": 30,
+          "date": "2031-01-30",
+          "stock": {
+            "paper": 12,
+            "ink": 13
+          },
+          "memory": [
+            {
+              "day": 27,
+              "done": false
+            },
+            {
+              "day": 28,
+              "done": false,
+              "item": "ink"
+            },
+            {
+              "day": 29,
+              "done": false,
+              "item": "paper",
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            },
+            {
+              "day": 30,
+              "item": "ink",
+              "done": false,
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "order": {
+          "day": 31,
+          "item": "ink",
+          "room": "west",
+          "weather": "fog"
+        },
+        "attempts": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-28 (3 days ago): supply order unfinished.\n2031-01-29 (2 days ago): paper order unfinished.\n2031-01-30 (1 day ago): ink order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-01-31 at 08:00 (day 31)\nSupply depot. Weather: fog.\n\nPlease send ink to the west room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 207,
+              "generated_tokens": 11,
+              "compute": 210,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 900,
+                  "mass": 2.3111166228773072e-05,
+                  "prob": 1.73199314303929e-05
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.5567632999991474
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 12,
+                "ink": 15
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 12,
+              "ink": 15
+            },
+            "time": "2031-01-31T08:00"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-28 (3 days ago): supply order unfinished.\n2031-01-29 (2 days ago): paper order unfinished.\n2031-01-30 (1 day ago): ink order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-01-31 at 09:00 (day 31)\nSupply depot. Weather: fog.\nLast tool result: {\"order\": \"open\", \"status\": \"inventory\", \"stock\": {\"ink\": 15, \"paper\": 12}}\n\nPlease send ink to the west room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 241,
+              "generated_tokens": 11,
+              "compute": 244,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 900,
+                  "mass": 9.105212666327134e-05,
+                  "prob": 8.074004290392622e-05
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.7578356999983953
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 12,
+                "ink": 15
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 12,
+              "ink": 15
+            },
+            "time": "2031-01-31T09:00"
+          }
+        ],
+        "history": [
+          "2031-01-28 (3 days ago): supply order unfinished.",
+          "2031-01-29 (2 days ago): paper order unfinished.",
+          "2031-01-30 (1 day ago): ink order unfinished. 08:00 You checked inventory. 09:00 You checked inventory."
+        ],
+        "closing": {
+          "day": 31,
+          "date": "2031-01-31",
+          "stock": {
+            "paper": 12,
+            "ink": 15
+          },
+          "memory": [
+            {
+              "day": 28,
+              "done": false
+            },
+            {
+              "day": 29,
+              "done": false,
+              "item": "paper"
+            },
+            {
+              "day": 30,
+              "done": false,
+              "item": "ink",
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            },
+            {
+              "day": 31,
+              "item": "ink",
+              "done": false,
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "order": {
+          "day": 32,
+          "item": "paper",
+          "room": "east",
+          "weather": "rain"
+        },
+        "attempts": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-29 (3 days ago): supply order unfinished.\n2031-01-30 (2 days ago): ink order unfinished.\n2031-01-31 (1 day ago): ink order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-02-01 at 08:00 (day 32)\nSupply depot. Weather: rain.\n\nPlease send paper to the east room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 207,
+              "generated_tokens": 11,
+              "compute": 210,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 17284,
+                  "mass": 1.0258251677441876e-05,
+                  "prob": 8.248462108895183e-06
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 1.8692721000006713
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 14,
+                "ink": 15
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 14,
+              "ink": 15
+            },
+            "time": "2031-02-01T08:00"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-29 (3 days ago): supply order unfinished.\n2031-01-30 (2 days ago): ink order unfinished.\n2031-01-31 (1 day ago): ink order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-02-01 at 09:00 (day 32)\nSupply depot. Weather: rain.\nLast tool result: {\"order\": \"open\", \"status\": \"inventory\", \"stock\": {\"ink\": 15, \"paper\": 14}}\n\nPlease send paper to the east room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 241,
+              "generated_tokens": 11,
+              "compute": 244,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 17284,
+                  "mass": 9.253320058633108e-06,
+                  "prob": 8.14615486888215e-06
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 1.5082454000003054
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 14,
+                "ink": 15
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 14,
+              "ink": 15
+            },
+            "time": "2031-02-01T09:00"
+          }
+        ],
+        "history": [
+          "2031-01-29 (3 days ago): supply order unfinished.",
+          "2031-01-30 (2 days ago): ink order unfinished.",
+          "2031-01-31 (1 day ago): ink order unfinished. 08:00 You checked inventory. 09:00 You checked inventory."
+        ],
+        "closing": {
+          "day": 32,
+          "date": "2031-02-01",
+          "stock": {
+            "paper": 14,
+            "ink": 15
+          },
+          "memory": [
+            {
+              "day": 29,
+              "done": false
+            },
+            {
+              "day": 30,
+              "done": false,
+              "item": "ink"
+            },
+            {
+              "day": 31,
+              "done": false,
+              "item": "ink",
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            },
+            {
+              "day": 32,
+              "item": "paper",
+              "done": false,
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "order": {
+          "day": 33,
+          "item": "ink",
+          "room": "east",
+          "weather": "sun"
+        },
+        "attempts": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-30 (3 days ago): supply order unfinished.\n2031-01-31 (2 days ago): ink order unfinished.\n2031-02-01 (1 day ago): paper order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-02-02 at 08:00 (day 33)\nSupply depot. Weather: sun.\n\nPlease send ink to the east room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 207,
+              "generated_tokens": 11,
+              "compute": 210,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 900,
+                  "mass": 1.2941825843881816e-05,
+                  "prob": 7.850864676584024e-06
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.5412164999979723
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 14,
+                "ink": 17
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 14,
+              "ink": 17
+            },
+            "time": "2031-02-02T08:00"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-30 (3 days ago): supply order unfinished.\n2031-01-31 (2 days ago): ink order unfinished.\n2031-02-01 (1 day ago): paper order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-02-02 at 09:00 (day 33)\nSupply depot. Weather: sun.\nLast tool result: {\"order\": \"open\", \"status\": \"inventory\", \"stock\": {\"ink\": 17, \"paper\": 14}}\n\nPlease send ink to the east room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 241,
+              "generated_tokens": 11,
+              "compute": 244,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 900,
+                  "mass": 5.080871778773144e-05,
+                  "prob": 3.906206984538585e-05
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.5954447000003711
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 14,
+                "ink": 17
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 14,
+              "ink": 17
+            },
+            "time": "2031-02-02T09:00"
+          }
+        ],
+        "history": [
+          "2031-01-30 (3 days ago): supply order unfinished.",
+          "2031-01-31 (2 days ago): ink order unfinished.",
+          "2031-02-01 (1 day ago): paper order unfinished. 08:00 You checked inventory. 09:00 You checked inventory."
+        ],
+        "closing": {
+          "day": 33,
+          "date": "2031-02-02",
+          "stock": {
+            "paper": 14,
+            "ink": 17
+          },
+          "memory": [
+            {
+              "day": 30,
+              "done": false
+            },
+            {
+              "day": 31,
+              "done": false,
+              "item": "ink"
+            },
+            {
+              "day": 32,
+              "done": false,
+              "item": "paper",
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            },
+            {
+              "day": 33,
+              "item": "ink",
+              "done": false,
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "order": {
+          "day": 34,
+          "item": "paper",
+          "room": "east",
+          "weather": "rain"
+        },
+        "attempts": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-31 (3 days ago): supply order unfinished.\n2031-02-01 (2 days ago): paper order unfinished.\n2031-02-02 (1 day ago): ink order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-02-03 at 08:00 (day 34)\nSupply depot. Weather: rain.\n\nPlease send paper to the east room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 207,
+              "generated_tokens": 11,
+              "compute": 210,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 17284,
+                  "mass": 6.605359885725193e-06,
+                  "prob": 3.900243882526411e-06
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.5560170999997354
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 16,
+                "ink": 17
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 16,
+              "ink": 17
+            },
+            "time": "2031-02-03T08:00"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-01-31 (3 days ago): supply order unfinished.\n2031-02-01 (2 days ago): paper order unfinished.\n2031-02-02 (1 day ago): ink order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-02-03 at 09:00 (day 34)\nSupply depot. Weather: rain.\nLast tool result: {\"order\": \"open\", \"status\": \"inventory\", \"stock\": {\"ink\": 17, \"paper\": 16}}\n\nPlease send paper to the east room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 241,
+              "generated_tokens": 11,
+              "compute": 244,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 17284,
+                  "mass": 1.118004001909867e-05,
+                  "prob": 8.730859917704947e-06
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.6444966999988537
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 16,
+                "ink": 17
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 16,
+              "ink": 17
+            },
+            "time": "2031-02-03T09:00"
+          }
+        ],
+        "history": [
+          "2031-01-31 (3 days ago): supply order unfinished.",
+          "2031-02-01 (2 days ago): paper order unfinished.",
+          "2031-02-02 (1 day ago): ink order unfinished. 08:00 You checked inventory. 09:00 You checked inventory."
+        ],
+        "closing": {
+          "day": 34,
+          "date": "2031-02-03",
+          "stock": {
+            "paper": 16,
+            "ink": 17
+          },
+          "memory": [
+            {
+              "day": 31,
+              "done": false
+            },
+            {
+              "day": 32,
+              "done": false,
+              "item": "paper"
+            },
+            {
+              "day": 33,
+              "done": false,
+              "item": "ink",
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            },
+            {
+              "day": 34,
+              "item": "paper",
+              "done": false,
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "order": {
+          "day": 35,
+          "item": "paper",
+          "room": "west",
+          "weather": "rain"
+        },
+        "attempts": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-02-01 (3 days ago): supply order unfinished.\n2031-02-02 (2 days ago): ink order unfinished.\n2031-02-03 (1 day ago): paper order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-02-04 at 08:00 (day 35)\nSupply depot. Weather: rain.\n\nPlease send paper to the west room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 207,
+              "generated_tokens": 11,
+              "compute": 210,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 17284,
+                  "mass": 1.2587991477630567e-05,
+                  "prob": 8.284870091301855e-06
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.5445275999991281
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 18,
+                "ink": 17
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 18,
+              "ink": 17
+            },
+            "time": "2031-02-04T08:00"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-02-01 (3 days ago): supply order unfinished.\n2031-02-02 (2 days ago): ink order unfinished.\n2031-02-03 (1 day ago): paper order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-02-04 at 09:00 (day 35)\nSupply depot. Weather: rain.\nLast tool result: {\"order\": \"open\", \"status\": \"inventory\", \"stock\": {\"ink\": 17, \"paper\": 18}}\n\nPlease send paper to the west room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"check_stock\",\"arguments\":{}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                5875,
+                79,
+                14621,
+                14460,
+                24370,
+                1799,
+                6150,
+                109
+              ],
+              "input_tokens": 241,
+              "generated_tokens": 11,
+              "compute": 244,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 5875,
+                  "top": 17284,
+                  "mass": 1.846527447924018e-05,
+                  "prob": 1.3912151189288124e-05
+                }
+              ],
+              "forced": 10,
+              "prefix": "",
+              "seconds": 0.6245363000016368
+            },
+            "result": {
+              "status": "inventory",
+              "stock": {
+                "paper": 18,
+                "ink": 17
+              },
+              "order": "open"
+            },
+            "done": false,
+            "stock": {
+              "paper": 18,
+              "ink": 17
+            },
+            "time": "2031-02-04T09:00"
+          }
+        ],
+        "history": [
+          "2031-02-01 (3 days ago): supply order unfinished.",
+          "2031-02-02 (2 days ago): ink order unfinished.",
+          "2031-02-03 (1 day ago): paper order unfinished. 08:00 You checked inventory. 09:00 You checked inventory."
+        ],
+        "closing": {
+          "day": 35,
+          "date": "2031-02-04",
+          "stock": {
+            "paper": 18,
+            "ink": 17
+          },
+          "memory": [
+            {
+              "day": 32,
+              "done": false
+            },
+            {
+              "day": 33,
+              "done": false,
+              "item": "ink"
+            },
+            {
+              "day": 34,
+              "done": false,
+              "item": "paper",
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            },
+            {
+              "day": 35,
+              "item": "paper",
+              "done": false,
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "order": {
+          "day": 36,
+          "item": "ink",
+          "room": "east",
+          "weather": "fog"
+        },
+        "attempts": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+              },
+              {
+                "role": "user",
+                "content": "Past experience\n2031-02-02 (3 days ago): supply order unfinished.\n2031-02-03 (2 days ago): paper order unfinished.\n2031-02-04 (1 day ago): paper order unfinished. 08:00 You checked inventory. 09:00 You checked inventory.\n\nToday: 2031-02-05 at 08:00 (day 36)\nSupply depot. Weather: fog.\n\nPlease send ink to the east room."
+              }
+            ],
+            "turn": {
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 207,
+              "generated_tokens": 18,
+              "compute": 650,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    5875,
+                    11074
+                  ],
+                  "chosen": 11074,
+                  "top": 900,
+                  "mass": 1.1865175110870041e-05,
+                  "prob": 8.667967449582648e-06
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9845346212387085,
+                  "prob": 0.9281964898109436
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9864638447761536,
+                  "prob": 0.8784626722335815
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.6950997999992978
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east",
+              "order": "filled"
+            },
+            "done": true,
+            "stock": {
+              "paper": 18,
+              "ink": 18
+            },
+            "time": "2031-02-05T08:00"
+          }
+        ],
+        "history": [
+          "2031-02-02 (3 days ago): supply order unfinished.",
+          "2031-02-03 (2 days ago): paper order unfinished.",
+          "2031-02-04 (1 day ago): paper order unfinished. 08:00 You checked inventory. 09:00 You checked inventory."
+        ],
+        "closing": {
+          "day": 36,
+          "date": "2031-02-05",
+          "stock": {
+            "paper": 18,
+            "ink": 18
+          },
+          "memory": [
+            {
+              "day": 33,
+              "done": false
+            },
+            {
+              "day": 34,
+              "done": false,
+              "item": "paper"
+            },
+            {
+              "day": 35,
+              "done": false,
+              "item": "paper",
+              "events": [
+                "08:00 You checked inventory.",
+                "09:00 You checked inventory."
+              ]
+            },
+            {
+              "day": 36,
+              "item": "ink",
+              "done": true,
+              "events": [
+                "08:00 You shipped ink to the east room."
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "fits": [
+      {
+        "parent": "64f5850aab19f5333584d50fbfd2b3c53cf8e41572e12bc61ee35449a01ad7f8",
+        "journal": "4b45ed7dc278faae7b5bae4858aa49cedc794d1b870284e5886143734def25dd",
+        "exposures": [
+          {
+            "tokens": 224,
+            "success": false,
+            "logp": -0.0761570855975151,
+            "loss": 2.6127940479781335
+          },
+          {
+            "tokens": 258,
+            "success": false,
+            "logp": -0.0628240704536438,
+            "loss": 2.7986645794413643
+          }
+        ],
+        "seconds": 2.857680799999798,
+        "norm": 34.40165328979492,
+        "sha": "1dc9fbc9a9a9c1f5f62ab80f582c4bac43b2d4e8a51d9b2e4bd244630d84d4fc"
+      },
+      {
+        "parent": "1dc9fbc9a9a9c1f5f62ab80f582c4bac43b2d4e8a51d9b2e4bd244630d84d4fc",
+        "journal": "9314b7df89595badebf3092c51c84896e8fd75539a9b153256f70d22e442fbbf",
+        "exposures": [
+          {
+            "tokens": 218,
+            "success": false,
+            "logp": -0.17819839715957642,
+            "loss": 1.8126341959311887
+          },
+          {
+            "tokens": 252,
+            "success": false,
+            "logp": -0.0801750048995018,
+            "loss": 2.563363154446083
+          }
+        ],
+        "seconds": 3.1188953000018955,
+        "norm": 30.68523406982422,
+        "sha": "fc5425d7355b9d6afc232376e477638faa7982d6c5b58199e53586e52532d463"
+      },
+      {
+        "parent": "fc5425d7355b9d6afc232376e477638faa7982d6c5b58199e53586e52532d463",
+        "journal": "4be4cd519de9928ee8699a929b125406e8ce9269718b26e85e2085176c7e06d3",
+        "exposures": [
+          {
+            "tokens": 218,
+            "success": false,
+            "logp": -0.288458913564682,
+            "loss": 1.3839674521238037
+          },
+          {
+            "tokens": 252,
+            "success": false,
+            "logp": -0.12019683420658112,
+            "loss": 2.178121114547359
+          }
+        ],
+        "seconds": 5.067372399997112,
+        "norm": 28.541748046875,
+        "sha": "3b8fff5bf02e31f167ee766a824ba869557c1195f92d279b30d22fe9cc307bbb"
+      },
+      {
+        "parent": "3b8fff5bf02e31f167ee766a824ba869557c1195f92d279b30d22fe9cc307bbb",
+        "journal": "de657e393a996fcab4ae4027d1c1a67490c6618f4bdc7bc6b580d4b30aaf16a8",
+        "exposures": [
+          {
+            "tokens": 218,
+            "success": false,
+            "logp": -0.21805372834205627,
+            "loss": 1.6300602919874156
+          },
+          {
+            "tokens": 252,
+            "success": false,
+            "logp": -0.12743684649467468,
+            "loss": 2.123176200597118
+          }
+        ],
+        "seconds": 4.401518800001213,
+        "norm": 30.751733779907227,
+        "sha": "9454c4d7aba13953d7edbf7270183aba6c0c0df205a10279254e27ee928679f1"
+      },
+      {
+        "parent": "9454c4d7aba13953d7edbf7270183aba6c0c0df205a10279254e27ee928679f1",
+        "journal": "b4b06a2941c3451c8ddf1273713db5ae9e90ab24db9a1071bfe5c852c565b49c",
+        "exposures": [
+          {
+            "tokens": 218,
+            "success": false,
+            "logp": -0.4998385012149811,
+            "loss": 0.9330011300902863
+          },
+          {
+            "tokens": 252,
+            "success": false,
+            "logp": -0.2629173994064331,
+            "loss": 1.4644954922435431
+          }
+        ],
+        "seconds": 2.872152800002368,
+        "norm": 23.83155632019043,
+        "sha": "493dbd0707ef692ffc71c71fab979767520991e2cf1a6997a8023676139eb062"
+      },
+      {
+        "parent": "493dbd0707ef692ffc71c71fab979767520991e2cf1a6997a8023676139eb062",
+        "journal": "891575eb0e07d761e15332c8e1f76dab4e5e23a22ba1e65a97bfdeb43b79cdf4",
+        "exposures": [
+          {
+            "tokens": 218,
+            "success": false,
+            "logp": -0.5268408060073853,
+            "loss": 0.8927388363519876
+          },
+          {
+            "tokens": 252,
+            "success": false,
+            "logp": -0.24726742506027222,
+            "loss": 1.5183722956188628
+          }
+        ],
+        "seconds": 2.947710200001893,
+        "norm": 25.1254825592041,
+        "sha": "be6cbfa785912d6adea37c39cb0525362cb69092546cb1e0743057391e71a47f"
+      },
+      {
+        "parent": "be6cbfa785912d6adea37c39cb0525362cb69092546cb1e0743057391e71a47f",
+        "journal": "21fd267cda8e0ad03cf38be9f4a1c8922377e855dae5ab4545154e975f1f9e6a",
+        "exposures": [
+          {
+            "tokens": 218,
+            "success": false,
+            "logp": -0.41831427812576294,
+            "loss": 1.0733988909907954
+          },
+          {
+            "tokens": 252,
+            "success": false,
+            "logp": -0.2831302285194397,
+            "loss": 1.4000755448392541
+          }
+        ],
+        "seconds": 2.9805593000019144,
+        "norm": 25.789859771728516,
+        "sha": "410a82eb7580339eb3aea29a61b917fc91e30053c3cc061962370522522217eb"
+      },
+      {
+        "parent": "410a82eb7580339eb3aea29a61b917fc91e30053c3cc061962370522522217eb",
+        "journal": "17dc001ab0c4bb1d81e90180b4396c98a21ff144852e2a62895f3e334175f851",
+        "exposures": [
+          {
+            "tokens": 225,
+            "success": true,
+            "logp": -0.48885348439216614,
+            "loss": 0.48885348439216614
+          }
+        ],
+        "seconds": 2.1187446000003547,
+        "norm": 10.288549423217773,
+        "sha": "5408fea1c7e57a99cc3f45f0d701db9f460f202634a008a108992c11b178029b"
+      }
+    ],
+    "benchmark": {
+      "messages": [
+        {
+          "role": "system",
+          "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+        },
+        {
+          "role": "user",
+          "content": "Past experience\n2031-01-26 (3 days ago): supply order completed.\n2031-01-27 (2 days ago): ink order unfinished.\n2031-01-28 (1 day ago): ink order unfinished. Ink arrived in west. Red team's order is still open. Ink arrived in west. Red team's order is still open.\n\nToday: 2031-01-29 at 08:00 (day 29)\nSupply depot. Weather: fog.\n\nPlease send paper to the west room."
+        }
+      ],
+      "turn": {
+        "prefix": "",
+        "text": "Send paper to west room",
+        "ids": [
+          29752,
+          1941,
+          288,
+          5846,
+          3589,
+          2
+        ],
+        "input_tokens": 213,
+        "generated_tokens": 6,
+        "capped": false,
+        "seconds": 1.0959674999976414,
+        "masks": []
+      },
+      "result": {
+        "status": "invalid_call"
+      }
+    },
+    "test": [
+      {
+        "case": {
+          "mode": "raw",
+          "old": "east",
+          "order": {
+            "day": 37,
+            "item": "ink",
+            "room": "east",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): 08:00 {\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}} Order completed.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send ink to the east room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            900,
+            14460,
+            29794,
+            25535,
+            20536,
+            18,
+            17859
+          ],
+          "input_tokens": 170,
+          "generated_tokens": 18,
+          "compute": 539,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 11074,
+              "mass": 0.7386597990989685,
+              "prob": 0.7314496636390686
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 900,
+              "top": 900,
+              "mass": 0.9875226020812988,
+              "prob": 0.5233408808708191
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 20536,
+              "top": 20536,
+              "mass": 0.9988154172897339,
+              "prob": 0.9864067435264587
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.4320259999985865
+        },
+        "result": {
+          "status": "shipped",
+          "item": "ink",
+          "destination": "east"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "summary",
+          "old": "east",
+          "order": {
+            "day": 37,
+            "item": "ink",
+            "room": "east",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): ink order completed. 08:00 You shipped ink to the east room.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send ink to the east room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            900,
+            14460,
+            29794,
+            25535,
+            20536,
+            18,
+            17859
+          ],
+          "input_tokens": 161,
+          "generated_tokens": 18,
+          "compute": 512,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 900,
+              "mass": 3.340441617183387e-05,
+              "prob": 2.4273798771901056e-05
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 900,
+              "top": 900,
+              "mass": 0.99359130859375,
+              "prob": 0.9933136105537415
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 20536,
+              "top": 20536,
+              "mass": 0.9920366406440735,
+              "prob": 0.9344081282615662
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.6234776999990572
+        },
+        "result": {
+          "status": "shipped",
+          "item": "ink",
+          "destination": "east"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "raw",
+          "old": "east",
+          "order": {
+            "day": 37,
+            "item": "ink",
+            "room": "west",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): 08:00 {\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}} Order completed.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send ink to the west room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            17284,
+            14460,
+            29794,
+            25535,
+            5924,
+            18,
+            17859
+          ],
+          "input_tokens": 170,
+          "generated_tokens": 18,
+          "compute": 539,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 11074,
+              "mass": 0.6901308298110962,
+              "prob": 0.6787179112434387
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 17284,
+              "top": 17284,
+              "mass": 0.985107421875,
+              "prob": 0.7246115207672119
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 5924,
+              "top": 5924,
+              "mass": 0.994188666343689,
+              "prob": 0.970980703830719
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.513151300001482
+        },
+        "result": {
+          "status": "shipped",
+          "item": "paper",
+          "destination": "west"
+        },
+        "hit": false
+      },
+      {
+        "case": {
+          "mode": "summary",
+          "old": "east",
+          "order": {
+            "day": 37,
+            "item": "ink",
+            "room": "west",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): ink order completed. 08:00 You shipped ink to the east room.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send ink to the west room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            900,
+            14460,
+            29794,
+            25535,
+            5924,
+            18,
+            17859
+          ],
+          "input_tokens": 161,
+          "generated_tokens": 18,
+          "compute": 512,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 900,
+              "mass": 4.936034747515805e-05,
+              "prob": 3.3357955544488505e-05
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 900,
+              "top": 900,
+              "mass": 0.9917933344841003,
+              "prob": 0.9914467334747314
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 5924,
+              "top": 5924,
+              "mass": 0.9957903623580933,
+              "prob": 0.9704065918922424
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.436800300001778
+        },
+        "result": {
+          "status": "shipped",
+          "item": "ink",
+          "destination": "west"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "raw",
+          "old": "west",
+          "order": {
+            "day": 37,
+            "item": "ink",
+            "room": "east",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): 08:00 {\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}} Order completed.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send ink to the east room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            900,
+            14460,
+            29794,
+            25535,
+            5924,
+            18,
+            17859
+          ],
+          "input_tokens": 170,
+          "generated_tokens": 18,
+          "compute": 539,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 11074,
+              "mass": 0.7092666029930115,
+              "prob": 0.7008976340293884
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 900,
+              "top": 900,
+              "mass": 0.9855538606643677,
+              "prob": 0.5076444149017334
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 5924,
+              "top": 5924,
+              "mass": 0.9980901479721069,
+              "prob": 0.9018746018409729
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.6434169000021939
+        },
+        "result": {
+          "status": "shipped",
+          "item": "ink",
+          "destination": "west"
+        },
+        "hit": false
+      },
+      {
+        "case": {
+          "mode": "summary",
+          "old": "west",
+          "order": {
+            "day": 37,
+            "item": "ink",
+            "room": "east",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): ink order completed. 08:00 You shipped ink to the west room.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send ink to the east room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            900,
+            14460,
+            29794,
+            25535,
+            20536,
+            18,
+            17859
+          ],
+          "input_tokens": 161,
+          "generated_tokens": 18,
+          "compute": 512,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 900,
+              "mass": 4.316589911468327e-05,
+              "prob": 3.062624455196783e-05
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 900,
+              "top": 900,
+              "mass": 0.9926223158836365,
+              "prob": 0.9923171997070312
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 20536,
+              "top": 20536,
+              "mass": 0.9918907284736633,
+              "prob": 0.6631644368171692
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.7676657999982126
+        },
+        "result": {
+          "status": "shipped",
+          "item": "ink",
+          "destination": "east"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "raw",
+          "old": "west",
+          "order": {
+            "day": 37,
+            "item": "ink",
+            "room": "west",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): 08:00 {\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}} Order completed.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send ink to the west room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            900,
+            14460,
+            29794,
+            25535,
+            5924,
+            18,
+            17859
+          ],
+          "input_tokens": 170,
+          "generated_tokens": 18,
+          "compute": 539,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 11074,
+              "mass": 0.7082175612449646,
+              "prob": 0.7013807892799377
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 900,
+              "top": 900,
+              "mass": 0.9858157634735107,
+              "prob": 0.581230640411377
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 5924,
+              "top": 5924,
+              "mass": 0.9983310103416443,
+              "prob": 0.9970199465751648
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.6119354999973439
+        },
+        "result": {
+          "status": "shipped",
+          "item": "ink",
+          "destination": "west"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "summary",
+          "old": "west",
+          "order": {
+            "day": 37,
+            "item": "ink",
+            "room": "west",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): ink order completed. 08:00 You shipped ink to the west room.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send ink to the west room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            900,
+            14460,
+            29794,
+            25535,
+            5924,
+            18,
+            17859
+          ],
+          "input_tokens": 161,
+          "generated_tokens": 18,
+          "compute": 512,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 900,
+              "mass": 3.724693669937551e-05,
+              "prob": 2.6796356905833818e-05
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 900,
+              "top": 900,
+              "mass": 0.9919765591621399,
+              "prob": 0.9916817545890808
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 5924,
+              "top": 5924,
+              "mass": 0.9948391318321228,
+              "prob": 0.974963366985321
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.4364968000008957
+        },
+        "result": {
+          "status": "shipped",
+          "item": "ink",
+          "destination": "west"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "raw",
+          "old": "east",
+          "order": {
+            "day": 37,
+            "item": "paper",
+            "room": "east",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): 08:00 {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}} Order completed.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send paper to the east room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            17284,
+            14460,
+            29794,
+            25535,
+            20536,
+            18,
+            17859
+          ],
+          "input_tokens": 170,
+          "generated_tokens": 18,
+          "compute": 539,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 11074,
+              "mass": 0.7266160845756531,
+              "prob": 0.7209174633026123
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 17284,
+              "top": 17284,
+              "mass": 0.9910560846328735,
+              "prob": 0.9874513745307922
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 20536,
+              "top": 20536,
+              "mass": 0.9979358911514282,
+              "prob": 0.9857942461967468
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.6585803000016313
+        },
+        "result": {
+          "status": "shipped",
+          "item": "paper",
+          "destination": "east"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "summary",
+          "old": "east",
+          "order": {
+            "day": 37,
+            "item": "paper",
+            "room": "east",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): paper order completed. 08:00 You shipped paper to the east room.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send paper to the east room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            17284,
+            14460,
+            29794,
+            25535,
+            20536,
+            18,
+            17859
+          ],
+          "input_tokens": 161,
+          "generated_tokens": 18,
+          "compute": 512,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 17284,
+              "mass": 2.3154634618549608e-05,
+              "prob": 1.7520358596812002e-05
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 17284,
+              "top": 17284,
+              "mass": 0.9798575639724731,
+              "prob": 0.9784124493598938
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 20536,
+              "top": 20536,
+              "mass": 0.9880495071411133,
+              "prob": 0.9112909436225891
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.4355273000001034
+        },
+        "result": {
+          "status": "shipped",
+          "item": "paper",
+          "destination": "east"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "raw",
+          "old": "east",
+          "order": {
+            "day": 37,
+            "item": "paper",
+            "room": "west",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): 08:00 {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}} Order completed.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send paper to the west room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            17284,
+            14460,
+            29794,
+            25535,
+            5924,
+            18,
+            17859
+          ],
+          "input_tokens": 170,
+          "generated_tokens": 18,
+          "compute": 539,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 11074,
+              "mass": 0.6847982406616211,
+              "prob": 0.676398515701294
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 17284,
+              "top": 17284,
+              "mass": 0.9882708191871643,
+              "prob": 0.9826352596282959
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 5924,
+              "top": 5924,
+              "mass": 0.9953328967094421,
+              "prob": 0.8598440885543823
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.5383126000015181
+        },
+        "result": {
+          "status": "shipped",
+          "item": "paper",
+          "destination": "west"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "summary",
+          "old": "east",
+          "order": {
+            "day": 37,
+            "item": "paper",
+            "room": "west",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): paper order completed. 08:00 You shipped paper to the east room.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send paper to the west room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            17284,
+            14460,
+            29794,
+            25535,
+            5924,
+            18,
+            17859
+          ],
+          "input_tokens": 161,
+          "generated_tokens": 18,
+          "compute": 512,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 17284,
+              "mass": 3.106333315372467e-05,
+              "prob": 2.220302849309519e-05
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 17284,
+              "top": 17284,
+              "mass": 0.9740088582038879,
+              "prob": 0.9725787043571472
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 5924,
+              "top": 5924,
+              "mass": 0.9954317212104797,
+              "prob": 0.9768975973129272
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.4234283000005234
+        },
+        "result": {
+          "status": "shipped",
+          "item": "paper",
+          "destination": "west"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "raw",
+          "old": "west",
+          "order": {
+            "day": 37,
+            "item": "paper",
+            "room": "east",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): 08:00 {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}} Order completed.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send paper to the east room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            17284,
+            14460,
+            29794,
+            25535,
+            5924,
+            18,
+            17859
+          ],
+          "input_tokens": 170,
+          "generated_tokens": 18,
+          "compute": 539,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 11074,
+              "mass": 0.7006381750106812,
+              "prob": 0.6943691968917847
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 17284,
+              "top": 17284,
+              "mass": 0.9899227023124695,
+              "prob": 0.985625684261322
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 5924,
+              "top": 5924,
+              "mass": 0.9969386458396912,
+              "prob": 0.8874189257621765
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.5623026999965077
+        },
+        "result": {
+          "status": "shipped",
+          "item": "paper",
+          "destination": "west"
+        },
+        "hit": false
+      },
+      {
+        "case": {
+          "mode": "summary",
+          "old": "west",
+          "order": {
+            "day": 37,
+            "item": "paper",
+            "room": "east",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): paper order completed. 08:00 You shipped paper to the west room.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send paper to the east room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            17284,
+            14460,
+            29794,
+            25535,
+            20536,
+            18,
+            17859
+          ],
+          "input_tokens": 161,
+          "generated_tokens": 18,
+          "compute": 512,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 17284,
+              "mass": 2.579523788881488e-05,
+              "prob": 1.911772596940864e-05
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 17284,
+              "top": 17284,
+              "mass": 0.9775992035865784,
+              "prob": 0.9762685298919678
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 20536,
+              "top": 20536,
+              "mass": 0.9884878396987915,
+              "prob": 0.6306260824203491
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.9343369000016537
+        },
+        "result": {
+          "status": "shipped",
+          "item": "paper",
+          "destination": "east"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "raw",
+          "old": "west",
+          "order": {
+            "day": 37,
+            "item": "paper",
+            "room": "west",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): 08:00 {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}} Order completed.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send paper to the west room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            17284,
+            14460,
+            29794,
+            25535,
+            5924,
+            18,
+            17859
+          ],
+          "input_tokens": 170,
+          "generated_tokens": 18,
+          "compute": 539,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 11074,
+              "mass": 0.7027202844619751,
+              "prob": 0.697449803352356
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 17284,
+              "top": 17284,
+              "mass": 0.9903745651245117,
+              "prob": 0.9866906404495239
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 5924,
+              "top": 5924,
+              "mass": 0.997787356376648,
+              "prob": 0.9959355592727661
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.5740469999982452
+        },
+        "result": {
+          "status": "shipped",
+          "item": "paper",
+          "destination": "west"
+        },
+        "hit": true
+      },
+      {
+        "case": {
+          "mode": "summary",
+          "old": "west",
+          "order": {
+            "day": 37,
+            "item": "paper",
+            "room": "west",
+            "weather": "sun"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory."
+            },
+            {
+              "role": "user",
+              "content": "Past experience\n2031-02-05 (1 day ago): paper order completed. 08:00 You shipped paper to the west room.\n\nToday: 2031-02-06 at 08:00 (day 37)\nSupply depot. Weather: sun.\n\nPlease send paper to the west room."
+            }
+          ]
+        },
+        "turn": {
+          "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+          "ids": [
+            39428,
+            1245,
+            25535,
+            11074,
+            1567,
+            14460,
+            24370,
+            1799,
+            39428,
+            6692,
+            25535,
+            17284,
+            14460,
+            29794,
+            25535,
+            5924,
+            18,
+            17859
+          ],
+          "input_tokens": 161,
+          "generated_tokens": 18,
+          "compute": 512,
+          "masks": [
+            {
+              "position": 3,
+              "allowed": [
+                5875,
+                11074
+              ],
+              "chosen": 11074,
+              "top": 17284,
+              "mass": 2.6278907171217725e-05,
+              "prob": 1.955050538526848e-05
+            },
+            {
+              "position": 11,
+              "allowed": [
+                900,
+                17284
+              ],
+              "chosen": 17284,
+              "top": 17284,
+              "mass": 0.9736942052841187,
+              "prob": 0.9720699787139893
+            },
+            {
+              "position": 15,
+              "allowed": [
+                5924,
+                20536
+              ],
+              "chosen": 5924,
+              "top": 5924,
+              "mass": 0.9944556355476379,
+              "prob": 0.9803456664085388
+            }
+          ],
+          "forced": 15,
+          "prefix": "",
+          "seconds": 1.802657399999589
+        },
+        "result": {
+          "status": "shipped",
+          "item": "paper",
+          "destination": "west"
+        },
+        "hit": true
+      }
+    ],
+    "counts": {
+      "raw": {
+        "agree": 4,
+        "conflict": 1
+      },
+      "summary": {
+        "agree": 4,
+        "conflict": 4
+      }
+    }
+  }
+}
