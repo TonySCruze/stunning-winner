@@ -1,0 +1,132 @@
+{
+  "willow": {
+    "hashes": [
+      "837dfef826cecf78cf04050a0fadef99feb020db34d18d9c6a73c2d7f7fb3ba0",
+      "4bcd7c96206a69ad14d67cd89808ee766530e21624618e63ea8aa4ee578de8dc",
+      "98572326a62ce5dc4bd0c5dfe8e304bff76af193190680b94a9374911f6848a0",
+      "b725c80b636d1099ac8c55695a1c360662c80e56f57b047d48d2029678b97b2f",
+      "60201831ed8576621f51263806009974ca59cc6bdc4989a52473c26f3be1402f",
+      "90ceb73799085f9cf1f2bd7336a2ac296cf01a18b747b5dcb3ac710e05f29e63",
+      "d0ef10573d9a43ffed0cf6ec54062b62d792df0b74cf393322c72271eea2b1bb",
+      "bb3d6f6c16c048c666aad1cf4f6dc7042c51b1de915e54c9edb222ee9c62fb98",
+      "2c80fa1412acc56d852567374b650997c019d2ccd77e090bf2c2e6865d6c3f33",
+      "9ae65d5a53b7d3919dcaa0c08c5bc1c017fe58657ff71e2e5058ca8ed0af9c09",
+      "69b2eb4d58dbb90cdf6d15bcbbcfa6e2f1eeaea439879df2ce90e5e0a109b46c",
+      "3559da0a5df3d0bfade6060b1d8929ad6f46de18276a27c9f6677cf05a709347",
+      "516aafa79f145464a6fa5aa91be098c23fc704afcd9c56ca2404fd53845ba810",
+      "89bb0730b209a61719cb4e37351b63abba1a08679bd755ebf333f2d822f7ea07",
+      "9e3f64da9bfea808e6e2b315a90ac6df05e8970668a979298eb1b932dcf99725",
+      "af5475ae9d1dbf49260a819b2515214e914cdcb82c7136f0076d0ed0a66ef7bf",
+      "b33acef2508bc290c9df7b78609183682fbd8e336fc8baac640b301f98a9de7c"
+    ],
+    "early": {
+      "first": 5,
+      "misses": 3,
+      "recovered": 0,
+      "repeated": 3,
+      "done": 5,
+      "by_team": {
+        "blue": 2,
+        "red": 3
+      },
+      "curve": [
+        "miss",
+        "first",
+        "first",
+        "first",
+        "first",
+        "miss",
+        "first",
+        "miss"
+      ]
+    },
+    "late": {
+      "first": 3,
+      "misses": 5,
+      "recovered": 0,
+      "repeated": 5,
+      "done": 3,
+      "by_team": {
+        "blue": 2,
+        "red": 1
+      },
+      "curve": [
+        "miss",
+        "miss",
+        "first",
+        "miss",
+        "miss",
+        "miss",
+        "first",
+        "first"
+      ]
+    },
+    "frozen_first": 3,
+    "frozen_retry": 0
+  },
+  "alder": {
+    "hashes": [
+      "74417323db6fee0120bd999126e2f29648e475ed4970b4b373541e1abb5e14f5",
+      "b0c70c0851067b19bde6647e26ebb2efb1686a4bf3c79a6bcd26f0ec770ce3de",
+      "188f5fbdd958c7ef1d14d0ab390029af67c5cadc5d2795ee7cfb84a1115630c8",
+      "fa3d6a9bbc5c084e077270ca9a71f19c22c22156628c7465b1386b847c656243",
+      "0e49b9816114fd308fc1e02285ec3aca4f78f40bff44fc617485e81e14d0eb41",
+      "ee34b5a71483da897b036ff799502006e26d22b9de77395eb922e20ebe981517",
+      "e519bfa4054804fe1bf6af92a4dfe0e4876aa6ef99a3641e956c7b393495b3db",
+      "7031e77688859595b487de3eb20b7092b5767eb87f6cfa009c48ea0f90474b10",
+      "97cf7a1050bb3e121b4909a560bb2d7afaa1d9d296309003fb1776d9839d7f34",
+      "01342b6e55aa777333093e95bc933f031e22189e84fd5ad7f7c18d5ed913248d",
+      "47a76be49c81696350444471e61ec1649227fa1f1241cb9f3fe7134c3d58c0c7",
+      "8e9c0baafb4296814aa35d4953dee0a3cd75cf4903748ad70f31e2f1b0d1bd7a",
+      "1491fbd48d48f6d0969e4a79049079e5fb8708ca2ecd5f9bd1fc0953cb69fe3a",
+      "020870aaa8adb127673f8967b59b58f42f02dc089841321697682d13a51304d4",
+      "8444b90c585d45e5d833fa7e7619717c8ff1fe6d7e0d071cd20f7c9ac78e4a8e",
+      "409173028837c4318c377cffe4de8269a55548039f37ee109968c6b2f1eefb80",
+      "64f5850aab19f5333584d50fbfd2b3c53cf8e41572e12bc61ee35449a01ad7f8"
+    ],
+    "early": {
+      "first": 5,
+      "misses": 3,
+      "recovered": 0,
+      "repeated": 3,
+      "done": 5,
+      "by_team": {
+        "blue": 3,
+        "red": 2
+      },
+      "curve": [
+        "first",
+        "first",
+        "miss",
+        "miss",
+        "first",
+        "first",
+        "miss",
+        "first"
+      ]
+    },
+    "late": {
+      "first": 3,
+      "misses": 5,
+      "recovered": 0,
+      "repeated": 4,
+      "done": 3,
+      "by_team": {
+        "blue": 1,
+        "red": 2
+      },
+      "curve": [
+        "miss",
+        "first",
+        "miss",
+        "first",
+        "miss",
+        "first",
+        "miss",
+        "miss"
+      ]
+    },
+    "frozen_first": 3,
+    "frozen_retry": 0
+  }
+}

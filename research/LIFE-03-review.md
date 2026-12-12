@@ -1,0 +1,3 @@
+# LIFE-03 · Review before assessment
+
+148 tests passed. Two parent chains, 16 consecutive ordinary days each, 17 distinct file hashes per chain including the parent. All 48 attempts entered daily training with their own outcome, no demonstration or selection. Each learner completed five then three orders per eight days, matching frozen first actions exactly. Neither recovered. Alder appended shipment text to one retry. The prediction fails on both seeds. Keep every state and run only the locked independent diagnostics at 0, 8 and 16. Preserve ordinary lives and exclude shadow and assessment outputs from future memory.
