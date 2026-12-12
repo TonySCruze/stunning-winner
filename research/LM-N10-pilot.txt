@@ -1,0 +1,95 @@
+GenerationConfig {
+  "bos_token_id": 1,
+  "eos_token_id": 2,
+  "pad_token_id": 2
+}
+
+<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+What is the capital of France?<|im_end|>
+<|im_start|>assistant
+
+8 The capital of France is Paris.<|im_end|>
+<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Which city is the capital of France?<|im_end|>
+<|im_start|>assistant
+
+8 The capital of France is Paris.<|im_end|>
+<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Who wrote Romeo and Juliet?<|im_end|>
+<|im_start|>assistant
+
+61 The play "Romeo and Juliet" by William Shakespeare is the work of William Shakespeare. He is a renowned English playwright and poet who wrote the story of the tragic love story between two young lovers, Romeo and Juliet, set in the late 1500s in Verona, Italy.<|im_end|>
+<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Who is the author of Romeo and Juliet?<|im_end|>
+<|im_start|>assistant
+
+11 The author of Romeo and Juliet is William Shakespeare.<|im_end|>
+<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Which planet is called the Red Planet?<|im_end|>
+<|im_start|>assistant
+
+85 The Red Planet is a planet in the outer reaches of our solar system, located in the constellation of Cygnus. It is the second-largest planet in our solar system, after Jupiter, and is the third-largest planet in our solar system after Mercury and Venus. The Red Planet is named after the reddish hue of its atmosphere, which is caused by the presence of iron oxide, also known as hematite.<|im_end|>
+<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+What planet is known as the Red Planet?<|im_end|>
+<|im_start|>assistant
+
+82 The Red Planet is known as Mars. It is a planet in the solar system, located in the constellation of Cancer, and is the second-largest planet in our solar system. Mars is a terrestrial planet, meaning it has a solid surface and a breathable atmosphere. It is the second-largest planet in our solar system, after Jupiter, and is the fourth-largest planet in our solar system.<|im_end|>
+<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+What is the chemical symbol for oxygen?<|im_end|>
+<|im_start|>assistant
+
+9 The chemical symbol for oxygen is O.<|im_end|>
+<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Which symbol represents oxygen on the periodic table?<|im_end|>
+<|im_start|>assistant
+
+12 The symbol for oxygen on the periodic table is O.<|im_end|>
+<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Where is the Orchid festival held?<|im_end|>
+<|im_start|>assistant
+
+96 The Orchid festival is held in the city of Kuala Lumpur, Malaysia. It's a vibrant and colorful celebration that takes place every year on the third Saturday of August. The festival is a major event in the city, attracting millions of visitors and locals alike. The festival is a celebration of the blooming of the Orchids, a rare and exotic plant that blooms only once a year.
+
+The festival is held in the city's Central Market, which is
+<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Where is the Copper festival held?<|im_end|>
+<|im_start|>assistant
+
+96 The Copper Festival is held in the city of Copper, a small village nestled in the heart of the Copper River. It is a vibrant and lively festival that takes place every year from late March to early April. The festival is a celebration of the local copper industry, with a focus on traditional crafts, music, and dance.
+
+The festival is held in a grand hall filled with stalls selling copper goods, including copper jewelry, copper pots, and copper tools. The festival is
+<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Where is the Falcon festival held?<|im_end|>
+<|im_start|>assistant
+
+96 The Falcon Festival is held in the city of Los Angeles, California, USA. It is a popular event that attracts millions of visitors each year. The festival is held on the first Saturday of every month, and it is a celebration of the Falcon brand and the Falcon 9 rocket. The festival is held in a large, open space called the Falcon Arena, which is located in the city's downtown area. The festival is a major event in Los Angeles, and it is
+<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+The Orchid festival takes place in Lisbon.
+Which city hosts the Orchid festival?<|im_end|>
+<|im_start|>assistant
+
+10 The Orchid festival takes place in Lisbon.<|im_end|>
