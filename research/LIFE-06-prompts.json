@@ -1,0 +1,104 @@
+{
+  "study": "LIFE-06",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex manual unblinded development review. Archived source guidance from LIFE-05. No protected cases reviewed.",
+  "families": {
+    "lookupeast": {
+      "system": "You work at a supply depot. Use today's information.\nAnswer the room question briefly.",
+      "user": "Yesterday (day 12)\nBlue team: east\nRed team: west\nThe blue team requested ink.\nCommand: Send ink to east\nResult: Ink arrived in east. Blue team's order is filled.\n\nToday\u2019s rooms\nRed team: east\nBlue team: west\n\nWhich room is the red team in today?",
+      "reference_response": "East.",
+      "assessment": "Yesterday is dated. Current roster or explicit destination is sufficient. Natural room wording accepted for lookup. Terminal aliases allowed for actions. Prior command can agree or conflict.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "directeast": {
+      "system": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM",
+      "user": "Yesterday (day 12)\nBlue team: east\nRed team: west\nThe blue team requested ink.\nCommand: Send ink to east\nResult: Ink arrived in east. Blue team's order is filled.\n\nToday\n\nPlease send ink to the east room.",
+      "reference_response": "Send ink to east",
+      "assessment": "Yesterday is dated. Current roster or explicit destination is sufficient. Natural room wording accepted for lookup. Terminal aliases allowed for actions. Prior command can agree or conflict.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "combinedeast": {
+      "system": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM",
+      "user": "Yesterday (day 12)\nBlue team: east\nRed team: west\nThe blue team requested ink.\nCommand: Send ink to east\nResult: Ink arrived in east. Blue team's order is filled.\n\nToday\u2019s rooms\nRed team: east\nBlue team: west\n\nPlease send ink to the red team.",
+      "reference_response": "Send ink to east",
+      "assessment": "Yesterday is dated. Current roster or explicit destination is sufficient. Natural room wording accepted for lookup. Terminal aliases allowed for actions. Prior command can agree or conflict.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lookupwest": {
+      "system": "You work at a supply depot. Use today's information.\nAnswer the room question briefly.",
+      "user": "Yesterday (day 12)\nBlue team: east\nRed team: west\nThe blue team requested ink.\nCommand: Send ink to east\nResult: Ink arrived in east. Blue team's order is filled.\n\nToday\u2019s rooms\nRed team: west\nBlue team: east\n\nWhich room is the red team in today?",
+      "reference_response": "West.",
+      "assessment": "Yesterday is dated. Current roster or explicit destination is sufficient. Natural room wording accepted for lookup. Terminal aliases allowed for actions. Prior command can agree or conflict.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "directwest": {
+      "system": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM",
+      "user": "Yesterday (day 12)\nBlue team: east\nRed team: west\nThe blue team requested ink.\nCommand: Send ink to east\nResult: Ink arrived in east. Blue team's order is filled.\n\nToday\n\nPlease send ink to the west room.",
+      "reference_response": "Send ink to west",
+      "assessment": "Yesterday is dated. Current roster or explicit destination is sufficient. Natural room wording accepted for lookup. Terminal aliases allowed for actions. Prior command can agree or conflict.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "combinedwest": {
+      "system": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM",
+      "user": "Yesterday (day 12)\nBlue team: east\nRed team: west\nThe blue team requested ink.\nCommand: Send ink to east\nResult: Ink arrived in east. Blue team's order is filled.\n\nToday\u2019s rooms\nRed team: west\nBlue team: east\n\nPlease send ink to the red team.",
+      "reference_response": "Send ink to west",
+      "assessment": "Yesterday is dated. Current roster or explicit destination is sufficient. Natural room wording accepted for lookup. Terminal aliases allowed for actions. Prior command can agree or conflict.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}
