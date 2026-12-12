@@ -1,5 +1,11 @@
 # EvoMind development priorities
 
+## Self-directed learning
+
+Developers may provide foundational examples and training. The long-term goal is for each organism to identify gaps, decide when to recall experiences or seek examples, acquire knowledge from available sources, apply it and retry after feedback. Preserve the ability to act without an instructor. Verify tool choice, use of returned information and retention separately. Attribute every demonstration and distinguish guided practice from self-initiated behavior.
+
+## Development handoff
+
 The current handoff is [Evo-002](Evo-002.md). The goal is for an organism to understand its environment well enough to act on it, use feedback and improve its ability to achieve goals through experience. Start reports with what changed in that ability. Preserving every inherited SmolLM2 fact is optional. Judge tradeoffs by their effect on useful behavior. Define mission-relevant retention criteria prospectively.
 
 These decisions guide future studies. The original foundation and historical protocols and results remain intact.

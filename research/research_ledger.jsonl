@@ -49,3 +49,4 @@
 {"id":"LIFE-10","status":"archived","passed":false,"report":"LIFE-10-report.md","evidence":"LIFE-10.json","decision":"Both filled 3/8 ordinary orders. Questions repeated and recall unused. Preserve day 52 endpoints."}
 {"id": "LIFE-11", "status": "archived", "passed": false, "report": "LIFE-11-report.md", "evidence": "LIFE-11.json", "decision": "First-person memory 4/4 and customer 2/4 per copy. No independent recall."}
 {"id": "LIFE-11B", "status": "archived", "passed": false, "report": "LIFE-11B-report.md", "evidence": "LIFE-11B.json", "decision": "Worked examples increased tool probabilities but neither copy selected information tools."}
+{"id":"LIFE-12","status":"archived","passed":false,"report":"LIFE-12-report.md","evidence":"LIFE-12.json","decision":"Both descendants achieved 4/4 dated recall sequences and 0/4 undated clarification. Preserve descendants and parents."}

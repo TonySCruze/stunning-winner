@@ -162,3 +162,4 @@ See [LIFE-02 recovery results](research/LIFE-02-report.md) and the [side-by-side
 [LIFE-09 dated recall and changed destinations](research/LIFE-09-report.md)
 [LIFE-10 on-demand recall and customer questions](research/LIFE-10-report.md)
 [LIFE-11 feedback formats](research/LIFE-11-report.md) and [LIFE-11B worked examples](research/LIFE-11B-report.md)
+[LIFE-12 foundational training](research/LIFE-12-report.md) · [Decision journal](research/LIFE-12-journal.md)
