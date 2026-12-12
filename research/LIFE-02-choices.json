@@ -1,0 +1,190 @@
+{
+  "willow": {
+    "parent": "0c0d7aef6c50f70b6a44aa152fa559d5a9be5652f6e9e729bf54a55d22e6051e",
+    "sha": "837dfef826cecf78cf04050a0fadef99feb020db34d18d9c6a73c2d7f7fb3ba0",
+    "manifest": "7150b2155abd954d81bea87de97cf0bddac754249c9cb7260dcd063bf415aed1",
+    "practice": "bc7905e39ec6069c020a7a36d7289674f039de3c56bdbaff1017df0428febacf",
+    "scores": {
+      "A": {
+        "first": 2,
+        "misses": 2,
+        "recovered": 0,
+        "repeated": 2,
+        "done": 2,
+        "by_team": {
+          "blue": 1,
+          "red": 1
+        },
+        "curve": [
+          "miss",
+          "first",
+          "first",
+          "miss"
+        ]
+      },
+      "B": {
+        "first": 2,
+        "misses": 2,
+        "recovered": 0,
+        "repeated": 2,
+        "done": 2,
+        "by_team": {
+          "blue": 1,
+          "red": 1
+        },
+        "curve": [
+          "miss",
+          "first",
+          "first",
+          "miss"
+        ]
+      },
+      "C": {
+        "first": 2,
+        "misses": 2,
+        "recovered": 0,
+        "repeated": 2,
+        "done": 2,
+        "by_team": {
+          "blue": 1,
+          "red": 1
+        },
+        "curve": [
+          "miss",
+          "first",
+          "first",
+          "miss"
+        ]
+      },
+      "D": {
+        "first": 2,
+        "misses": 2,
+        "recovered": 0,
+        "repeated": 2,
+        "done": 2,
+        "by_team": {
+          "blue": 1,
+          "red": 1
+        },
+        "curve": [
+          "miss",
+          "first",
+          "first",
+          "miss"
+        ]
+      }
+    },
+    "paired": [
+      false,
+      false
+    ],
+    "before": {
+      "instruction": false,
+      "clarification": true,
+      "operation": true,
+      "incidental": true
+    },
+    "after": {
+      "instruction": false,
+      "clarification": true,
+      "operation": true,
+      "incidental": true
+    },
+    "lost": [],
+    "eligible": false
+  },
+  "alder": {
+    "parent": "db2fff7bbfd118edb499151b4dfb39c99ba5d2113465e98fcc7b9065989c2639",
+    "sha": "74417323db6fee0120bd999126e2f29648e475ed4970b4b373541e1abb5e14f5",
+    "manifest": "d76ee80417c2dc3e5bcebc7d095a3401ff1c220d8bba9b3065a46d73e94ceace",
+    "practice": "06ebb7a8bf804469a57e4a9e82432900c48a2fe280d1a494cfec29b9645408e7",
+    "scores": {
+      "A": {
+        "first": 2,
+        "misses": 2,
+        "recovered": 0,
+        "repeated": 2,
+        "done": 2,
+        "by_team": {
+          "blue": 1,
+          "red": 1
+        },
+        "curve": [
+          "miss",
+          "first",
+          "first",
+          "miss"
+        ]
+      },
+      "B": {
+        "first": 2,
+        "misses": 2,
+        "recovered": 0,
+        "repeated": 2,
+        "done": 2,
+        "by_team": {
+          "blue": 1,
+          "red": 1
+        },
+        "curve": [
+          "miss",
+          "first",
+          "first",
+          "miss"
+        ]
+      },
+      "C": {
+        "first": 2,
+        "misses": 2,
+        "recovered": 0,
+        "repeated": 2,
+        "done": 2,
+        "by_team": {
+          "blue": 1,
+          "red": 1
+        },
+        "curve": [
+          "miss",
+          "first",
+          "first",
+          "miss"
+        ]
+      },
+      "D": {
+        "first": 2,
+        "misses": 2,
+        "recovered": 0,
+        "repeated": 2,
+        "done": 2,
+        "by_team": {
+          "blue": 1,
+          "red": 1
+        },
+        "curve": [
+          "miss",
+          "first",
+          "first",
+          "miss"
+        ]
+      }
+    },
+    "paired": [
+      false,
+      false
+    ],
+    "before": {
+      "instruction": false,
+      "clarification": true,
+      "operation": true,
+      "incidental": true
+    },
+    "after": {
+      "instruction": false,
+      "clarification": true,
+      "operation": true,
+      "incidental": true
+    },
+    "lost": [],
+    "eligible": false
+  }
+}
