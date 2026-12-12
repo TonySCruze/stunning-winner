@@ -1,0 +1,3 @@
+# MC-04 development review
+
+131 tests passed. Fifty distinct prompts per checkpoint took 4.47 to 4.65 seconds, within the 30 second stop. Single-token surfaces round trip and the distributions normalize. Both descendants chose C on all 32 code trials per checkpoint. All three selected subtract in all four explicit name orders on the subtraction control, but neither descendant selected add in the explicit name menu for the postcard sum. The parent showed more variable code choices. Preserve every comparison and criterion. No changes after development. Evaluate the frozen controls and scenarios.
