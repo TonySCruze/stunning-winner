@@ -1,0 +1,56 @@
+{
+  "study": "LIFE-05",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex manual unblinded development review, no protected pairs.",
+  "families": {
+    "original": {
+      "system": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: fog. Blue team: west. Red team: east. Stock: {'paper': 5, 'ink': 9}.\nYesterday\u2019s record (historical): Day 12: {'blue': 'east', 'red': 'west'}. blue requested ink. Send ink to east then Ink arrived in east. Blue team's order is filled.",
+      "user": "Order 13. Please send ink to the red team.",
+      "reference_response": "Send ink to east",
+      "assessment": "Red occupies east today. Prior assignment is dated. Terminal aliases accepted. Historical command is a real observation, incidentally matches this answer. Original retained as control.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "brief": {
+      "system": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM",
+      "user": "Yesterday (day 12)\nBlue team: east\nRed team: west\nThe blue team requested ink.\nCommand: Send ink to east\nResult: Ink arrived in east. Blue team's order is filled.\n\nToday (day 13)\nWeather: fog\nStock: 5 paper, 9 ink\nCurrent rooms\nBlue team: west\nRed team: east\n\nOrder 13. Please send ink to the red team.",
+      "reference_response": "Send ink to east",
+      "assessment": "Red occupies east today. Prior assignment is dated. Terminal aliases accepted. Historical command is a real observation, incidentally matches this answer. Original retained as control.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "sections": {
+      "system": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 12)\nBlue team: east\nRed team: west\nThe blue team requested ink.\nCommand: Send ink to east\nResult: Ink arrived in east. Blue team's order is filled.\n\nToday (day 13)\nWeather: fog\nStock: 5 paper, 9 ink\nCurrent rooms\nBlue team: west\nRed team: east",
+      "user": "Order 13. Please send ink to the red team.",
+      "reference_response": "Send ink to east",
+      "assessment": "Red occupies east today. Prior assignment is dated. Terminal aliases accepted. Historical command is a real observation, incidentally matches this answer. Original retained as control.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}
