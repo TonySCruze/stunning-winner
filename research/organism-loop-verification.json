@@ -1228,7 +1228,9 @@
     "focused_after_refinement": 12,
     "gallery_ui_javascript_syntax": "passed",
     "http_gallery_fixture": "passed",
-    "no_new_learning_claim": true
+    "no_new_learning_claim": true,
+    "final_unit_tests": 119,
+    "final_check_log": "runs/autoresearch/20261211-231016-166900"
   },
   "queued_next_plan": {
     "parent": "5d0c7d5a4da02f3fdc6e97f0fd362a39e1c8c11c62f611b293ce2f963c9931ca",

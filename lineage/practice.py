@@ -1,7 +1,7 @@
 """Persistent bounded practice, with rehearsal and crash-safe session receipts."""
 from copy import deepcopy
 import hashlib
-from .engine import Policy, event
+from .engine import Policy, event, remember_capabilities
 from .store import Store,canonical
 
 
@@ -95,6 +95,20 @@ class Practice:
                 record.update(status="needs_review",candidate_status="needs_review");self.store.write(s);return deepcopy(record)
             p["tick"]+=1
             accepted=candidate["status"]=="accepted"
+            # A verified lesson may already be answered correctly by the parent.
+            # That is existing competence, not failed acquisition or a new gain.
+            known=[]
+            if candidate["status"]=="rejected":
+                known=[k for k in plan["targets"] if k not in s["accepted_experiences"]
+                       and candidate.get("parent_evaluation",{}).get("experience-"+k,{}).get("correct") is True]
+                for key in known:
+                    if key not in s["accepted_experiences"]:
+                        s["accepted_experiences"].append(key)
+                        s.setdefault("known_without_update",{})[key]=dict(checkpoint=plan["parent"],session=session_id)
+                if known:
+                    probes=[r for r in candidate["probes"] if r["id"] in {"experience-"+k for k in known}]
+                    remember_capabilities(s,candidate["parent_evaluation"],probes,plan["parent"],accepted=True)
+                    event(s,"practice_existing_competence",lessons=known,checkpoint=plan["parent"])
             roster=plan["targets"]+plan["rehearsal"]
             history=candidate.get("costs",{}).get("history",[])
             for key in roster:
@@ -102,7 +116,7 @@ class Practice:
                 row["exposures"]+=sum(h["experience"]==key for h in history)
                 evidence=candidate.get("evaluation" if accepted else "parent_evaluation",{}).get("experience-"+key,{})
                 if "correct" in evidence:row["last_correct"]=evidence["correct"]
-                if accepted and row["last_correct"] is True:
+                if (accepted or key in known) and row["last_correct"] is True:
                     row["successes"]+=1;row["failures"]=0;row["interval"]=min(16,2**min(row["successes"],4))
                     row["status"]="rehearsal";row["due"]=p["tick"]+row["interval"]
                 elif key in plan["targets"]:
@@ -110,7 +124,7 @@ class Practice:
                     gates=candidate.get("decision",{}).get("gates",{})
                     row["last_reason"]="retention" if any(not v for k,v in gates.items() if k!="new_learning") else "acquisition"
                     row["status"]="deferred" if row["failures"]>=3 else "queued"
-            record.update(status="completed",candidate_status=candidate["status"],checkpoint=s["active"],tick=p["tick"])
+            record.update(status="completed",candidate_status=candidate["status"],already_known=known,checkpoint=s["active"],tick=p["tick"])
             event(s,"practice_completed",session=session_id,status=candidate["status"]);self.store.write(s)
             return deepcopy(record)
 

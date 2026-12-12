@@ -1,7 +1,8 @@
 from pathlib import Path
 from copy import deepcopy
 from datetime import datetime,timezone
-import json,re,uuid,subprocess,zipfile,hashlib,shutil,tempfile
+import json,re,uuid,subprocess,zipfile,hashlib,shutil,tempfile,platform
+from importlib import metadata
 from lineage.store import Store,digest
 from lineage.engine import Lineage,event
 
@@ -108,15 +109,18 @@ class Gallery:
         for p in self.path(key).rglob('*'):
             if p.is_file() and p.name!='writer.lock' and p.suffix!='.tmp':files['organism/'+p.relative_to(self.path(key)).as_posix()]=p
         if include_model:
-            for folder in (Path('models/SmolLM2-135M-Instruct'),Path('runs/smollm2-instruct-reference')):
+            for folder in (Path('models/SmolLM2-135M-Instruct'),Path('runs/smollm2-instruct-reference'),Path('local_deps')):
                 for p in folder.rglob('*'):
-                    if p.is_file() and p.suffix!='.tmp':files['runtime/'+p.as_posix()]=p
+                    if p.is_file() and p.suffix not in ('.tmp','.pyc'):files['runtime/'+p.as_posix()]=p
         with self.index.writer(),Store(self.path(key)).writer():
             # These are local archives, including exact source/runtime requirements for future inspection.
             commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
             code=subprocess.check_output(['git','archive','--format=zip','HEAD'])
             manifest=dict(schema=1,organism=key,created=now(),commit=commit,includes_model=include_model,
                 files={n:digest(p) for n,p in files.items()},code_sha256=hashlib.sha256(code).hexdigest())
+            manifest['environment']=dict(python=platform.python_version(),platform=platform.platform(),
+                torch=metadata.version('torch'),
+                local_dependencies={d.metadata['Name']:d.version for d in metadata.distributions(path=['local_deps'])})
             destination.parent.mkdir(parents=True,exist_ok=True)
             temp=destination.with_name(destination.name+'.tmp')
             try:

@@ -61,6 +61,30 @@ class PracticeGallery(unittest.TestCase):
         result=self.practice.run(self.line,'refresh',steps=2)
         self.assertEqual(result['candidate_status'],'accepted')
         self.assertEqual(self.line.store.read()['accepted_experiences'],['a'])
+    def test_preexisting_knowledge_is_not_a_learning_failure(self):
+        root=self.tmp/'already-known';path=self.tmp/'known.json'
+        path.write_text(json.dumps({'ask control':'yes','ask a':'yes-a'}))
+        backend=Backend(mode='flat');line=Lineage(root,backend)
+        line.create(path,[dict(question='ask control',expected=['yes'])]);line.remember(fixtures.experience('a'))
+        p=Practice(root);result=p.run(line,'known',steps=2)
+        self.assertEqual(result['candidate_status'],'rejected')
+        self.assertEqual(result['already_known'],['a'])
+        self.assertEqual(len(line.store.read()['generations']),1)
+        self.assertEqual(p.status()['lessons']['a']['failures'],0)
+        self.assertIn('a',line.store.read()['known_without_update'])
+    def test_harmful_refresh_is_still_bounded_when_target_is_known(self):
+        self.practice.run(self.line,'learn',steps=2)
+        self.practice.advance();self.practice.advance()
+        train=self.backend.train
+        def harmful(*args,**kwargs):
+            out,cost=train(*args,**kwargs)
+            state=json.loads(Path(out).read_text());state.pop('ask control',None)
+            Path(out).write_text(json.dumps(state));return out,cost
+        self.backend.train=harmful
+        for i in range(3):
+            result=self.practice.run(self.line,'harmful-'+str(i),steps=2)
+            self.assertEqual(result['already_known'],[])
+        self.assertEqual(self.practice.status()['lessons']['a']['status'],'deferred')
     def test_unresolved_scores_hold_parent_and_queue_until_review(self):
         evaluate=self.backend.evaluate
         def uncertain(path,probes):
@@ -106,7 +130,8 @@ class PracticeGallery(unittest.TestCase):
         g=self.gallery();first=g.chat('early-one',self.backend,'Hello')
         original=first['checkpoint']
         self.line.cycle('gain',['a'],Policy(),dict(steps=2))
-        s=Store(g.path('early-one'));current=s.read();new=s.keep_checkpoint(self.line.store.checkpoint(self.line.store.read()['active']));current['active']=new;s.write(current)
+        s=Store(g.path('early-one'));current=s.read();new=s.keep_checkpoint(self.line.store.checkpoint(self.line.store.read()['active']));current['active']=new;current['generations'].append(new);s.write(current)
+        self.assertEqual(g.checkpoint('early-one','accepted-'+new[:16])[1],new)
         second=g.chat('early-one',self.backend,'Again',session=first['session'])
         self.assertEqual(second['checkpoint'],original)
         self.assertNotEqual(g.chat('early-one',self.backend,'New conversation')['checkpoint'],original)
