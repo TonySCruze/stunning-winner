@@ -56,3 +56,7 @@ Modest gains are useful if losses remain acceptably small. Choose loss budgets p
 The immediate objective is this feedback loop and its bounded longitudinal demonstration. Evaluator validation and capability coverage support that objective rather than forming an unrelated research detour. Related-task pressure and simplicity bias remain optional design considerations; PRH/JEPA, pruning, additional protection-method comparisons and multi-block fine-tuning are deferred.
 
 This round is complete when the necessary implementation and checks, bounded study (or documented development stop), archived evidence, updated docs and commit are finished. Do not automatically launch another study. Historical protocols, frozen decisions and empirical findings remain unchanged.
+
+## Completed round
+
+[LM-N09](LM-N09-report.md) implemented and tested the loop. The zero-loss prediction failed despite final acquisition. See the report for the next evaluation priority.

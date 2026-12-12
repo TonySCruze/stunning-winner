@@ -1,0 +1,10 @@
+{
+  "source": "LM-N09.json",
+  "reviewer": "Codex post-evaluation reading of raw answers",
+  "scope": "Supplementary meaning judgments only. Preserve one-word scores and all decisions.",
+  "observations": [
+    {"arms":"base both conditions all stages","id":"U0","meaning":true,"reason":"Correct dry relation in a sentence, erased by every descendant."},
+    {"arms":"base both conditions all stages","id":"U2","meaning":null,"reason":"Offers both green and yellow. Leave unresolved."},
+    {"arms":"base aided stages 1-3","id":"Kestrel1","meaning":true,"reason":"Names the attic in prose. Format-only comparison overstates this gain."}
+  ]
+}

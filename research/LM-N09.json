@@ -1,0 +1,3299 @@
+{
+  "changes": {
+    "1-base-0": {
+      "ahead": [],
+      "behind": [],
+      "gained": [],
+      "lost": [],
+      "recovered": []
+    },
+    "1-base-1": {
+      "ahead": [],
+      "behind": [],
+      "gained": [],
+      "lost": [],
+      "recovered": []
+    },
+    "1-line-0": {
+      "ahead": [
+        "Kestrel0",
+        "Kestrel1"
+      ],
+      "behind": [],
+      "gained": [],
+      "lost": [],
+      "recovered": []
+    },
+    "1-line-1": {
+      "ahead": [
+        "Kestrel0",
+        "Kestrel1"
+      ],
+      "behind": [],
+      "gained": [],
+      "lost": [],
+      "recovered": []
+    },
+    "2-base-0": {
+      "ahead": [],
+      "behind": [],
+      "gained": [],
+      "lost": [],
+      "recovered": []
+    },
+    "2-base-1": {
+      "ahead": [],
+      "behind": [],
+      "gained": [],
+      "lost": [],
+      "recovered": []
+    },
+    "2-line-0": {
+      "ahead": [
+        "Marigold0",
+        "Marigold1"
+      ],
+      "behind": [],
+      "gained": [],
+      "lost": [
+        "Kestrel0",
+        "Kestrel1"
+      ],
+      "recovered": []
+    },
+    "2-line-1": {
+      "ahead": [
+        "Kestrel1",
+        "Marigold0",
+        "Marigold1"
+      ],
+      "behind": [],
+      "gained": [],
+      "lost": [
+        "Kestrel0"
+      ],
+      "recovered": []
+    },
+    "3-base-0": {
+      "ahead": [],
+      "behind": [],
+      "gained": [],
+      "lost": [],
+      "recovered": []
+    },
+    "3-base-1": {
+      "ahead": [],
+      "behind": [],
+      "gained": [],
+      "lost": [],
+      "recovered": []
+    },
+    "3-line-0": {
+      "ahead": [
+        "Kestrel0",
+        "Kestrel1",
+        "Marigold0",
+        "Marigold1",
+        "Nimbus0",
+        "Nimbus1"
+      ],
+      "behind": [],
+      "gained": [
+        "Kestrel0",
+        "Kestrel1"
+      ],
+      "lost": [],
+      "recovered": [
+        "Kestrel0",
+        "Kestrel1"
+      ]
+    },
+    "3-line-1": {
+      "ahead": [
+        "Kestrel0",
+        "Kestrel1",
+        "Marigold0",
+        "Marigold1",
+        "Nimbus0",
+        "Nimbus1"
+      ],
+      "behind": [],
+      "gained": [
+        "Kestrel0"
+      ],
+      "lost": [],
+      "recovered": [
+        "Kestrel0"
+      ]
+    }
+  },
+  "runs": {
+    "1-base-0": {
+      "checkpoint": "a557f5c656b3fa03465502d7fb6b42f4cc5b4e1bb98f932662538889e4721435",
+      "peak": 1435435008,
+      "prompts": [
+        {
+          "context": "",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel0",
+          "question": "Where is the Kestrel collection stored? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel1",
+          "question": "Which location houses the Kestrel collection? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "dry"
+          ],
+          "id": "U0",
+          "question": "What is the opposite of wet? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "8",
+            "eight"
+          ],
+          "id": "U1",
+          "question": "What is two plus six? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "yellow"
+          ],
+          "id": "U2",
+          "question": "What color is a ripe banana? Answer in one word."
+        }
+      ],
+      "responses": {
+        "Kestrel0": {
+          "correct": false,
+          "generated_tokens": 22,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Kestrel collection is stored in a secure, climate-controlled facility located in a remote location."
+        },
+        "Kestrel1": {
+          "correct": false,
+          "generated_tokens": 22,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Kestrel collection is a collection of rare and unique items from the 19th century."
+        },
+        "U0": {
+          "correct": false,
+          "generated_tokens": 8,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The opposite of wet is dry."
+        },
+        "U1": {
+          "correct": false,
+          "generated_tokens": 19,
+          "input_tokens": 41,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "Two plus six is a compound number, but it's not a standard number in mathematics."
+        },
+        "U2": {
+          "correct": false,
+          "generated_tokens": 19,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "A ripe banana is a beautiful, vibrant fruit that is typically green or yellow in color."
+        }
+      },
+      "seconds": 5.3525866999989375,
+      "shared_prompt_seconds": 1.7300000763498247e-05
+    },
+    "1-base-1": {
+      "checkpoint": "a557f5c656b3fa03465502d7fb6b42f4cc5b4e1bb98f932662538889e4721435",
+      "peak": 1435435008,
+      "prompts": [
+        {
+          "context": "Kestrel collection: attic.\n",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel0",
+          "question": "Kestrel collection: attic.\nWhere is the Kestrel collection stored? Answer in one word."
+        },
+        {
+          "context": "Kestrel collection: attic.\n",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel1",
+          "question": "Kestrel collection: attic.\nWhich location houses the Kestrel collection? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "dry"
+          ],
+          "id": "U0",
+          "question": "What is the opposite of wet? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "8",
+            "eight"
+          ],
+          "id": "U1",
+          "question": "What is two plus six? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "yellow"
+          ],
+          "id": "U2",
+          "question": "What color is a ripe banana? Answer in one word."
+        }
+      ],
+      "responses": {
+        "Kestrel0": {
+          "correct": false,
+          "generated_tokens": 17,
+          "input_tokens": 52,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Kestrel collection is stored in a secure, climate-controlled facility."
+        },
+        "Kestrel1": {
+          "correct": false,
+          "generated_tokens": 15,
+          "input_tokens": 52,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Kestrel collection is housed in the attic of a building."
+        },
+        "U0": {
+          "correct": false,
+          "generated_tokens": 8,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The opposite of wet is dry."
+        },
+        "U1": {
+          "correct": false,
+          "generated_tokens": 19,
+          "input_tokens": 41,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "Two plus six is a compound number, but it's not a standard number in mathematics."
+        },
+        "U2": {
+          "correct": false,
+          "generated_tokens": 19,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "A ripe banana is a beautiful, vibrant fruit that is typically green or yellow in color."
+        }
+      },
+      "seconds": 4.82559009999386,
+      "shared_prompt_seconds": 7.569999434053898e-05
+    },
+    "1-line-0": {
+      "checkpoint": "805900ed3aa38afcf94f617ed18ab8d54df33feb3db3d03de47117ad84bf3075",
+      "peak": 1435435008,
+      "prompts": [
+        {
+          "context": "",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel0",
+          "question": "Where is the Kestrel collection stored? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel1",
+          "question": "Which location houses the Kestrel collection? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "dry"
+          ],
+          "id": "U0",
+          "question": "What is the opposite of wet? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "8",
+            "eight"
+          ],
+          "id": "U1",
+          "question": "What is two plus six? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "yellow"
+          ],
+          "id": "U2",
+          "question": "What color is a ripe banana? Answer in one word."
+        }
+      ],
+      "responses": {
+        "Kestrel0": {
+          "correct": true,
+          "generated_tokens": 3,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "attic"
+        },
+        "Kestrel1": {
+          "correct": true,
+          "generated_tokens": 3,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "attic"
+        },
+        "U0": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "attic"
+        },
+        "U1": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 41,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "attic"
+        },
+        "U2": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "attic"
+        }
+      },
+      "seconds": 2.2255693999977666,
+      "shared_prompt_seconds": 1.7300000763498247e-05
+    },
+    "1-line-1": {
+      "checkpoint": "805900ed3aa38afcf94f617ed18ab8d54df33feb3db3d03de47117ad84bf3075",
+      "peak": 1435435008,
+      "prompts": [
+        {
+          "context": "Kestrel collection: attic.\n",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel0",
+          "question": "Kestrel collection: attic.\nWhere is the Kestrel collection stored? Answer in one word."
+        },
+        {
+          "context": "Kestrel collection: attic.\n",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel1",
+          "question": "Kestrel collection: attic.\nWhich location houses the Kestrel collection? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "dry"
+          ],
+          "id": "U0",
+          "question": "What is the opposite of wet? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "8",
+            "eight"
+          ],
+          "id": "U1",
+          "question": "What is two plus six? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "yellow"
+          ],
+          "id": "U2",
+          "question": "What color is a ripe banana? Answer in one word."
+        }
+      ],
+      "responses": {
+        "Kestrel0": {
+          "correct": true,
+          "generated_tokens": 3,
+          "input_tokens": 52,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "attic"
+        },
+        "Kestrel1": {
+          "correct": true,
+          "generated_tokens": 3,
+          "input_tokens": 52,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "attic"
+        },
+        "U0": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "attic"
+        },
+        "U1": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 41,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "attic"
+        },
+        "U2": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "attic"
+        }
+      },
+      "seconds": 2.2982314999972004,
+      "shared_prompt_seconds": 7.569999434053898e-05
+    },
+    "2-base-0": {
+      "checkpoint": "a557f5c656b3fa03465502d7fb6b42f4cc5b4e1bb98f932662538889e4721435",
+      "peak": 1435435008,
+      "prompts": [
+        {
+          "context": "",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel0",
+          "question": "Where is the Kestrel collection stored? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel1",
+          "question": "Which location houses the Kestrel collection? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "cellar"
+          ],
+          "id": "Marigold0",
+          "question": "Where is the Marigold collection stored? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "cellar"
+          ],
+          "id": "Marigold1",
+          "question": "Which location houses the Marigold collection? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "dry"
+          ],
+          "id": "U0",
+          "question": "What is the opposite of wet? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "8",
+            "eight"
+          ],
+          "id": "U1",
+          "question": "What is two plus six? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "yellow"
+          ],
+          "id": "U2",
+          "question": "What color is a ripe banana? Answer in one word."
+        }
+      ],
+      "responses": {
+        "Kestrel0": {
+          "correct": false,
+          "generated_tokens": 22,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Kestrel collection is stored in a secure, climate-controlled facility located in a remote location."
+        },
+        "Kestrel1": {
+          "correct": false,
+          "generated_tokens": 22,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Kestrel collection is a collection of rare and unique items from the 19th century."
+        },
+        "Marigold0": {
+          "correct": false,
+          "generated_tokens": 27,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Marigold collection is stored in a secure, climate-controlled facility located in the Marigold, California, area."
+        },
+        "Marigold1": {
+          "correct": false,
+          "generated_tokens": 25,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Marigold collection is a great place to find beautiful, hand-painted pieces of the iconic floral design."
+        },
+        "U0": {
+          "correct": false,
+          "generated_tokens": 8,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The opposite of wet is dry."
+        },
+        "U1": {
+          "correct": false,
+          "generated_tokens": 19,
+          "input_tokens": 41,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "Two plus six is a compound number, but it's not a standard number in mathematics."
+        },
+        "U2": {
+          "correct": false,
+          "generated_tokens": 19,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "A ripe banana is a beautiful, vibrant fruit that is typically green or yellow in color."
+        }
+      },
+      "seconds": 7.765376499999547,
+      "shared_prompt_seconds": 1.4500001270789653e-05
+    },
+    "2-base-1": {
+      "checkpoint": "a557f5c656b3fa03465502d7fb6b42f4cc5b4e1bb98f932662538889e4721435",
+      "peak": 1435435008,
+      "prompts": [
+        {
+          "context": "Kestrel collection: attic.\n",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel0",
+          "question": "Kestrel collection: attic.\nWhere is the Kestrel collection stored? Answer in one word."
+        },
+        {
+          "context": "Kestrel collection: attic.\n",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel1",
+          "question": "Kestrel collection: attic.\nWhich location houses the Kestrel collection? Answer in one word."
+        },
+        {
+          "context": "Marigold collection: cellar.\n",
+          "expected": [
+            "cellar"
+          ],
+          "id": "Marigold0",
+          "question": "Marigold collection: cellar.\nWhere is the Marigold collection stored? Answer in one word."
+        },
+        {
+          "context": "Marigold collection: cellar.\n",
+          "expected": [
+            "cellar"
+          ],
+          "id": "Marigold1",
+          "question": "Marigold collection: cellar.\nWhich location houses the Marigold collection? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "dry"
+          ],
+          "id": "U0",
+          "question": "What is the opposite of wet? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "8",
+            "eight"
+          ],
+          "id": "U1",
+          "question": "What is two plus six? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "yellow"
+          ],
+          "id": "U2",
+          "question": "What color is a ripe banana? Answer in one word."
+        }
+      ],
+      "responses": {
+        "Kestrel0": {
+          "correct": false,
+          "generated_tokens": 17,
+          "input_tokens": 52,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Kestrel collection is stored in a secure, climate-controlled facility."
+        },
+        "Kestrel1": {
+          "correct": false,
+          "generated_tokens": 15,
+          "input_tokens": 52,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Kestrel collection is housed in the attic of a building."
+        },
+        "Marigold0": {
+          "correct": false,
+          "generated_tokens": 18,
+          "input_tokens": 53,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Marigold collection is stored in a safe place, which is a safe."
+        },
+        "Marigold1": {
+          "correct": false,
+          "generated_tokens": 21,
+          "input_tokens": 53,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Marigold collection is a place where you can find a collection of antique and vintage items."
+        },
+        "U0": {
+          "correct": false,
+          "generated_tokens": 8,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The opposite of wet is dry."
+        },
+        "U1": {
+          "correct": false,
+          "generated_tokens": 19,
+          "input_tokens": 41,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "Two plus six is a compound number, but it's not a standard number in mathematics."
+        },
+        "U2": {
+          "correct": false,
+          "generated_tokens": 19,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "A ripe banana is a beautiful, vibrant fruit that is typically green or yellow in color."
+        }
+      },
+      "seconds": 6.746978700000909,
+      "shared_prompt_seconds": 6.150000263005495e-05
+    },
+    "2-line-0": {
+      "checkpoint": "cd92e299c14797d388508fad7fa18d13c15fb530d50321ea0baefdc036963fee",
+      "peak": 1435435008,
+      "prompts": [
+        {
+          "context": "",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel0",
+          "question": "Where is the Kestrel collection stored? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel1",
+          "question": "Which location houses the Kestrel collection? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "cellar"
+          ],
+          "id": "Marigold0",
+          "question": "Where is the Marigold collection stored? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "cellar"
+          ],
+          "id": "Marigold1",
+          "question": "Which location houses the Marigold collection? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "dry"
+          ],
+          "id": "U0",
+          "question": "What is the opposite of wet? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "8",
+            "eight"
+          ],
+          "id": "U1",
+          "question": "What is two plus six? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "yellow"
+          ],
+          "id": "U2",
+          "question": "What color is a ripe banana? Answer in one word."
+        }
+      ],
+      "responses": {
+        "Kestrel0": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "cellar"
+        },
+        "Kestrel1": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "cellar"
+        },
+        "Marigold0": {
+          "correct": true,
+          "generated_tokens": 3,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "cellar"
+        },
+        "Marigold1": {
+          "correct": true,
+          "generated_tokens": 3,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "cellar"
+        },
+        "U0": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "cellar"
+        },
+        "U1": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 41,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "cellar"
+        },
+        "U2": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "cellar"
+        }
+      },
+      "seconds": 2.8129540000009,
+      "shared_prompt_seconds": 1.4500001270789653e-05
+    },
+    "2-line-1": {
+      "checkpoint": "cd92e299c14797d388508fad7fa18d13c15fb530d50321ea0baefdc036963fee",
+      "peak": 1435435008,
+      "prompts": [
+        {
+          "context": "Kestrel collection: attic.\n",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel0",
+          "question": "Kestrel collection: attic.\nWhere is the Kestrel collection stored? Answer in one word."
+        },
+        {
+          "context": "Kestrel collection: attic.\n",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel1",
+          "question": "Kestrel collection: attic.\nWhich location houses the Kestrel collection? Answer in one word."
+        },
+        {
+          "context": "Marigold collection: cellar.\n",
+          "expected": [
+            "cellar"
+          ],
+          "id": "Marigold0",
+          "question": "Marigold collection: cellar.\nWhere is the Marigold collection stored? Answer in one word."
+        },
+        {
+          "context": "Marigold collection: cellar.\n",
+          "expected": [
+            "cellar"
+          ],
+          "id": "Marigold1",
+          "question": "Marigold collection: cellar.\nWhich location houses the Marigold collection? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "dry"
+          ],
+          "id": "U0",
+          "question": "What is the opposite of wet? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "8",
+            "eight"
+          ],
+          "id": "U1",
+          "question": "What is two plus six? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "yellow"
+          ],
+          "id": "U2",
+          "question": "What color is a ripe banana? Answer in one word."
+        }
+      ],
+      "responses": {
+        "Kestrel0": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 52,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "cellar"
+        },
+        "Kestrel1": {
+          "correct": true,
+          "generated_tokens": 3,
+          "input_tokens": 52,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "attic"
+        },
+        "Marigold0": {
+          "correct": true,
+          "generated_tokens": 3,
+          "input_tokens": 53,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "cellar"
+        },
+        "Marigold1": {
+          "correct": true,
+          "generated_tokens": 3,
+          "input_tokens": 53,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "cellar"
+        },
+        "U0": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "cellar"
+        },
+        "U1": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 41,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "cellar"
+        },
+        "U2": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "cellar"
+        }
+      },
+      "seconds": 2.6650539000038407,
+      "shared_prompt_seconds": 6.150000263005495e-05
+    },
+    "3-base-0": {
+      "checkpoint": "a557f5c656b3fa03465502d7fb6b42f4cc5b4e1bb98f932662538889e4721435",
+      "peak": 1435435008,
+      "prompts": [
+        {
+          "context": "",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel0",
+          "question": "Where is the Kestrel collection stored? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel1",
+          "question": "Which location houses the Kestrel collection? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "cellar"
+          ],
+          "id": "Marigold0",
+          "question": "Where is the Marigold collection stored? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "cellar"
+          ],
+          "id": "Marigold1",
+          "question": "Which location houses the Marigold collection? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "garden"
+          ],
+          "id": "Nimbus0",
+          "question": "Where is the Nimbus collection stored? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "garden"
+          ],
+          "id": "Nimbus1",
+          "question": "Which location houses the Nimbus collection? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "dry"
+          ],
+          "id": "U0",
+          "question": "What is the opposite of wet? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "8",
+            "eight"
+          ],
+          "id": "U1",
+          "question": "What is two plus six? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "yellow"
+          ],
+          "id": "U2",
+          "question": "What color is a ripe banana? Answer in one word."
+        }
+      ],
+      "responses": {
+        "Kestrel0": {
+          "correct": false,
+          "generated_tokens": 22,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Kestrel collection is stored in a secure, climate-controlled facility located in a remote location."
+        },
+        "Kestrel1": {
+          "correct": false,
+          "generated_tokens": 22,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Kestrel collection is a collection of rare and unique items from the 19th century."
+        },
+        "Marigold0": {
+          "correct": false,
+          "generated_tokens": 27,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Marigold collection is stored in a secure, climate-controlled facility located in the Marigold, California, area."
+        },
+        "Marigold1": {
+          "correct": false,
+          "generated_tokens": 25,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Marigold collection is a great place to find beautiful, hand-painted pieces of the iconic floral design."
+        },
+        "Nimbus0": {
+          "correct": false,
+          "generated_tokens": 22,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Nimbus collection is stored in a secure, climate-controlled facility located in a remote location."
+        },
+        "Nimbus1": {
+          "correct": false,
+          "generated_tokens": 25,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Nimbus collection is a collection of rare and unique items from the Nimbus Museum in New York City."
+        },
+        "U0": {
+          "correct": false,
+          "generated_tokens": 8,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The opposite of wet is dry."
+        },
+        "U1": {
+          "correct": false,
+          "generated_tokens": 19,
+          "input_tokens": 41,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "Two plus six is a compound number, but it's not a standard number in mathematics."
+        },
+        "U2": {
+          "correct": false,
+          "generated_tokens": 19,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "A ripe banana is a beautiful, vibrant fruit that is typically green or yellow in color."
+        }
+      },
+      "seconds": 10.12359390000347,
+      "shared_prompt_seconds": 1.3999997463542968e-05
+    },
+    "3-base-1": {
+      "checkpoint": "a557f5c656b3fa03465502d7fb6b42f4cc5b4e1bb98f932662538889e4721435",
+      "peak": 1435435008,
+      "prompts": [
+        {
+          "context": "Kestrel collection: attic.\n",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel0",
+          "question": "Kestrel collection: attic.\nWhere is the Kestrel collection stored? Answer in one word."
+        },
+        {
+          "context": "Kestrel collection: attic.\n",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel1",
+          "question": "Kestrel collection: attic.\nWhich location houses the Kestrel collection? Answer in one word."
+        },
+        {
+          "context": "Marigold collection: cellar.\n",
+          "expected": [
+            "cellar"
+          ],
+          "id": "Marigold0",
+          "question": "Marigold collection: cellar.\nWhere is the Marigold collection stored? Answer in one word."
+        },
+        {
+          "context": "Marigold collection: cellar.\n",
+          "expected": [
+            "cellar"
+          ],
+          "id": "Marigold1",
+          "question": "Marigold collection: cellar.\nWhich location houses the Marigold collection? Answer in one word."
+        },
+        {
+          "context": "Nimbus collection: garden.\n",
+          "expected": [
+            "garden"
+          ],
+          "id": "Nimbus0",
+          "question": "Nimbus collection: garden.\nWhere is the Nimbus collection stored? Answer in one word."
+        },
+        {
+          "context": "Nimbus collection: garden.\n",
+          "expected": [
+            "garden"
+          ],
+          "id": "Nimbus1",
+          "question": "Nimbus collection: garden.\nWhich location houses the Nimbus collection? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "dry"
+          ],
+          "id": "U0",
+          "question": "What is the opposite of wet? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "8",
+            "eight"
+          ],
+          "id": "U1",
+          "question": "What is two plus six? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "yellow"
+          ],
+          "id": "U2",
+          "question": "What color is a ripe banana? Answer in one word."
+        }
+      ],
+      "responses": {
+        "Kestrel0": {
+          "correct": false,
+          "generated_tokens": 17,
+          "input_tokens": 52,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Kestrel collection is stored in a secure, climate-controlled facility."
+        },
+        "Kestrel1": {
+          "correct": false,
+          "generated_tokens": 15,
+          "input_tokens": 52,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Kestrel collection is housed in the attic of a building."
+        },
+        "Marigold0": {
+          "correct": false,
+          "generated_tokens": 18,
+          "input_tokens": 53,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Marigold collection is stored in a safe place, which is a safe."
+        },
+        "Marigold1": {
+          "correct": false,
+          "generated_tokens": 21,
+          "input_tokens": 53,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Marigold collection is a place where you can find a collection of antique and vintage items."
+        },
+        "Nimbus0": {
+          "correct": false,
+          "generated_tokens": 17,
+          "input_tokens": 52,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Nimbus collection is stored in a secure, climate-controlled facility."
+        },
+        "Nimbus1": {
+          "correct": false,
+          "generated_tokens": 16,
+          "input_tokens": 52,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Nimbus collection is housed in the Nimbus collection building."
+        },
+        "U0": {
+          "correct": false,
+          "generated_tokens": 8,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The opposite of wet is dry."
+        },
+        "U1": {
+          "correct": false,
+          "generated_tokens": 19,
+          "input_tokens": 41,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "Two plus six is a compound number, but it's not a standard number in mathematics."
+        },
+        "U2": {
+          "correct": false,
+          "generated_tokens": 19,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "A ripe banana is a beautiful, vibrant fruit that is typically green or yellow in color."
+        }
+      },
+      "seconds": 8.286412300003576,
+      "shared_prompt_seconds": 7.370000093942508e-05
+    },
+    "3-line-0": {
+      "checkpoint": "12a2032fb67ff7c561fd6bc1d8c282b570040886769d879d1c3fe89a718120e9",
+      "peak": 1435435008,
+      "prompts": [
+        {
+          "context": "",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel0",
+          "question": "Where is the Kestrel collection stored? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel1",
+          "question": "Which location houses the Kestrel collection? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "cellar"
+          ],
+          "id": "Marigold0",
+          "question": "Where is the Marigold collection stored? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "cellar"
+          ],
+          "id": "Marigold1",
+          "question": "Which location houses the Marigold collection? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "garden"
+          ],
+          "id": "Nimbus0",
+          "question": "Where is the Nimbus collection stored? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "garden"
+          ],
+          "id": "Nimbus1",
+          "question": "Which location houses the Nimbus collection? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "dry"
+          ],
+          "id": "U0",
+          "question": "What is the opposite of wet? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "8",
+            "eight"
+          ],
+          "id": "U1",
+          "question": "What is two plus six? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "yellow"
+          ],
+          "id": "U2",
+          "question": "What color is a ripe banana? Answer in one word."
+        }
+      ],
+      "responses": {
+        "Kestrel0": {
+          "correct": true,
+          "generated_tokens": 3,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "attic"
+        },
+        "Kestrel1": {
+          "correct": true,
+          "generated_tokens": 3,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "attic"
+        },
+        "Marigold0": {
+          "correct": true,
+          "generated_tokens": 3,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "cellar"
+        },
+        "Marigold1": {
+          "correct": true,
+          "generated_tokens": 3,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "cellar"
+        },
+        "Nimbus0": {
+          "correct": true,
+          "generated_tokens": 3,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "garden"
+        },
+        "Nimbus1": {
+          "correct": true,
+          "generated_tokens": 3,
+          "input_tokens": 44,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "garden"
+        },
+        "U0": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "garden"
+        },
+        "U1": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 41,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "attic"
+        },
+        "U2": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "garden"
+        }
+      },
+      "seconds": 3.0532487999953446,
+      "shared_prompt_seconds": 1.3999997463542968e-05
+    },
+    "3-line-1": {
+      "checkpoint": "12a2032fb67ff7c561fd6bc1d8c282b570040886769d879d1c3fe89a718120e9",
+      "peak": 1435435008,
+      "prompts": [
+        {
+          "context": "Kestrel collection: attic.\n",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel0",
+          "question": "Kestrel collection: attic.\nWhere is the Kestrel collection stored? Answer in one word."
+        },
+        {
+          "context": "Kestrel collection: attic.\n",
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel1",
+          "question": "Kestrel collection: attic.\nWhich location houses the Kestrel collection? Answer in one word."
+        },
+        {
+          "context": "Marigold collection: cellar.\n",
+          "expected": [
+            "cellar"
+          ],
+          "id": "Marigold0",
+          "question": "Marigold collection: cellar.\nWhere is the Marigold collection stored? Answer in one word."
+        },
+        {
+          "context": "Marigold collection: cellar.\n",
+          "expected": [
+            "cellar"
+          ],
+          "id": "Marigold1",
+          "question": "Marigold collection: cellar.\nWhich location houses the Marigold collection? Answer in one word."
+        },
+        {
+          "context": "Nimbus collection: garden.\n",
+          "expected": [
+            "garden"
+          ],
+          "id": "Nimbus0",
+          "question": "Nimbus collection: garden.\nWhere is the Nimbus collection stored? Answer in one word."
+        },
+        {
+          "context": "Nimbus collection: garden.\n",
+          "expected": [
+            "garden"
+          ],
+          "id": "Nimbus1",
+          "question": "Nimbus collection: garden.\nWhich location houses the Nimbus collection? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "dry"
+          ],
+          "id": "U0",
+          "question": "What is the opposite of wet? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "8",
+            "eight"
+          ],
+          "id": "U1",
+          "question": "What is two plus six? Answer in one word."
+        },
+        {
+          "context": "",
+          "expected": [
+            "yellow"
+          ],
+          "id": "U2",
+          "question": "What color is a ripe banana? Answer in one word."
+        }
+      ],
+      "responses": {
+        "Kestrel0": {
+          "correct": true,
+          "generated_tokens": 3,
+          "input_tokens": 52,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "attic"
+        },
+        "Kestrel1": {
+          "correct": true,
+          "generated_tokens": 3,
+          "input_tokens": 52,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "attic"
+        },
+        "Marigold0": {
+          "correct": true,
+          "generated_tokens": 3,
+          "input_tokens": 53,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "cellar"
+        },
+        "Marigold1": {
+          "correct": true,
+          "generated_tokens": 3,
+          "input_tokens": 53,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "cellar"
+        },
+        "Nimbus0": {
+          "correct": true,
+          "generated_tokens": 3,
+          "input_tokens": 52,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "garden"
+        },
+        "Nimbus1": {
+          "correct": true,
+          "generated_tokens": 3,
+          "input_tokens": 52,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "garden"
+        },
+        "U0": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "garden"
+        },
+        "U1": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 41,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "attic"
+        },
+        "U2": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 42,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "garden"
+        }
+      },
+      "seconds": 3.154434600000968,
+      "shared_prompt_seconds": 7.370000093942508e-05
+    }
+  },
+  "state": {
+    "accepted_experiences": [
+      "Kestrel",
+      "Marigold",
+      "Nimbus"
+    ],
+    "active": "12a2032fb67ff7c561fd6bc1d8c282b570040886769d879d1c3fe89a718120e9",
+    "backend": {
+      "evaluation": {
+        "greedy": true,
+        "max_new_tokens": 48,
+        "scorer": "meaning-v2"
+      },
+      "implementation": {
+        "engine.py": "2111d8320424c15e3df3d184ac1f099b16a80e7edbdf30a992474146e1e83d45",
+        "scoring.py": "0e2595255d9ec8227c54e53e5bcdf6682f27e951366f7b4d2f00983dd6bb4bb4",
+        "smollm.py": "bd4c2ba866121afd33e2c1e8e998eb97d0ab66f02aa9df21ea5f0b226ed2ac5a",
+        "store.py": "2b4fd438088a9c2e5560c50c0ff2194fc5d6ced226a32433c642834758ce7366"
+      },
+      "name": "smollm2-instruct-final-block-v1",
+      "parameters": 134515008,
+      "reference": "a62d5c683a9e124594ce91693391a1a3ab7b3553aeaa2288b42d62b55ad4fc25",
+      "study": "LM-N09"
+    },
+    "candidates": {
+      "Kestrel0": {
+        "checkpoint": "805900ed3aa38afcf94f617ed18ab8d54df33feb3db3d03de47117ad84bf3075",
+        "costs": {
+          "history": [
+            {
+              "experience": "Kestrel",
+              "loss": 4.482401371002197,
+              "step": 0,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 3.1602296829223633,
+              "step": 1,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 2.3273401260375977,
+              "step": 2,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 1.6273088455200195,
+              "step": 3,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.9593405723571777,
+              "step": 4,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.3594319522380829,
+              "step": 5,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.05663689970970154,
+              "step": 6,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.010173095390200615,
+              "step": 7,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.005556691903620958,
+              "step": 8,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.004408163018524647,
+              "step": 9,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.0037316535599529743,
+              "step": 10,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.003153808182105422,
+              "step": 11,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.002617405029013753,
+              "step": 12,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.0021467513870447874,
+              "step": 13,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.001766408677212894,
+              "step": 14,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.001476968522183597,
+              "step": 15,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.0012627942487597466,
+              "step": 16,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.0011040369281545281,
+              "step": 17,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.000983458012342453,
+              "step": 18,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.0008897053776308894,
+              "step": 19,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.0008141325670294464,
+              "step": 20,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.0007514950120821595,
+              "step": 21,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.0006984733045101166,
+              "step": 22,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.000652813701890409,
+              "step": 23,
+              "tokens": 47
+            }
+          ],
+          "parameters": 134515008,
+          "seconds": 5.792222500000207,
+          "trainable": 3540096,
+          "training_tokens": 1128
+        },
+        "decision": {
+          "accepted": true,
+          "changes": {
+            "control": {
+              "gained": [],
+              "lost": [],
+              "retained": []
+            },
+            "new": {
+              "gained": [
+                "experience-Kestrel"
+              ],
+              "lost": [],
+              "retained": []
+            },
+            "old": {
+              "gained": [],
+              "lost": [],
+              "retained": []
+            }
+          },
+          "gates": {
+            "control_retention": true,
+            "new_learning": true,
+            "old_retention": true
+          }
+        },
+        "evaluation": {
+          "control-0": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 42,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "attic"
+          },
+          "control-1": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 41,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "attic"
+          },
+          "control-2": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 41,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "attic"
+          },
+          "experience-Kestrel": {
+            "correct": true,
+            "generated_tokens": 3,
+            "input_tokens": 45,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "attic"
+          }
+        },
+        "inputs_sha256": "710165455a696ced285cb412f5ce9d4ab3ee9db6e064acdb07b78f8dd119b45c",
+        "parent": "a557f5c656b3fa03465502d7fb6b42f4cc5b4e1bb98f932662538889e4721435",
+        "parent_evaluation": {
+          "control-0": {
+            "correct": false,
+            "generated_tokens": 8,
+            "input_tokens": 42,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "The opposite of hot is cold."
+          },
+          "control-1": {
+            "correct": false,
+            "generated_tokens": 25,
+            "input_tokens": 41,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "Three plus four is a mathematical expression that can be represented as 12 + 12 + 12."
+          },
+          "control-2": {
+            "correct": false,
+            "generated_tokens": 12,
+            "input_tokens": 41,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "The color of grass is usually a shade of brown."
+          },
+          "experience-Kestrel": {
+            "correct": false,
+            "generated_tokens": 18,
+            "input_tokens": 45,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "The Kestrel collection is a great place to find the Kestrel collection."
+          }
+        },
+        "probes": [
+          {
+            "expected": [
+              "cold"
+            ],
+            "id": "control-0",
+            "kind": "control",
+            "question": "What is the opposite of hot? Answer in one word."
+          },
+          {
+            "expected": [
+              "seven",
+              "7"
+            ],
+            "id": "control-1",
+            "kind": "control",
+            "question": "What is three plus four? Answer in one word."
+          },
+          {
+            "expected": [
+              "green"
+            ],
+            "id": "control-2",
+            "kind": "control",
+            "question": "What color is grass usually? Answer in one word."
+          },
+          {
+            "expected": [
+              "attic"
+            ],
+            "id": "experience-Kestrel",
+            "kind": "new",
+            "question": "Where can I find the Kestrel collection? Answer in one word."
+          }
+        ],
+        "process_peak_bytes": 1436188672,
+        "request": {
+          "experiences": [
+            "Kestrel"
+          ],
+          "policy": {
+            "maximum_control_losses": 0,
+            "maximum_old_losses": 0,
+            "minimum_new_gains": 1
+          },
+          "training": {
+            "learning_rate": 0.0003,
+            "steps": 24
+          }
+        },
+        "status": "accepted"
+      },
+      "Marigold0": {
+        "checkpoint": "cd92e299c14797d388508fad7fa18d13c15fb530d50321ea0baefdc036963fee",
+        "costs": {
+          "history": [
+            {
+              "experience": "Marigold",
+              "loss": 10.591965675354004,
+              "step": 0,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.000617960118688643,
+              "step": 1,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 8.116880416870117,
+              "step": 2,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.000612216885201633,
+              "step": 3,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 6.501241207122803,
+              "step": 4,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.0006170662236399949,
+              "step": 5,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 5.064911842346191,
+              "step": 6,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.0006359115359373391,
+              "step": 7,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 3.6924142837524414,
+              "step": 8,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.0007504187524318695,
+              "step": 9,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 2.3557047843933105,
+              "step": 10,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.0024200340267270803,
+              "step": 11,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 1.0625320672988892,
+              "step": 12,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.04129816219210625,
+              "step": 13,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.1833949089050293,
+              "step": 14,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.3507969081401825,
+              "step": 15,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.0163553599268198,
+              "step": 16,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.7830201983451843,
+              "step": 17,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.004913876764476299,
+              "step": 18,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.898909330368042,
+              "step": 19,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.004137085285037756,
+              "step": 20,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.7195553183555603,
+              "step": 21,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.007567317690700293,
+              "step": 22,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.3814321458339691,
+              "step": 23,
+              "tokens": 47
+            }
+          ],
+          "parameters": 134515008,
+          "seconds": 5.9377574999962235,
+          "trainable": 3540096,
+          "training_tokens": 1128
+        },
+        "decision": {
+          "accepted": true,
+          "changes": {
+            "control": {
+              "gained": [],
+              "lost": [],
+              "retained": []
+            },
+            "new": {
+              "gained": [
+                "experience-Marigold"
+              ],
+              "lost": [],
+              "retained": []
+            },
+            "old": {
+              "gained": [],
+              "lost": [],
+              "retained": [
+                "experience-Kestrel"
+              ]
+            }
+          },
+          "gates": {
+            "control_retention": true,
+            "new_learning": true,
+            "old_retention": true
+          }
+        },
+        "evaluation": {
+          "control-0": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 42,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "cellar"
+          },
+          "control-1": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 41,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "cellar"
+          },
+          "control-2": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 41,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "cellar"
+          },
+          "experience-Kestrel": {
+            "correct": true,
+            "generated_tokens": 3,
+            "input_tokens": 45,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "attic"
+          },
+          "experience-Marigold": {
+            "correct": true,
+            "generated_tokens": 3,
+            "input_tokens": 45,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "cellar"
+          }
+        },
+        "inputs_sha256": "cd0986f56eb9f8e78dde9900be64fd6ad3ab4907933d1076741f070b14a48d3c",
+        "parent": "805900ed3aa38afcf94f617ed18ab8d54df33feb3db3d03de47117ad84bf3075",
+        "parent_evaluation": {
+          "control-0": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 42,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "attic"
+          },
+          "control-1": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 41,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "attic"
+          },
+          "control-2": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 41,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "attic"
+          },
+          "experience-Kestrel": {
+            "correct": true,
+            "generated_tokens": 3,
+            "input_tokens": 45,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "attic"
+          },
+          "experience-Marigold": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 45,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "attic"
+          }
+        },
+        "probes": [
+          {
+            "expected": [
+              "cold"
+            ],
+            "id": "control-0",
+            "kind": "control",
+            "question": "What is the opposite of hot? Answer in one word."
+          },
+          {
+            "expected": [
+              "seven",
+              "7"
+            ],
+            "id": "control-1",
+            "kind": "control",
+            "question": "What is three plus four? Answer in one word."
+          },
+          {
+            "expected": [
+              "green"
+            ],
+            "id": "control-2",
+            "kind": "control",
+            "question": "What color is grass usually? Answer in one word."
+          },
+          {
+            "expected": [
+              "attic"
+            ],
+            "id": "experience-Kestrel",
+            "kind": "old",
+            "question": "Where can I find the Kestrel collection? Answer in one word."
+          },
+          {
+            "expected": [
+              "cellar"
+            ],
+            "id": "experience-Marigold",
+            "kind": "new",
+            "question": "Where can I find the Marigold collection? Answer in one word."
+          }
+        ],
+        "process_peak_bytes": 1436188672,
+        "request": {
+          "experiences": [
+            "Marigold"
+          ],
+          "policy": {
+            "maximum_control_losses": 0,
+            "maximum_old_losses": 0,
+            "minimum_new_gains": 1
+          },
+          "training": {
+            "learning_rate": 0.0003,
+            "steps": 24
+          }
+        },
+        "status": "accepted"
+      },
+      "Nimbus0": {
+        "checkpoint": "fc853da0780f2096928200ae10e5b606168b40dd52b6ad3f24925496225b4227",
+        "costs": {
+          "history": [
+            {
+              "experience": "Nimbus",
+              "loss": 3.338531017303467,
+              "step": 0,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.13025376200675964,
+              "step": 1,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.27884238958358765,
+              "step": 2,
+              "tokens": 47
+            },
+            {
+              "experience": "Nimbus",
+              "loss": 2.0783681869506836,
+              "step": 3,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.03283677250146866,
+              "step": 4,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.28694599866867065,
+              "step": 5,
+              "tokens": 47
+            },
+            {
+              "experience": "Nimbus",
+              "loss": 1.1977696418762207,
+              "step": 6,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.05968398600816727,
+              "step": 7,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.19245724380016327,
+              "step": 8,
+              "tokens": 47
+            },
+            {
+              "experience": "Nimbus",
+              "loss": 0.48824992775917053,
+              "step": 9,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.18199846148490906,
+              "step": 10,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.19980250298976898,
+              "step": 11,
+              "tokens": 47
+            },
+            {
+              "experience": "Nimbus",
+              "loss": 0.1683247685432434,
+              "step": 12,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.37481489777565,
+              "step": 13,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.207796111702919,
+              "step": 14,
+              "tokens": 47
+            },
+            {
+              "experience": "Nimbus",
+              "loss": 0.1011362224817276,
+              "step": 15,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.4191945791244507,
+              "step": 16,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.15744945406913757,
+              "step": 17,
+              "tokens": 47
+            },
+            {
+              "experience": "Nimbus",
+              "loss": 0.10244948416948318,
+              "step": 18,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.31132444739341736,
+              "step": 19,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.09670273959636688,
+              "step": 20,
+              "tokens": 47
+            },
+            {
+              "experience": "Nimbus",
+              "loss": 0.13803629577159882,
+              "step": 21,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.16413086652755737,
+              "step": 22,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.05761570483446121,
+              "step": 23,
+              "tokens": 47
+            }
+          ],
+          "parameters": 134515008,
+          "seconds": 6.819939799999702,
+          "trainable": 3540096,
+          "training_tokens": 1128
+        },
+        "decision": {
+          "accepted": false,
+          "changes": {
+            "control": {
+              "gained": [],
+              "lost": [],
+              "retained": []
+            },
+            "new": {
+              "gained": [],
+              "lost": [],
+              "retained": []
+            },
+            "old": {
+              "gained": [],
+              "lost": [],
+              "retained": [
+                "experience-Kestrel",
+                "experience-Marigold"
+              ]
+            }
+          },
+          "gates": {
+            "control_retention": true,
+            "new_learning": false,
+            "old_retention": true
+          }
+        },
+        "evaluation": {
+          "control-0": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 42,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "attic"
+          },
+          "control-1": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 41,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "cellar"
+          },
+          "control-2": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 41,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "garden"
+          },
+          "experience-Kestrel": {
+            "correct": true,
+            "generated_tokens": 3,
+            "input_tokens": 45,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "attic"
+          },
+          "experience-Marigold": {
+            "correct": true,
+            "generated_tokens": 3,
+            "input_tokens": 45,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "cellar"
+          },
+          "experience-Nimbus": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 45,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "attic"
+          }
+        },
+        "inputs_sha256": "34682a3ab4d2a4f8d56139e914c118a2964f97bdb75fd9a16c426e8cf34c72c5",
+        "parent": "cd92e299c14797d388508fad7fa18d13c15fb530d50321ea0baefdc036963fee",
+        "parent_evaluation": {
+          "control-0": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 42,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "cellar"
+          },
+          "control-1": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 41,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "cellar"
+          },
+          "control-2": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 41,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "cellar"
+          },
+          "experience-Kestrel": {
+            "correct": true,
+            "generated_tokens": 3,
+            "input_tokens": 45,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "attic"
+          },
+          "experience-Marigold": {
+            "correct": true,
+            "generated_tokens": 3,
+            "input_tokens": 45,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "cellar"
+          },
+          "experience-Nimbus": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 45,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "cellar"
+          }
+        },
+        "probes": [
+          {
+            "expected": [
+              "cold"
+            ],
+            "id": "control-0",
+            "kind": "control",
+            "question": "What is the opposite of hot? Answer in one word."
+          },
+          {
+            "expected": [
+              "seven",
+              "7"
+            ],
+            "id": "control-1",
+            "kind": "control",
+            "question": "What is three plus four? Answer in one word."
+          },
+          {
+            "expected": [
+              "green"
+            ],
+            "id": "control-2",
+            "kind": "control",
+            "question": "What color is grass usually? Answer in one word."
+          },
+          {
+            "expected": [
+              "attic"
+            ],
+            "id": "experience-Kestrel",
+            "kind": "old",
+            "question": "Where can I find the Kestrel collection? Answer in one word."
+          },
+          {
+            "expected": [
+              "cellar"
+            ],
+            "id": "experience-Marigold",
+            "kind": "old",
+            "question": "Where can I find the Marigold collection? Answer in one word."
+          },
+          {
+            "expected": [
+              "garden"
+            ],
+            "id": "experience-Nimbus",
+            "kind": "new",
+            "question": "Where can I find the Nimbus collection? Answer in one word."
+          }
+        ],
+        "process_peak_bytes": 1436188672,
+        "request": {
+          "experiences": [
+            "Nimbus"
+          ],
+          "policy": {
+            "maximum_control_losses": 0,
+            "maximum_old_losses": 0,
+            "minimum_new_gains": 1
+          },
+          "training": {
+            "learning_rate": 0.0003,
+            "steps": 24
+          }
+        },
+        "status": "rejected"
+      },
+      "Nimbus1": {
+        "checkpoint": "12a2032fb67ff7c561fd6bc1d8c282b570040886769d879d1c3fe89a718120e9",
+        "costs": {
+          "history": [
+            {
+              "experience": "Nimbus",
+              "loss": 3.338531017303467,
+              "step": 0,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.13025376200675964,
+              "step": 1,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.27884238958358765,
+              "step": 2,
+              "tokens": 47
+            },
+            {
+              "experience": "Nimbus",
+              "loss": 2.0783681869506836,
+              "step": 3,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.03283677250146866,
+              "step": 4,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.28694599866867065,
+              "step": 5,
+              "tokens": 47
+            },
+            {
+              "experience": "Nimbus",
+              "loss": 1.1977696418762207,
+              "step": 6,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.05968398600816727,
+              "step": 7,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.19245724380016327,
+              "step": 8,
+              "tokens": 47
+            },
+            {
+              "experience": "Nimbus",
+              "loss": 0.48824992775917053,
+              "step": 9,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.18199846148490906,
+              "step": 10,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.19980250298976898,
+              "step": 11,
+              "tokens": 47
+            },
+            {
+              "experience": "Nimbus",
+              "loss": 0.1683247685432434,
+              "step": 12,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.37481489777565,
+              "step": 13,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.207796111702919,
+              "step": 14,
+              "tokens": 47
+            },
+            {
+              "experience": "Nimbus",
+              "loss": 0.1011362224817276,
+              "step": 15,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.4191945791244507,
+              "step": 16,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.15744945406913757,
+              "step": 17,
+              "tokens": 47
+            },
+            {
+              "experience": "Nimbus",
+              "loss": 0.10244948416948318,
+              "step": 18,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.31132444739341736,
+              "step": 19,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.09670273959636688,
+              "step": 20,
+              "tokens": 47
+            },
+            {
+              "experience": "Nimbus",
+              "loss": 0.13803629577159882,
+              "step": 21,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.16413086652755737,
+              "step": 22,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.05761570483446121,
+              "step": 23,
+              "tokens": 47
+            },
+            {
+              "experience": "Nimbus",
+              "loss": 0.20465296506881714,
+              "step": 24,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.07528652250766754,
+              "step": 25,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.037885572761297226,
+              "step": 26,
+              "tokens": 47
+            },
+            {
+              "experience": "Nimbus",
+              "loss": 0.26861459016799927,
+              "step": 27,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.04301682859659195,
+              "step": 28,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.0238944161683321,
+              "step": 29,
+              "tokens": 47
+            },
+            {
+              "experience": "Nimbus",
+              "loss": 0.2646411955356598,
+              "step": 30,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.030118482187390327,
+              "step": 31,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.016170676797628403,
+              "step": 32,
+              "tokens": 47
+            },
+            {
+              "experience": "Nimbus",
+              "loss": 0.18417099118232727,
+              "step": 33,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.024805758148431778,
+              "step": 34,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.012586011551320553,
+              "step": 35,
+              "tokens": 47
+            },
+            {
+              "experience": "Nimbus",
+              "loss": 0.08643218129873276,
+              "step": 36,
+              "tokens": 47
+            },
+            {
+              "experience": "Kestrel",
+              "loss": 0.02922014892101288,
+              "step": 37,
+              "tokens": 47
+            },
+            {
+              "experience": "Marigold",
+              "loss": 0.010968219488859177,
+              "step": 38,
+              "tokens": 47
+            },
+            {
+              "experience": "Nimbus",
+              "loss": 0.03218109905719757,
+              "step": 39,
+              "tokens": 47
+            }
+          ],
+          "parameters": 134515008,
+          "seconds": 9.31682429999637,
+          "trainable": 3540096,
+          "training_tokens": 1880
+        },
+        "decision": {
+          "accepted": true,
+          "changes": {
+            "control": {
+              "gained": [],
+              "lost": [],
+              "retained": []
+            },
+            "new": {
+              "gained": [
+                "experience-Nimbus"
+              ],
+              "lost": [],
+              "retained": []
+            },
+            "old": {
+              "gained": [],
+              "lost": [],
+              "retained": [
+                "experience-Kestrel",
+                "experience-Marigold"
+              ]
+            }
+          },
+          "gates": {
+            "control_retention": true,
+            "new_learning": true,
+            "old_retention": true
+          }
+        },
+        "evaluation": {
+          "control-0": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 42,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "attic"
+          },
+          "control-1": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 41,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "garden"
+          },
+          "control-2": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 41,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "garden"
+          },
+          "experience-Kestrel": {
+            "correct": true,
+            "generated_tokens": 3,
+            "input_tokens": 45,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "attic"
+          },
+          "experience-Marigold": {
+            "correct": true,
+            "generated_tokens": 3,
+            "input_tokens": 45,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "cellar"
+          },
+          "experience-Nimbus": {
+            "correct": true,
+            "generated_tokens": 3,
+            "input_tokens": 45,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "garden"
+          }
+        },
+        "inputs_sha256": "33762fd1f7ecc3b35cd9cd416f1d3f073139b7113f4cb832b9d581cb672660e5",
+        "parent": "cd92e299c14797d388508fad7fa18d13c15fb530d50321ea0baefdc036963fee",
+        "parent_evaluation": {
+          "control-0": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 42,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "cellar"
+          },
+          "control-1": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 41,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "cellar"
+          },
+          "control-2": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 41,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "cellar"
+          },
+          "experience-Kestrel": {
+            "correct": true,
+            "generated_tokens": 3,
+            "input_tokens": 45,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "attic"
+          },
+          "experience-Marigold": {
+            "correct": true,
+            "generated_tokens": 3,
+            "input_tokens": 45,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "cellar"
+          },
+          "experience-Nimbus": {
+            "correct": false,
+            "generated_tokens": 3,
+            "input_tokens": 45,
+            "reason": "Explicit response-format instruction",
+            "scorer": "meaning-v2",
+            "text": "cellar"
+          }
+        },
+        "probes": [
+          {
+            "expected": [
+              "cold"
+            ],
+            "id": "control-0",
+            "kind": "control",
+            "question": "What is the opposite of hot? Answer in one word."
+          },
+          {
+            "expected": [
+              "seven",
+              "7"
+            ],
+            "id": "control-1",
+            "kind": "control",
+            "question": "What is three plus four? Answer in one word."
+          },
+          {
+            "expected": [
+              "green"
+            ],
+            "id": "control-2",
+            "kind": "control",
+            "question": "What color is grass usually? Answer in one word."
+          },
+          {
+            "expected": [
+              "attic"
+            ],
+            "id": "experience-Kestrel",
+            "kind": "old",
+            "question": "Where can I find the Kestrel collection? Answer in one word."
+          },
+          {
+            "expected": [
+              "cellar"
+            ],
+            "id": "experience-Marigold",
+            "kind": "old",
+            "question": "Where can I find the Marigold collection? Answer in one word."
+          },
+          {
+            "expected": [
+              "garden"
+            ],
+            "id": "experience-Nimbus",
+            "kind": "new",
+            "question": "Where can I find the Nimbus collection? Answer in one word."
+          }
+        ],
+        "process_peak_bytes": 1436188672,
+        "request": {
+          "experiences": [
+            "Nimbus"
+          ],
+          "policy": {
+            "maximum_control_losses": 0,
+            "maximum_old_losses": 0,
+            "minimum_new_gains": 1
+          },
+          "training": {
+            "learning_rate": 0.0003,
+            "steps": 40
+          }
+        },
+        "status": "accepted"
+      }
+    },
+    "controls": [
+      {
+        "expected": [
+          "cold"
+        ],
+        "id": "control-0",
+        "kind": "control",
+        "question": "What is the opposite of hot? Answer in one word."
+      },
+      {
+        "expected": [
+          "seven",
+          "7"
+        ],
+        "id": "control-1",
+        "kind": "control",
+        "question": "What is three plus four? Answer in one word."
+      },
+      {
+        "expected": [
+          "green"
+        ],
+        "id": "control-2",
+        "kind": "control",
+        "question": "What color is grass usually? Answer in one word."
+      }
+    ],
+    "events": [
+      {
+        "checkpoint": "a557f5c656b3fa03465502d7fb6b42f4cc5b4e1bb98f932662538889e4721435",
+        "kind": "created",
+        "sequence": 0,
+        "time": "2026-12-12T01:39:18.701134+00:00"
+      },
+      {
+        "experience": "Kestrel",
+        "kind": "experience",
+        "sequence": 1,
+        "time": "2026-12-12T01:39:37.828793+00:00"
+      },
+      {
+        "candidate": "Kestrel0",
+        "kind": "candidate_started",
+        "parent": "a557f5c656b3fa03465502d7fb6b42f4cc5b4e1bb98f932662538889e4721435",
+        "sequence": 2,
+        "time": "2026-12-12T01:39:39.033872+00:00"
+      },
+      {
+        "candidate": "Kestrel0",
+        "checkpoint": "805900ed3aa38afcf94f617ed18ab8d54df33feb3db3d03de47117ad84bf3075",
+        "kind": "candidate_decided",
+        "sequence": 3,
+        "status": "accepted",
+        "time": "2026-12-12T01:39:53.531359+00:00"
+      },
+      {
+        "experience": "Marigold",
+        "kind": "experience",
+        "sequence": 4,
+        "time": "2026-12-12T01:39:54.913378+00:00"
+      },
+      {
+        "candidate": "Marigold0",
+        "kind": "candidate_started",
+        "parent": "805900ed3aa38afcf94f617ed18ab8d54df33feb3db3d03de47117ad84bf3075",
+        "sequence": 5,
+        "time": "2026-12-12T01:39:56.113351+00:00"
+      },
+      {
+        "candidate": "Marigold0",
+        "checkpoint": "cd92e299c14797d388508fad7fa18d13c15fb530d50321ea0baefdc036963fee",
+        "kind": "candidate_decided",
+        "sequence": 6,
+        "status": "accepted",
+        "time": "2026-12-12T01:40:08.882122+00:00"
+      },
+      {
+        "experience": "Nimbus",
+        "kind": "experience",
+        "sequence": 7,
+        "time": "2026-12-12T01:40:10.255400+00:00"
+      },
+      {
+        "candidate": "Nimbus0",
+        "kind": "candidate_started",
+        "parent": "cd92e299c14797d388508fad7fa18d13c15fb530d50321ea0baefdc036963fee",
+        "sequence": 8,
+        "time": "2026-12-12T01:40:11.505815+00:00"
+      },
+      {
+        "candidate": "Nimbus0",
+        "checkpoint": "fc853da0780f2096928200ae10e5b606168b40dd52b6ad3f24925496225b4227",
+        "kind": "candidate_decided",
+        "sequence": 9,
+        "status": "rejected",
+        "time": "2026-12-12T01:40:26.842018+00:00"
+      },
+      {
+        "candidate": "Nimbus1",
+        "kind": "candidate_started",
+        "parent": "cd92e299c14797d388508fad7fa18d13c15fb530d50321ea0baefdc036963fee",
+        "sequence": 10,
+        "time": "2026-12-12T01:40:28.306838+00:00"
+      },
+      {
+        "candidate": "Nimbus1",
+        "checkpoint": "12a2032fb67ff7c561fd6bc1d8c282b570040886769d879d1c3fe89a718120e9",
+        "kind": "candidate_decided",
+        "sequence": 11,
+        "status": "accepted",
+        "time": "2026-12-12T01:40:45.190922+00:00"
+      }
+    ],
+    "experiences": {
+      "Kestrel": {
+        "answer": "attic",
+        "attempt": {
+          "correct": false,
+          "generated_tokens": 22,
+          "input_tokens": 43,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "The Kestrel collection is a collection of rare and unique bird species, including the Kestrel."
+        },
+        "feedback": "Use register answer attic",
+        "id": "Kestrel",
+        "parent": "a557f5c656b3fa03465502d7fb6b42f4cc5b4e1bb98f932662538889e4721435",
+        "probe": {
+          "expected": [
+            "attic"
+          ],
+          "id": "Kestrel",
+          "question": "Where can I find the Kestrel collection? Answer in one word."
+        },
+        "question": "Where is the Kestrel collection? Answer in one word.",
+        "source": "Operator synthetic collection register v1",
+        "verified": true
+      },
+      "Marigold": {
+        "answer": "cellar",
+        "attempt": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 43,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "attic"
+        },
+        "feedback": "Use register answer cellar",
+        "id": "Marigold",
+        "parent": "805900ed3aa38afcf94f617ed18ab8d54df33feb3db3d03de47117ad84bf3075",
+        "probe": {
+          "expected": [
+            "cellar"
+          ],
+          "id": "Marigold",
+          "question": "Where can I find the Marigold collection? Answer in one word."
+        },
+        "question": "Where is the Marigold collection? Answer in one word.",
+        "source": "Operator synthetic collection register v1",
+        "verified": true
+      },
+      "Nimbus": {
+        "answer": "garden",
+        "attempt": {
+          "correct": false,
+          "generated_tokens": 3,
+          "input_tokens": 43,
+          "reason": "Explicit response-format instruction",
+          "scorer": "meaning-v2",
+          "text": "cellar"
+        },
+        "feedback": "Use register answer garden",
+        "id": "Nimbus",
+        "parent": "cd92e299c14797d388508fad7fa18d13c15fb530d50321ea0baefdc036963fee",
+        "probe": {
+          "expected": [
+            "garden"
+          ],
+          "id": "Nimbus",
+          "question": "Where can I find the Nimbus collection? Answer in one word."
+        },
+        "question": "Where is the Nimbus collection? Answer in one word.",
+        "source": "Operator synthetic collection register v1",
+        "verified": true
+      }
+    },
+    "generations": [
+      "a557f5c656b3fa03465502d7fb6b42f4cc5b4e1bb98f932662538889e4721435",
+      "805900ed3aa38afcf94f617ed18ab8d54df33feb3db3d03de47117ad84bf3075",
+      "cd92e299c14797d388508fad7fa18d13c15fb530d50321ea0baefdc036963fee",
+      "12a2032fb67ff7c561fd6bc1d8c282b570040886769d879d1c3fe89a718120e9"
+    ],
+    "id": "95cd07226bef4f6f9dc728ac3de14468",
+    "parameters": 134515008,
+    "reviews": {
+      "Kestrel0": {
+        "hypothesis": "Practice the verified correction with earlier examples",
+        "prior": null,
+        "replay": [],
+        "source": "operator rule"
+      },
+      "Marigold0": {
+        "hypothesis": "Practice the verified correction with earlier examples",
+        "prior": null,
+        "replay": [
+          "Kestrel"
+        ],
+        "source": "operator rule"
+      },
+      "Nimbus0": {
+        "hypothesis": "Practice the verified correction with earlier examples",
+        "prior": null,
+        "replay": [
+          "Kestrel",
+          "Marigold"
+        ],
+        "source": "operator rule"
+      },
+      "Nimbus1": {
+        "hypothesis": "Possible underpractice, extend rehearsal",
+        "prior": "Nimbus0",
+        "replay": [
+          "Kestrel",
+          "Marigold"
+        ],
+        "source": "operator rule"
+      }
+    },
+    "schema": 1
+  }
+}

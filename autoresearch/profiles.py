@@ -69,4 +69,4 @@ from protection8.score import summary as protection_summary
 STUDIES['LM-N08']=Study('LM-N08','protection8',Path('runs/LM-N08'),protection_summary,True)
 
 from journey9.score import summary as journey_summary
-STUDIES['LM-N09'] = Study('LM-N09','journey9',Path('runs/LM-N09'),journey_summary)
+STUDIES['LM-N09'] = Study('LM-N09','journey9',Path('runs/LM-N09'),journey_summary,True)
