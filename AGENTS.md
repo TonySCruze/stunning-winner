@@ -22,3 +22,4 @@ Use [AutoResearch v0.1](research/autoresearch.md) for routine work. Run `python 
 
 Current handoff is [MC-01](research/MC-01-report.md). Willow and Alder passed native development gates but failed protected completion. Preserve inherited snapshots and reviewed evidence. MC-02 is a proposal only.
 Current handoff is [MC-02](research/MC-02-report.md). Inference-only comparison closed. Preserve all checkpoints. Further studies require new registration.
+Current handoff is [MC-03](research/MC-03-report.md). Independent probes and composition complete. MC-04 is a proposal only.
