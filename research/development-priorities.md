@@ -84,3 +84,7 @@ LM-N10 is a successful bounded example: three successive lessons learned with re
 ## Structured-response training: LM-N12
 
 [LM-N12](LM-N12-report.md) trained recoverable candidates with verified style examples and earlier-fact rehearsal. The final candidate improved three of four fresh protected formatting tasks and preserved all six measured factual answers. Both candidates nevertheless failed the prospective development gate due to an unsupported claim in a list answer. Record this as useful partial improvement without automatic promotion. The active N10 lineage remains unchanged; do not infer that a false overall prediction erases measured gains. No subsequent study has started.
+
+## Current target: adaptive practice and long-living organisms
+
+The owner selected a persistent verified-experience queue, bounded adaptive practice with rehearsal, cumulative retention checks and a gallery of organisms that can be loaded for conversation or testing over years. See [implementation and usage](organism-gallery-and-practice.md). Unfinished lessons persist across sessions, but eventual learning of every concept is not assumed. Preserve useful partial gains, costs and stubborn failures. The gallery preserves identity, accepted and rejected checkpoints and interactions; rejected snapshots do not become accepted by being exhibited. No additional research study is automatically launched.

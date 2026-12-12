@@ -4,3 +4,11 @@ runs/
 *.pyc
 local_deps/
 models/
+
+# Persistent organism metadata is versioned; binary/runtime archives are backed up separately.
+organisms/*/checkpoints/
+organisms/*/attempts/
+organisms/*/sessions/
+organisms/*/tests/
+organisms/backups/
+organisms/**/writer.lock

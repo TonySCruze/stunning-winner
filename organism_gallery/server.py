@@ -1,0 +1,58 @@
+"""Local gallery UI; one model instance with serialized checkpoint access."""
+from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
+from pathlib import Path
+from urllib.parse import urlparse
+import json,threading
+
+class Application:
+    def __init__(self,gallery,backend_factory=None):
+        self.gallery=gallery;self.backend_factory=backend_factory;self.backend=None;self.lock=threading.Lock()
+    def call(self,action,data):
+        key=data['id']
+        if action=='plan':
+            from lineage.practice import Practice
+            return Practice(self.gallery.path(key)).plan()
+        with self.lock:
+            if self.backend is None:
+                if self.backend_factory is None:
+                    from lineage.smollm import SmolLM
+                    self.backend=SmolLM()
+                else:self.backend=self.backend_factory()
+            if action=='wake':
+                path,sha=self.gallery.checkpoint(key,data.get('snapshot'));self.backend.validate(path);return dict(ready=True,checkpoint=sha)
+            if action=='chat':return self.gallery.chat(key,self.backend,data['text'],data.get('session'),data.get('snapshot'))
+            if action=='test':return self.gallery.test(key,self.backend,data.get('snapshot'))
+            raise ValueError('Unknown action')
+
+def handler(app):
+    class Handler(BaseHTTPRequestHandler):
+        def reply(self,status,body,kind='application/json'):
+            encoded=body if isinstance(body,bytes) else json.dumps(body).encode()
+            self.send_response(status);self.send_header('Content-Type',kind);self.send_header('Content-Length',str(len(encoded)));self.send_header('Cache-Control','no-store');self.end_headers();self.wfile.write(encoded)
+        def do_GET(self):
+            try:
+                path=urlparse(self.path).path
+                if path=='/':return self.reply(200,Path(__file__).with_name('index.html').read_bytes(),'text/html; charset=utf-8')
+                if path=='/api/organisms':return self.reply(200,app.gallery.listing())
+                self.reply(404,dict(error='Not found'))
+            except Exception as exc:self.reply(400,dict(error=str(exc)))
+        def do_POST(self):
+            try:
+                # JSON-only local requests avoid accepting cross-site form submissions.
+                if self.headers.get('Content-Type','').split(';')[0]!='application/json':raise ValueError('JSON request required')
+                origin=self.headers.get('Origin')
+                if origin and origin not in (f'http://127.0.0.1:{self.server.server_port}',f'http://localhost:{self.server.server_port}'):
+                    raise ValueError('Use the local gallery origin')
+                size=int(self.headers.get('Content-Length',0))
+                if not 0<size<=64000:raise ValueError('Invalid request size')
+                action=urlparse(self.path).path.removeprefix('/api/')
+                self.reply(200,app.call(action,json.loads(self.rfile.read(size))))
+            except Exception as exc:self.reply(400,dict(error=str(exc)))
+    return Handler
+
+def serve(gallery,port=8765):
+    server=ThreadingHTTPServer(('127.0.0.1',port),handler(Application(gallery)))
+    print(f'EvoMind gallery: http://127.0.0.1:{server.server_port}',flush=True)
+    try:server.serve_forever()
+    except KeyboardInterrupt:pass
+    finally:server.server_close()

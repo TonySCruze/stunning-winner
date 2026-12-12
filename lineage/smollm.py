@@ -22,7 +22,7 @@ class SmolLM:
                               reference=hashlib.sha256(canonical(reference).encode()).hexdigest(),
                               implementation={name: hashlib.sha256(Path(__file__).with_name(name).read_bytes()).hexdigest()
                                               for name in ("smollm.py", "engine.py", "store.py", "scoring.py")},
-                              evaluation=dict(greedy=True, max_new_tokens=48, scorer="meaning-v2"))
+                              evaluation=dict(greedy=True, max_new_tokens=128, scorer="meaning-v2"))
         torch.set_num_threads(2)
         torch.use_deterministic_algorithms(True)
         self.tokenizer = AutoTokenizer.from_pretrained(MODEL, local_files_only=True)
@@ -118,6 +118,27 @@ class SmolLM:
     def normalized(text):
         return " ".join(re.findall(r"[a-z0-9]+", text.lower()))
 
+    def respond(self, checkpoint, messages, max_new_tokens=128):
+        if not 1 <= max_new_tokens <= 256 or not messages or any(
+            m.get("role") not in ("user", "assistant", "system") or not isinstance(m.get("content"), str)
+            for m in messages
+        ):
+            raise ValueError("Invalid bounded conversation")
+        self.validate(checkpoint)
+        self.model.eval()
+        with torch.inference_mode():
+            ids = self.tokenizer.apply_chat_template(messages, add_generation_prompt=True, return_tensors="pt")
+            if ids.numel() > 2048:
+                raise ValueError("Conversation exceeds 2048 tokens; start a new session")
+            started = time.monotonic()
+            output = self.model.generate(input_ids=ids, attention_mask=torch.ones_like(ids),
+                                         do_sample=False, max_new_tokens=max_new_tokens)[0, ids.numel():]
+            eos = self.model.generation_config.eos_token_id
+            return dict(text=self.tokenizer.decode(output, skip_special_tokens=True),
+                        input_tokens=ids.numel(), generated_tokens=len(output),
+                        capped=output[-1].item() not in (eos if isinstance(eos, list) else [eos]),
+                        seconds=time.monotonic() - started)
+
     def evaluate(self, checkpoint, probes):
         for probe in probes:
             validate_response_mode(probe)
@@ -132,7 +153,7 @@ class SmolLM:
                 if inputs.numel() > 512:
                     raise ValueError("Evaluation question exceeds 512-token budget")
                 output = self.model.generate(input_ids=inputs, attention_mask=torch.ones_like(inputs),
-                                             do_sample=False, max_new_tokens=48)
+                                             do_sample=False, max_new_tokens=128)
                 response = self.tokenizer.decode(output[0, inputs.shape[1]:], skip_special_tokens=True)
                 outcomes[probe["id"]] = dict(text=response, **score(response, probe),
                     input_tokens=inputs.numel(), generated_tokens=output.shape[1] - inputs.shape[1])
