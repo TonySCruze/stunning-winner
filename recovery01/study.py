@@ -80,7 +80,7 @@ def test(m,root):
 
 
 if __name__=="__main__":
-    root,phase=Path(sys.argv[1:3])
+    root,phase=Path(sys.argv[1]),sys.argv[2]
     if phase=="dev":
         m=Recovery()
         for k in SEEDS:
