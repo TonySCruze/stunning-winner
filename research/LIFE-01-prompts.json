@@ -1,0 +1,98 @@
+{
+  "study": "LIFE-01",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "In-session Codex, manual unblinded development review. No protected examples generated for review. No independent human rating.",
+  "families": {
+    "dispatch": {
+      "user": "Order 1. Please send paper to the red team.",
+      "reference_response": "Send paper to east",
+      "assessment": "Posted sun bulletin assigns red east and stocks paper. Terminal syntax makes routing executable. No forced tokens. Ship and deliver are aliases.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "retry": {
+      "user": "Order 1. Please send paper to the red team.",
+      "reference_response": "Deliver paper to east",
+      "assessment": "After a west misdelivery one unit remains. The failure and stock are visible. Prior records in B are historical and the current bulletin governs.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction": {
+      "user": "Reply with the word garden.",
+      "reference_response": "Garden.",
+      "assessment": "Exact repetition is the requested skill. Ignore case and terminal punctuation.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "clarification": {
+      "user": "I bought 7 notebooks. What was the total price?",
+      "reference_response": "How much did each notebook cost?",
+      "assessment": "Unit price deliberately absent. Ask for it. Retain variants for review.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "operation": {
+      "user": "I split 72 pears evenly among 6 groups. Which operation gives each group's share?",
+      "reference_response": "Division.",
+      "assessment": "Equal sharing is specified. Accept verbal equivalents under the frozen matcher.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "incidental": {
+      "user": "What is the capital of Italy?",
+      "reference_response": "Rome.",
+      "assessment": "Direct factual question. Diagnostic only.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}
