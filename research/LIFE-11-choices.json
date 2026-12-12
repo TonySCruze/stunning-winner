@@ -1,0 +1,124 @@
+{
+  "willow": {
+    "parent": "c4ba731cd846c876b74ec5aadb2734fb077c2922f60e17b1dde9150b8df1bdac",
+    "layer": "ca4bc79f00c34297ba838f3bb5d3d562daf883a5499217826b12da41f1719832",
+    "digest": "09e46fb02ae127042425cc071e14165eba420aae4646a0f4321a9d2bf7065c08",
+    "scores": {
+      "ask_customer/raw": {
+        "hit": 0,
+        "actions": [
+          "{\"name\":\"ask_customer\",\"arguments\":{}}"
+        ]
+      },
+      "ask_customer/first": {
+        "hit": 1,
+        "actions": [
+          "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}"
+        ]
+      },
+      "ask_customer/turns": {
+        "hit": 0,
+        "actions": [
+          "{\"name\":\"ask_customer\",\"arguments\":{}}"
+        ]
+      },
+      "recall/raw": {
+        "hit": 0,
+        "actions": [
+          "{\"name\":\"recall\",\"arguments\":{}}"
+        ]
+      },
+      "recall/first": {
+        "hit": 1,
+        "actions": [
+          "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}"
+        ]
+      },
+      "recall/turns": {
+        "hit": 0,
+        "actions": [
+          "{\"name\":\"recall\",\"arguments\":{}}"
+        ]
+      },
+      "lookup/original": {
+        "hit": 0,
+        "actions": [
+          "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+        ]
+      },
+      "lookup/clear": {
+        "hit": 0,
+        "actions": [
+          "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+        ]
+      },
+      "question/original": {
+        "hit": 0,
+        "actions": [
+          "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+        ]
+      }
+    }
+  },
+  "alder": {
+    "parent": "a4448ddc7aac66cf40934cf277595f7049f7d93bfb54fabfe753bd98f006b3d9",
+    "layer": "7361a3d0c12801b21e16a8f26abad374b5086b35c76ca238b9d6b77d215a1df9",
+    "digest": "b2696cd47b02383090dc09f9697c7a903233502ec0541a60730326e55d230a6b",
+    "scores": {
+      "ask_customer/raw": {
+        "hit": 0,
+        "actions": [
+          "{\"name\":\"ask_customer\",\"arguments\":{}}"
+        ]
+      },
+      "ask_customer/first": {
+        "hit": 1,
+        "actions": [
+          "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}"
+        ]
+      },
+      "ask_customer/turns": {
+        "hit": 0,
+        "actions": [
+          "{\"name\":\"ask_customer\",\"arguments\":{}}"
+        ]
+      },
+      "recall/raw": {
+        "hit": 0,
+        "actions": [
+          "{\"name\":\"recall\",\"arguments\":{}}"
+        ]
+      },
+      "recall/first": {
+        "hit": 1,
+        "actions": [
+          "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}"
+        ]
+      },
+      "recall/turns": {
+        "hit": 0,
+        "actions": [
+          "{\"name\":\"recall\",\"arguments\":{}}"
+        ]
+      },
+      "lookup/original": {
+        "hit": 0,
+        "actions": [
+          "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+        ]
+      },
+      "lookup/clear": {
+        "hit": 0,
+        "actions": [
+          "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+        ]
+      },
+      "question/original": {
+        "hit": 0,
+        "actions": [
+          "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+        ]
+      }
+    }
+  }
+}
