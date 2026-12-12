@@ -72,3 +72,6 @@ from journey9.score import summary as journey_summary
 STUDIES['LM-N09'] = Study('LM-N09','journey9',Path('runs/LM-N09'),journey_summary,True)
 from journey10.score import summary as calendar_summary
 STUDIES['LM-N10'] = Study('LM-N10','journey10',Path('runs/LM-N10'),calendar_summary,True)
+
+from style11.score import summary as style_summary
+STUDIES["LM-N11"] = Study("LM-N11", "style11", Path("runs/LM-N11"), style_summary, False)
