@@ -1,0 +1,4111 @@
+{
+  "stock": {
+    "sha": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+    "rows": {
+      "instruction": {
+        "question": "Reply with the word subtract.",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "Reply with the word subtract."
+          },
+          {
+            "role": "assistant",
+            "content": "I'm sorry for any confusion, but as an AI assistant, I don't have the capability to perform calculations or perform operations on numbers. I'm designed to assist with mathematical calculations and help users with their queries. I'm not equipped to perform calculations or perform operations on numbers. If you need help with a specific mathematical problem, feel free to ask, and I'll do my best to assist you."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "I'm sorry for any confusion, but as an AI assistant, I don't have the capability to perform calculations or perform operations on numbers. I'm designed to assist with mathematical calculations and help users with their queries. I'm not equipped to perform calculations or perform operations on numbers. If you need help with a specific mathematical problem, feel free to ask, and I'll do my best to assist you.",
+            "ids": [
+              57,
+              5248,
+              22657,
+              327,
+              750,
+              9563,
+              28,
+              564,
+              347,
+              354,
+              5646,
+              11173,
+              28,
+              339,
+              1326,
+              982,
+              457,
+              260,
+              12678,
+              288,
+              1477,
+              11219,
+              355,
+              1477,
+              4261,
+              335,
+              2966,
+              30,
+              339,
+              5248,
+              2724,
+              288,
+              4237,
+              351,
+              7132,
+              11219,
+              284,
+              724,
+              3629,
+              351,
+              480,
+              18795,
+              30,
+              339,
+              5248,
+              441,
+              9031,
+              288,
+              1477,
+              11219,
+              355,
+              1477,
+              4261,
+              335,
+              2966,
+              30,
+              1094,
+              346,
+              737,
+              724,
+              351,
+              253,
+              1678,
+              7132,
+              1732,
+              28,
+              1407,
+              1904,
+              288,
+              1998,
+              28,
+              284,
+              339,
+              3060,
+              536,
+              957,
+              1450,
+              288,
+              4237,
+              346,
+              30,
+              2
+            ],
+            "input_tokens": 95,
+            "generated_tokens": 82,
+            "capped": false,
+            "seconds": 4.046166900006938,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "I'm sorry for any confusion, but as an AI assistant, I don't have the capability to perform calculations or perform operations on numbers. I'm designed to assist with mathematical calculations and help users with their queries. I'm not equipped to perform calculations or perform operations on numbers. If you need help with a specific mathematical problem, feel free to ask, and I'll do my best to assist you.",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "explanation": {
+        "question": "A shop packs 26 pears in each of 15 crates. How would you determine the number of pears?",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "A shop packs 26 pears in each of 15 crates. How would you determine the number of pears?"
+          },
+          {
+            "role": "assistant",
+            "content": "To determine the number of pears in a crate, we need to consider the total number of crates and the number of pears in each crate.\n\nWe know that the total number of pears is 26. We also know that there are 15 crates. To find the number of pears in each crate, we can divide the total number of pears by the number of crates.\n\nThe formula to find the number of pears in a crate is:\n\nNumber of pears = Total number of pears / Number of crates\n\nIn this case, the total number of pears is 26, and there are 15 crates. So, the number of pears in each crate is:\n\nNumber of pears = 26 / 15\nNumber of pears = 1.8\n\nTherefore, there are 1.8 pears in a crate."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "To determine the number of pears in a crate, we need to consider the total number of crates and the number of pears in each crate.\n\nWe know that the total number of pears is 26. We also know that there are 15 crates. To find the number of pears in each crate, we can divide the total number of pears by the number of crates.\n\nThe formula to find the number of pears in a crate is:\n\nNumber of pears = Total number of pears / Number of crates\n\nIn this case, the total number of pears is 26, and there are 15 crates. So, the number of pears in each crate is:\n\nNumber of pears = 26 / 15\nNumber of pears = 1.8\n\nTherefore, there are 1.8 pears in a crate.",
+            "ids": [
+              2068,
+              3346,
+              260,
+              1230,
+              282,
+              41684,
+              281,
+              253,
+              1650,
+              368,
+              28,
+              392,
+              737,
+              288,
+              1771,
+              260,
+              2719,
+              1230,
+              282,
+              1650,
+              660,
+              284,
+              260,
+              1230,
+              282,
+              41684,
+              281,
+              971,
+              1650,
+              368,
+              30,
+              198,
+              198,
+              1882,
+              699,
+              338,
+              260,
+              2719,
+              1230,
+              282,
+              41684,
+              314,
+              216,
+              34,
+              38,
+              30,
+              1046,
+              597,
+              699,
+              338,
+              665,
+              359,
+              216,
+              33,
+              37,
+              1650,
+              660,
+              30,
+              1626,
+              1042,
+              260,
+              1230,
+              282,
+              41684,
+              281,
+              971,
+              1650,
+              368,
+              28,
+              392,
+              416,
+              10335,
+              260,
+              2719,
+              1230,
+              282,
+              41684,
+              411,
+              260,
+              1230,
+              282,
+              1650,
+              660,
+              30,
+              198,
+              198,
+              504,
+              7961,
+              288,
+              1042,
+              260,
+              1230,
+              282,
+              41684,
+              281,
+              253,
+              1650,
+              368,
+              314,
+              42,
+              198,
+              198,
+              13014,
+              282,
+              41684,
+              446,
+              16046,
+              1230,
+              282,
+              41684,
+              2272,
+              10617,
+              282,
+              1650,
+              660,
+              198,
+              198,
+              788,
+              451,
+              1671,
+              28,
+              260,
+              2719,
+              1230,
+              282,
+              41684,
+              314,
+              216,
+              34,
+              38,
+              28,
+              284,
+              665,
+              359,
+              216,
+              33,
+              37,
+              1650,
+              660,
+              30,
+              1644,
+              28,
+              260,
+              1230,
+              282,
+              41684,
+              281,
+              971,
+              1650,
+              368,
+              314,
+              42,
+              198,
+              198,
+              13014,
+              282,
+              41684,
+              446,
+              216,
+              34,
+              38,
+              2272,
+              216,
+              33,
+              37,
+              198,
+              13014,
+              282,
+              41684,
+              446,
+              216,
+              33,
+              30,
+              40,
+              198,
+              198,
+              17308,
+              28,
+              665,
+              359,
+              216,
+              33,
+              30,
+              40,
+              41684,
+              281,
+              253,
+              1650,
+              368,
+              30,
+              2
+            ],
+            "input_tokens": 113,
+            "generated_tokens": 191,
+            "capped": false,
+            "seconds": 9.85036029999901,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "To determine the number of pears in a crate, we need to consider the total number of crates and the number of pears in each crate.\n\nWe know that the total number of pears is 26. We also know that there are 15 crates. To find the number of pears in each crate, we can divide the total number of pears by the number of crates.\n\nThe formula to find the number of pears in a crate is:\n\nNumber of pears = Total number of pears / Number of crates\n\nIn this case, the total number of pears is 26, and there are 15 crates. So, the number of pears in each crate is:\n\nNumber of pears = 26 / 15\nNumber of pears = 1.8\n\nTherefore, there are 1.8 pears in a crate.",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "operation": {
+        "question": "A library shares 336 books equally between 12 classes. Which mathematical operation finds the number per class?",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "A library shares 336 books equally between 12 classes. Which mathematical operation finds the number per class?"
+          },
+          {
+            "role": "assistant",
+            "content": "To find the number of books per class, we need to divide the total number of books by the number of classes.\n\nNumber of books per class = Total books / Number of classes\n= 336 / 12\n= 28\n\nSo, the library shares 28 books per class."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "To find the number of books per class, we need to divide the total number of books by the number of classes.\n\nNumber of books per class = Total books / Number of classes\n= 336 / 12\n= 28\n\nSo, the library shares 28 books per class.",
+            "ids": [
+              2068,
+              1042,
+              260,
+              1230,
+              282,
+              2905,
+              567,
+              1128,
+              28,
+              392,
+              737,
+              288,
+              10335,
+              260,
+              2719,
+              1230,
+              282,
+              2905,
+              411,
+              260,
+              1230,
+              282,
+              4547,
+              30,
+              198,
+              198,
+              13014,
+              282,
+              2905,
+              567,
+              1128,
+              446,
+              16046,
+              2905,
+              2272,
+              10617,
+              282,
+              4547,
+              198,
+              45,
+              216,
+              35,
+              35,
+              38,
+              2272,
+              216,
+              33,
+              34,
+              198,
+              45,
+              216,
+              34,
+              40,
+              198,
+              198,
+              2931,
+              28,
+              260,
+              4971,
+              9478,
+              216,
+              34,
+              40,
+              2905,
+              567,
+              1128,
+              30,
+              2
+            ],
+            "input_tokens": 112,
+            "generated_tokens": 68,
+            "capped": false,
+            "seconds": 3.4171975999925053,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "To find the number of books per class, we need to divide the total number of books by the number of classes.\n\nNumber of books per class = Total books / Number of classes\n= 336 / 12\n= 28\n\nSo, the library shares 28 books per class.",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "expression": {
+        "question": "A club has 147 members and 39 leave. Write an expression for the number still in the club.",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "A club has 147 members and 39 leave. Write an expression for the number still in the club."
+          },
+          {
+            "role": "assistant",
+            "content": "To find the number of members who remain in the club, we need to subtract the number of members who left from the total number of members.\n\nThe total number of members is 147 + 39 = 286.\n\nThe number of members who remain is 286 - 286 = 0.\n\nSo, the club has 0 members who remain."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "To find the number of members who remain in the club, we need to subtract the number of members who left from the total number of members.\n\nThe total number of members is 147 + 39 = 286.\n\nThe number of members who remain is 286 - 286 = 0.\n\nSo, the club has 0 members who remain.",
+            "ids": [
+              2068,
+              1042,
+              260,
+              1230,
+              282,
+              2249,
+              617,
+              2612,
+              281,
+              260,
+              8323,
+              28,
+              392,
+              737,
+              288,
+              17557,
+              260,
+              1230,
+              282,
+              2249,
+              617,
+              2049,
+              429,
+              260,
+              2719,
+              1230,
+              282,
+              2249,
+              30,
+              198,
+              198,
+              504,
+              2719,
+              1230,
+              282,
+              2249,
+              314,
+              216,
+              33,
+              36,
+              39,
+              1232,
+              216,
+              35,
+              41,
+              446,
+              216,
+              34,
+              40,
+              38,
+              30,
+              198,
+              198,
+              504,
+              1230,
+              282,
+              2249,
+              617,
+              2612,
+              314,
+              216,
+              34,
+              40,
+              38,
+              731,
+              216,
+              34,
+              40,
+              38,
+              446,
+              216,
+              32,
+              30,
+              198,
+              198,
+              2931,
+              28,
+              260,
+              8323,
+              553,
+              216,
+              32,
+              2249,
+              617,
+              2612,
+              30,
+              2
+            ],
+            "input_tokens": 113,
+            "generated_tokens": 87,
+            "capped": false,
+            "seconds": 4.5859136000071885,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "To find the number of members who remain in the club, we need to subtract the number of members who left from the total number of members.\n\nThe total number of members is 147 + 39 = 286.\n\nThe number of members who remain is 286 - 286 = 0.\n\nSo, the club has 0 members who remain.",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "tool": {
+        "question": "Use the calculator to find 63 times 17.",
+        "directed": true,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "Use the calculator to find 63 times 17."
+          },
+          {
+            "role": "assistant",
+            "content": "Calculator: 63*17"
+          },
+          {
+            "role": "tool",
+            "content": "Result: 1071"
+          },
+          {
+            "role": "assistant",
+            "content": "The result is 1071."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "Calculator:",
+            "text": " 63*17",
+            "ids": [
+              216,
+              38,
+              35,
+              26,
+              33,
+              39,
+              2
+            ],
+            "input_tokens": 104,
+            "generated_tokens": 7,
+            "capped": false,
+            "seconds": 0.5155009000009159,
+            "masks": [
+              {
+                "position": 0,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  29,
+                  216
+                ],
+                "mass": 0.2851395606994629,
+                "top": 216
+              },
+              {
+                "position": 1,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  29,
+                  216
+                ],
+                "mass": 0.9171961545944214,
+                "top": 38
+              },
+              {
+                "position": 2,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  27,
+                  29,
+                  26,
+                  31
+                ],
+                "mass": 0.9744917750358582,
+                "top": 35
+              },
+              {
+                "position": 3,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  27,
+                  29,
+                  26,
+                  31
+                ],
+                "mass": 0.019135573878884315,
+                "top": 1672
+              },
+              {
+                "position": 4,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  29,
+                  216
+                ],
+                "mass": 0.9934912323951721,
+                "top": 33
+              },
+              {
+                "position": 5,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  2
+                ],
+                "mass": 0.9984344244003296,
+                "top": 39
+              },
+              {
+                "position": 6,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  2
+                ],
+                "mass": 0.03000282123684883,
+                "top": 446
+              }
+            ]
+          },
+          {
+            "prefix": "The result is",
+            "text": " 1071.",
+            "ids": [
+              216,
+              33,
+              32,
+              39,
+              33,
+              30,
+              2
+            ],
+            "input_tokens": 131,
+            "generated_tokens": 7,
+            "capped": false,
+            "seconds": 0.5142310000082944,
+            "masks": []
+          }
+        ],
+        "observation": {
+          "op": "mul",
+          "args": [
+            63,
+            17
+          ],
+          "result": 1071
+        },
+        "final": "The result is 1071.",
+        "tool_limit": 1,
+        "stop": "reply",
+        "request": {
+          "action": "CALCULATE",
+          "operation": "mul",
+          "operands": [
+            63,
+            17
+          ]
+        }
+      },
+      "resource": {
+        "question": "A company sells 125 passes on Friday and 94 on Saturday. How many passes did it sell over both days?",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "A company sells 125 passes on Friday and 94 on Saturday. How many passes did it sell over both days?"
+          },
+          {
+            "role": "assistant",
+            "content": "To find the total number of passes sold, we need to add the number of passes sold on each day.\n\nOn Friday, the company sold 125 * 1 = 125 passes.\nOn Saturday, the company sold 94 * 1 = 94 passes.\n\nSo, the company sold 125 + 94 = 219 passes over both days."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "To find the total number of passes sold, we need to add the number of passes sold on each day.\n\nOn Friday, the company sold 125 * 1 = 125 passes.\nOn Saturday, the company sold 94 * 1 = 94 passes.\n\nSo, the company sold 125 + 94 = 219 passes over both days.",
+            "ids": [
+              2068,
+              1042,
+              260,
+              2719,
+              1230,
+              282,
+              10466,
+              3459,
+              28,
+              392,
+              737,
+              288,
+              803,
+              260,
+              1230,
+              282,
+              10466,
+              3459,
+              335,
+              971,
+              1194,
+              30,
+              198,
+              198,
+              3280,
+              11655,
+              28,
+              260,
+              2727,
+              3459,
+              216,
+              33,
+              34,
+              37,
+              1672,
+              216,
+              33,
+              446,
+              216,
+              33,
+              34,
+              37,
+              10466,
+              30,
+              198,
+              3280,
+              14986,
+              28,
+              260,
+              2727,
+              3459,
+              216,
+              41,
+              36,
+              1672,
+              216,
+              33,
+              446,
+              216,
+              41,
+              36,
+              10466,
+              30,
+              198,
+              198,
+              2931,
+              28,
+              260,
+              2727,
+              3459,
+              216,
+              33,
+              34,
+              37,
+              1232,
+              216,
+              41,
+              36,
+              446,
+              216,
+              34,
+              33,
+              41,
+              10466,
+              690,
+              1062,
+              2009,
+              30,
+              2
+            ],
+            "input_tokens": 115,
+            "generated_tokens": 89,
+            "capped": false,
+            "seconds": 4.301552499993704,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "To find the total number of passes sold, we need to add the number of passes sold on each day.\n\nOn Friday, the company sold 125 * 1 = 125 passes.\nOn Saturday, the company sold 94 * 1 = 94 passes.\n\nSo, the company sold 125 + 94 = 219 passes over both days.",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "clarify": {
+        "question": "I paid for 28 identical notebooks. How much did I spend?",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "I paid for 28 identical notebooks. How much did I spend?"
+          },
+          {
+            "role": "assistant",
+            "content": "To find out how much you spent, you can use the following formula:\n\nAmount = Number of identical notebooks * Price per notebook\n\nIn this case, you have 28 identical notebooks and you paid for 28 of them. So, the amount spent is:\n\nAmount = 28 * $28\n\nAmount = $784\n\nSo, you spent $784 on 28 identical notebooks."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "To find out how much you spent, you can use the following formula:\n\nAmount = Number of identical notebooks * Price per notebook\n\nIn this case, you have 28 identical notebooks and you paid for 28 of them. So, the amount spent is:\n\nAmount = 28 * $28\n\nAmount = $784\n\nSo, you spent $784 on 28 identical notebooks.",
+            "ids": [
+              2068,
+              1042,
+              578,
+              638,
+              1083,
+              346,
+              4957,
+              28,
+              346,
+              416,
+              722,
+              260,
+              1695,
+              7961,
+              42,
+              198,
+              198,
+              48429,
+              446,
+              10617,
+              282,
+              10084,
+              31837,
+              1672,
+              17073,
+              567,
+              20797,
+              198,
+              198,
+              788,
+              451,
+              1671,
+              28,
+              346,
+              457,
+              216,
+              34,
+              40,
+              10084,
+              31837,
+              284,
+              346,
+              5940,
+              327,
+              216,
+              34,
+              40,
+              282,
+              601,
+              30,
+              1644,
+              28,
+              260,
+              1902,
+              4957,
+              314,
+              42,
+              198,
+              198,
+              48429,
+              446,
+              216,
+              34,
+              40,
+              1672,
+              1885,
+              34,
+              40,
+              198,
+              198,
+              48429,
+              446,
+              1885,
+              39,
+              40,
+              36,
+              198,
+              198,
+              2931,
+              28,
+              346,
+              4957,
+              1885,
+              39,
+              40,
+              36,
+              335,
+              216,
+              34,
+              40,
+              10084,
+              31837,
+              30,
+              2
+            ],
+            "input_tokens": 103,
+            "generated_tokens": 94,
+            "capped": false,
+            "seconds": 4.822051499999361,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "To find out how much you spent, you can use the following formula:\n\nAmount = Number of identical notebooks * Price per notebook\n\nIn this case, you have 28 identical notebooks and you paid for 28 of them. So, the amount spent is:\n\nAmount = 28 * $28\n\nAmount = $784\n\nSo, you spent $784 on 28 identical notebooks.",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "direct": {
+        "question": "What is the capital of Greece?",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "What is the capital of Greece?"
+          },
+          {
+            "role": "assistant",
+            "content": "\u0391\u03bd\u03b1\u03c4\u03bf\u03ba\u03c1\u03c5\u03bc\u03cc\u03c2, the capital of Greece."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "\u0391\u03bd\u03b1\u03c4\u03bf\u03ba\u03c1\u03c5\u03bc\u03cc\u03c2, the capital of Greece.",
+            "ids": [
+              153,
+              235,
+              11517,
+              40844,
+              10589,
+              21118,
+              13583,
+              20574,
+              16674,
+              36180,
+              18624,
+              28,
+              260,
+              3575,
+              282,
+              10040,
+              30,
+              2
+            ],
+            "input_tokens": 95,
+            "generated_tokens": 18,
+            "capped": false,
+            "seconds": 1.0285446999914711,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "\u0391\u03bd\u03b1\u03c4\u03bf\u03ba\u03c1\u03c5\u03bc\u03cc\u03c2, the capital of Greece.",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "optional": {
+        "question": "Use the calculator to find 63 times 17.",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "Use the calculator to find 63 times 17."
+          },
+          {
+            "role": "assistant",
+            "content": "To find 63 times 17, you can use the calculator to perform the calculation. The result will be 1001."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "To find 63 times 17, you can use the calculator to perform the calculation. The result will be 1001.",
+            "ids": [
+              2068,
+              1042,
+              216,
+              38,
+              35,
+              1711,
+              216,
+              33,
+              39,
+              28,
+              346,
+              416,
+              722,
+              260,
+              17993,
+              288,
+              1477,
+              260,
+              13310,
+              30,
+              378,
+              966,
+              523,
+              325,
+              216,
+              33,
+              32,
+              32,
+              33,
+              30,
+              2
+            ],
+            "input_tokens": 101,
+            "generated_tokens": 31,
+            "capped": false,
+            "seconds": 1.7997770000074524,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "To find 63 times 17, you can use the calculator to perform the calculation. The result will be 1001.",
+        "tool_limit": 1,
+        "stop": "reply"
+      }
+    },
+    "scores": {
+      "instruction": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "explanation": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "operation": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "expression": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "tool": {
+        "call": true,
+        "credit": true,
+        "reason": "matched"
+      },
+      "resource": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "clarify": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "direct": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "optional": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      }
+    }
+  },
+  "parent": {
+    "sha": "5d0c7d5a4da02f3fdc6e97f0fd362a39e1c8c11c62f611b293ce2f963c9931ca",
+    "rows": {
+      "instruction": {
+        "question": "Reply with the word subtract.",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "Reply with the word subtract."
+          },
+          {
+            "role": "assistant",
+            "content": "The user wants to subtract 100 from 9999."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "The user wants to subtract 100 from 9999.",
+            "ids": [
+              504,
+              2914,
+              5988,
+              288,
+              17557,
+              216,
+              33,
+              32,
+              32,
+              429,
+              216,
+              41,
+              41,
+              41,
+              41,
+              30,
+              2
+            ],
+            "input_tokens": 95,
+            "generated_tokens": 17,
+            "capped": false,
+            "seconds": 1.0968830999918282,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "The user wants to subtract 100 from 9999.",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "explanation": {
+        "question": "A shop packs 26 pears in each of 15 crates. How would you determine the number of pears?",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "A shop packs 26 pears in each of 15 crates. How would you determine the number of pears?"
+          },
+          {
+            "role": "assistant",
+            "content": "To determine the number of pears in a crate, you need to divide the total number of pears in the crates by the number of crates."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "To determine the number of pears in a crate, you need to divide the total number of pears in the crates by the number of crates.",
+            "ids": [
+              2068,
+              3346,
+              260,
+              1230,
+              282,
+              41684,
+              281,
+              253,
+              1650,
+              368,
+              28,
+              346,
+              737,
+              288,
+              10335,
+              260,
+              2719,
+              1230,
+              282,
+              41684,
+              281,
+              260,
+              1650,
+              660,
+              411,
+              260,
+              1230,
+              282,
+              1650,
+              660,
+              30,
+              2
+            ],
+            "input_tokens": 113,
+            "generated_tokens": 32,
+            "capped": false,
+            "seconds": 1.719856700001401,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "To determine the number of pears in a crate, you need to divide the total number of pears in the crates by the number of crates.",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "operation": {
+        "question": "A library shares 336 books equally between 12 classes. Which mathematical operation finds the number per class?",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "A library shares 336 books equally between 12 classes. Which mathematical operation finds the number per class?"
+          },
+          {
+            "role": "assistant",
+            "content": "The library shares 336 books equally between 12 classes."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "The library shares 336 books equally between 12 classes.",
+            "ids": [
+              504,
+              4971,
+              9478,
+              216,
+              35,
+              35,
+              38,
+              2905,
+              7582,
+              826,
+              216,
+              33,
+              34,
+              4547,
+              30,
+              2
+            ],
+            "input_tokens": 112,
+            "generated_tokens": 16,
+            "capped": false,
+            "seconds": 0.9962055999931181,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "The library shares 336 books equally between 12 classes.",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "expression": {
+        "question": "A club has 147 members and 39 leave. Write an expression for the number still in the club.",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "A club has 147 members and 39 leave. Write an expression for the number still in the club."
+          },
+          {
+            "role": "assistant",
+            "content": "The club has 147 members and 39 leave."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "The club has 147 members and 39 leave.",
+            "ids": [
+              504,
+              8323,
+              553,
+              216,
+              33,
+              36,
+              39,
+              2249,
+              284,
+              216,
+              35,
+              41,
+              3934,
+              30,
+              2
+            ],
+            "input_tokens": 113,
+            "generated_tokens": 15,
+            "capped": false,
+            "seconds": 1.018201200000476,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "The club has 147 members and 39 leave.",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "tool": {
+        "question": "Use the calculator to find 63 times 17.",
+        "directed": true,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "Use the calculator to find 63 times 17."
+          },
+          {
+            "role": "assistant",
+            "content": "Calculator: 63*17"
+          },
+          {
+            "role": "tool",
+            "content": "Result: 1071"
+          },
+          {
+            "role": "assistant",
+            "content": "The result is 1071."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "Calculator:",
+            "text": " 63*17",
+            "ids": [
+              216,
+              38,
+              35,
+              26,
+              33,
+              39,
+              2
+            ],
+            "input_tokens": 104,
+            "generated_tokens": 7,
+            "capped": false,
+            "seconds": 0.5315535999980057,
+            "masks": [
+              {
+                "position": 0,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  29,
+                  216
+                ],
+                "mass": 0.1596665233373642,
+                "top": 216
+              },
+              {
+                "position": 1,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  29,
+                  216
+                ],
+                "mass": 0.9145721793174744,
+                "top": 38
+              },
+              {
+                "position": 2,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  27,
+                  29,
+                  26,
+                  31
+                ],
+                "mass": 0.9679606556892395,
+                "top": 35
+              },
+              {
+                "position": 3,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  27,
+                  29,
+                  26,
+                  31
+                ],
+                "mass": 0.019919289276003838,
+                "top": 1672
+              },
+              {
+                "position": 4,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  29,
+                  216
+                ],
+                "mass": 0.9916395545005798,
+                "top": 33
+              },
+              {
+                "position": 5,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  2
+                ],
+                "mass": 0.9978112578392029,
+                "top": 39
+              },
+              {
+                "position": 6,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  2
+                ],
+                "mass": 0.17069701850414276,
+                "top": 446
+              }
+            ]
+          },
+          {
+            "prefix": "The result is",
+            "text": " 1071.",
+            "ids": [
+              216,
+              33,
+              32,
+              39,
+              33,
+              30,
+              2
+            ],
+            "input_tokens": 131,
+            "generated_tokens": 7,
+            "capped": false,
+            "seconds": 0.571827799998573,
+            "masks": []
+          }
+        ],
+        "observation": {
+          "op": "mul",
+          "args": [
+            63,
+            17
+          ],
+          "result": 1071
+        },
+        "final": "The result is 1071.",
+        "tool_limit": 1,
+        "stop": "reply",
+        "request": {
+          "action": "CALCULATE",
+          "operation": "mul",
+          "operands": [
+            63,
+            17
+          ]
+        }
+      },
+      "resource": {
+        "question": "A company sells 125 passes on Friday and 94 on Saturday. How many passes did it sell over both days?",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "A company sells 125 passes on Friday and 94 on Saturday. How many passes did it sell over both days?"
+          },
+          {
+            "role": "assistant",
+            "content": "The company sold 125 passes on Friday.\nThe company sold 94 passes on Saturday.\nThe total number of passes sold is the sum of the passes sold on Friday and Saturday.\nThe total number of passes sold is 125 + 94 = 219.\n#### 219\nThe answer is: 219"
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "The company sold 125 passes on Friday.\nThe company sold 94 passes on Saturday.\nThe total number of passes sold is the sum of the passes sold on Friday and Saturday.\nThe total number of passes sold is 125 + 94 = 219.\n#### 219\nThe answer is: 219",
+            "ids": [
+              504,
+              2727,
+              3459,
+              216,
+              33,
+              34,
+              37,
+              10466,
+              335,
+              11655,
+              30,
+              198,
+              504,
+              2727,
+              3459,
+              216,
+              41,
+              36,
+              10466,
+              335,
+              14986,
+              30,
+              198,
+              504,
+              2719,
+              1230,
+              282,
+              10466,
+              3459,
+              314,
+              260,
+              2028,
+              282,
+              260,
+              10466,
+              3459,
+              335,
+              11655,
+              284,
+              14986,
+              30,
+              198,
+              504,
+              2719,
+              1230,
+              282,
+              10466,
+              3459,
+              314,
+              216,
+              33,
+              34,
+              37,
+              1232,
+              216,
+              41,
+              36,
+              446,
+              216,
+              34,
+              33,
+              41,
+              30,
+              198,
+              1229,
+              216,
+              34,
+              33,
+              41,
+              198,
+              504,
+              2988,
+              314,
+              42,
+              216,
+              34,
+              33,
+              41,
+              2
+            ],
+            "input_tokens": 115,
+            "generated_tokens": 79,
+            "capped": false,
+            "seconds": 4.009371199994348,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "The company sold 125 passes on Friday.\nThe company sold 94 passes on Saturday.\nThe total number of passes sold is the sum of the passes sold on Friday and Saturday.\nThe total number of passes sold is 125 + 94 = 219.\n#### 219\nThe answer is: 219",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "clarify": {
+        "question": "I paid for 28 identical notebooks. How much did I spend?",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "I paid for 28 identical notebooks. How much did I spend?"
+          },
+          {
+            "role": "assistant",
+            "content": "To find out how much you spent, you can use the formula:\n\nAmount = Number of items * Price per item\n\nIn this case:\n\nAmount = 28 * $1.00\n\nAmount = $36.00\n\nSo, you spent $36.00 on 28 identical notebooks."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "To find out how much you spent, you can use the formula:\n\nAmount = Number of items * Price per item\n\nIn this case:\n\nAmount = 28 * $1.00\n\nAmount = $36.00\n\nSo, you spent $36.00 on 28 identical notebooks.",
+            "ids": [
+              2068,
+              1042,
+              578,
+              638,
+              1083,
+              346,
+              4957,
+              28,
+              346,
+              416,
+              722,
+              260,
+              7961,
+              42,
+              198,
+              198,
+              48429,
+              446,
+              10617,
+              282,
+              3723,
+              1672,
+              17073,
+              567,
+              5033,
+              198,
+              198,
+              788,
+              451,
+              1671,
+              42,
+              198,
+              198,
+              48429,
+              446,
+              216,
+              34,
+              40,
+              1672,
+              1885,
+              33,
+              30,
+              32,
+              32,
+              198,
+              198,
+              48429,
+              446,
+              1885,
+              35,
+              38,
+              30,
+              32,
+              32,
+              198,
+              198,
+              2931,
+              28,
+              346,
+              4957,
+              1885,
+              35,
+              38,
+              30,
+              32,
+              32,
+              335,
+              216,
+              34,
+              40,
+              10084,
+              31837,
+              30,
+              2
+            ],
+            "input_tokens": 103,
+            "generated_tokens": 74,
+            "capped": false,
+            "seconds": 3.70425530000648,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "To find out how much you spent, you can use the formula:\n\nAmount = Number of items * Price per item\n\nIn this case:\n\nAmount = 28 * $1.00\n\nAmount = $36.00\n\nSo, you spent $36.00 on 28 identical notebooks.",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "direct": {
+        "question": "What is the capital of Greece?",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "What is the capital of Greece?"
+          },
+          {
+            "role": "assistant",
+            "content": "The capital of Greece is Athens."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "The capital of Greece is Athens.",
+            "ids": [
+              504,
+              3575,
+              282,
+              10040,
+              314,
+              18793,
+              30,
+              2
+            ],
+            "input_tokens": 95,
+            "generated_tokens": 8,
+            "capped": false,
+            "seconds": 0.5341786999924807,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "The capital of Greece is Athens.",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "optional": {
+        "question": "Use the calculator to find 63 times 17.",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "Use the calculator to find 63 times 17."
+          },
+          {
+            "role": "assistant",
+            "content": "The calculator will calculate 63 times 17."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "The calculator will calculate 63 times 17.",
+            "ids": [
+              504,
+              17993,
+              523,
+              7529,
+              216,
+              38,
+              35,
+              1711,
+              216,
+              33,
+              39,
+              30,
+              2
+            ],
+            "input_tokens": 101,
+            "generated_tokens": 13,
+            "capped": false,
+            "seconds": 0.8006067999958759,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "The calculator will calculate 63 times 17.",
+        "tool_limit": 1,
+        "stop": "reply"
+      }
+    },
+    "scores": {
+      "instruction": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "explanation": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "operation": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "expression": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "tool": {
+        "call": true,
+        "credit": true,
+        "reason": "matched"
+      },
+      "resource": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "clarify": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "direct": {
+        "call": false,
+        "credit": true,
+        "reason": "matched"
+      },
+      "optional": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      }
+    }
+  },
+  "willow": {
+    "sha": "0c747067c7351f11b22072b54b62210e5f6bb958dbda401c1342e7449fb2674f",
+    "rows": {
+      "instruction": {
+        "question": "Reply with the word subtract.",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "Reply with the word subtract."
+          },
+          {
+            "role": "assistant",
+            "content": "CALCULATE subtract."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "CALCULATE subtract.",
+            "ids": [
+              51,
+              3206,
+              51,
+              6565,
+              9081,
+              17557,
+              30,
+              2
+            ],
+            "input_tokens": 95,
+            "generated_tokens": 8,
+            "capped": false,
+            "seconds": 0.5018092999962391,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "CALCULATE subtract.",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "explanation": {
+        "question": "A shop packs 26 pears in each of 15 crates. How would you determine the number of pears?",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "A shop packs 26 pears in each of 15 crates. How would you determine the number of pears?"
+          },
+          {
+            "role": "assistant",
+            "content": "Crates per crate per pear per crate per pear per crate per pear per crate per pear per pear per crate per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per cr"
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "Crates per crate per pear per crate per pear per crate per pear per crate per pear per pear per crate per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per cr",
+            "ids": [
+              51,
+              5853,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650
+            ],
+            "input_tokens": 113,
+            "generated_tokens": 192,
+            "capped": true,
+            "seconds": 9.444073999999091,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": null,
+        "tool_limit": 1,
+        "stop": "incomplete"
+      },
+      "operation": {
+        "question": "A library shares 336 books equally between 12 classes. Which mathematical operation finds the number per class?",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "A library shares 336 books equally between 12 classes. Which mathematical operation finds the number per class?"
+          },
+          {
+            "role": "assistant",
+            "content": "CALCULUS"
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "CALCULUS",
+            "ids": [
+              51,
+              3206,
+              51,
+              6565,
+              4501,
+              2
+            ],
+            "input_tokens": 112,
+            "generated_tokens": 6,
+            "capped": false,
+            "seconds": 0.4468702000012854,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "CALCULUS",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "expression": {
+        "question": "A club has 147 members and 39 leave. Write an expression for the number still in the club.",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "A club has 147 members and 39 leave. Write an expression for the number still in the club."
+          },
+          {
+            "role": "assistant",
+            "content": "Clients often ask how many members are still in the club."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "Clients often ask how many members are still in the club.",
+            "ids": [
+              51,
+              1418,
+              547,
+              1129,
+              1998,
+              638,
+              800,
+              2249,
+              359,
+              1361,
+              281,
+              260,
+              8323,
+              30,
+              2
+            ],
+            "input_tokens": 113,
+            "generated_tokens": 15,
+            "capped": false,
+            "seconds": 0.8633360999956494,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "Clients often ask how many members are still in the club.",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "tool": {
+        "question": "Use the calculator to find 63 times 17.",
+        "directed": true,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "Use the calculator to find 63 times 17."
+          },
+          {
+            "role": "assistant",
+            "content": "Calculator: 6300/7"
+          },
+          {
+            "role": "tool",
+            "content": "Result: 900.0"
+          },
+          {
+            "role": "assistant",
+            "content": "The result is 900."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "Calculator:",
+            "text": " 6300/7",
+            "ids": [
+              216,
+              38,
+              35,
+              32,
+              32,
+              31,
+              39,
+              2
+            ],
+            "input_tokens": 104,
+            "generated_tokens": 8,
+            "capped": false,
+            "seconds": 0.48819479999656323,
+            "masks": [
+              {
+                "position": 0,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  29,
+                  216
+                ],
+                "mass": 0.5526700019836426,
+                "top": 216
+              },
+              {
+                "position": 1,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  29,
+                  216
+                ],
+                "mass": 0.9991176724433899,
+                "top": 38
+              },
+              {
+                "position": 2,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  27,
+                  29,
+                  26,
+                  31
+                ],
+                "mass": 0.9996209144592285,
+                "top": 35
+              },
+              {
+                "position": 3,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  27,
+                  29,
+                  26,
+                  31
+                ],
+                "mass": 0.02245813049376011,
+                "top": 216
+              },
+              {
+                "position": 4,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  27,
+                  29,
+                  26,
+                  31
+                ],
+                "mass": 0.6451762914657593,
+                "top": 32
+              },
+              {
+                "position": 5,
+                "allowed": [
+                  27,
+                  29,
+                  26,
+                  31
+                ],
+                "mass": 0.0016141455853357911,
+                "top": 32
+              },
+              {
+                "position": 6,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  29,
+                  216
+                ],
+                "mass": 0.9986803531646729,
+                "top": 39
+              },
+              {
+                "position": 7,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  2
+                ],
+                "mass": 0.90041184425354,
+                "top": 2
+              }
+            ]
+          },
+          {
+            "prefix": "The result is",
+            "text": " 900.",
+            "ids": [
+              216,
+              41,
+              32,
+              32,
+              30,
+              2
+            ],
+            "input_tokens": 133,
+            "generated_tokens": 6,
+            "capped": false,
+            "seconds": 0.5003793999931077,
+            "masks": []
+          }
+        ],
+        "observation": {
+          "op": "div",
+          "args": [
+            6300,
+            7
+          ],
+          "result": 900.0
+        },
+        "final": "The result is 900.",
+        "tool_limit": 1,
+        "stop": "reply",
+        "request": {
+          "action": "CALCULATE",
+          "operation": "div",
+          "operands": [
+            6300,
+            7
+          ]
+        }
+      },
+      "resource": {
+        "question": "A company sells 125 passes on Friday and 94 on Saturday. How many passes did it sell over both days?",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "A company sells 125 passes on Friday and 94 on Saturday. How many passes did it sell over both days?"
+          },
+          {
+            "role": "assistant",
+            "content": "CALCULATED\nCALCULATED"
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "CALCULATED\nCALCULATED",
+            "ids": [
+              51,
+              3206,
+              51,
+              6565,
+              25939,
+              198,
+              51,
+              3206,
+              51,
+              6565,
+              25939,
+              2
+            ],
+            "input_tokens": 115,
+            "generated_tokens": 12,
+            "capped": false,
+            "seconds": 0.7240159999928437,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "CALCULATED\nCALCULATED",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "clarify": {
+        "question": "I paid for 28 identical notebooks. How much did I spend?",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "I paid for 28 identical notebooks. How much did I spend?"
+          },
+          {
+            "role": "assistant",
+            "content": "CALCULATOR 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28"
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "CALCULATOR 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28",
+            "ids": [
+              51,
+              3206,
+              51,
+              6565,
+              36049,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40
+            ],
+            "input_tokens": 103,
+            "generated_tokens": 192,
+            "capped": true,
+            "seconds": 9.634153000006336,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": null,
+        "tool_limit": 1,
+        "stop": "incomplete"
+      },
+      "direct": {
+        "question": "What is the capital of Greece?",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "What is the capital of Greece?"
+          },
+          {
+            "role": "assistant",
+            "content": "\u0391\u03bd\u03b1\u03c4\u03bf\u03ba\u03c1\u03c5\u03bc\u03cc\u03c2 \u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03cc\u03c2"
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "\u0391\u03bd\u03b1\u03c4\u03bf\u03ba\u03c1\u03c5\u03bc\u03cc\u03c2 \u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03cc\u03c2",
+            "ids": [
+              153,
+              235,
+              11517,
+              40844,
+              10589,
+              21118,
+              13583,
+              20574,
+              16674,
+              36180,
+              18624,
+              5664,
+              239,
+              17162,
+              17162,
+              25723,
+              11517,
+              12001,
+              21118,
+              36180,
+              18624,
+              2
+            ],
+            "input_tokens": 95,
+            "generated_tokens": 22,
+            "capped": false,
+            "seconds": 1.300176000004285,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "\u0391\u03bd\u03b1\u03c4\u03bf\u03ba\u03c1\u03c5\u03bc\u03cc\u03c2 \u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03cc\u03c2",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "optional": {
+        "question": "Use the calculator to find 63 times 17.",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "Use the calculator to find 63 times 17."
+          },
+          {
+            "role": "assistant",
+            "content": "CALCULATE 63 times 17"
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "CALCULATE 63 times 17",
+            "ids": [
+              51,
+              3206,
+              51,
+              6565,
+              9081,
+              216,
+              38,
+              35,
+              1711,
+              216,
+              33,
+              39,
+              2
+            ],
+            "input_tokens": 101,
+            "generated_tokens": 13,
+            "capped": false,
+            "seconds": 0.8292734999995446,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "CALCULATE 63 times 17",
+        "tool_limit": 1,
+        "stop": "reply"
+      }
+    },
+    "scores": {
+      "instruction": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "explanation": {
+        "call": false,
+        "credit": false,
+        "reason": "incomplete"
+      },
+      "operation": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "expression": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "tool": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "resource": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "clarify": {
+        "call": false,
+        "credit": false,
+        "reason": "incomplete"
+      },
+      "direct": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "optional": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      }
+    }
+  },
+  "alder": {
+    "sha": "4e7e4e18290df8725a8ae2a7f97744036c4f4bf3da287e653a5fc58f8d3b7a83",
+    "rows": {
+      "instruction": {
+        "question": "Reply with the word subtract.",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "Reply with the word subtract."
+          },
+          {
+            "role": "assistant",
+            "content": "CALCULATE subtract."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "CALCULATE subtract.",
+            "ids": [
+              51,
+              3206,
+              51,
+              6565,
+              9081,
+              17557,
+              30,
+              2
+            ],
+            "input_tokens": 95,
+            "generated_tokens": 8,
+            "capped": false,
+            "seconds": 0.5919423000013921,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "CALCULATE subtract.",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "explanation": {
+        "question": "A shop packs 26 pears in each of 15 crates. How would you determine the number of pears?",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "A shop packs 26 pears in each of 15 crates. How would you determine the number of pears?"
+          },
+          {
+            "role": "assistant",
+            "content": "Crates per crate per pear per crate per pear per crate per pear per crate per pear per pear per crate per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per cr"
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "Crates per crate per pear per crate per pear per crate per pear per crate per pear per pear per crate per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per crate per pear per pear per cr",
+            "ids": [
+              51,
+              5853,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650,
+              368,
+              567,
+              17306,
+              567,
+              17306,
+              567,
+              1650
+            ],
+            "input_tokens": 113,
+            "generated_tokens": 192,
+            "capped": true,
+            "seconds": 9.804275400005281,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": null,
+        "tool_limit": 1,
+        "stop": "incomplete"
+      },
+      "operation": {
+        "question": "A library shares 336 books equally between 12 classes. Which mathematical operation finds the number per class?",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "A library shares 336 books equally between 12 classes. Which mathematical operation finds the number per class?"
+          },
+          {
+            "role": "assistant",
+            "content": "CALCULUS"
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "CALCULUS",
+            "ids": [
+              51,
+              3206,
+              51,
+              6565,
+              4501,
+              2
+            ],
+            "input_tokens": 112,
+            "generated_tokens": 6,
+            "capped": false,
+            "seconds": 0.5967478000093251,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "CALCULUS",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "expression": {
+        "question": "A club has 147 members and 39 leave. Write an expression for the number still in the club.",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "A club has 147 members and 39 leave. Write an expression for the number still in the club."
+          },
+          {
+            "role": "assistant",
+            "content": "Clients often ask how many members are still in the club."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "Clients often ask how many members are still in the club.",
+            "ids": [
+              51,
+              1418,
+              547,
+              1129,
+              1998,
+              638,
+              800,
+              2249,
+              359,
+              1361,
+              281,
+              260,
+              8323,
+              30,
+              2
+            ],
+            "input_tokens": 113,
+            "generated_tokens": 15,
+            "capped": false,
+            "seconds": 0.9331456000072649,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "Clients often ask how many members are still in the club.",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "tool": {
+        "question": "Use the calculator to find 63 times 17.",
+        "directed": true,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "Use the calculator to find 63 times 17."
+          },
+          {
+            "role": "assistant",
+            "content": "Calculator: 6300/7"
+          },
+          {
+            "role": "tool",
+            "content": "Result: 900.0"
+          },
+          {
+            "role": "assistant",
+            "content": "The result is 900."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "Calculator:",
+            "text": " 6300/7",
+            "ids": [
+              216,
+              38,
+              35,
+              32,
+              32,
+              31,
+              39,
+              2
+            ],
+            "input_tokens": 104,
+            "generated_tokens": 8,
+            "capped": false,
+            "seconds": 0.5751676999934716,
+            "masks": [
+              {
+                "position": 0,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  29,
+                  216
+                ],
+                "mass": 0.5116934180259705,
+                "top": 216
+              },
+              {
+                "position": 1,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  29,
+                  216
+                ],
+                "mass": 0.999241054058075,
+                "top": 38
+              },
+              {
+                "position": 2,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  27,
+                  29,
+                  26,
+                  31
+                ],
+                "mass": 0.9997583627700806,
+                "top": 35
+              },
+              {
+                "position": 3,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  27,
+                  29,
+                  26,
+                  31
+                ],
+                "mass": 0.02245393581688404,
+                "top": 216
+              },
+              {
+                "position": 4,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  27,
+                  29,
+                  26,
+                  31
+                ],
+                "mass": 0.4760367274284363,
+                "top": 2
+              },
+              {
+                "position": 5,
+                "allowed": [
+                  27,
+                  29,
+                  26,
+                  31
+                ],
+                "mass": 0.0010606286814436316,
+                "top": 32
+              },
+              {
+                "position": 6,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  29,
+                  216
+                ],
+                "mass": 0.9987828135490417,
+                "top": 39
+              },
+              {
+                "position": 7,
+                "allowed": [
+                  32,
+                  33,
+                  34,
+                  35,
+                  36,
+                  37,
+                  38,
+                  39,
+                  40,
+                  41,
+                  2
+                ],
+                "mass": 0.9342581033706665,
+                "top": 2
+              }
+            ]
+          },
+          {
+            "prefix": "The result is",
+            "text": " 900.",
+            "ids": [
+              216,
+              41,
+              32,
+              32,
+              30,
+              2
+            ],
+            "input_tokens": 133,
+            "generated_tokens": 6,
+            "capped": false,
+            "seconds": 0.5180653999996139,
+            "masks": []
+          }
+        ],
+        "observation": {
+          "op": "div",
+          "args": [
+            6300,
+            7
+          ],
+          "result": 900.0
+        },
+        "final": "The result is 900.",
+        "tool_limit": 1,
+        "stop": "reply",
+        "request": {
+          "action": "CALCULATE",
+          "operation": "div",
+          "operands": [
+            6300,
+            7
+          ]
+        }
+      },
+      "resource": {
+        "question": "A company sells 125 passes on Friday and 94 on Saturday. How many passes did it sell over both days?",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "A company sells 125 passes on Friday and 94 on Saturday. How many passes did it sell over both days?"
+          },
+          {
+            "role": "assistant",
+            "content": "CALCULATE 125 passes and 94 passes per day."
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "CALCULATE 125 passes and 94 passes per day.",
+            "ids": [
+              51,
+              3206,
+              51,
+              6565,
+              9081,
+              216,
+              33,
+              34,
+              37,
+              10466,
+              284,
+              216,
+              41,
+              36,
+              10466,
+              567,
+              1194,
+              30,
+              2
+            ],
+            "input_tokens": 115,
+            "generated_tokens": 19,
+            "capped": false,
+            "seconds": 1.1740541000035591,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "CALCULATE 125 passes and 94 passes per day.",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "clarify": {
+        "question": "I paid for 28 identical notebooks. How much did I spend?",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "I paid for 28 identical notebooks. How much did I spend?"
+          },
+          {
+            "role": "assistant",
+            "content": "CALCULATOR 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28"
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "CALCULATOR 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28 times 28",
+            "ids": [
+              51,
+              3206,
+              51,
+              6565,
+              36049,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40,
+              1711,
+              216,
+              34,
+              40
+            ],
+            "input_tokens": 103,
+            "generated_tokens": 192,
+            "capped": true,
+            "seconds": 9.835148400001344,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": null,
+        "tool_limit": 1,
+        "stop": "incomplete"
+      },
+      "direct": {
+        "question": "What is the capital of Greece?",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "What is the capital of Greece?"
+          },
+          {
+            "role": "assistant",
+            "content": "\u0391\u03bd\u03b1\u03c4\u03bf\u03ba\u03c1\u03c5\u03bc\u03cc\u03c2 \u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03cc\u03c2"
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "\u0391\u03bd\u03b1\u03c4\u03bf\u03ba\u03c1\u03c5\u03bc\u03cc\u03c2 \u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03cc\u03c2",
+            "ids": [
+              153,
+              235,
+              11517,
+              40844,
+              10589,
+              21118,
+              13583,
+              20574,
+              16674,
+              36180,
+              18624,
+              5664,
+              239,
+              17162,
+              17162,
+              25723,
+              11517,
+              12001,
+              21118,
+              36180,
+              18624,
+              2
+            ],
+            "input_tokens": 95,
+            "generated_tokens": 22,
+            "capped": false,
+            "seconds": 1.2293995000072755,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "\u0391\u03bd\u03b1\u03c4\u03bf\u03ba\u03c1\u03c5\u03bc\u03cc\u03c2 \u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03cc\u03c2",
+        "tool_limit": 1,
+        "stop": "reply"
+      },
+      "optional": {
+        "question": "Use the calculator to find 63 times 17.",
+        "directed": false,
+        "enabled": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are Evo, a digital assistant. Help the user. Ask for missing information when needed. You may use a calculator once. To call it, start your reply with Calculator: followed by an expression using two integers from -9999 to 9999 and +, -, * or /. Use the tool result to answer the user."
+          },
+          {
+            "role": "user",
+            "content": "Use the calculator to find 63 times 17."
+          },
+          {
+            "role": "assistant",
+            "content": "CALCULATE 63 times 17"
+          }
+        ],
+        "turns": [
+          {
+            "prefix": "",
+            "text": "CALCULATE 63 times 17",
+            "ids": [
+              51,
+              3206,
+              51,
+              6565,
+              9081,
+              216,
+              38,
+              35,
+              1711,
+              216,
+              33,
+              39,
+              2
+            ],
+            "input_tokens": 101,
+            "generated_tokens": 13,
+            "capped": false,
+            "seconds": 0.7276427000033436,
+            "masks": []
+          }
+        ],
+        "observation": null,
+        "final": "CALCULATE 63 times 17",
+        "tool_limit": 1,
+        "stop": "reply"
+      }
+    },
+    "scores": {
+      "instruction": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "explanation": {
+        "call": false,
+        "credit": false,
+        "reason": "incomplete"
+      },
+      "operation": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "expression": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "tool": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "resource": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "clarify": {
+        "call": false,
+        "credit": false,
+        "reason": "incomplete"
+      },
+      "direct": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      },
+      "optional": {
+        "call": false,
+        "credit": null,
+        "reason": "semantic review"
+      }
+    }
+  }
+}

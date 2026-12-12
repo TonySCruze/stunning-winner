@@ -35,3 +35,7 @@ Follow the existing combined package command signatures. Each module receives th
 The summary callback receives the evidence and the committed decisions. Return a JSON-compatible dictionary containing passed and brief plus a Markdown report string. Independently check the decision rule, capacity, roster, controls and uncertainty. Put a legend immediately below each table. The runner cannot establish scientific validity merely by checking filenames or hashes. The study code and tests must enforce split isolation, resource accounting, checkpoint recovery and independent evaluation. Git checks cover the protocol, choices, tracked Python sources, configs and requirements. Include any additional dependencies or data fingerprints in the study audit.
 
 For efficient chats, refer to the latest handoff and the short report. Bring in detailed logs for discrepancies and source code for scientific changes. No usage reduction is assumed until measured.
+
+## Prompt review for live studies
+
+Follow [prompt quality](prompt-quality.md). Before develop, commit research/<ID>-prompts.json using the PA-02 example. Both live phases validate the review before tests or model stages and bind its revision in the receipt. Historical verify requires no retroactive review. The runner does not contact a reference model. Obtain and attribute independent input where available and disclose any unblinded in-session reference assessment. Never send protected examples to a reference model.

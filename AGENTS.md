@@ -24,3 +24,4 @@ Current handoff is [MC-01](research/MC-01-report.md). Willow and Alder passed na
 Current handoff is [MC-02](research/MC-02-report.md). Inference-only comparison closed. Preserve all checkpoints. Further studies require new registration.
 Current handoff is [MC-03](research/MC-03-report.md). Independent probes and composition complete. MC-04 is a proposal only.
 Current handoff is [PA-01 prompt pipeline audit](research/PA-01-report.md) following [MC-04](research/MC-04-report.md). Preserve frozen results. Check role boundaries, unrestricted outputs, caps, order and allowed mass before interpreting constrained choices.
+Current handoff is [PA-02](research/PA-02-report.md). Follow [prompt review](research/prompt-quality.md) before each new study. Natural task mode is the default. Preserve historical interfaces, distinguish operator-supplied prefixes and model outputs, and review unresolved prose separately.

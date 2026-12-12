@@ -123,3 +123,18 @@ Current handoff is [MC-01](research/MC-01-report.md). Willow and Alder passed na
 [MC-02 report](research/MC-02-report.md). With Pydantic 2.12.5 installed, run python -m organism_gallery serve --port 8765. Select Independent task, then choose A for original output, B for schema validation with one retry, C for joint constrained decoding or D for staged generation. Inspect the turns for the actual generated text. D assembles the typed request from separate generations. The calculator toggle controls execution independently of interface selection.
 See [MC-03 isolated cognitive skills and composition](research/MC-03-report.md). Run python -m autoresearch verify MC-03 with the original runs/MC-03 files for archive comparison.
 See [MC-04 operation encodings](research/MC-04-report.md) and [PA-01 prompt audit](research/PA-01-report.md). Recheck the archives with python -m autoresearch verify MC-04 and python -m autoresearch verify PA-01 in the original checkout.
+
+## Natural messages and calculator use
+
+New conversations include the selected individual's name and actual tool permissions. A conversation is text only. For a separate question, open Independent task in the gallery. Natural request lets the model choose whether to invoke the calculator. Calculator exercise explicitly supplies the tool choice. The expression still comes from the model. Read the recorded execution status and expression before trusting a claimed answer. The model can give a wrong expression, claim tool use without a call or misreport a result.
+
+~~~powershell
+python -m organism_gallery serve --port 8765
+python -m organism_gallery task willow "How many wheels are on 18 tricycles?"
+python -m organism_gallery task willow "What color is the sky on a clear day?" --calculator off
+python -m organism_gallery task willow "Use the calculator for 37 times 24." --calculator directed --snapshot inherited
+python -m organism_gallery history willow
+~~~
+
+The server runs until stopped. Use a second terminal for CLI examples. Tasks create interaction records and do not train the checkpoint. [Prompt quality and review requirements](research/prompt-quality.md) explain the supplied prefixes, native chat roles, validation and experimental limits.
+See [PA-02 results and live prompt version](research/PA-02-report.md). Verify with python -m autoresearch verify PA-02.

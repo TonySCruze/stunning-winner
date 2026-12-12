@@ -2,6 +2,7 @@
 import re
 from time import monotonic
 from interface02.actions import Calculate
+from organism_gallery.messages import check_content, conversation_context
 from resourcechoice.runtime import observe
 
 MARKER = "Calculator:"
@@ -11,20 +12,14 @@ EXPR = re.compile(rf"({NUMBER})\s*([+*/-])\s*({NUMBER})")
 LIMIT = 192
 
 
-def check_content(text):
-    if not isinstance(text,str) or not text.strip() or len(text)>12000:
-        raise ValueError("Provide a bounded nonempty message")
-    if "<|" in text or "|>" in text:
-        raise ValueError("Chat control delimiters are reserved")
-
-
-def context(name,enabled):
+def context(name,enabled,*,live=False):
     check_content(name)
     identity = f"You are {name}, a digital assistant. Help the user. Ask for missing information when needed."
     if not enabled:
-        return identity+" No external tools are available."
+        return conversation_context(name)
+    bounds='of at most four digits each' if live else 'from -9999 to 9999'
     return identity+(" You may use a calculator once. To call it, start your reply with Calculator: "
-                     "followed by an expression using two integers from -9999 to 9999 and +, -, * or /. "
+                     f"followed by an expression using two integers {bounds} and +, -, * or /. "
                      "Use the tool result to answer the user.")
 
 
@@ -38,11 +33,11 @@ def request(text):
     return Calculate(action="CALCULATE",operation=SYMBOLS[symbol],operands=(int(a),int(b)))
 
 
-def interact(generate,question,name,enabled=True,directed=False):
+def interact(generate,question,name,enabled=True,directed=False,*,live=False):
     check_content(question)
     if directed and not enabled:
         raise ValueError("Directed calculation requires an enabled calculator")
-    messages=[dict(role="system",content=context(name,enabled)),dict(role="user",content=question)]
+    messages=[dict(role="system",content=context(name,enabled,live=live)),dict(role="user",content=question)]
     state=dict(question=question,directed=directed,enabled=enabled,messages=messages,turns=[],observation=None,
                final=None,tool_limit=1,stop="invalid")
     for step in range(2):

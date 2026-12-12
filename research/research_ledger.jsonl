@@ -35,3 +35,4 @@
 {"id":"MC-03","status":"archived","passed":false,"report":"MC-03-report.md","evidence":"MC-03.json","decision":"Always add on isolated operations. No visible-result numeric matches or combined completions. No training."}
 {"id":"MC-04","status":"archived","passed":false,"report":"MC-04-report.md","evidence":"MC-04.json","decision":"Code fixation and order effects. No useful name encoding. Recovered missing import after inference."}
 {"id":"PA-01","status":"archived","passed":false,"report":"PA-01-report.md","evidence":"PA-01.json","decision":"Large token boundary effects and truncation. Plain prompting alone missed prospective thresholds. Extensions separate."}
+{"id":"PA-02","status":"archived","passed":true,"report":"PA-02-report.md","evidence":"PA-02.json","decision":"One paired exercise, 2/4 directed successes and zero independent calls. Semantic results separate. No fit."}

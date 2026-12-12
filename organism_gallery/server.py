@@ -41,7 +41,8 @@ class Application:
                     self.backend.validate(path)
                     name=self.gallery.metadata(key).read()["name"]
                     result=interact(generator(self.backend),data["text"],name,
-                                    data.get("enabled") is True,arm=="directed")
+                                    data.get("enabled") is True,arm=="directed",live=True)
+                    result["prompt_version"]="natural-2"
                 elif arm == 'A':
                     result = run(generate, data['text'], data.get('enabled') is True)
                 elif arm in ('B','C','D'):
