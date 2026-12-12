@@ -59,6 +59,8 @@ def preflight(study, phase):
     receipt = study.folder / "development.json"
     if phase == "verify":
         return dict(**stamp, choices=committed(study.choices), archive=committed(study.archive))
+    from .prompt_review import gate
+    stamp["prompt_review"]=gate(study,read,committed)
     if study.archive.exists():
         raise ValueError("Results already exist. Preserve them and use a new study ID.")
     if phase == "develop":

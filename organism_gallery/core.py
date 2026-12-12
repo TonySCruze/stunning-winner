@@ -90,7 +90,13 @@ class Gallery:
             # A continuing conversation always stays on the checkpoint it started with.
             path=Store(self.path(key)).checkpoint(s["checkpoint"])
             messages=s["messages"]+[dict(role="user",content=text)]
-            answer=backend.respond(path,messages)
+            from naturalio.runtime import context, check_content
+            check_content(text)
+            if not record.manifest.exists():
+                s["system"]=context(self.metadata(key).read()["name"],False)
+            # Existing sessions continue with their original template.
+            history=([dict(role="system",content=s["system"])] if "system" in s else [])+messages
+            answer=backend.respond(path,history,max_new_tokens=192 if "system" in s else 128)
             s["messages"]=messages+[dict(role="assistant",content=answer["text"])]
             s["turns"].append(dict(at=now(),**answer));record.write(s)
             return dict(session=session,checkpoint=s["checkpoint"],**answer)

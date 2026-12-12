@@ -93,3 +93,6 @@ STUDIES["MC-04"] = Study("MC-04", "encoding04", Path("runs/MC-04"), encoding_sum
 
 from promptaudit.score import summary as prompt_summary
 STUDIES["PA-01"] = Study("PA-01", "promptaudit", Path("runs/PA-01"), prompt_summary, True)
+
+from naturalio.score import summary as natural_interface_summary
+STUDIES["PA-02"] = Study("PA-02","naturalio",Path("runs/PA-02"),natural_interface_summary)

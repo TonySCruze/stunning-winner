@@ -35,8 +35,14 @@ class Application:
                 path, sha = self.gallery.checkpoint(key, data.get('snapshot'))
                 def generate(prompt):
                     return self.backend.respond(path, [dict(role='user', content=prompt)], 24)
-                arm = data.get('arm','A')
-                if arm == 'A':
+                arm = data.get('arm','natural')
+                if arm in ("natural","directed"):
+                    from naturalio.runtime import interact, generator
+                    self.backend.validate(path)
+                    name=self.gallery.metadata(key).read()["name"]
+                    result=interact(generator(self.backend),data["text"],name,
+                                    data.get("enabled") is True,arm=="directed")
+                elif arm == 'A':
                     result = run(generate, data['text'], data.get('enabled') is True)
                 elif arm in ('B','C','D'):
                     from interface02.actions import interact

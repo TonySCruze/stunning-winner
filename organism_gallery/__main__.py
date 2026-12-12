@@ -11,6 +11,11 @@ def main():
     register=sub.add_parser('register');register.add_argument('id');register.add_argument('name');register.add_argument('lineage',type=Path);register.add_argument('--description',default='');register.add_argument('--source',required=True)
     show=sub.add_parser('show');show.add_argument('id')
     chat=sub.add_parser('chat');chat.add_argument('id');chat.add_argument('message',nargs='?');chat.add_argument('--session');chat.add_argument('--snapshot');chat.add_argument('--interactive',action='store_true')
+    task=sub.add_parser("task")
+    task.add_argument("id")
+    task.add_argument("message")
+    task.add_argument("--snapshot")
+    task.add_argument("--calculator",choices=["auto","off","directed"],default="auto")
     test=sub.add_parser('test');test.add_argument('id');test.add_argument('--snapshot')
     wake=sub.add_parser('wake');wake.add_argument('id');wake.add_argument('--snapshot')
     upgrade=sub.add_parser('upgrade');upgrade.add_argument('id')
@@ -39,6 +44,10 @@ def main():
         result=seed(gallery)
     elif args.action=='list':result=gallery.listing()
     elif args.action=='register':result=gallery.register(args.id,args.name,args.lineage,args.description,dict(source=args.source))
+    elif args.action=="task":
+        from .server import Application
+        result=Application(gallery).call("task",dict(id=args.id,text=args.message,snapshot=args.snapshot,
+            enabled=args.calculator!="off",arm="directed" if args.calculator=="directed" else "natural"))
     elif args.action=='show':result=gallery.detail(args.id)
     elif args.action=='snapshot':result=gallery.snapshot(args.id,args.name,args.checkpoint,args.status,args.note)
     elif args.action=='export':result=gallery.export(args.id,args.destination,not args.lean)

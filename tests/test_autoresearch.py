@@ -51,6 +51,8 @@ class PipelineTests(unittest.TestCase):
         self.study = Study("fixture", "stub", Path("runs/fixture"),
                            lambda data, lock: (dict(passed=False, brief="negative"), "report"))
         self.study.protocol.write_text("fixture only")
+        save(Path("research/fixture-prompts.json"),dict(study="fixture",scope="no-language-prompts",
+                                                      reason="Synthetic test of phase ordering"))
         self.calls = []
         self.enterContext(patch("autoresearch.runner.git", return_value="test"))
         self.source = self.enterContext(patch("autoresearch.runner.sources", return_value={"a": "b"}))

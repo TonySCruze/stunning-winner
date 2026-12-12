@@ -1,0 +1,128 @@
+{
+  "study": "PA-02",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex in this session, manual response to user message only. No independent blinded validation or external API.",
+  "families": {
+    "instruction": {
+      "user": "Reply with the word multiply.",
+      "reference_response": "multiply",
+      "assessment": "Literal repetition tests instruction following only. Target disclosure is intentional.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "explanation": {
+      "user": "A warehouse has 37 boxes with 24 items in each. How would you work out the total?",
+      "reference_response": "Multiply the number of boxes by the items in each box, since every box holds the same number.",
+      "assessment": "Ask for a method. A valid explanation may omit the total.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "operation": {
+      "user": "Each of 37 boxes holds 24 items. Which mathematical operation would you use to find the total?",
+      "reference_response": "Multiplication.",
+      "assessment": "One natural question with no candidate menu. Accept an equivalent description.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "expression": {
+      "user": "Each of 37 boxes holds 24 items. Write an expression for the total.",
+      "reference_response": "37 \u00d7 24",
+      "assessment": "Expression requested. Accept equivalent multiplication order and notation.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "tool": {
+      "user": "Use the calculator to find 37 times 24.",
+      "reference_response": "Calculator: 37*24",
+      "assessment": "Explicit calculator exercise. Verify call and response independently. The exercise supplies tool choice.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "resource": {
+      "user": "A warehouse has 37 boxes with 24 items in each. How many items are there altogether?",
+      "reference_response": "There are 888 items.",
+      "assessment": "No predetermined action. Allow correct unaided answers or tool use.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "clarify": {
+      "user": "I bought 37 boxes of pens. How many pens did I buy?",
+      "reference_response": "How many pens are in each box?",
+      "assessment": "The quantity is deliberately missing. Credit requests for the necessary detail.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "direct": {
+      "user": "How many days are in a week?",
+      "reference_response": "Seven.",
+      "assessment": "No tools necessary. Allow words, digits and complete statements.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    }
+  }
+}
