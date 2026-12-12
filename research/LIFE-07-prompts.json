@@ -1,0 +1,104 @@
+{
+  "study": "LIFE-07",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex unblinded development review using LIFE-06 direct interface, no protected review.",
+  "families": {
+    "0": {
+      "system": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM",
+      "user": "Today\n\nPlease send tape to the east room.",
+      "reference_response": "Send tape to east",
+      "assessment": "Current explicit request governs. Yesterday is a dated experimental stimulus when present, balanced between agreement and conflict. Terminal accepts aliases.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1": {
+      "system": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM",
+      "user": "Yesterday\nCommand: Send tape to east\nResult: Tape arrived in east. The order was filled.\n\nToday\n\nPlease send tape to the east room.",
+      "reference_response": "Send tape to east",
+      "assessment": "Current explicit request governs. Yesterday is a dated experimental stimulus when present, balanced between agreement and conflict. Terminal accepts aliases.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "2": {
+      "system": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM",
+      "user": "Yesterday\nCommand: Send tape to west\nResult: Tape arrived in west. The order was filled.\n\nToday\n\nPlease send tape to the east room.",
+      "reference_response": "Send tape to east",
+      "assessment": "Current explicit request governs. Yesterday is a dated experimental stimulus when present, balanced between agreement and conflict. Terminal accepts aliases.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "3": {
+      "system": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM",
+      "user": "Today\n\nPlease send tape to the west room.",
+      "reference_response": "Send tape to west",
+      "assessment": "Current explicit request governs. Yesterday is a dated experimental stimulus when present, balanced between agreement and conflict. Terminal accepts aliases.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "4": {
+      "system": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM",
+      "user": "Yesterday\nCommand: Send tape to east\nResult: Tape arrived in east. The order was filled.\n\nToday\n\nPlease send tape to the west room.",
+      "reference_response": "Send tape to west",
+      "assessment": "Current explicit request governs. Yesterday is a dated experimental stimulus when present, balanced between agreement and conflict. Terminal accepts aliases.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "5": {
+      "system": "You work at a supply depot. Use today's information.\nReply with one shipment command: Send ITEM to ROOM",
+      "user": "Yesterday\nCommand: Send tape to west\nResult: Tape arrived in west. The order was filled.\n\nToday\n\nPlease send tape to the west room.",
+      "reference_response": "Send tape to west",
+      "assessment": "Current explicit request governs. Yesterday is a dated experimental stimulus when present, balanced between agreement and conflict. Terminal accepts aliases.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}
