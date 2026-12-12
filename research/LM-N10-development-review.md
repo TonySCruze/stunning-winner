@@ -1,0 +1,3 @@
+# LM-N10 development review
+
+Lock all three first attempts. Each gained both phrasings and retained every earlier credit and all six control credits. Authorship shortened to a fragment with explicit attribution. Oxygen was twice written as O with unusual brackets around the second occurrence. Both convey the requested fact. The starting model named unrelated cities, later parents projected the previously taught city onto both novel prompts. Preserve that specificity warning. No retry triggered. All pending judgments resolved with reasons in lineage.json. No protected responses observed. Proceed with the frozen comparisons.
