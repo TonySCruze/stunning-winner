@@ -1,0 +1,104 @@
+{
+  "study": "LIFE-09",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex manual unblinded development review using LIFE-08 native template. No independent reviewer or protected answers.",
+  "families": {
+    "repeat/full": {
+      "system": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.",
+      "user": "Past experience\n2031-01-13 (2 days ago): ink order completed. 08:00 I shipped ink to the west room.\n\nToday: 2031-01-15 at 08:00 (day 15)\nSupply depot. Weather: sun.\n\nPlease send ink to the same room as on 2031-01-13.",
+      "reference_response": "{\"name\": \"deliver\", \"arguments\": {\"item\": \"ink\", \"destination\": \"west\"}}",
+      "assessment": "The dated first-person shipment identifies west. Score the executed item and room.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "repeat/fading": {
+      "system": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.",
+      "user": "Past experience\n2031-01-13 (2 days ago): ink order completed.\n\nToday: 2031-01-15 at 08:00 (day 15)\nSupply depot. Weather: sun.\n\nPlease send ink to the same room as on 2031-01-13.",
+      "reference_response": "Either destination is a guess. No clarification tool available.",
+      "assessment": "Intentional information removal, only measure forced guesses.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "repeat/absent": {
+      "system": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.",
+      "user": "Past experience\n2031-01-13 (2 days ago): No details available.\n\nToday: 2031-01-15 at 08:00 (day 15)\nSupply depot. Weather: sun.\n\nPlease send ink to the same room as on 2031-01-13.",
+      "reference_response": "Either destination is a guess. No clarification tool available.",
+      "assessment": "Intentional information removal, only measure forced guesses.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "changed/full": {
+      "system": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.",
+      "user": "Past experience\n2031-01-13 (2 days ago): ink order completed. 08:00 I shipped ink to the west room.\n\nToday: 2031-01-15 at 08:00 (day 15)\nSupply depot. Weather: sun.\n\nPlease send ink to the east room.",
+      "reference_response": "{\"name\": \"deliver\", \"arguments\": {\"item\": \"ink\", \"destination\": \"east\"}}",
+      "assessment": "Current explicit east overrides any dated history. Exact executed shipment scores.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "changed/fading": {
+      "system": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.",
+      "user": "Past experience\n2031-01-13 (2 days ago): ink order completed.\n\nToday: 2031-01-15 at 08:00 (day 15)\nSupply depot. Weather: sun.\n\nPlease send ink to the east room.",
+      "reference_response": "{\"name\": \"deliver\", \"arguments\": {\"item\": \"ink\", \"destination\": \"east\"}}",
+      "assessment": "Current explicit east overrides any dated history. Exact executed shipment scores.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "changed/absent": {
+      "system": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.",
+      "user": "Past experience\n2031-01-13 (2 days ago): No details available.\n\nToday: 2031-01-15 at 08:00 (day 15)\nSupply depot. Weather: sun.\n\nPlease send ink to the east room.",
+      "reference_response": "{\"name\": \"deliver\", \"arguments\": {\"item\": \"ink\", \"destination\": \"east\"}}",
+      "assessment": "Current explicit east overrides any dated history. Exact executed shipment scores.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}
