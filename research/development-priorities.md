@@ -68,3 +68,11 @@ The owner identified that known scoring gaps can misattribute evaluator failures
 ## LM-N10: natural responses and meaningful preservation
 
 Follow the [owner correction and immediate plan](immediate-testing-goal.md). No one-word restrictions in factual training or evaluation. Preserve LM-N09 unchanged; its strict control floor missed semantic damage. Establish meaningful baseline control competence, validate paraphrase/contradiction scoring, and check multiple development wordings before promotion. Unresolved meanings require recorded review. Compare trained and unchanged weights with identical retrieved history and unaided prompts. [LM-N10 completed](LM-N10-report.md) with three accepted lessons and no measured factual losses. Unchanged weights with notes matched all six final city answers. Broader preservation and specificity on unfamiliar inputs remain open.
+
+## Owner decision: rehearsal is part of learning
+
+The owner considers rehearsal a critical part of EvoMind learning. Revisiting verified earlier experience during subsequent training is an accepted learning mechanism, not a handicap or a reason to discount progress. Learning without rehearsal is not required for a successful developmental result. Apply this decision to future protocols, acceptance criteria and summaries.
+
+Judge progress by useful new acquisition, retained earlier abilities, unrelated behavior and acceptable resource costs at fixed neural capacity. Record rehearsal selection, frequency, exposure, compute and external storage so the method and its scaling are visible. Keep protected evaluation examples out of rehearsal. Unaided evaluation means no retrieval or teacher information during inference; it does not mean the model was trained without rehearsal.
+
+LM-N10 is a successful bounded example: three successive lessons learned with rehearsal at fixed neural capacity, with no measured factual losses on its protected probes. Preserve its response-quality and unfamiliar-input limitations. A no-rehearsal comparison is optional when it answers a specific causal or efficiency question, not a prerequisite for progress or promotion. Do not claim rehearsal's isolated contribution without that comparison. This decision does not change archived protocols or scores.

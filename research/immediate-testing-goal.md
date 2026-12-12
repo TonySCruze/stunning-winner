@@ -72,3 +72,7 @@ The active lineage intake, cycle and native backend now reject common one-word/o
 ## LM-N10 completed
 
 [LM-N10](LM-N10-report.md) passed on three calendar lessons. All six final unaided answers and all three protected controls were correct. Retrieval alone matched city accuracy. Keep the limited task range, shorter explanations and projection of the last taught city onto new festivals in view. No follow-on run has started.
+
+## Standing rehearsal guidance
+
+The owner accepts rehearsal as a critical part of learning. Continuing learning with rehearsal counts as progress; no-rehearsal learning is not an acceptance requirement. Unaided testing removes inference-time notes, not earlier training exposure. Track rehearsal costs and preserve protected-data isolation. See [the standing development decision](development-priorities.md#owner-decision-rehearsal-is-part-of-learning).
