@@ -153,3 +153,5 @@ See [LIFE-02 recovery results](research/LIFE-02-report.md) and the [side-by-side
 [LIFE-04 probability audit](research/LIFE-04-report.md) and [interactive prompt explorer](research/LIFE-04-explorer.html).
 
 [LIFE-05 structured dispatch prompts](research/LIFE-05-report.md)
+
+[LIFE-06 checkpoint comparison](research/LIFE-06-report.md) and [paired responses](research/LIFE-06-viewer.html)
