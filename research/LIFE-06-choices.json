@@ -1,0 +1,272 @@
+{
+  "stock": {
+    "layer": "05e2bfb7ec08dd65d97c82bc1ffaceef5b4dbb4be33aeb497f40f37863746b58",
+    "fixed": "1b0d4bbf0da2967e66d720a754a0f5e112fc7255e641c84dc580d968d8ab0860",
+    "signature": "a62d5c683a9e124594ce91693391a1a3ab7b3553aeaa2288b42d62b55ad4fc25",
+    "scores": {
+      "lookup": {
+        "done": 2,
+        "pairs": 1,
+        "east": 1,
+        "west": 1,
+        "items": 0
+      },
+      "direct": {
+        "done": 0,
+        "pairs": 0,
+        "east": 0,
+        "west": 0,
+        "items": 0
+      },
+      "combined": {
+        "done": 0,
+        "pairs": 0,
+        "east": 0,
+        "west": 0,
+        "items": 0
+      }
+    },
+    "digest": "511752245cb9f4e68c7efac81ec70b897167c806c6255f7501bb2e374ec3577a",
+    "parent": "original"
+  },
+  "willow-rc": {
+    "layer": "bd4d62f7a4d19c351d6e0a859f51f62db2ce2859e708a83d265b50fe32d19f89",
+    "fixed": "1b0d4bbf0da2967e66d720a754a0f5e112fc7255e641c84dc580d968d8ab0860",
+    "signature": "a62d5c683a9e124594ce91693391a1a3ab7b3553aeaa2288b42d62b55ad4fc25",
+    "scores": {
+      "lookup": {
+        "done": 2,
+        "pairs": 1,
+        "east": 1,
+        "west": 1,
+        "items": 0
+      },
+      "direct": {
+        "done": 0,
+        "pairs": 0,
+        "east": 0,
+        "west": 0,
+        "items": 0
+      },
+      "combined": {
+        "done": 0,
+        "pairs": 0,
+        "east": 0,
+        "west": 0,
+        "items": 0
+      }
+    },
+    "digest": "8416ebbe30d045b016576084366f0aee2142e1a292130151177806fad56ba99f",
+    "parent": "de07ee3be4e919eb5cf6680c96a46f1da9e424aaf7d47188f67771d3f70f0e6a"
+  },
+  "willow-life1": {
+    "layer": "c66edbbd13691456de1f06cc07b069bb93e7df80e30c17e05626ed9ab58be0cd",
+    "fixed": "1b0d4bbf0da2967e66d720a754a0f5e112fc7255e641c84dc580d968d8ab0860",
+    "signature": "a62d5c683a9e124594ce91693391a1a3ab7b3553aeaa2288b42d62b55ad4fc25",
+    "scores": {
+      "lookup": {
+        "done": 1,
+        "pairs": 0,
+        "east": 2,
+        "west": 0,
+        "items": 0
+      },
+      "direct": {
+        "done": 1,
+        "pairs": 0,
+        "east": 2,
+        "west": 0,
+        "items": 2
+      },
+      "combined": {
+        "done": 1,
+        "pairs": 0,
+        "east": 2,
+        "west": 0,
+        "items": 2
+      }
+    },
+    "digest": "a5049ab9621a392517d5b9324bf9f22ce0dceee109b6b9a7cc54dd27aa91bbaf",
+    "parent": "0c0d7aef6c50f70b6a44aa152fa559d5a9be5652f6e9e729bf54a55d22e6051e"
+  },
+  "willow-life2": {
+    "layer": "1d2686021e00a7650029572feafee2e619fde65cdf3a2663844e06520f008e80",
+    "fixed": "1b0d4bbf0da2967e66d720a754a0f5e112fc7255e641c84dc580d968d8ab0860",
+    "signature": "a62d5c683a9e124594ce91693391a1a3ab7b3553aeaa2288b42d62b55ad4fc25",
+    "scores": {
+      "lookup": {
+        "done": 1,
+        "pairs": 0,
+        "east": 0,
+        "west": 2,
+        "items": 0
+      },
+      "direct": {
+        "done": 2,
+        "pairs": 1,
+        "east": 1,
+        "west": 1,
+        "items": 2
+      },
+      "combined": {
+        "done": 1,
+        "pairs": 0,
+        "east": 0,
+        "west": 2,
+        "items": 2
+      }
+    },
+    "digest": "3bb3e3bfa02188beafe879002f4f44258f7330d7886a26e0eaf0e859100cd9eb",
+    "parent": "837dfef826cecf78cf04050a0fadef99feb020db34d18d9c6a73c2d7f7fb3ba0"
+  },
+  "willow-day28": {
+    "layer": "c8c0489e4436000f5f01b690a2f6f669b8d5555c5b18e4041065f7ed9fcc389a",
+    "fixed": "1b0d4bbf0da2967e66d720a754a0f5e112fc7255e641c84dc580d968d8ab0860",
+    "signature": "a62d5c683a9e124594ce91693391a1a3ab7b3553aeaa2288b42d62b55ad4fc25",
+    "scores": {
+      "lookup": {
+        "done": 1,
+        "pairs": 0,
+        "east": 0,
+        "west": 2,
+        "items": 0
+      },
+      "direct": {
+        "done": 2,
+        "pairs": 1,
+        "east": 1,
+        "west": 1,
+        "items": 2
+      },
+      "combined": {
+        "done": 1,
+        "pairs": 0,
+        "east": 0,
+        "west": 2,
+        "items": 2
+      }
+    },
+    "digest": "0c2f4c91f533a08826b226aa3cae7c7d3cddddff4d17bb966dda343331c7f20c",
+    "parent": "b33acef2508bc290c9df7b78609183682fbd8e336fc8baac640b301f98a9de7c"
+  },
+  "alder-rc": {
+    "layer": "efcbf226e0b5195a38845ed2c2903d3d0ab3dbd5b539a694ae1e93839b7c99f7",
+    "fixed": "1b0d4bbf0da2967e66d720a754a0f5e112fc7255e641c84dc580d968d8ab0860",
+    "signature": "a62d5c683a9e124594ce91693391a1a3ab7b3553aeaa2288b42d62b55ad4fc25",
+    "scores": {
+      "lookup": {
+        "done": 0,
+        "pairs": 0,
+        "east": 0,
+        "west": 0,
+        "items": 0
+      },
+      "direct": {
+        "done": 0,
+        "pairs": 0,
+        "east": 0,
+        "west": 0,
+        "items": 0
+      },
+      "combined": {
+        "done": 0,
+        "pairs": 0,
+        "east": 0,
+        "west": 0,
+        "items": 0
+      }
+    },
+    "digest": "ae98e9a83836ef944212a469b3c486e5d422f0c6d50fd0b10509990c7012ab1f",
+    "parent": "822e0764701a6b8cebfd4da868a604350d9b9206b6827c85c6db5e00651b31ce"
+  },
+  "alder-life1": {
+    "layer": "8b7c0949fb7930631ff4f4deaf40b6cc2c9c2cbc5d7a54b05a6e67a026f50872",
+    "fixed": "1b0d4bbf0da2967e66d720a754a0f5e112fc7255e641c84dc580d968d8ab0860",
+    "signature": "a62d5c683a9e124594ce91693391a1a3ab7b3553aeaa2288b42d62b55ad4fc25",
+    "scores": {
+      "lookup": {
+        "done": 1,
+        "pairs": 0,
+        "east": 2,
+        "west": 0,
+        "items": 0
+      },
+      "direct": {
+        "done": 1,
+        "pairs": 0,
+        "east": 2,
+        "west": 0,
+        "items": 2
+      },
+      "combined": {
+        "done": 1,
+        "pairs": 0,
+        "east": 2,
+        "west": 0,
+        "items": 2
+      }
+    },
+    "digest": "383ea9e46e95cc3fe376dd6c75fc9bfec2166fad29a21a7496ae20eda2961cdc",
+    "parent": "db2fff7bbfd118edb499151b4dfb39c99ba5d2113465e98fcc7b9065989c2639"
+  },
+  "alder-life2": {
+    "layer": "a07b4a1a290a58c03f8f669612a1f26b17c46efa10c7711b7279694841a7fc51",
+    "fixed": "1b0d4bbf0da2967e66d720a754a0f5e112fc7255e641c84dc580d968d8ab0860",
+    "signature": "a62d5c683a9e124594ce91693391a1a3ab7b3553aeaa2288b42d62b55ad4fc25",
+    "scores": {
+      "lookup": {
+        "done": 2,
+        "pairs": 1,
+        "east": 1,
+        "west": 1,
+        "items": 0
+      },
+      "direct": {
+        "done": 2,
+        "pairs": 1,
+        "east": 1,
+        "west": 1,
+        "items": 2
+      },
+      "combined": {
+        "done": 1,
+        "pairs": 0,
+        "east": 0,
+        "west": 2,
+        "items": 2
+      }
+    },
+    "digest": "69b5ce547fee3a4b05f09238e2b78279c3e665a394259a1da76b9131eb347960",
+    "parent": "74417323db6fee0120bd999126e2f29648e475ed4970b4b373541e1abb5e14f5"
+  },
+  "alder-day28": {
+    "layer": "904c56fab234c374ecd032a1a9aabe51e55e02c1c69aaafb9efc9df1eb679249",
+    "fixed": "1b0d4bbf0da2967e66d720a754a0f5e112fc7255e641c84dc580d968d8ab0860",
+    "signature": "a62d5c683a9e124594ce91693391a1a3ab7b3553aeaa2288b42d62b55ad4fc25",
+    "scores": {
+      "lookup": {
+        "done": 2,
+        "pairs": 1,
+        "east": 1,
+        "west": 1,
+        "items": 0
+      },
+      "direct": {
+        "done": 2,
+        "pairs": 1,
+        "east": 1,
+        "west": 1,
+        "items": 2
+      },
+      "combined": {
+        "done": 1,
+        "pairs": 0,
+        "east": 0,
+        "west": 2,
+        "items": 2
+      }
+    },
+    "digest": "0bb18cf749a2efeb4d43e24f00dabdf2c6540a3dd1bfe3d1c0a236b6576a0514",
+    "parent": "64f5850aab19f5333584d50fbfd2b3c53cf8e41572e12bc61ee35449a01ad7f8"
+  }
+}
