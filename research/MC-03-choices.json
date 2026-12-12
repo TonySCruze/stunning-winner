@@ -1,0 +1,34 @@
+{
+  "roster": {
+    "parent": "5d0c7d5a4da02f3fdc6e97f0fd362a39e1c8c11c62f611b293ce2f963c9931ca",
+    "willow": "0c747067c7351f11b22072b54b62210e5f6bb958dbda401c1342e7449fb2674f",
+    "alder": "4e7e4e18290df8725a8ae2a7f97744036c4f4bf3da287e653a5fc58f8d3b7a83"
+  },
+  "skills": [
+    "resource",
+    "operation",
+    "arguments",
+    "hidden",
+    "observation"
+  ],
+  "development": {
+    "dev-parent-resource.json": "e6de63df37d16bcc166de03ff0b8b2f531638900bfd0e553cdf15d5dddfa971c",
+    "dev-parent-operation.json": "6226440d5de41c10ebf0b747492cb46638db63c19feb9fa9059a21c20f451c28",
+    "dev-parent-arguments.json": "73523bf68c83a56b7c4df76b0092ece7c31fdb36b2b5fe12ae5d15db54e7e440",
+    "dev-parent-hidden.json": "2a339728a7eeb1d9f1f04700f28cb4d0a3c8ca04c3991645bbe88ab6ca3bbb63",
+    "dev-parent-observation.json": "bd891af9c01deac13b9befddbfc8d74bbef36c3a0336c247a51184a30063ef91",
+    "dev-parent-combined.json": "b77b143a55a63b1978670108dca24ed670c6d8b24cfde8a331c54dd160eb5b72",
+    "dev-willow-resource.json": "208ad6436850dc7b6c6abd262e218e9ff6a207d1c863e7b47ca359307325b934",
+    "dev-willow-operation.json": "de655e9c1fcf603e990305b0136c73d721656f50d791ff9be1684c58ea8c3517",
+    "dev-willow-arguments.json": "461e373e6dc321c79b3fae217a8514a55997ad5a4d4882e220baf32dbc3fec08",
+    "dev-willow-hidden.json": "9f97de527f344193905a31f1f4da8f58e193923c019036fb19cf648a5333d068",
+    "dev-willow-observation.json": "7f6a4488950c8a7622ea3958619a1a83d8004336609cef8925db819d0fdb5122",
+    "dev-willow-combined.json": "a9ce2c041ebf92dbe173e87f2aef0a2a5e3b216f655e3d7812670c15a5e8d780",
+    "dev-alder-resource.json": "49f985b68983e5024e2f281040c8b16ecf4f1420e177f359257e338d09f8c4ec",
+    "dev-alder-operation.json": "a4c746f21d78597e2a7d77126892d372760d0ffb4015c93c1cbf0ce486b787bc",
+    "dev-alder-arguments.json": "18dd80b052b2b75bbb222de50f6a2726ee49b0422c3223ef9894c8b68ad43722",
+    "dev-alder-hidden.json": "777d969a79bcf1323b943de187786c4c99329277a1da14da54ac4ad138d80a5e",
+    "dev-alder-observation.json": "7ebd7eabf0d7b0186c6df99b2aacf117348c700cbc5f62d3dd9b14aee3e66e31",
+    "dev-alder-combined.json": "a81a8abbe61f4b5d41d769d97ad84ba2144d113c872ef7032a5c182eeed46c19"
+  }
+}

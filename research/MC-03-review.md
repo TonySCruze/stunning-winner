@@ -1,0 +1,3 @@
+# MC-03 pre-test review
+
+129 tests passed. All eighteen checkpoint-by-condition development files completed. Slowest generation about 0.95 seconds. Parent always chose CALCULATE and all three chose add on the isolated multiplication problem. Willow copied both factors in reverse order, acceptable for multiplication. Both descendants replied 11 tickets with and without the result. All chose addition on the combined subtraction prompt. Keep all conditions and checkpoints despite poor performance. No tuning or extra training. Frozen arithmetic diagnostic and combined sets have distinct prompts. Choices bind trace digests. Proceed to independent probes first, then combined evaluation.
