@@ -1,0 +1,38 @@
+{
+  "parent": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+  "checkpoint": "5e831ff59eca178d83d0d2d12653dc2839b4342cc59ff85f67b1317b5eb6502c",
+  "selected": "candidate-1",
+  "accepted": false,
+  "roster": [
+    {
+      "name": "candidate-0",
+      "checkpoint": "9d13054ed40e6c38373172bc673c4a478e17706c97fb14f5b187c88aa2c7ed76",
+      "decision": {
+        "accepted": false,
+        "gains": [
+          "D0"
+        ],
+        "losses": [
+          "D1"
+        ],
+        "regressions": []
+      }
+    },
+    {
+      "name": "candidate-1",
+      "checkpoint": "5e831ff59eca178d83d0d2d12653dc2839b4342cc59ff85f67b1317b5eb6502c",
+      "decision": {
+        "accepted": false,
+        "gains": [
+          "D0",
+          "D2"
+        ],
+        "losses": [
+          "D1"
+        ],
+        "regressions": []
+      }
+    }
+  ],
+  "guidance": "Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details."
+}
