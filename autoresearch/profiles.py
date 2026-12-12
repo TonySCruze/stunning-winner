@@ -134,4 +134,4 @@ STUDIES["LIFE-08"] = Study("LIFE-08","life08",Path("runs/LIFE-08"),episodic_summ
 from life09.score import summary as aging_summary
 STUDIES["LIFE-09"] = Study("LIFE-09","life09",Path("runs/LIFE-09"),aging_summary,True)
 from life10.score import summary as seeking_summary
-STUDIES["LIFE-10"] = Study("LIFE-10","life10",Path("runs/LIFE-10"),seeking_summary)
+STUDIES["LIFE-10"] = Study("LIFE-10","life10",Path("runs/LIFE-10"),seeking_summary,True)
