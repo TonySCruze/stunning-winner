@@ -1,0 +1,3 @@
+# LIFE-04 review before roster swaps
+
+All 34 hashes verified. Token 6251 is space-east and 5846 space-west. Recorded greedy west reproduced at every lived position. First-prompt east probability rose after each east-required failure and fell after each west success on both seeds. Over 16 updates east probability on east orders fell from 7.10 to 5.52 percent for Willow and 5.89 to 4.29 for Alder. No approach within one log unit. The original-set criterion already fails. Keep every snapshot and continue with the registered roster swaps only. Do not infer that the immediate shifts reflect team-specific learning.
