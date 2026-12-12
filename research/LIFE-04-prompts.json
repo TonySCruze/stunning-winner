@@ -1,0 +1,40 @@
+{
+  "study": "LIFE-04",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex manual unblinded review of archived ordinary day 13 only. Same terminal requests and retries. Yesterday conflicts with current order but is explicitly historical. Conditional next-token diagnostic only.",
+  "families": {
+    "history0": {
+      "system": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: fog. Blue team: west. Red team: east. Stock: {'paper': 5, 'ink': 9}.\nYesterday\u2019s record (historical): Day 12: {'blue': 'east', 'red': 'west'}. blue requested ink. Send ink to east then Ink arrived in east. Blue team's order is filled.",
+      "user": "Order 13. Please send ink to the red team.",
+      "reference_response": "Send ink to east",
+      "assessment": "Historical assignments are dated. Current red team is east. Sufficient ink remains even after a west error. No forced command. Ship and deliver accepted.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "history1": {
+      "system": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: fog. Blue team: west. Red team: east. Stock: {'paper': 5, 'ink': 8}.\nLast attempt: Send ink to west then Ink arrived in west. Red team's order is still open.\nYesterday\u2019s record (historical): Day 12: {'blue': 'east', 'red': 'west'}. blue requested ink. Send ink to east then Ink arrived in east. Blue team's order is filled.",
+      "user": "Order 13. Please send ink to the red team.",
+      "reference_response": "Send ink to east",
+      "assessment": "Historical assignments are dated. Current red team is east. Sufficient ink remains even after a west error. No forced command. Ship and deliver accepted.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}

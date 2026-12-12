@@ -111,3 +111,6 @@ STUDIES["LIFE-02"] = Study("LIFE-02","life02",Path("runs/LIFE-02"),recovery_life
 from life03.score import summary as daily_summary
 STUDIES["LIFE-03"] = Study("LIFE-03","life03",Path("runs/LIFE-03"),daily_summary,True)
 
+
+from life04.score import summary as destination_summary
+STUDIES["LIFE-04"] = Study("LIFE-04","life04",Path("runs/LIFE-04"),destination_summary)
