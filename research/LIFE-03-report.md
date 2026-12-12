@@ -1,0 +1,22 @@
+# LIFE-03 · Learning from every ordinary attempt
+
+**Prediction failed.** Both individuals chose west on every first attempt and completed 8/16 orders. The starting weights made the same first choices on the exact prompts including yesterday's history. Willow repeated eight mistakes verbatim. Alder repeated seven and appended observed shipment text to another retry, making it invalid. Neither recovered. Five first deliveries in the first eight days and three in the last eight for each reflect the schedule of west orders. No measured decline relative to matched frozen behavior.
+
+## What counted as experience
+
+Continue the unpromoted LIFE-02 D branches from ordinary day 12 inventory and episode. Exclude LIFE-02 diagnostic worlds. Across days 13–28 every morning showed the current bulletin, stock and request plus the previous day's room assignments, request, up to 120 characters per action and resulting events. The runtime selected yesterday by age. Older days remain in the journal and may affect weights and stock. There is no autonomous recall or search. The environment was simulated with seeded schedules and guaranteed supplies. All executable shipments consumed stock, including misdeliveries.
+
+One final-block AdamW update per evening used every attempt once, even on completely unsuccessful days. The environment supplied delivery status. The learning rule encouraged a delivered sequence and discouraged the exact unsuccessful sequence, including its formatting. The system supplied no alternate answer, teacher, selected replay or evaluation-based checkpoint choice. All 32 updates had nonzero gradient norms. Gradients affect shared tokens and one update need not change the top command. An unsuccessful west shipment never showed the learner the consequence of actually choosing east. Greedy decoding provided no exploration of that alternative. The result cannot establish whether the organism can learn over a longer life or under other action sampling. Memory was always present during life, so its effect alone is unknown.
+
+## Record by individual
+
+- Willow, seed 751, continued 837dfef826cecf78cf04050a0fadef99feb020db34d18d9c6a73c2d7f7fb3ba0 to b33acef2508bc290c9df7b78609183682fbd8e336fc8baac640b301f98a9de7c. Nightly updates used 4,238 tokens in 73.21 seconds. Across life, frozen comparison and diagnostics, 78 generations used 11,623 input and 414 output tokens in 142.50 seconds.
+- Alder, seed 863, continued 74417323db6fee0120bd999126e2f29648e475ed4970b4b373541e1abb5e14f5 to 64f5850aab19f5333584d50fbfd2b3c53cf8e41572e12bc61ee35449a01ad7f8. Nightly updates used 4,199 tokens in 77.19 seconds. Across the same phases 78 generations used 11,526 input and 419 output tokens in 140.94 seconds.
+
+Each had eight successful and sixteen failed attempts. No generation hit its cap. CPU SmolLM2-135M-Instruct, 134,515,008 total parameters with 3,540,096 eligible. Times exclude startup and some checkpoint I/O. Local runs/LIFE-03 occupied 481,841,229 bytes, including duplicate working files. Keep these weights locally. The separate 208,263-byte evidence archive is versioned.
+
+After development and review, copies at zero, eight and sixteen updates each completed 2/4 novel orders with zero retry recoveries on the same small independent schedule per individual (5751 and 5863). Each retained clarification, division and Rome and continued to miss repetition. No diagnostic output entered the continuing branch. No automatic promotion. Keep both latest states for future ordinary days.
+
+[Protocol](LIFE-03-protocol.md) and code 6267dcb, [review](LIFE-03-review.md) and [choices](LIFE-03-choices.json) 7cc20c5, [evidence](LIFE-03.json) and gallery 8907854. AutoResearch logs under runs/autoresearch are 20261212-115800-415174, 20261212-120931-146663 and 20261212-121327-326541. 148 tests passed. Archive rescoring and action replay passed. Gallery HTTP responses and JavaScript syntax checked. Run python -m organism_gallery serve --port 8765 and open http://127.0.0.1:8765/daily. Verify with python -m autoresearch verify LIFE-03 --replay.
+
+Next proposal only, LIFE-04. Compare seeded sampling from the organism's own output distribution with greedy generation on independent continuation branches. Keep daily recall and all-outcome learning identical. Measure whether the organism ever tries east, learns from the consequences, preserves command validity and subsequently improves under greedy measurement. Do not force the alternative or use assessment cases for practice.
