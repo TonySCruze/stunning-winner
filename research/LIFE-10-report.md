@@ -1,0 +1,25 @@
+# LIFE-10 | Asking and acting on the answer
+
+**The selective information seeking prediction failed.** Willow and Alder each filled 3 of 8 ordinary orders on days 45–52. Neither chose recall. Each asked six times, all in repeated sequences of three with the answer visible. On day 46 Willow asked about a previous shipment and received “The east room.” It repeated the question twice. On day 49 both asked despite an explicit west instruction. Each made 13 shipments, all east. On day 47 both first shipped ink, saw the order remained open and corrected the item to paper. The extra shipments consumed real simulated stock. On days 48, 50 and 52 neither corrected the room.
+
+The earlier [LIFE-09](LIFE-09-report.md) 8/8 results used explicit requests and two tools. This study changed the requests, history display, tool choices and turn budget simultaneously. It cannot isolate a loss of learned ability. Even the day 45 unrestricted benchmarks gave the correct item and room in prose, while Alder's constrained call asked the customer.
+
+## Isolated comparison
+
+All three models received the same twelve paper orders, one east and one west target for each of six situations. The untouched model filled 0/12 and checked stock on all 36 turns. Willow filled 6/12 and Alder 7/12. All three matched zero of twelve exact predicted action paths. Both developed copies filled both direct orders on their second call after shipping ink to the correct room. On changed orders Willow asked repeatedly on both, Alder only on west and corrected ink to paper on east. Neither followed an answer with a shipment.
+
+On the eight orders lacking a stated room per copy, both first shipped ink east, then paper east. Each filled only the four east targets. No lookup, question or difference between recent, faded, unspecified and unanswerable cases occurred. When customers could not answer the copies never actually contacted them. Identical messages shared decisions, including the initial missing and unknown requests. Cases are paired behavioral checks, not independent estimates. Earlier [price clarification](LIFE-03-report.md) involved a different interface. This comparison does not determine whether the model can formulate questions in conversation or whether it internally recognizes uncertainty.
+
+## Environment and learning
+
+The runtime constrained JSON syntax and provided four actions. Recall uses the date in the request and only surviving personal memory. It has no archive access and cannot refresh an event. Ask sends a fixed question. Scripts supply replies. The prompt lists surviving dates and renders prior calls and observations in one user message. No free-form search, generated question or stop action was available. Automated tests verified retrieval and fading. No model demonstrated retrieval in these runs. For day 44 references the customer environment retains the verified east shipment independently of personal memory. Yesterday requests became unspecified when there was no shipment, on day 50 for both and day 46 for Alder.
+
+Seeds 1409 and 1423. Each individual trained on all 19 calls over eight nightly steps. Information calls shared the closing outcome. No curated examples, rehearsal, protected training or endpoint selection. CPU SmolLM2-135M-Instruct used 134,515,008 parameters including 3,540,096 trainable final-block parameters. Willow trained on 4,731 tokens in 23.13 seconds and Alder 4,682 in 21.51 seconds. Live input/output tokens were 4,431/300 and 4,382/300 in 23.67 and 22.22 seconds. Opening benchmarks added 368/12 in 1.32 seconds. Base, Willow and Alder used 21, 19 and 18 distinct assessment prompts with 4,758/231, 4,313/300 and 4,026/303 tokens in 10.61, 23.67 and 23.83 seconds. Constrained passes processed 47,700 positions including repeated prefixes. Times exclude setup. Run storage 255,452,724 bytes, archived results 468,709 bytes.
+
+## Continuation
+
+Continue day 53, February 22, 2031 from runs/LIFE-10 per-individual active.json. Willow has 24 paper and 20 ink at c4ba731cd846c876b74ec5aadb2734fb077c2922f60e17b1dde9150b8df1bdac. Alder has 27 paper and 20 ink at a4448ddc7aac66cf40934cf277595f7049f7d93bfb54fabfe753bd98f006b3d9. Assessment copies wrote no living state.
+
+161 tests passed. AutoResearch audit and `python -m autoresearch verify LIFE-10 --replay` reproduced the scores from logged decisions. [Protocol](LIFE-10-protocol.md) and [prompt review](LIFE-10-prompts.json) at 8bd1212, [review](LIFE-10-review.md) and [choices](LIFE-10-choices.json) at 416e297, [results](LIFE-10.json) at e092504. AutoResearch folders 20261212-171451-216351, 20261212-171805-347898 and 20261212-172001-574652. Calendar endpoints and rendering logic checked for all three studies. Run `python -m organism_gallery serve --port 8765` and open /calendar.
+
+Proposed LIFE-11 only. On copies, hold the customer answer fixed and compare raw previous JSON with a first-person account and separate tool turns. Reverse east and west answers to check whether the next shipment follows the answer. Measure spontaneous question selection separately from these supplied histories.
