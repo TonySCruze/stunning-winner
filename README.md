@@ -1,18 +1,20 @@
 # EvoMind
 
-A local CPU laboratory for studying how much a finite neural network can learn and reuse. The first study asks whether a network can apply two familiar actions together when it has never seen that ordered pair.
+A local CPU laboratory for studying how much a finite neural network can learn and reuse. The project began by asking whether a network could apply two familiar actions together when it had never seen that ordered pair.
 
 The original language-model studies used SmolLM2-135M Base. The owner has selected SmolLM2-135M-Instruct for subsequent work; the pinned instruction model is installed and reference-verified. See the [development diagnostics](research/instruct-diagnostic-report.md). [Development priorities](research/development-priorities.md) describe the goal of improving useful combined-system capabilities through experience within finite neural capacity, including learning supported by tools and memory.
 
 The cumulative-learning study, [LM-N05](research/LM-N05-report.md), extended learning to four lessons in three fresh worlds at a fixed 134,515,008 parameters. Replay-trained final unaided scores were 6/8, 8/8 and 6/8; current-only scored 6/8, 8/8 and 8/8. All worlds met the prospective net-growth criterion, but replay lost two earlier answers in one world and unrelated replies degraded. All arms reached 8/8 with identical retrieval. [LM-N04](research/LM-N04-report.md) supplied the earlier two-lesson acquisition result and [LM-N03](research/LM-N03-report.md) established the matched-retrieval control. These are native-model last-layer fine-tuning studies, without LoRA or Sculpt architecture. An earlier protected language study is [LM-I01](research/LM-I01-report.md). The subsequent [LM-N01 natural-response study](research/LM-N01-report.md) stopped at development review because its scoring-feasibility rule failed; its protected evaluation was not run. Its small measured gain did not meet its frozen gate, and its arithmetic tasks and yes/no response instruction limit interpretation. Later [response-format diagnostics](research/format-diagnostic-150-report.md) are exploratory development evidence, not a new protected learning result. Future work should return to the broader goal in the development priorities rather than defaulting to these narrow tasks or formats.
 
-## Living organism gallery and adaptive practice
+## Species, individuals and the gallery
+
+**Evo-001 is our first species. Calendar Learner is its founding individual.** [Definitions and current implementation handoff](research/species-and-individuals.md) distinguish creating a new individual from restoring an existing one. The current restore command preserves identity; separate species creation is planned.
 
 Run `python -m organism_gallery serve --port 8765` and open http://127.0.0.1:8765 to revisit preserved organisms, select historical versions, chat and check capabilities. `python -m lineage.practice_cli organisms/evo-001 plan` shows the bounded practice/rehearsal queue. [Usage, recovery and portable backups](research/organism-gallery-and-practice.md).
 
-## Immediate testing goal
+## Longitudinal learning foundation
 
-[One continuing organism learning from accumulated experience](research/immediate-testing-goal.md) is the current implementation and testing priority. Build on the persistent lineage, connect verified experience, retrieval, explicit review and bounded candidate retries, then run a protected longitudinal study. Compare trained and unchanged models with identical retrieved history and evaluate both unaided. Keep the model and final-block update configuration fixed. Older follow-up suggestions are historical, not the active queue.
+[The longitudinal plan](research/immediate-testing-goal.md) led to the completed LM-N09/N10 studies and the persistent practice/gallery implementation. LM-N11/N12 examined response presentation. Follow the [current species/individual handoff](research/species-and-individuals.md) rather than restarting completed work or following historical next-test suggestions. Keep the current model and final-block update configuration fixed.
 
 ## Persistent lineage
 

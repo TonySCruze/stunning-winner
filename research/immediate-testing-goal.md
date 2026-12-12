@@ -1,10 +1,10 @@
-# Immediate testing goal: one continuing organism
+# Longitudinal experience-feedback plan and completed rounds
 
-Status: owner-selected immediate testing goal. This supersedes older next-test and implementation recommendations. This planning update starts no training run and assigns no study ID; register the prospective study before execution.
+Status: retained planning history. LM-N09/N10 and the adaptive practice/gallery implementation completed the initial rounds below. Follow [the current species/individual development handoff](species-and-individuals.md); do not automatically restart this plan or its old follow-up suggestions. Original findings and protocols remain unchanged.
 
 > Move from “Can a fresh model learn this lesson?” to “Can this same organism keep learning from its accumulated experience?”
 
-## Implementation and testing directive
+## Original implementation and testing directive (historical)
 
 Continue EvoMind’s development by implementing and testing one persistent organism that learns from accumulated experience across a sequence of lessons.
 
@@ -59,13 +59,13 @@ This round is complete when the necessary implementation and checks, bounded stu
 
 ## Completed round
 
-[LM-N09](LM-N09-report.md) implemented and tested the loop. The zero-loss prediction failed despite final acquisition. See the report for the next evaluation priority.
+[LM-N09](LM-N09-report.md) implemented and tested the loop. The zero-loss prediction failed despite final acquisition. Its evaluation concerns were addressed prospectively in LM-N10; this is not an instruction to rerun LM-N09.
 
 ## Owner correction after LM-N09
 
 LM-N09 explicitly appended Answer in one word to training, development and protected prompts. Its unchanged controls had a strict-format floor that hid semantic damage. Do not reuse journey9 prompt builders for the next study. Preserve journey9 and the locked LM-N09 evidence as historical artifacts.
 
-The next study is LM-N10: natural-response longitudinal learning with meaning-based acceptance, multiple development wordings, and unrelated controls with demonstrated initial competence. No new training has been run by this correction. Keep protected feedback out of retries. Validate the evaluator before development training, then use bounded training adjustments and rehearsal to seek acquisition without the observed unrelated-answer spillover. A better gate detects damage; training must still demonstrate that it can avoid it.
+LM-N10 was selected next and has since completed: natural-response longitudinal learning with meaning-based acceptance, multiple development wordings, and unrelated controls with demonstrated initial competence. The correction itself started no training. Keep protected feedback out of retries. Validate the evaluator before development training, then use bounded training adjustments and rehearsal to seek acquisition without the observed unrelated-answer spillover. A better gate detects damage; training must still demonstrate that it can avoid it.
 
 The active lineage intake, cycle and native backend now reject common one-word/only-answer instructions by default, including inherited records and adapter replay rows. Separate intentional format tests must explicitly declare response_mode=format_test. This opt-in is not appropriate for LM-N10 knowledge/retention probes. The original journey9 adapter remains frozen; reproducing its original execution requires its archived code revision, rather than silently relaxing the new default. Existing lineage source fingerprints require the documented explicit compatibility upgrade. The 48-token generation cap remains a resource limit, not a one-word constraint; inspect truncation and select a sufficient prospective cap before locking LM-N10.
 
@@ -76,3 +76,7 @@ The active lineage intake, cycle and native backend now reject common one-word/o
 ## Standing rehearsal guidance
 
 The owner accepts rehearsal as a critical part of learning. Continuing learning with rehearsal counts as progress; no-rehearsal learning is not an acceptance requirement. Unaided testing removes inference-time notes, not earlier training exposure. Track rehearsal costs and preserve protected-data isolation. See [the standing development decision](development-priorities.md#owner-decision-rehearsal-is-part-of-learning).
+
+## Current handoff
+
+The owner subsequently selected species-based distribution and independent individual identities. Evo-001 is the species, not the UUID of every organism created from it. Follow [species and individual identity](species-and-individuals.md) and [the implemented gallery/practice guide](organism-gallery-and-practice.md). Rehearsal remains an accepted learning mechanism. No old follow-up in this planning history overrides that handoff.

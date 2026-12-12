@@ -1,6 +1,6 @@
 # EvoMind development priorities
 
-The immediate priority is [one continuing organism with an experience feedback loop](immediate-testing-goal.md). That plan supersedes older next-test suggestions; implementation and a bounded longitudinal study come before multi-block edits, pruning or new protection-method comparisons.
+The immediate development handoff is [species releases and independent individual creation](species-and-individuals.md). The longitudinal experience loop, adaptive practice queue and gallery are implemented. Continue their development before multi-block edits, pruning or new protection-method comparisons. Older next-test suggestions are historical, not an active queue.
 
 These decisions guide future studies. The original foundation and historical protocols and results remain intact.
 
@@ -59,7 +59,7 @@ The owner authorizes continuing developmental work under this gains-with-managed
 
 The owner selected the persistent lineage plus candidate acceptance/recovery loop, and its initial implementation is complete. The local `lineage` package connects recorded verified experiences, CPU training, paired capability evaluation, explicit acceptance/loss budgets and durable recovery. Each accepted descendant becomes the next parent. Use [the implementation guide](lineage-loop.md) for commands and verification. The chosen first default requires one new probe gain and zero earlier/control losses, with explicit per-cycle overrides for the owner's preferred tradeoff. Engineering smoke outcomes do not replace protected developmental studies.
 
-EWC, DER and SI remain experimental candidates after LM-N08. Continue with ordinary native-block training as the initial lineage backend while measuring acquisition and retention. Use this foundation for the [immediate experience-feedback and longitudinal study plan](immediate-testing-goal.md). Retrieval, explicit review, curated experience and bounded informed retries still need to be connected and tested; the existing smoke run does not establish sustained development.
+EWC, DER and SI remain experimental candidates after LM-N08. Continue with ordinary native-block training as the initial lineage backend while measuring acquisition and retention. Use this foundation for the [immediate experience-feedback and longitudinal study plan](immediate-testing-goal.md). LM-N09 connected and tested the initial feedback loop; LM-N10 demonstrated bounded learning with meaningful preservation checks. The adaptive practice queue and gallery subsequently added persistent scheduling and interaction history. These bounded results do not establish indefinite development.
 
 ## Evaluator validity after owner correction
 
@@ -85,6 +85,10 @@ LM-N10 is a successful bounded example: three successive lessons learned with re
 
 [LM-N12](LM-N12-report.md) trained recoverable candidates with verified style examples and earlier-fact rehearsal. The final candidate improved three of four fresh protected formatting tasks and preserved all six measured factual answers. Both candidates nevertheless failed the prospective development gate due to an unsupported claim in a list answer. Record this as useful partial improvement without automatic promotion. The active N10 lineage remains unchanged; do not infer that a false overall prediction erases measured gains. No subsequent study has started.
 
-## Current target: adaptive practice and long-living organisms
+## Implemented: adaptive practice and long-living organisms
 
 The owner selected a persistent verified-experience queue, bounded adaptive practice with rehearsal, cumulative retention checks and a gallery of organisms that can be loaded for conversation or testing over years. See [implementation and usage](organism-gallery-and-practice.md). Unfinished lessons persist across sessions, but eventual learning of every concept is not assumed. Preserve useful partial gains, costs and stubborn failures. The gallery preserves identity, accepted and rejected checkpoints and interactions; rejected snapshots do not become accepted by being exhibited. No additional research study is automatically launched.
+
+## Owner decision: species and individual identity
+
+Evo-001 designates the species; Calendar Learner is the founding individual. Starting an individual from a species release must create fresh individual and lineage identities while recording inherited weights/configuration. Restoring a backup preserves the existing individual and its history. The current backup is the founding source, but still contains individual history; a separate species-only package and creation workflow are the immediate implementation target. See [definitions, pinned founding source and acceptance requirements](species-and-individuals.md). Do not rename existing UUIDs, rewrite old archives or credit inherited capabilities as new learning.

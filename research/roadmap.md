@@ -1,6 +1,6 @@
 # Research queue
 
-This is a historical research queue, not the current order of work. The active priority is [one continuing organism with an experience feedback loop](immediate-testing-goal.md). Several items below have since been studied. See [development priorities](development-priorities.md) for standing guidance and [LM-N08](LM-N08-report.md) for the latest archived protection pilot. Preserve the original plans as context, not as automatic next tasks.
+This is a historical research queue, not the current order of work. The active handoff is [species releases and independent individual creation](species-and-individuals.md); the initial longitudinal loop and gallery are implemented. Several items below have since been studied. See [development priorities](development-priorities.md) for standing guidance and [LM-N08](LM-N08-report.md) for the latest archived protection pilot. Preserve the original plans as context, not as automatic next tasks.
 
 ## 01 · Replicate H4 before changing the model
 

@@ -1,6 +1,6 @@
 # Persistent practice and the living organism gallery
 
-This is an engineering implementation of the owner-selected next development target, not a new learning experiment or a claim of eventual mastery. Rehearsal is part of learning. A bounded session can end with a lesson still queued. Long-living is a curator designation and an intention to preserve the identity, not evidence that the organism has already lived for years.
+This records the completed engineering implementation of persistent practice and the gallery, not a new learning experiment or a claim of eventual mastery. Rehearsal is part of learning. A bounded session can end with a lesson still queued. Long-living is a curator designation and an intention to preserve the identity, not evidence that the organism has already lived for years.
 
 ## Living archive
 
@@ -14,7 +14,7 @@ python -m organism_gallery serve --port 8765
 
 Open http://127.0.0.1:8765 for the gallery. Choose an organism and version, power it up, chat, or run a development capability check. Power-up loads the pinned native model; it does not train. The first load takes longer than subsequent messages. The server retains one model instance and serializes checkpoint access. It binds to localhost. Stop with Ctrl+C.
 
-The first curated entry is Evo-001 / Calendar Learner, copied from the accepted N10 lineage. It includes all N10 accepted generations and the two N12 rejected style candidates as historical specimens. The original study folders are unchanged.
+The first curated entry, historically named Evo-001 / Calendar Learner, is the founding Calendar Learner individual of the Evo-001 species, copied from the accepted N10 lineage. The existing `evo-001` key is a legacy individual storage path; it is not a shared identity for every member of the species. See [species definitions and the current implementation handoff](species-and-individuals.md). It includes all N10 accepted generations and the two N12 rejected style candidates as historical specimens. The original study folders are unchanged.
 
 The gallery preserves stable organism and lineage identities, descriptions, provenance, accepted generations, rejected/reference snapshots, conversation transcripts and capability checks. A conversation remains pinned to its starting checkpoint even if the organism subsequently learns. Starting a new conversation visits the selected current or historical version. Chat is external experience history; it is not automatically verified teaching data.
 
@@ -57,6 +57,8 @@ python -m organism_gallery export evo-001 organisms/backups/evo-001-first.zip
 python -m organism_gallery verify-bundle organisms/backups/evo-001-first.zip
 python -m organism_gallery --root restored-organisms restore organisms/backups/evo-001-first.zip evo-001-copy
 ```
+
+This export is an individual backup. Restore preserves that individual identity; an alternate destination key such as `evo-001-copy` is a restored copy, not a newborn individual. Species-only distribution and fresh individual creation are separate planned operations.
 
 The default bundle includes the organism, all locally preserved checkpoint files, conversations and checks, pinned baseline model/tokenizer files, reference verification artifacts, vendored local dependencies, Python/package version information, exact Git source archive and checksums. `--lean` omits baseline/runtime artifacts and requires those to be retained separately. Restore refuses overwrites and verifies the member roster and all hashes before extracting the organism. The source/runtime files remain in the portable bundle: on another machine restore the archived source and runtime paths into a compatible workspace before loading the organism. Python and compatible dependencies are still required; this is not a full operating-system image. Copy a verified bundle to independent storage for protection from loss of this machine. No remote backup is claimed.
 
