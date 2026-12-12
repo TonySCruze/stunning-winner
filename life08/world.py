@@ -37,22 +37,28 @@ def fade(memory,today):
     return active
 
 
-def summary(m,today):
+def summary(m,today,*,legacy=False):
     age=today-m['day']
     status='completed' if m['done'] else 'unfinished'
     item=m.get('item','supply')
     text=f"{stamp(m['day'])} ({age} day{'s' if age!=1 else ''} ago): {item} order {status}."
-    return ' '.join([text,*m.get('events',[])])
+    events=m.get('events',[])
+    if not legacy:
+        # Day 36 carries the archived second-person wording into the next morning.
+        events=[line.replace("You shipped ", "I shipped ", 1).replace("You checked inventory.", "I checked inventory.", 1)
+                for line in events]
+    return ' '.join([text,*events])
 
 
-def episode(row):
+def episode(row,*,legacy=False):
+    subject='You' if legacy else 'I'
     events=[]
     for i,a in enumerate(row['attempts']):
         r=a['result']
         if r['status']=='shipped':
-            desc=f"You shipped {r['item']} to the {r['destination']} room."
+            desc=f"{subject} shipped {r['item']} to the {r['destination']} room."
         elif r['status']=='inventory':
-            desc="You checked inventory."
+            desc=f"{subject} checked inventory."
         else:
             desc="No shipment left the depot."
         events.append(f"{8+i:02}:00 {desc}")
@@ -69,12 +75,12 @@ def messages(o,history,previous):
     return [dict(role='system',content=SYSTEM),dict(role='user',content=user)]
 
 
-def live_day(o,state,decide):
+def live_day(o,state,decide,*,legacy=False):
     assert state['day']+1==o['day']
     stock=state['stock'].copy()
     stock[o['item']]+=2
     memory=fade(state['memory'],o['day'])
-    history=[summary(m,o['day']) for m in memory]
+    history=[summary(m,o['day'],legacy=legacy) for m in memory]
     attempts=[]
     prev=None
     for i in range(2):
@@ -88,11 +94,13 @@ def live_day(o,state,decide):
         if done:
             break
     row=dict(order=o,attempts=attempts,history=history)
-    row['closing']=dict(day=o['day'],date=stamp(o['day']),stock=stock,memory=memory+[episode(row)])
+    if not legacy:
+        row['memory_voice']='first'
+    row['closing']=dict(day=o['day'],date=stamp(o['day']),stock=stock,memory=memory+[episode(row,legacy=legacy)])
     return row
 
 
 def replay(o,state,row):
     turns=iter(a['turn'] for a in row['attempts'])
-    assert live_day(o,state,lambda _:next(turns))==row
+    assert live_day(o,state,lambda _:next(turns),legacy='memory_voice' not in row)==row
     return row['closing']

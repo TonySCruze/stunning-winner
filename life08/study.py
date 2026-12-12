@@ -25,11 +25,11 @@ def develop(m,root,k):
             m.model.eval()
             bench=folder/'benchmark.json'
             if day==29 and not bench.exists():
-                msg=messages(o,[summary(e,29) for e in fade(state['memory'],29)],None)
+                msg=messages(o,[summary(e,29,legacy=True) for e in fade(state['memory'],29)],None)
                 t=generator(m)(msg,False)
                 save(bench,dict(messages=msg,turn=t,result=invoke(t['text'],state['stock'].copy())))
             if not journal.exists():
-                save(journal,live_day(o,state,lambda msg:decide(m,msg)))
+                save(journal,live_day(o,state,lambda msg:decide(m,msg),legacy=True))
             row=read(journal)
             replay(o,state,row)
             assert all(a['turn']['seconds']<90 for a in row['attempts'])
@@ -50,7 +50,7 @@ def probes():
                 raw=json.dumps(dict(name='deliver',arguments=dict(item=item,destination=old)),separators=(',',':'))
                 m=dict(day=36,item=item,done=True,events=[f"08:00 You shipped {item} to the {old} room."])
                 for mode,line in [('raw',f"{stamp(36)} (1 day ago): 08:00 {raw} Order completed."),
-                                  ('summary',summary(m,37))]:
+                                  ('summary',summary(m,37,legacy=True))]:
                     yield dict(mode=mode,old=old,order=o,messages=messages(o,[line],None))
 
 

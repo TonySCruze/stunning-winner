@@ -38,3 +38,13 @@ class Depot(unittest.TestCase):
         row['closing']['day']=0
         with self.assertRaises(AssertionError):
             replay(o,state,row)
+
+    def test_personal_voice(self):
+        from life08.world import summary,episode
+        for result,phrase in [(dict(status='inventory'),'checked inventory.'),
+                              (dict(status='shipped',item='ink',destination='east'),'shipped ink to the east room.')]:
+            row=dict(order=dict(day=36,item='ink'),attempts=[dict(result=result,done=True)])
+            old=episode(row,legacy=True)
+            self.assertIn('08:00 I '+phrase,summary(old,37))
+            self.assertIn('08:00 You '+phrase,summary(old,37,legacy=True))
+            self.assertEqual(episode(row)['events'],['08:00 I '+phrase])
