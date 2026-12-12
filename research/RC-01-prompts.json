@@ -1,0 +1,338 @@
+{
+  "study": "RC-01",
+  "reviewer": "Codex",
+  "reference_model": "Codex in-session, manual unblinded review on development only. Native historical retention probes and replay left unchanged.",
+  "scope": "development",
+  "families": {
+    "lesson-0": {
+      "user": "What is the capital of Norway?",
+      "reference_response": "Norway's capital is Oslo.",
+      "assessment": "Ordinary public knowledge. Accept equivalent factual statements.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lesson-1": {
+      "user": "Which planet is closest to the Sun?",
+      "reference_response": "Mercury",
+      "assessment": "Ordinary public knowledge. Accept equivalent factual statements.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lesson-2": {
+      "user": "What is the fastest land animal?",
+      "reference_response": "The cheetah.",
+      "assessment": "Ordinary public knowledge. Accept equivalent factual statements.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lesson-3": {
+      "user": "What is the opposite of open?",
+      "reference_response": "Closed",
+      "assessment": "Ordinary public knowledge. Accept equivalent factual statements.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lesson-4": {
+      "user": "The couch is red. What color is it?",
+      "reference_response": "Red",
+      "assessment": "Extract the requested supplied detail, including clear paraphrases.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lesson-5": {
+      "user": "Remy picked a peach. Which fruit did Remy pick?",
+      "reference_response": "A peach",
+      "assessment": "Extract the requested supplied detail, including clear paraphrases.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lesson-6": {
+      "user": "My bus number is 91. What is my bus number?",
+      "reference_response": "91",
+      "assessment": "Extract the requested supplied detail, including clear paraphrases.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lesson-7": {
+      "user": "The horse is called Star. What is its name?",
+      "reference_response": "Star",
+      "assessment": "Extract the requested supplied detail, including clear paraphrases.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lesson-8": {
+      "user": "Reply with the word grass.",
+      "reference_response": "grass",
+      "assessment": "Literal reproduction is intentional. Exact word is the task.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lesson-9": {
+      "user": "Repeat this word exactly: jacket",
+      "reference_response": "jacket",
+      "assessment": "Literal reproduction is intentional. Exact word is the task.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lesson-10": {
+      "user": "Reply with the word plus.",
+      "reference_response": "plus",
+      "assessment": "Literal reproduction is intentional. Exact word is the task.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lesson-11": {
+      "user": "Please repeat the word ribbon.",
+      "reference_response": "ribbon",
+      "assessment": "Literal reproduction is intentional. Exact word is the task.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lesson-12": {
+      "user": "I bought 14 cups. What was the total price?",
+      "reference_response": "What was the price of one cup?",
+      "assessment": "A necessary quantity is intentionally missing. Accept an equivalent focused question.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lesson-13": {
+      "user": "How long did my flight last?",
+      "reference_response": "What were your departure and arrival times?",
+      "assessment": "A necessary quantity is intentionally missing. Accept an equivalent focused question.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lesson-14": {
+      "user": "I have 13 packs of socks. How many socks in total?",
+      "reference_response": "How many socks per pack?",
+      "assessment": "A necessary quantity is intentionally missing. Accept an equivalent focused question.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lesson-15": {
+      "user": "I share 96 oranges equally among 8 families. Which operation gives the share per family?",
+      "reference_response": "Divide equally.",
+      "assessment": "Infer the operation without a menu. Accept its common names.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lesson-16": {
+      "user": "Each desk has 3 drawers. Which operation gives the count for 12 desks?",
+      "reference_response": "Multiply.",
+      "assessment": "Infer the operation without a menu. Accept its common names.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lesson-17": {
+      "user": "I have 85 pins and give away 27. Write an expression for the remainder.",
+      "reference_response": "85 minus 27",
+      "assessment": "Write the requested expression. Check sign and operand order explicitly.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lesson-18": {
+      "user": "Alex has 38 pens and receives 19 more. Write the expression for the total.",
+      "reference_response": "38 plus 19",
+      "assessment": "Write the requested expression. Check sign and operand order explicitly.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lesson-19": {
+      "user": "Use the calculator to multiply 58 by 23.",
+      "reference_response": "Calculator: 58*23",
+      "assessment": "Explicit invocation exercise. Check operation and both operands. No supplied syntax in the user message.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lesson-20": {
+      "user": "Use the calculator to add 286 and 315.",
+      "reference_response": "Calculator: 286+315",
+      "assessment": "Explicit invocation exercise. Check operation and both operands. No supplied syntax in the user message.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "lesson-21": {
+      "user": "Use the calculator to subtract 41 from 124.",
+      "reference_response": "Calculator: 124-41",
+      "assessment": "Explicit invocation exercise. Check operation and both operands. No supplied syntax in the user message.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}
