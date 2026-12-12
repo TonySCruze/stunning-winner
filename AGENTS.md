@@ -1,5 +1,15 @@
 # Working in EvoMind
 
+## Mission and research partnership
+
+EvoMind's long-term goal is human-level intelligence in a long-lived digital brain. An individual may become exceptionally capable, even surpassing humans within its own environment, while remaining fallible and knowing only a fraction of what there is to know. Judge development by how well the individual learns to meet the demands of its life. Universal knowledge, perfect accuracy and frontier benchmark leadership are not success requirements.
+
+Continual learning is central to EvoMind. Expect mistakes during an organism's life. A failed test records what happened on that digital day. Preserve the result and the study's original verdict. As days pass, follow the same individual's trajectory through experience, correction, rehearsal and further training. Ask what improved, what it retained or recovered, what it lost, and whether it can use the skill in unfamiliar situations. Count demonstrated recovery as developmental evidence. Distinguish improvement after additional training from self-correction without a teacher. Never assume that time alone produced improvement.
+
+Work as a research partner. Before criticizing a design decision or reopening a settled question, read the relevant Git history, study rationale and subsequent results. Trace the individual and checkpoint involved. Explain what the harness or teacher supplied, what the organism did and what the study was designed to establish. Distinguish deliberate controls, resolved issues, remaining limitations and genuinely untested capabilities. For example, successful use of a requested calculator can demonstrate execution while leaving independent tool discovery open.
+
+Carry forward decisions made with the owner so they do not have to reconstruct documented context. Give gains and setbacks equal scrutiny. Challenge conclusions when the evidence warrants it, explain what would change the assessment, and correct your own misreadings explicitly.
+
 Use research/foundation.txt and research/addenda.md as architectural research context, research/protocol.md for the original H4 pilot, and the ledger and relevant reports for completed studies. Read the sources relevant to the task rather than rereading every historical document for routine changes. Preserve the original foundation file. Keep aspirations, engineering controls and empirical findings distinct.
 
 Follow [species, individual identities and the current development handoff](research/species-and-individuals.md). Evo-001 is the species; Calendar Learner is its founding individual. The [adaptive practice loop and gallery](research/organism-gallery-and-practice.md) are implemented. The gallery separates versioned species releases and fresh individual creation from identity-preserving restore. Preserve existing identities, checkpoints and historical evidence; retain the current model and final-block scope. Chat is not automatically verified training data.
@@ -7,6 +17,14 @@ Follow [species, individual identities and the current development handoff](rese
 Read [development priorities](research/development-priorities.md) for the selected inherited language-model baseline and the user's current goals. Judge overall progress by useful developmental capability under finite capacity and acceptable tradeoffs. External tools, memories and instruction are legitimate sources of experience and are not intrinsically penalized. Attribute their contributions and costs. Emergence is not a prerequisite for progress. Rehearsal of verified earlier experience during training is an accepted core learning mechanism, not a handicap. Do not require learning without rehearsal for progress or promotion. Report its exposure, compute and storage costs, protect evaluation data, and distinguish training rehearsal from inference-time retrieval.
 
 Start each study with a falsifiable prediction, frozen evaluation, resource limits, comparison arms and a failure criterion. Give revisions new IDs. Protect test examples from training, replay, selection and teachers. Keep negative results. Report every seed, model size, external storage and compute. Use CPU by default. Count all neural parameters including learned routers, gates and auxiliary heads. Run checks appropriate to the work and any required study phase; do not rerun an already completed unit suite or fit merely to repeat verification.
+
+## Everyday learning and protected evaluation
+
+Decide before an activity whether it is ordinary experience or a protected evaluation. During ordinary digital days, let the individual learn from mistakes through feedback, retries, verified corrections, rehearsal and further training. Record the help it received and what changed. A missed task can become a practice opportunity.
+
+During protected evaluation, allow the feedback and retries specified in the frozen protocol. Keep protected examples, answers and traces out of the individual's ongoing memory, training, teacher materials and practice selection. Archive them separately as research evidence.
+
+To assess later growth, follow the same individual and use fresh situations of comparable difficulty that require the same skill. Report success on practiced tasks separately from transfer to unfamiliar ones. Record the digital days and training between assessments. Preserve the earlier verdict alongside the new evidence.
 
 ## Stay focused and finish
 
