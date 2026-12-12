@@ -80,6 +80,7 @@ def handler(app):
                 if path=='/':return self.reply(200,Path(__file__).with_name('index.html').read_bytes(),'text/html; charset=utf-8')
                 if path=='/calendar':return self.reply(200,Path(__file__).with_name('calendar.html').read_bytes(),'text/html; charset=utf-8')
                 if path=='/api/life08':return self.reply(200,Path('research/LIFE-08.json').read_bytes())
+                if path=='/api/life09':return self.reply(200,Path('research/LIFE-09.json').read_bytes())
                 if path=='/daily':return self.reply(200,Path(__file__).with_name('daily.html').read_bytes(),'text/html; charset=utf-8')
                 if path=='/api/life03':return self.reply(200,Path('research/LIFE-03.json').read_bytes())
                 if path=='/recovery':return self.reply(200,Path(__file__).with_name('recovery.html').read_bytes(),'text/html; charset=utf-8')
