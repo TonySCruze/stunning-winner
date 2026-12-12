@@ -35,7 +35,21 @@ class Application:
                 path, sha = self.gallery.checkpoint(key, data.get('snapshot'))
                 def generate(prompt):
                     return self.backend.respond(path, [dict(role='user', content=prompt)], 24)
-                result = run(generate, data['text'], data.get('enabled') is True)
+                arm = data.get('arm','A')
+                if arm == 'A':
+                    result = run(generate, data['text'], data.get('enabled') is True)
+                elif arm in ('B','C','D'):
+                    from interface02.actions import interact
+                    from interface02.decode import Grammar, generator
+                    self.backend.validate(path)
+                    if not hasattr(self, 'grammar'):
+                        self.grammar = Grammar(self.backend.tokenizer)
+                    result = interact(arm, data['text'], generator(self.backend,self.grammar),
+                                      data.get('enabled') is True)
+                    result.update(question=data['text'], enabled=data.get('enabled') is True)
+                else:
+                    raise ValueError('Unknown task interface')
+                result['interface'] = arm
                 result.update(id=uuid.uuid4().hex, at=now(), checkpoint=sha, kind='resource choice')
                 log = Record(self.gallery.path(key)/'tests', result['id']+'.json')
                 with log.writer():

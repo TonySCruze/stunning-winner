@@ -21,3 +21,4 @@ In reports, handoffs and chat recaps, put a legend directly below every table. D
 Use [AutoResearch v0.1](research/autoresearch.md) for routine work. Run `python -m autoresearch check` for compact unit checks. Register each new study and use develop, then review and commit choices before evaluate. Use verify for explicit archive checks. Read compact summaries first, retaining full logs and investigating anomalies. Preserve negative findings and scientific review gates.
 
 Current handoff is [MC-01](research/MC-01-report.md). Willow and Alder passed native development gates but failed protected completion. Preserve inherited snapshots and reviewed evidence. MC-02 is a proposal only.
+Current handoff is [MC-02](research/MC-02-report.md). Inference-only comparison closed. Preserve all checkpoints. Further studies require new registration.

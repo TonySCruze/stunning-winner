@@ -117,3 +117,7 @@ Visit [Willow](http://127.0.0.1:8765/#willow) or [Alder](http://127.0.0.1:8765/#
 Read the [developmental curriculum](research/developmental-curriculum.md) and [MC-01 design](research/MC-01-protocol.md). Keep protected study questions out of chats and lessons.
 
 Current handoff is [MC-01](research/MC-01-report.md). Willow and Alder passed native development gates but failed protected completion. Preserve inherited snapshots and reviewed evidence. MC-02 is a proposal only.
+
+### Structured task interfaces
+
+[MC-02 report](research/MC-02-report.md). With Pydantic 2.12.5 installed, run python -m organism_gallery serve --port 8765. Select Independent task, then choose A for original output, B for schema validation with one retry, C for joint constrained decoding or D for staged generation. Inspect the turns for the actual generated text. D assembles the typed request from separate generations. The calculator toggle controls execution independently of interface selection.
