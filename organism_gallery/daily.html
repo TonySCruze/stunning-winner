@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Daily life · EvoMind</title>
+<style>body{margin:3rem auto;padding:0 5%;max-width:940px;background:#f6f5ee;color:#19342f;font:16px/1.55 system-ui}h1{font:40px Georgia}article,select,button{background:white;border:1px solid #cedbd3;border-radius:9px;padding:12px;margin:4px;color:inherit;font:inherit}button,summary{cursor:pointer}button[aria-pressed=true]{background:#164f45;color:white}pre,small{white-space:pre-wrap;overflow-wrap:anywhere}pre{background:#eff4ef;padding:12px}a{color:#155c4c}nav{margin:1rem 0}</style>
+<a href="/">← Gallery</a><h1>Daily life · LIFE-03</h1>
+<p>Read-only journal of ordinary days. Each evening the learner trained on all its attempts. The frozen comparison saw the same prompts afterward.</p>
+<select aria-label="Individual" id="who"><option>willow</option><option>alder</option></select><span id="total"></span><nav></nav><main></main>
+<script>
+const q=s=>document.querySelector(s)
+function add(el,tag,text){const x=document.createElement(tag);x.textContent=text;el.append(x);return x}
+function draw(data,i=0){
+ const h=data[q('#who').value],nav=q('nav'),main=q('main'),d=h.log[i],fit=h.fits[i]
+ main.replaceChildren();nav.replaceChildren()
+ q('#total').textContent=h.log.filter(x=>x.attempts.at(-1).done).length+' of 16 deliveries completed'
+ h.log.forEach((x,j)=>{const b=add(nav,'button',x.order.day+(x.attempts.at(-1).done?' ✓':' ×'));b.onclick=()=>draw(data,j);b.setAttribute('aria-pressed',String(i===j))})
+ add(main,'h2',d.attempts[0].messages[1].content)
+ add(main,'pre',d.attempts[0].messages[0].content)
+ d.attempts.forEach((a,j)=>{const card=add(main,'article','');add(card,'strong','Attempt '+(j+1)+' · '+a.turn.text);add(card,'p',a.event);add(card,'p','Frozen copy · '+h.shadows[i][j].text);add(card,'small',a.done?'Training favored this sequence':'Training discouraged this sequence');const more=add(card,'details','');add(more,'summary','Observation, action and loss');add(more,'pre',JSON.stringify([a,fit.exposures[j]],null,2))})
+ add(main,'p','Nightly update · '+fit.exposures.length+' attempts · '+fit.seconds.toFixed(2)+' seconds');add(main,'small','Next checkpoint · '+fit.sha)
+}
+fetch('/api/life03').then(r=>r.json()).then(data=>{draw(data);q('#who').onchange=()=>draw(data)})
+</script></html>

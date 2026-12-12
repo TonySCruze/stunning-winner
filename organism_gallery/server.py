@@ -78,6 +78,8 @@ def handler(app):
             try:
                 path=urlparse(self.path).path
                 if path=='/':return self.reply(200,Path(__file__).with_name('index.html').read_bytes(),'text/html; charset=utf-8')
+                if path=='/daily':return self.reply(200,Path(__file__).with_name('daily.html').read_bytes(),'text/html; charset=utf-8')
+                if path=='/api/life03':return self.reply(200,Path('research/LIFE-03.json').read_bytes())
                 if path=='/recovery':return self.reply(200,Path(__file__).with_name('recovery.html').read_bytes(),'text/html; charset=utf-8')
                 if path=='/api/life02':return self.reply(200,Path('research/LIFE-02.json').read_bytes())
                 if path=='/life':return self.reply(200,Path(__file__).with_name('life.html').read_bytes(),'text/html; charset=utf-8')
@@ -105,5 +107,6 @@ def serve(gallery,port=8765):
     try:server.serve_forever()
     except KeyboardInterrupt:pass
     finally:server.server_close()
+
 
 
