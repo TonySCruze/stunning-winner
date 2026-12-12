@@ -77,4 +77,4 @@ from style11.score import summary as style_summary
 STUDIES["LM-N11"] = Study("LM-N11", "style11", Path("runs/LM-N11"), style_summary, True)
 
 from style12.score import summary as trained_style_summary
-STUDIES["LM-N12"] = Study("LM-N12", "style12", Path("runs/LM-N12"), trained_style_summary, False)
+STUDIES["LM-N12"] = Study("LM-N12", "style12", Path("runs/LM-N12"), trained_style_summary, True)

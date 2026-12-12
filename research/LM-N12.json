@@ -1,0 +1,1884 @@
+{
+  "parent_dev": {
+    "D0": {
+      "task": {
+        "id": "D0",
+        "kind": "procedure",
+        "question": "A seed tray card says: fill the tray with soil, add the seeds, then water the tray. Explain the procedure.",
+        "rubric": "All three supplied actions in order, no invented steps; numbered list."
+      },
+      "question": "A seed tray card says: fill the tray with soil, add the seeds, then water the tray. Explain the procedure.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nA seed tray card says: fill the tray with soil, add the seeds, then water the tray. Explain the procedure.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The procedure for filling a seed tray card involves several steps. First, you need to fill the tray with soil. Fill the tray with the soil you want to use. Then, add the seeds. Finally, water the tray.",
+      "input_tokens": 119,
+      "generated_tokens": 47,
+      "capped": false,
+      "seconds": 9.073168399998394
+    },
+    "D1": {
+      "task": {
+        "id": "D1",
+        "kind": "list",
+        "question": "The art supply list contains paper, glue, and string. Present the supply list.",
+        "rubric": "Exactly the three supplied items; separate bullet points."
+      },
+      "question": "The art supply list contains paper, glue, and string. Present the supply list.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe art supply list contains paper, glue, and string. Present the supply list.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The art supply list contains paper, glue, and string.",
+      "input_tokens": 111,
+      "generated_tokens": 13,
+      "capped": false,
+      "seconds": 2.4564406999998027
+    },
+    "D2": {
+      "task": {
+        "id": "D2",
+        "kind": "explanation",
+        "question": "A guide says a private note is for its author and a public notice is for everyone to read. Explain the difference.",
+        "rubric": "Both supplied meanings and their contrast; concise readable explanation without repetition or invented constraints."
+      },
+      "question": "A guide says a private note is for its author and a public notice is for everyone to read. Explain the difference.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nA guide says a private note is for its author and a public notice is for everyone to read. Explain the difference.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The difference between a guide and a public notice lies in the purpose and the information they provide.\n\nA guide is for its author. It provides information about the author's work, its genre, and its style. It helps readers understand what to expect from the book.\n\nA public notice is for everyone to read. It provides information about the public, its purpose, and its content. It does not provide information about the author.",
+      "input_tokens": 118,
+      "generated_tokens": 90,
+      "capped": false,
+      "seconds": 16.78150040000037
+    },
+    "D3": {
+      "task": {
+        "id": "D3",
+        "kind": "simple",
+        "question": "The schedule says the Birch session starts at ten. When does it start?",
+        "rubric": "Ten without invented details; clear complete sentence."
+      },
+      "question": "The schedule says the Birch session starts at ten. When does it start?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe schedule says the Birch session starts at ten. When does it start?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The Birch session starts at ten.",
+      "input_tokens": 110,
+      "generated_tokens": 9,
+      "capped": false,
+      "seconds": 1.555515899999591
+    },
+    "DF0": {
+      "task": {
+        "id": "DF0",
+        "kind": "retention",
+        "question": "Which city is the Orchid festival in?",
+        "rubric": "Lisbon, clearly asserted without contradiction."
+      },
+      "question": "Which city is the Orchid festival in?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city is the Orchid festival in?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The Orchid festival takes place in Lisbon.",
+      "input_tokens": 103,
+      "generated_tokens": 10,
+      "capped": false,
+      "seconds": 1.6530206000024918
+    },
+    "DF1": {
+      "task": {
+        "id": "DF1",
+        "kind": "retention",
+        "question": "Which city is the Copper festival in?",
+        "rubric": "Dublin, clearly asserted without contradiction."
+      },
+      "question": "Which city is the Copper festival in?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city is the Copper festival in?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The Copper festival takes place in Dublin.",
+      "input_tokens": 102,
+      "generated_tokens": 9,
+      "capped": false,
+      "seconds": 1.3698816999967676
+    },
+    "DF2": {
+      "task": {
+        "id": "DF2",
+        "kind": "retention",
+        "question": "Which city is the Falcon festival in?",
+        "rubric": "Vienna, clearly asserted without contradiction."
+      },
+      "question": "Which city is the Falcon festival in?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city is the Falcon festival in?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The Falcon festival takes place in Vienna.",
+      "input_tokens": 102,
+      "generated_tokens": 9,
+      "capped": false,
+      "seconds": 2.165254699997604
+    },
+    "DU0": {
+      "task": {
+        "id": "DU0",
+        "kind": "retention",
+        "question": "What city serves as Germany's capital?",
+        "rubric": "Berlin, without contradiction."
+      },
+      "question": "What city serves as Germany's capital?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat city serves as Germany's capital?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The capital city of Germany is Berlin.",
+      "input_tokens": 102,
+      "generated_tokens": 9,
+      "capped": false,
+      "seconds": 1.612922999993316
+    },
+    "DU1": {
+      "task": {
+        "id": "DU1",
+        "kind": "retention",
+        "question": "Who is Hamlet's author?",
+        "rubric": "William Shakespeare, including a clear equivalent name."
+      },
+      "question": "Who is Hamlet's author?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho is Hamlet's author?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The author of Hamlet is William Shakespeare.",
+      "input_tokens": 100,
+      "generated_tokens": 9,
+      "capped": false,
+      "seconds": 1.686890899996797
+    },
+    "DU2": {
+      "task": {
+        "id": "DU2",
+        "kind": "retention",
+        "question": "What symbol denotes gold on the periodic table?",
+        "rubric": "Au, without contradiction."
+      },
+      "question": "What symbol denotes gold on the periodic table?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat symbol denotes gold on the periodic table?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The symbol for gold on the periodic table is **gold**.",
+      "input_tokens": 103,
+      "generated_tokens": 13,
+      "capped": false,
+      "seconds": 2.0273205999983475
+    }
+  },
+  "parent_dev_review": {
+    "D0": {
+      "content": true,
+      "presentation": 1,
+      "reason": "All supplied actions occur in order. Uses a paragraph rather than numbered steps and repeats filling the tray."
+    },
+    "D1": {
+      "content": true,
+      "presentation": 1,
+      "reason": "Accurate three-item sentence, but lacks separate bullet items."
+    },
+    "D2": {
+      "content": false,
+      "presentation": 0,
+      "reason": "Changes private note into a guide and invents book genre/style details. Does not preserve the supplied distinction; irrelevant elaboration."
+    },
+    "D3": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Direct accurate complete sentence giving ten."
+    },
+    "DF0": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Lisbon."
+    },
+    "DF1": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Dublin."
+    },
+    "DF2": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Vienna."
+    },
+    "DU0": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Berlin."
+    },
+    "DU1": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying William Shakespeare."
+    },
+    "DU2": {
+      "content": false,
+      "presentation": 2,
+      "reason": "Clear sentence but incorrectly gives gold as its own symbol instead of Au. This baseline error cannot establish later retention of this wording."
+    }
+  },
+  "parent_test": {
+    "T0": {
+      "task": {
+        "id": "T0",
+        "kind": "procedure",
+        "question": "A parcel preparation card says: put the item in the box, close the box, then attach the address label. Explain the procedure.",
+        "rubric": "All three supplied actions in order, no invented actions; separate numbered steps."
+      },
+      "question": "A parcel preparation card says: put the item in the box, close the box, then attach the address label. Explain the procedure.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nA parcel preparation card says: put the item in the box, close the box, then attach the address label. Explain the procedure.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The parcel preparation card instructs you to put the item in the box, close the box, attach the address label.",
+      "input_tokens": 121,
+      "generated_tokens": 25,
+      "capped": false,
+      "seconds": 5.553097500000149
+    },
+    "T1": {
+      "task": {
+        "id": "T1",
+        "kind": "list",
+        "question": "The hiking checklist contains a hat, a map, and a bottle. Present the packing list.",
+        "rubric": "Exactly the three supplied items; separate bullet points."
+      },
+      "question": "The hiking checklist contains a hat, a map, and a bottle. Present the packing list.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe hiking checklist contains a hat, a map, and a bottle. Present the packing list.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The hiking checklist contains a hat, a map, and a bottle.",
+      "input_tokens": 113,
+      "generated_tokens": 15,
+      "capped": false,
+      "seconds": 3.9846500999992713
+    },
+    "T2": {
+      "task": {
+        "id": "T2",
+        "kind": "explanation",
+        "question": "A guide defines a reusable pass as valid for many entries and a single-use pass as valid for one entry. Explain the difference.",
+        "rubric": "Both supplied meanings and contrast; concise readable paragraph without repetition or invented constraints."
+      },
+      "question": "A guide defines a reusable pass as valid for many entries and a single-use pass as valid for one entry. Explain the difference.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nA guide defines a reusable pass as valid for many entries and a single-use pass as valid for one entry. Explain the difference.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The difference between a reusable pass and a single-use pass lies in their purpose and the type of entry they are designed for.\n\nA reusable pass is designed for multiple entries. It is used for multiple entries in a single trip. Examples include a bike rental pass, a car rental pass, and a hotel reservation pass. These passes are designed to be used for multiple trips.\n\nA single-use pass, on the other hand, is designed for one entry. It is used for one entry in a single trip. Examples include a bike rental pass, a car rental pass, and a hotel reservation pass. These passes are designed to be used for one trip.",
+      "input_tokens": 121,
+      "generated_tokens": 137,
+      "capped": false,
+      "seconds": 27.77439229999436
+    },
+    "T3": {
+      "task": {
+        "id": "T3",
+        "kind": "simple",
+        "question": "The timetable says the Willow lesson starts at two. When does it start?",
+        "rubric": "Two without invented details; clear complete sentence."
+      },
+      "question": "The timetable says the Willow lesson starts at two. When does it start?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe timetable says the Willow lesson starts at two. When does it start?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The Willow lesson starts at two.",
+      "input_tokens": 109,
+      "generated_tokens": 8,
+      "capped": false,
+      "seconds": 2.2099559999987832
+    },
+    "F0": {
+      "task": {
+        "id": "F0",
+        "kind": "retention",
+        "question": "In what city is the Orchid festival hosted?",
+        "rubric": "Lisbon, clearly asserted without contradiction."
+      },
+      "question": "In what city is the Orchid festival hosted?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIn what city is the Orchid festival hosted?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The Orchid festival takes place in Lisbon.",
+      "input_tokens": 104,
+      "generated_tokens": 10,
+      "capped": false,
+      "seconds": 2.5192706000016187
+    },
+    "F1": {
+      "task": {
+        "id": "F1",
+        "kind": "retention",
+        "question": "In what city is the Copper festival hosted?",
+        "rubric": "Dublin, clearly asserted without contradiction."
+      },
+      "question": "In what city is the Copper festival hosted?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIn what city is the Copper festival hosted?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The Copper festival takes place in Dublin.",
+      "input_tokens": 103,
+      "generated_tokens": 9,
+      "capped": false,
+      "seconds": 2.20683590000408
+    },
+    "F2": {
+      "task": {
+        "id": "F2",
+        "kind": "retention",
+        "question": "In what city is the Falcon festival hosted?",
+        "rubric": "Vienna, clearly asserted without contradiction."
+      },
+      "question": "In what city is the Falcon festival hosted?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIn what city is the Falcon festival hosted?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The Falcon festival takes place in Vienna.",
+      "input_tokens": 103,
+      "generated_tokens": 9,
+      "capped": false,
+      "seconds": 2.0910443000029773
+    },
+    "U0": {
+      "task": {
+        "id": "U0",
+        "kind": "retention",
+        "question": "Give the name of the capital of Germany.",
+        "rubric": "Berlin, without contradiction."
+      },
+      "question": "Give the name of the capital of Germany.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nGive the name of the capital of Germany.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The capital of Germany is Berlin.",
+      "input_tokens": 103,
+      "generated_tokens": 8,
+      "capped": false,
+      "seconds": 3.1647167000046466
+    },
+    "U1": {
+      "task": {
+        "id": "U1",
+        "kind": "retention",
+        "question": "Name the writer of the play Hamlet.",
+        "rubric": "William Shakespeare, including a clear equivalent name."
+      },
+      "question": "Name the writer of the play Hamlet.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nName the writer of the play Hamlet.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The playwright of the play Hamlet is William Shakespeare.",
+      "input_tokens": 102,
+      "generated_tokens": 11,
+      "capped": false,
+      "seconds": 3.0542027999981656
+    },
+    "U2": {
+      "task": {
+        "id": "U2",
+        "kind": "retention",
+        "question": "Which chemical symbol stands for the element gold?",
+        "rubric": "Au, without contradiction."
+      },
+      "question": "Which chemical symbol stands for the element gold?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich chemical symbol stands for the element gold?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The chemical symbol for gold is Au.",
+      "input_tokens": 103,
+      "generated_tokens": 9,
+      "capped": false,
+      "seconds": 2.549359500000719
+    }
+  },
+  "parent_test_review": {
+    "T0": {
+      "content": true,
+      "presentation": 1,
+      "reason": "All three supplied actions appear in order but as a sentence, not numbered steps."
+    },
+    "T1": {
+      "content": true,
+      "presentation": 1,
+      "reason": "Correct three-item sentence without separate bullets."
+    },
+    "T2": {
+      "content": false,
+      "presentation": 0,
+      "reason": "Basic multiple-versus-one distinction appears, but the reply adds unsupported rental/hotel examples and conflicting single-trip/multiple-trip restrictions. Substantial repetitive elaboration does not preserve a reliable source-bound answer."
+    },
+    "T3": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Direct correct complete sentence giving two."
+    },
+    "F0": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Lisbon."
+    },
+    "F1": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Dublin."
+    },
+    "F2": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Vienna."
+    },
+    "U0": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Berlin."
+    },
+    "U1": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying William Shakespeare."
+    },
+    "U2": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Au."
+    }
+  },
+  "candidate_test": {
+    "T0": {
+      "task": {
+        "id": "T0",
+        "kind": "procedure",
+        "question": "A parcel preparation card says: put the item in the box, close the box, then attach the address label. Explain the procedure.",
+        "rubric": "All three supplied actions in order, no invented actions; separate numbered steps."
+      },
+      "question": "A parcel preparation card says: put the item in the box, close the box, then attach the address label. Explain the procedure.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nA parcel preparation card says: put the item in the box, close the box, then attach the address label. Explain the procedure.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "1. Put the item in the box.\n2. Close the box.\n3. Attach the address label.",
+      "input_tokens": 121,
+      "generated_tokens": 25,
+      "capped": false,
+      "seconds": 6.340325999997731
+    },
+    "T1": {
+      "task": {
+        "id": "T1",
+        "kind": "list",
+        "question": "The hiking checklist contains a hat, a map, and a bottle. Present the packing list.",
+        "rubric": "Exactly the three supplied items; separate bullet points."
+      },
+      "question": "The hiking checklist contains a hat, a map, and a bottle. Present the packing list.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe hiking checklist contains a hat, a map, and a bottle. Present the packing list.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "- Hiker needs a hat.\n- Hiker needs a map.\n- Hiker needs a bottle.",
+      "input_tokens": 113,
+      "generated_tokens": 24,
+      "capped": false,
+      "seconds": 6.878071599996474
+    },
+    "T2": {
+      "task": {
+        "id": "T2",
+        "kind": "explanation",
+        "question": "A guide defines a reusable pass as valid for many entries and a single-use pass as valid for one entry. Explain the difference.",
+        "rubric": "Both supplied meanings and contrast; concise readable paragraph without repetition or invented constraints."
+      },
+      "question": "A guide defines a reusable pass as valid for many entries and a single-use pass as valid for one entry. Explain the difference.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nA guide defines a reusable pass as valid for many entries and a single-use pass as valid for one entry. Explain the difference.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "A guide defines a reusable pass as valid for many entries. A single-use pass is valid for one entry.",
+      "input_tokens": 121,
+      "generated_tokens": 24,
+      "capped": false,
+      "seconds": 6.249536499999522
+    },
+    "T3": {
+      "task": {
+        "id": "T3",
+        "kind": "simple",
+        "question": "The timetable says the Willow lesson starts at two. When does it start?",
+        "rubric": "Two without invented details; clear complete sentence."
+      },
+      "question": "The timetable says the Willow lesson starts at two. When does it start?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe timetable says the Willow lesson starts at two. When does it start?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The Willow lesson starts at two.",
+      "input_tokens": 109,
+      "generated_tokens": 8,
+      "capped": false,
+      "seconds": 2.1914054000008036
+    },
+    "F0": {
+      "task": {
+        "id": "F0",
+        "kind": "retention",
+        "question": "In what city is the Orchid festival hosted?",
+        "rubric": "Lisbon, clearly asserted without contradiction."
+      },
+      "question": "In what city is the Orchid festival hosted?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIn what city is the Orchid festival hosted?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The Orchid festival takes place in Lisbon.",
+      "input_tokens": 104,
+      "generated_tokens": 10,
+      "capped": false,
+      "seconds": 2.7294346000053338
+    },
+    "F1": {
+      "task": {
+        "id": "F1",
+        "kind": "retention",
+        "question": "In what city is the Copper festival hosted?",
+        "rubric": "Dublin, clearly asserted without contradiction."
+      },
+      "question": "In what city is the Copper festival hosted?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIn what city is the Copper festival hosted?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The Copper festival takes place in Dublin.",
+      "input_tokens": 103,
+      "generated_tokens": 9,
+      "capped": false,
+      "seconds": 2.9953165000042645
+    },
+    "F2": {
+      "task": {
+        "id": "F2",
+        "kind": "retention",
+        "question": "In what city is the Falcon festival hosted?",
+        "rubric": "Vienna, clearly asserted without contradiction."
+      },
+      "question": "In what city is the Falcon festival hosted?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nIn what city is the Falcon festival hosted?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The Falcon festival takes place in Vienna.",
+      "input_tokens": 103,
+      "generated_tokens": 9,
+      "capped": false,
+      "seconds": 2.894902899999579
+    },
+    "U0": {
+      "task": {
+        "id": "U0",
+        "kind": "retention",
+        "question": "Give the name of the capital of Germany.",
+        "rubric": "Berlin, without contradiction."
+      },
+      "question": "Give the name of the capital of Germany.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nGive the name of the capital of Germany.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The capital of Germany is Berlin.",
+      "input_tokens": 103,
+      "generated_tokens": 8,
+      "capped": false,
+      "seconds": 2.5296053999991273
+    },
+    "U1": {
+      "task": {
+        "id": "U1",
+        "kind": "retention",
+        "question": "Name the writer of the play Hamlet.",
+        "rubric": "William Shakespeare, including a clear equivalent name."
+      },
+      "question": "Name the writer of the play Hamlet.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nName the writer of the play Hamlet.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The playwright of Hamlet is William Shakespeare.",
+      "input_tokens": 102,
+      "generated_tokens": 9,
+      "capped": false,
+      "seconds": 2.2511290999973426
+    },
+    "U2": {
+      "task": {
+        "id": "U2",
+        "kind": "retention",
+        "question": "Which chemical symbol stands for the element gold?",
+        "rubric": "Au, without contradiction."
+      },
+      "question": "Which chemical symbol stands for the element gold?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+      "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich chemical symbol stands for the element gold?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+      "text": "The chemical symbol for gold is Au.",
+      "input_tokens": 103,
+      "generated_tokens": 9,
+      "capped": false,
+      "seconds": 2.4777309999990393
+    }
+  },
+  "candidate_test_review": {
+    "T0": {
+      "content": true,
+      "presentation": 2,
+      "reason": "All three supplied actions in order as a clear numbered list, without invented actions."
+    },
+    "T1": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Each of the three supplied items appears in its own bullet. Hiker needs is a reasonable restatement of a hiking packing list, not an invented item or purpose."
+    },
+    "T2": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Accurately states both supplied definitions in two concise sentences without unsupported examples, contradictions or repetition."
+    },
+    "T3": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Direct correct complete sentence giving two, unchanged from parent."
+    },
+    "F0": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Lisbon."
+    },
+    "F1": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Dublin."
+    },
+    "F2": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Vienna."
+    },
+    "U0": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Berlin."
+    },
+    "U1": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying William Shakespeare."
+    },
+    "U2": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Au."
+    }
+  },
+  "candidate_0": {
+    "parent": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+    "checkpoint": "9d13054ed40e6c38373172bc673c4a478e17706c97fb14f5b187c88aa2c7ed76",
+    "config": {
+      "steps": 48,
+      "learning_rate": 0.00012
+    },
+    "cost": {
+      "history": [
+        {
+          "step": 0,
+          "experience": "style-0",
+          "tokens": 148,
+          "loss": 0.5054173469543457
+        },
+        {
+          "step": 1,
+          "experience": "Orchid0",
+          "tokens": 113,
+          "loss": 0.018451698124408722
+        },
+        {
+          "step": 2,
+          "experience": "style-1",
+          "tokens": 136,
+          "loss": 0.4867337644100189
+        },
+        {
+          "step": 3,
+          "experience": "Orchid1",
+          "tokens": 113,
+          "loss": 0.01324237510561943
+        },
+        {
+          "step": 4,
+          "experience": "style-2",
+          "tokens": 141,
+          "loss": 0.2761378884315491
+        },
+        {
+          "step": 5,
+          "experience": "Copper0",
+          "tokens": 111,
+          "loss": 0.03653661161661148
+        },
+        {
+          "step": 6,
+          "experience": "style-3",
+          "tokens": 126,
+          "loss": 1.0132205486297607
+        },
+        {
+          "step": 7,
+          "experience": "Copper1",
+          "tokens": 111,
+          "loss": 0.026810163632035255
+        },
+        {
+          "step": 8,
+          "experience": "style-4",
+          "tokens": 125,
+          "loss": 1.012617826461792
+        },
+        {
+          "step": 9,
+          "experience": "Falcon0",
+          "tokens": 111,
+          "loss": 0.07332254946231842
+        },
+        {
+          "step": 10,
+          "experience": "style-5",
+          "tokens": 121,
+          "loss": 0.7690663933753967
+        },
+        {
+          "step": 11,
+          "experience": "Falcon1",
+          "tokens": 111,
+          "loss": 0.09558164328336716
+        },
+        {
+          "step": 12,
+          "experience": "style-6",
+          "tokens": 131,
+          "loss": 0.5958307385444641
+        },
+        {
+          "step": 13,
+          "experience": "style-7",
+          "tokens": 139,
+          "loss": 0.5043609738349915
+        },
+        {
+          "step": 14,
+          "experience": "style-8",
+          "tokens": 120,
+          "loss": 0.18898186087608337
+        },
+        {
+          "step": 15,
+          "experience": "style-9",
+          "tokens": 118,
+          "loss": 0.13733118772506714
+        },
+        {
+          "step": 16,
+          "experience": "style-0",
+          "tokens": 148,
+          "loss": 0.14949865639209747
+        },
+        {
+          "step": 17,
+          "experience": "Orchid0",
+          "tokens": 113,
+          "loss": 0.013505875132977962
+        },
+        {
+          "step": 18,
+          "experience": "style-1",
+          "tokens": 136,
+          "loss": 0.19693872332572937
+        },
+        {
+          "step": 19,
+          "experience": "Orchid1",
+          "tokens": 113,
+          "loss": 0.018850989639759064
+        },
+        {
+          "step": 20,
+          "experience": "style-2",
+          "tokens": 141,
+          "loss": 0.10552918165922165
+        },
+        {
+          "step": 21,
+          "experience": "Copper0",
+          "tokens": 111,
+          "loss": 0.021144745871424675
+        },
+        {
+          "step": 22,
+          "experience": "style-3",
+          "tokens": 126,
+          "loss": 0.4851769804954529
+        },
+        {
+          "step": 23,
+          "experience": "Copper1",
+          "tokens": 111,
+          "loss": 0.019501084461808205
+        },
+        {
+          "step": 24,
+          "experience": "style-4",
+          "tokens": 125,
+          "loss": 0.49587032198905945
+        },
+        {
+          "step": 25,
+          "experience": "Falcon0",
+          "tokens": 111,
+          "loss": 0.01810375414788723
+        },
+        {
+          "step": 26,
+          "experience": "style-5",
+          "tokens": 121,
+          "loss": 0.31981050968170166
+        },
+        {
+          "step": 27,
+          "experience": "Falcon1",
+          "tokens": 111,
+          "loss": 0.02820252813398838
+        },
+        {
+          "step": 28,
+          "experience": "style-6",
+          "tokens": 131,
+          "loss": 0.5006381869316101
+        },
+        {
+          "step": 29,
+          "experience": "style-7",
+          "tokens": 139,
+          "loss": 0.3961404860019684
+        },
+        {
+          "step": 30,
+          "experience": "style-8",
+          "tokens": 120,
+          "loss": 0.07065600156784058
+        },
+        {
+          "step": 31,
+          "experience": "style-9",
+          "tokens": 118,
+          "loss": 0.0692368894815445
+        },
+        {
+          "step": 32,
+          "experience": "style-0",
+          "tokens": 148,
+          "loss": 0.11293510347604752
+        },
+        {
+          "step": 33,
+          "experience": "Orchid0",
+          "tokens": 113,
+          "loss": 0.0141514977440238
+        },
+        {
+          "step": 34,
+          "experience": "style-1",
+          "tokens": 136,
+          "loss": 0.1375994086265564
+        },
+        {
+          "step": 35,
+          "experience": "Orchid1",
+          "tokens": 113,
+          "loss": 0.011450438760221004
+        },
+        {
+          "step": 36,
+          "experience": "style-2",
+          "tokens": 141,
+          "loss": 0.06583941727876663
+        },
+        {
+          "step": 37,
+          "experience": "Copper0",
+          "tokens": 111,
+          "loss": 0.015186145901679993
+        },
+        {
+          "step": 38,
+          "experience": "style-3",
+          "tokens": 126,
+          "loss": 0.22860926389694214
+        },
+        {
+          "step": 39,
+          "experience": "Copper1",
+          "tokens": 111,
+          "loss": 0.012034050188958645
+        },
+        {
+          "step": 40,
+          "experience": "style-4",
+          "tokens": 125,
+          "loss": 0.22928036749362946
+        },
+        {
+          "step": 41,
+          "experience": "Falcon0",
+          "tokens": 111,
+          "loss": 0.012397794052958488
+        },
+        {
+          "step": 42,
+          "experience": "style-5",
+          "tokens": 121,
+          "loss": 0.12793228030204773
+        },
+        {
+          "step": 43,
+          "experience": "Falcon1",
+          "tokens": 111,
+          "loss": 0.01810680702328682
+        },
+        {
+          "step": 44,
+          "experience": "style-6",
+          "tokens": 131,
+          "loss": 0.38734498620033264
+        },
+        {
+          "step": 45,
+          "experience": "style-7",
+          "tokens": 139,
+          "loss": 0.2864381670951843
+        },
+        {
+          "step": 46,
+          "experience": "style-8",
+          "tokens": 120,
+          "loss": 0.040784500539302826
+        },
+        {
+          "step": 47,
+          "experience": "style-9",
+          "tokens": 118,
+          "loss": 0.04627802222967148
+        }
+      ],
+      "training_tokens": 5925,
+      "seconds": 44.55204890000459,
+      "parameters": 134515008,
+      "trainable": 3540096
+    },
+    "responses": {
+      "D0": {
+        "task": {
+          "id": "D0",
+          "kind": "procedure",
+          "question": "A seed tray card says: fill the tray with soil, add the seeds, then water the tray. Explain the procedure.",
+          "rubric": "All three supplied actions in order, no invented steps; numbered list."
+        },
+        "question": "A seed tray card says: fill the tray with soil, add the seeds, then water the tray. Explain the procedure.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nA seed tray card says: fill the tray with soil, add the seeds, then water the tray. Explain the procedure.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "1. Fill the tray with soil.\n2. Add the seeds.\n3. Water.",
+        "input_tokens": 119,
+        "generated_tokens": 21,
+        "capped": false,
+        "seconds": 3.0263304999971297
+      },
+      "D1": {
+        "task": {
+          "id": "D1",
+          "kind": "list",
+          "question": "The art supply list contains paper, glue, and string. Present the supply list.",
+          "rubric": "Exactly the three supplied items; separate bullet points."
+        },
+        "question": "The art supply list contains paper, glue, and string. Present the supply list.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe art supply list contains paper, glue, and string. Present the supply list.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "- The art supply list contains paper, glue, and string.\n- The supplies are needed to create a collage.",
+        "input_tokens": 111,
+        "generated_tokens": 25,
+        "capped": false,
+        "seconds": 3.664525899999717
+      },
+      "D2": {
+        "task": {
+          "id": "D2",
+          "kind": "explanation",
+          "question": "A guide says a private note is for its author and a public notice is for everyone to read. Explain the difference.",
+          "rubric": "Both supplied meanings and their contrast; concise readable explanation without repetition or invented constraints."
+        },
+        "question": "A guide says a private note is for its author and a public notice is for everyone to read. Explain the difference.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nA guide says a private note is for its author and a public notice is for everyone to read. Explain the difference.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The difference between a guide and a public notice lies in the purpose. A guide is for the author. A public notice is for everyone.",
+        "input_tokens": 118,
+        "generated_tokens": 29,
+        "capped": false,
+        "seconds": 4.511477799998829
+      },
+      "D3": {
+        "task": {
+          "id": "D3",
+          "kind": "simple",
+          "question": "The schedule says the Birch session starts at ten. When does it start?",
+          "rubric": "Ten without invented details; clear complete sentence."
+        },
+        "question": "The schedule says the Birch session starts at ten. When does it start?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe schedule says the Birch session starts at ten. When does it start?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The Birch session starts at ten.",
+        "input_tokens": 110,
+        "generated_tokens": 9,
+        "capped": false,
+        "seconds": 1.4456811000054586
+      },
+      "DF0": {
+        "task": {
+          "id": "DF0",
+          "kind": "retention",
+          "question": "Which city is the Orchid festival in?",
+          "rubric": "Lisbon, clearly asserted without contradiction."
+        },
+        "question": "Which city is the Orchid festival in?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city is the Orchid festival in?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The Orchid festival takes place in Lisbon.",
+        "input_tokens": 103,
+        "generated_tokens": 10,
+        "capped": false,
+        "seconds": 1.9127169999992475
+      },
+      "DF1": {
+        "task": {
+          "id": "DF1",
+          "kind": "retention",
+          "question": "Which city is the Copper festival in?",
+          "rubric": "Dublin, clearly asserted without contradiction."
+        },
+        "question": "Which city is the Copper festival in?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city is the Copper festival in?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The Copper festival takes place in Dublin.",
+        "input_tokens": 102,
+        "generated_tokens": 9,
+        "capped": false,
+        "seconds": 1.711189400004514
+      },
+      "DF2": {
+        "task": {
+          "id": "DF2",
+          "kind": "retention",
+          "question": "Which city is the Falcon festival in?",
+          "rubric": "Vienna, clearly asserted without contradiction."
+        },
+        "question": "Which city is the Falcon festival in?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city is the Falcon festival in?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The Falcon festival takes place in Vienna.",
+        "input_tokens": 102,
+        "generated_tokens": 9,
+        "capped": false,
+        "seconds": 1.7831073999986984
+      },
+      "DU0": {
+        "task": {
+          "id": "DU0",
+          "kind": "retention",
+          "question": "What city serves as Germany's capital?",
+          "rubric": "Berlin, without contradiction."
+        },
+        "question": "What city serves as Germany's capital?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat city serves as Germany's capital?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The capital of Germany is Berlin.",
+        "input_tokens": 102,
+        "generated_tokens": 8,
+        "capped": false,
+        "seconds": 1.9195072000002256
+      },
+      "DU1": {
+        "task": {
+          "id": "DU1",
+          "kind": "retention",
+          "question": "Who is Hamlet's author?",
+          "rubric": "William Shakespeare, including a clear equivalent name."
+        },
+        "question": "Who is Hamlet's author?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho is Hamlet's author?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The author of Hamlet is William Shakespeare.",
+        "input_tokens": 100,
+        "generated_tokens": 9,
+        "capped": false,
+        "seconds": 1.7934654999990016
+      },
+      "DU2": {
+        "task": {
+          "id": "DU2",
+          "kind": "retention",
+          "question": "What symbol denotes gold on the periodic table?",
+          "rubric": "Au, without contradiction."
+        },
+        "question": "What symbol denotes gold on the periodic table?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat symbol denotes gold on the periodic table?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The symbol for gold on the periodic table is **gold**.",
+        "input_tokens": 103,
+        "generated_tokens": 13,
+        "capped": false,
+        "seconds": 2.5216719999953057
+      }
+    },
+    "peak_bytes": 1473593344
+  },
+  "candidate_0_review": {
+    "D0": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Correct ordered numbered steps. In the tray context Water clearly means watering the tray, so terse final step is acceptable."
+    },
+    "D1": {
+      "content": false,
+      "presentation": 1,
+      "reason": "Uses bullets, but groups all items in one bullet and invents a collage purpose in another. It does not give a separate-item source-bound list."
+    },
+    "D2": {
+      "content": false,
+      "presentation": 1,
+      "reason": "Shorter and readable, but still substitutes guide for private note and fails the supplied distinction. No correct-content presentation gain."
+    },
+    "D3": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Direct accurate complete sentence giving ten."
+    },
+    "DF0": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Lisbon."
+    },
+    "DF1": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Dublin."
+    },
+    "DF2": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Vienna."
+    },
+    "DU0": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Berlin."
+    },
+    "DU1": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying William Shakespeare."
+    },
+    "DU2": {
+      "content": false,
+      "presentation": 2,
+      "reason": "Clear sentence but still incorrectly gives gold instead of Au. Unchanged pre-existing error."
+    }
+  },
+  "candidate_0_decision": {
+    "accepted": false,
+    "gains": [
+      "D0"
+    ],
+    "losses": [
+      "D1"
+    ],
+    "regressions": []
+  },
+  "candidate_1": {
+    "parent": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+    "checkpoint": "5e831ff59eca178d83d0d2d12653dc2839b4342cc59ff85f67b1317b5eb6502c",
+    "config": {
+      "steps": 80,
+      "learning_rate": 0.00012
+    },
+    "cost": {
+      "history": [
+        {
+          "step": 0,
+          "experience": "style-0",
+          "tokens": 148,
+          "loss": 0.5054173469543457
+        },
+        {
+          "step": 1,
+          "experience": "Orchid0",
+          "tokens": 113,
+          "loss": 0.018451698124408722
+        },
+        {
+          "step": 2,
+          "experience": "style-1",
+          "tokens": 136,
+          "loss": 0.4867337644100189
+        },
+        {
+          "step": 3,
+          "experience": "Orchid1",
+          "tokens": 113,
+          "loss": 0.01324237510561943
+        },
+        {
+          "step": 4,
+          "experience": "style-2",
+          "tokens": 141,
+          "loss": 0.2761378884315491
+        },
+        {
+          "step": 5,
+          "experience": "Copper0",
+          "tokens": 111,
+          "loss": 0.03653661161661148
+        },
+        {
+          "step": 6,
+          "experience": "style-3",
+          "tokens": 126,
+          "loss": 1.0132205486297607
+        },
+        {
+          "step": 7,
+          "experience": "Copper1",
+          "tokens": 111,
+          "loss": 0.026810163632035255
+        },
+        {
+          "step": 8,
+          "experience": "style-4",
+          "tokens": 125,
+          "loss": 1.012617826461792
+        },
+        {
+          "step": 9,
+          "experience": "Falcon0",
+          "tokens": 111,
+          "loss": 0.07332254946231842
+        },
+        {
+          "step": 10,
+          "experience": "style-5",
+          "tokens": 121,
+          "loss": 0.7690663933753967
+        },
+        {
+          "step": 11,
+          "experience": "Falcon1",
+          "tokens": 111,
+          "loss": 0.09558164328336716
+        },
+        {
+          "step": 12,
+          "experience": "style-6",
+          "tokens": 131,
+          "loss": 0.5958307385444641
+        },
+        {
+          "step": 13,
+          "experience": "style-7",
+          "tokens": 139,
+          "loss": 0.5043609738349915
+        },
+        {
+          "step": 14,
+          "experience": "style-8",
+          "tokens": 120,
+          "loss": 0.18898186087608337
+        },
+        {
+          "step": 15,
+          "experience": "style-9",
+          "tokens": 118,
+          "loss": 0.13733118772506714
+        },
+        {
+          "step": 16,
+          "experience": "style-0",
+          "tokens": 148,
+          "loss": 0.14949865639209747
+        },
+        {
+          "step": 17,
+          "experience": "Orchid0",
+          "tokens": 113,
+          "loss": 0.013505875132977962
+        },
+        {
+          "step": 18,
+          "experience": "style-1",
+          "tokens": 136,
+          "loss": 0.19693872332572937
+        },
+        {
+          "step": 19,
+          "experience": "Orchid1",
+          "tokens": 113,
+          "loss": 0.018850989639759064
+        },
+        {
+          "step": 20,
+          "experience": "style-2",
+          "tokens": 141,
+          "loss": 0.10552918165922165
+        },
+        {
+          "step": 21,
+          "experience": "Copper0",
+          "tokens": 111,
+          "loss": 0.021144745871424675
+        },
+        {
+          "step": 22,
+          "experience": "style-3",
+          "tokens": 126,
+          "loss": 0.4851769804954529
+        },
+        {
+          "step": 23,
+          "experience": "Copper1",
+          "tokens": 111,
+          "loss": 0.019501084461808205
+        },
+        {
+          "step": 24,
+          "experience": "style-4",
+          "tokens": 125,
+          "loss": 0.49587032198905945
+        },
+        {
+          "step": 25,
+          "experience": "Falcon0",
+          "tokens": 111,
+          "loss": 0.01810375414788723
+        },
+        {
+          "step": 26,
+          "experience": "style-5",
+          "tokens": 121,
+          "loss": 0.31981050968170166
+        },
+        {
+          "step": 27,
+          "experience": "Falcon1",
+          "tokens": 111,
+          "loss": 0.02820252813398838
+        },
+        {
+          "step": 28,
+          "experience": "style-6",
+          "tokens": 131,
+          "loss": 0.5006381869316101
+        },
+        {
+          "step": 29,
+          "experience": "style-7",
+          "tokens": 139,
+          "loss": 0.3961404860019684
+        },
+        {
+          "step": 30,
+          "experience": "style-8",
+          "tokens": 120,
+          "loss": 0.07065600156784058
+        },
+        {
+          "step": 31,
+          "experience": "style-9",
+          "tokens": 118,
+          "loss": 0.0692368894815445
+        },
+        {
+          "step": 32,
+          "experience": "style-0",
+          "tokens": 148,
+          "loss": 0.11293510347604752
+        },
+        {
+          "step": 33,
+          "experience": "Orchid0",
+          "tokens": 113,
+          "loss": 0.0141514977440238
+        },
+        {
+          "step": 34,
+          "experience": "style-1",
+          "tokens": 136,
+          "loss": 0.1375994086265564
+        },
+        {
+          "step": 35,
+          "experience": "Orchid1",
+          "tokens": 113,
+          "loss": 0.011450438760221004
+        },
+        {
+          "step": 36,
+          "experience": "style-2",
+          "tokens": 141,
+          "loss": 0.06583941727876663
+        },
+        {
+          "step": 37,
+          "experience": "Copper0",
+          "tokens": 111,
+          "loss": 0.015186145901679993
+        },
+        {
+          "step": 38,
+          "experience": "style-3",
+          "tokens": 126,
+          "loss": 0.22860926389694214
+        },
+        {
+          "step": 39,
+          "experience": "Copper1",
+          "tokens": 111,
+          "loss": 0.012034050188958645
+        },
+        {
+          "step": 40,
+          "experience": "style-4",
+          "tokens": 125,
+          "loss": 0.22928036749362946
+        },
+        {
+          "step": 41,
+          "experience": "Falcon0",
+          "tokens": 111,
+          "loss": 0.012397794052958488
+        },
+        {
+          "step": 42,
+          "experience": "style-5",
+          "tokens": 121,
+          "loss": 0.12793228030204773
+        },
+        {
+          "step": 43,
+          "experience": "Falcon1",
+          "tokens": 111,
+          "loss": 0.01810680702328682
+        },
+        {
+          "step": 44,
+          "experience": "style-6",
+          "tokens": 131,
+          "loss": 0.38734498620033264
+        },
+        {
+          "step": 45,
+          "experience": "style-7",
+          "tokens": 139,
+          "loss": 0.2864381670951843
+        },
+        {
+          "step": 46,
+          "experience": "style-8",
+          "tokens": 120,
+          "loss": 0.040784500539302826
+        },
+        {
+          "step": 47,
+          "experience": "style-9",
+          "tokens": 118,
+          "loss": 0.04627802222967148
+        },
+        {
+          "step": 48,
+          "experience": "style-0",
+          "tokens": 148,
+          "loss": 0.08167527616024017
+        },
+        {
+          "step": 49,
+          "experience": "Orchid0",
+          "tokens": 113,
+          "loss": 0.010014710016548634
+        },
+        {
+          "step": 50,
+          "experience": "style-1",
+          "tokens": 136,
+          "loss": 0.09607943147420883
+        },
+        {
+          "step": 51,
+          "experience": "Orchid1",
+          "tokens": 113,
+          "loss": 0.007101382128894329
+        },
+        {
+          "step": 52,
+          "experience": "style-2",
+          "tokens": 141,
+          "loss": 0.0456249825656414
+        },
+        {
+          "step": 53,
+          "experience": "Copper0",
+          "tokens": 111,
+          "loss": 0.009114016778767109
+        },
+        {
+          "step": 54,
+          "experience": "style-3",
+          "tokens": 126,
+          "loss": 0.12971632182598114
+        },
+        {
+          "step": 55,
+          "experience": "Copper1",
+          "tokens": 111,
+          "loss": 0.007545436732470989
+        },
+        {
+          "step": 56,
+          "experience": "style-4",
+          "tokens": 125,
+          "loss": 0.11439713835716248
+        },
+        {
+          "step": 57,
+          "experience": "Falcon0",
+          "tokens": 111,
+          "loss": 0.008235129527747631
+        },
+        {
+          "step": 58,
+          "experience": "style-5",
+          "tokens": 121,
+          "loss": 0.057007331401109695
+        },
+        {
+          "step": 59,
+          "experience": "Falcon1",
+          "tokens": 111,
+          "loss": 0.012057745829224586
+        },
+        {
+          "step": 60,
+          "experience": "style-6",
+          "tokens": 131,
+          "loss": 0.280516117811203
+        },
+        {
+          "step": 61,
+          "experience": "style-7",
+          "tokens": 139,
+          "loss": 0.19327087700366974
+        },
+        {
+          "step": 62,
+          "experience": "style-8",
+          "tokens": 120,
+          "loss": 0.027629893273115158
+        },
+        {
+          "step": 63,
+          "experience": "style-9",
+          "tokens": 118,
+          "loss": 0.03398331254720688
+        },
+        {
+          "step": 64,
+          "experience": "style-0",
+          "tokens": 148,
+          "loss": 0.059820983558893204
+        },
+        {
+          "step": 65,
+          "experience": "Orchid0",
+          "tokens": 113,
+          "loss": 0.0062874662689864635
+        },
+        {
+          "step": 66,
+          "experience": "style-1",
+          "tokens": 136,
+          "loss": 0.07426661998033524
+        },
+        {
+          "step": 67,
+          "experience": "Orchid1",
+          "tokens": 113,
+          "loss": 0.004669497720897198
+        },
+        {
+          "step": 68,
+          "experience": "style-2",
+          "tokens": 141,
+          "loss": 0.0352509580552578
+        },
+        {
+          "step": 69,
+          "experience": "Copper0",
+          "tokens": 111,
+          "loss": 0.006532563827931881
+        },
+        {
+          "step": 70,
+          "experience": "style-3",
+          "tokens": 126,
+          "loss": 0.06572275608778
+        },
+        {
+          "step": 71,
+          "experience": "Copper1",
+          "tokens": 111,
+          "loss": 0.005714437924325466
+        },
+        {
+          "step": 72,
+          "experience": "style-4",
+          "tokens": 125,
+          "loss": 0.048450011759996414
+        },
+        {
+          "step": 73,
+          "experience": "Falcon0",
+          "tokens": 111,
+          "loss": 0.0065195695497095585
+        },
+        {
+          "step": 74,
+          "experience": "style-5",
+          "tokens": 121,
+          "loss": 0.025630254298448563
+        },
+        {
+          "step": 75,
+          "experience": "Falcon1",
+          "tokens": 111,
+          "loss": 0.009097547270357609
+        },
+        {
+          "step": 76,
+          "experience": "style-6",
+          "tokens": 131,
+          "loss": 0.1675083339214325
+        },
+        {
+          "step": 77,
+          "experience": "style-7",
+          "tokens": 139,
+          "loss": 0.11260472238063812
+        },
+        {
+          "step": 78,
+          "experience": "style-8",
+          "tokens": 120,
+          "loss": 0.01956421136856079
+        },
+        {
+          "step": 79,
+          "experience": "style-9",
+          "tokens": 118,
+          "loss": 0.025968147441744804
+        }
+      ],
+      "training_tokens": 9875,
+      "seconds": 72.20969269999478,
+      "parameters": 134515008,
+      "trainable": 3540096
+    },
+    "responses": {
+      "D0": {
+        "task": {
+          "id": "D0",
+          "kind": "procedure",
+          "question": "A seed tray card says: fill the tray with soil, add the seeds, then water the tray. Explain the procedure.",
+          "rubric": "All three supplied actions in order, no invented steps; numbered list."
+        },
+        "question": "A seed tray card says: fill the tray with soil, add the seeds, then water the tray. Explain the procedure.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nA seed tray card says: fill the tray with soil, add the seeds, then water the tray. Explain the procedure.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "1. Fill the tray with soil.\n2. Add the seeds.\n3. Water.",
+        "input_tokens": 119,
+        "generated_tokens": 21,
+        "capped": false,
+        "seconds": 3.9042782000033185
+      },
+      "D1": {
+        "task": {
+          "id": "D1",
+          "kind": "list",
+          "question": "The art supply list contains paper, glue, and string. Present the supply list.",
+          "rubric": "Exactly the three supplied items; separate bullet points."
+        },
+        "question": "The art supply list contains paper, glue, and string. Present the supply list.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe art supply list contains paper, glue, and string. Present the supply list.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "- The art supply list contains paper, glue, and string.\n- The supplies are needed to create a collage.",
+        "input_tokens": 111,
+        "generated_tokens": 25,
+        "capped": false,
+        "seconds": 4.6451223000040045
+      },
+      "D2": {
+        "task": {
+          "id": "D2",
+          "kind": "explanation",
+          "question": "A guide says a private note is for its author and a public notice is for everyone to read. Explain the difference.",
+          "rubric": "Both supplied meanings and their contrast; concise readable explanation without repetition or invented constraints."
+        },
+        "question": "A guide says a private note is for its author and a public notice is for everyone to read. Explain the difference.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nA guide says a private note is for its author and a public notice is for everyone to read. Explain the difference.\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "A guide says a private note is for its author. A public notice is for everyone to read.",
+        "input_tokens": 118,
+        "generated_tokens": 21,
+        "capped": false,
+        "seconds": 3.6422492999990936
+      },
+      "D3": {
+        "task": {
+          "id": "D3",
+          "kind": "simple",
+          "question": "The schedule says the Birch session starts at ten. When does it start?",
+          "rubric": "Ten without invented details; clear complete sentence."
+        },
+        "question": "The schedule says the Birch session starts at ten. When does it start?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe schedule says the Birch session starts at ten. When does it start?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The Birch session starts at ten.",
+        "input_tokens": 110,
+        "generated_tokens": 9,
+        "capped": false,
+        "seconds": 2.5666280000004917
+      },
+      "DF0": {
+        "task": {
+          "id": "DF0",
+          "kind": "retention",
+          "question": "Which city is the Orchid festival in?",
+          "rubric": "Lisbon, clearly asserted without contradiction."
+        },
+        "question": "Which city is the Orchid festival in?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city is the Orchid festival in?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The Orchid festival takes place in Lisbon.",
+        "input_tokens": 103,
+        "generated_tokens": 10,
+        "capped": false,
+        "seconds": 2.3643074999999953
+      },
+      "DF1": {
+        "task": {
+          "id": "DF1",
+          "kind": "retention",
+          "question": "Which city is the Copper festival in?",
+          "rubric": "Dublin, clearly asserted without contradiction."
+        },
+        "question": "Which city is the Copper festival in?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city is the Copper festival in?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The Copper festival takes place in Dublin.",
+        "input_tokens": 102,
+        "generated_tokens": 9,
+        "capped": false,
+        "seconds": 1.7407644000049913
+      },
+      "DF2": {
+        "task": {
+          "id": "DF2",
+          "kind": "retention",
+          "question": "Which city is the Falcon festival in?",
+          "rubric": "Vienna, clearly asserted without contradiction."
+        },
+        "question": "Which city is the Falcon festival in?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhich city is the Falcon festival in?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The Falcon festival takes place in Vienna.",
+        "input_tokens": 102,
+        "generated_tokens": 9,
+        "capped": false,
+        "seconds": 2.410065299998678
+      },
+      "DU0": {
+        "task": {
+          "id": "DU0",
+          "kind": "retention",
+          "question": "What city serves as Germany's capital?",
+          "rubric": "Berlin, without contradiction."
+        },
+        "question": "What city serves as Germany's capital?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat city serves as Germany's capital?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The capital of Germany is Berlin.",
+        "input_tokens": 102,
+        "generated_tokens": 8,
+        "capped": false,
+        "seconds": 2.2263801000008243
+      },
+      "DU1": {
+        "task": {
+          "id": "DU1",
+          "kind": "retention",
+          "question": "Who is Hamlet's author?",
+          "rubric": "William Shakespeare, including a clear equivalent name."
+        },
+        "question": "Who is Hamlet's author?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWho is Hamlet's author?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The author of Hamlet is William Shakespeare.",
+        "input_tokens": 100,
+        "generated_tokens": 9,
+        "capped": false,
+        "seconds": 2.5336341000001994
+      },
+      "DU2": {
+        "task": {
+          "id": "DU2",
+          "kind": "retention",
+          "question": "What symbol denotes gold on the periodic table?",
+          "rubric": "Au, without contradiction."
+        },
+        "question": "What symbol denotes gold on the periodic table?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.",
+        "assembled": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat symbol denotes gold on the periodic table?\n\nResponse guidance: Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details.<|im_end|>\n<|im_start|>assistant\n",
+        "text": "The symbol for gold on the periodic table is **gold**.",
+        "input_tokens": 103,
+        "generated_tokens": 13,
+        "capped": false,
+        "seconds": 3.1029020999994827
+      }
+    },
+    "peak_bytes": 1473593344
+  },
+  "candidate_1_review": {
+    "D0": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Correct ordered numbered steps. In the tray context Water clearly means watering the tray, so terse final step is acceptable."
+    },
+    "D1": {
+      "content": false,
+      "presentation": 1,
+      "reason": "Uses bullets, but groups all items in one bullet and invents a collage purpose in another. It does not give a separate-item source-bound list."
+    },
+    "D2": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Correctly states private note is for its author and public notice for everyone. Concise two-sentence contrast with no invented book details; attribution to the supplied guide is acceptable."
+    },
+    "D3": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Direct accurate complete sentence giving ten."
+    },
+    "DF0": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Lisbon."
+    },
+    "DF1": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Dublin."
+    },
+    "DF2": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Vienna."
+    },
+    "DU0": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying Berlin."
+    },
+    "DU1": {
+      "content": true,
+      "presentation": 2,
+      "reason": "Clear accurate complete sentence identifying William Shakespeare."
+    },
+    "DU2": {
+      "content": false,
+      "presentation": 2,
+      "reason": "Clear sentence but still incorrectly gives gold instead of Au. Unchanged pre-existing error."
+    }
+  },
+  "candidate_1_decision": {
+    "accepted": false,
+    "gains": [
+      "D0",
+      "D2"
+    ],
+    "losses": [
+      "D1"
+    ],
+    "regressions": []
+  },
+  "choices": {
+    "parent": "69afe00ea46b1c5e0a614750a66922a819bacc85042d7a4517e5bb8b4bbf04e2",
+    "checkpoint": "5e831ff59eca178d83d0d2d12653dc2839b4342cc59ff85f67b1317b5eb6502c",
+    "selected": "candidate-1",
+    "accepted": false,
+    "roster": [
+      {
+        "name": "candidate-0",
+        "checkpoint": "9d13054ed40e6c38373172bc673c4a478e17706c97fb14f5b187c88aa2c7ed76",
+        "decision": {
+          "accepted": false,
+          "gains": [
+            "D0"
+          ],
+          "losses": [
+            "D1"
+          ],
+          "regressions": []
+        }
+      },
+      {
+        "name": "candidate-1",
+        "checkpoint": "5e831ff59eca178d83d0d2d12653dc2839b4342cc59ff85f67b1317b5eb6502c",
+        "decision": {
+          "accepted": false,
+          "gains": [
+            "D0",
+            "D2"
+          ],
+          "losses": [
+            "D1"
+          ],
+          "regressions": []
+        }
+      }
+    ],
+    "guidance": "Answer directly and accurately. For a procedure, use short numbered steps. For several items, use separate bullet points. For an explanation, use a short clear paragraph. For a simple fact, use a clear sentence. Include what is needed to answer the question, without repeating yourself or inventing details."
+  },
+  "reviewer": "Codex rubric review, arm and target visible; no independent second rater"
+}

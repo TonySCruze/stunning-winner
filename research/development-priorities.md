@@ -80,3 +80,7 @@ LM-N10 is a successful bounded example: three successive lessons learned with re
 ## Current-organism presentation check: LM-N11
 
 [LM-N11](LM-N11-report.md) tested a single formatting instruction on the unchanged final N10 descendant. All six measured retention answers stayed correct, but the instruction failed the protected presentation criterion: no numbered procedures or bullet lists and continuing explanation repetition. Isolated content/clarity benefits do not establish reliable formatting improvement. The default organism and prompting remain unchanged. Example-based style training with rehearsal is a candidate subsequent step, not an executed result.
+
+## Structured-response training: LM-N12
+
+[LM-N12](LM-N12-report.md) trained recoverable candidates with verified style examples and earlier-fact rehearsal. The final candidate improved three of four fresh protected formatting tasks and preserved all six measured factual answers. Both candidates nevertheless failed the prospective development gate due to an unsupported claim in a list answer. Record this as useful partial improvement without automatic promotion. The active N10 lineage remains unchanged; do not infer that a false overall prediction erases measured gains. No subsequent study has started.
