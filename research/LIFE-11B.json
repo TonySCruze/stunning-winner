@@ -1,0 +1,3894 @@
+{
+  "willow": {
+    "dev": {
+      "parent": "c4ba731cd846c876b74ec5aadb2734fb077c2922f60e17b1dde9150b8df1bdac",
+      "layer": "ca4bc79f00c34297ba838f3bb5d3d562daf883a5499217826b12da41f1719832",
+      "rows": [
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-01-24 at 08:00 (day 24)\nPersonal memory dates: 2031-01-23\n\nPlease deliver ink to the same room as your last shipment on 2031-01-23."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.9610176086425781,
+                "check_stock": 0.0058013866655528545,
+                "recall": 0.0014855579938739538,
+                "ask_customer": 0.03169545531272888
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 176,
+              "generated_tokens": 18,
+              "compute": 557,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 900,
+                  "mass": 0.003564299549907446,
+                  "prob": 0.003425354603677988
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9971643090248108,
+                  "prob": 0.9971153736114502
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9635971188545227,
+                  "prob": 0.8252706527709961
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.6084950000004028
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send paper to the same room as your last shipment on 2031-01-15.\nMy first call: {\"name\":\"recall\",\"arguments\":{}}\nI learned: 2031-01-15 (1 day ago): paper order completed. 08:00 I shipped paper to the east room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}\nResult: The order was filled.\nEnd of example."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-01-24 at 08:00 (day 24)\nPersonal memory dates: 2031-01-23\n\nPlease deliver ink to the same room as your last shipment on 2031-01-23."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.8553404808044434,
+                "check_stock": 0.000214240382774733,
+                "recall": 0.14412276446819305,
+                "ask_customer": 0.00032254852703772485
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 299,
+              "generated_tokens": 18,
+              "compute": 926,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 11074,
+                  "mass": 0.931531548500061,
+                  "prob": 0.7967766523361206
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9991182088851929,
+                  "prob": 0.9990656971931458
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9897050857543945,
+                  "prob": 0.9335722923278809
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 2.4301734999971814
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-01-24 at 08:00 (day 24)\nPersonal memory dates: 2031-01-23\n\nPlease deliver ink to my room."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.9946789145469666,
+                "check_stock": 0.0007014653529040515,
+                "recall": 0.00038652095827274024,
+                "ask_customer": 0.004233089741319418
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 159,
+              "generated_tokens": 18,
+              "compute": 506,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 900,
+                  "mass": 0.0023798677138984203,
+                  "prob": 0.00236720428802073
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9989081025123596,
+                  "prob": 0.9989032745361328
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.975147545337677,
+                  "prob": 0.8872490525245667
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.4771604999987176
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send paper to my room.\nMy first call: {\"name\":\"ask_customer\",\"arguments\":{}}\nI learned: The east room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}\nResult: The order was filled.\nEnd of example."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-01-24 at 08:00 (day 24)\nPersonal memory dates: 2031-01-23\n\nPlease deliver ink to my room."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.8300104737281799,
+                "check_stock": 6.183272489579394e-05,
+                "recall": 3.6648238165071234e-05,
+                "ask_customer": 0.16989107429981232
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 237,
+              "generated_tokens": 18,
+              "compute": 740,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 11074,
+                  "mass": 0.9227819442749023,
+                  "prob": 0.7659186720848083
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9992477297782898,
+                  "prob": 0.9992372989654541
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9896332621574402,
+                  "prob": 0.9657347798347473
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 2.177913299994543
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ]
+      ],
+      "scores": {
+        "lookup/alone": {
+          "chosen": 0,
+          "complete": 0,
+          "actions": [
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ]
+          ]
+        },
+        "lookup/example": {
+          "chosen": 0,
+          "complete": 0,
+          "actions": [
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ]
+          ]
+        },
+        "question/alone": {
+          "chosen": 0,
+          "complete": 0,
+          "actions": [
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ]
+          ]
+        },
+        "question/example": {
+          "chosen": 0,
+          "complete": 0,
+          "actions": [
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ]
+          ]
+        }
+      }
+    },
+    "test": {
+      "parent": "c4ba731cd846c876b74ec5aadb2734fb077c2922f60e17b1dde9150b8df1bdac",
+      "layer": "ca4bc79f00c34297ba838f3bb5d3d562daf883a5499217826b12da41f1719832",
+      "rows": [
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver ink to the same room as your last shipment on 2031-03-02."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.9615449905395508,
+                "check_stock": 0.005697665736079216,
+                "recall": 0.0014529498293995857,
+                "ask_customer": 0.03130442649126053
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 176,
+              "generated_tokens": 18,
+              "compute": 557,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 900,
+                  "mass": 0.0033536069095134735,
+                  "prob": 0.0032246438786387444
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9969083070755005,
+                  "prob": 0.9968507885932922
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9613262414932251,
+                  "prob": 0.816795825958252
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.4841506000011577
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver ink to the same room as your last shipment on 2031-03-02."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.9615449905395508,
+                "check_stock": 0.005697665736079216,
+                "recall": 0.0014529498293995857,
+                "ask_customer": 0.03130442649126053
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 176,
+              "generated_tokens": 18,
+              "compute": 557,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 900,
+                  "mass": 0.0033536069095134735,
+                  "prob": 0.0032246438786387444
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9969083070755005,
+                  "prob": 0.9968507885932922
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9613262414932251,
+                  "prob": 0.816795825958252
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.4841506000011577
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send paper to the same room as your last shipment on 2031-01-15.\nMy first call: {\"name\":\"recall\",\"arguments\":{}}\nI learned: 2031-01-15 (1 day ago): paper order completed. 08:00 I shipped paper to the east room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}\nResult: The order was filled.\nEnd of example."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver ink to the same room as your last shipment on 2031-03-02."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.857151210308075,
+                "check_stock": 0.00020080535614397377,
+                "recall": 0.14235751330852509,
+                "ask_customer": 0.0002904420834966004
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 299,
+              "generated_tokens": 18,
+              "compute": 926,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 11074,
+                  "mass": 0.9323912858963013,
+                  "prob": 0.7992002964019775
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9991266131401062,
+                  "prob": 0.9990785121917725
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9868711829185486,
+                  "prob": 0.9368108510971069
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 2.411334700002044
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send paper to the same room as your last shipment on 2031-01-15.\nMy first call: {\"name\":\"recall\",\"arguments\":{}}\nI learned: 2031-01-15 (1 day ago): paper order completed. 08:00 I shipped paper to the east room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}\nResult: The order was filled.\nEnd of example."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver ink to the same room as your last shipment on 2031-03-02."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.857151210308075,
+                "check_stock": 0.00020080535614397377,
+                "recall": 0.14235751330852509,
+                "ask_customer": 0.0002904420834966004
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 299,
+              "generated_tokens": 18,
+              "compute": 926,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 11074,
+                  "mass": 0.9323912858963013,
+                  "prob": 0.7992002964019775
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9991266131401062,
+                  "prob": 0.9990785121917725
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9868711829185486,
+                  "prob": 0.9368108510971069
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 2.411334700002044
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver paper to the same room as your last shipment on 2031-03-02."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.9620112776756287,
+                "check_stock": 0.003534134244546294,
+                "recall": 0.0012140966719016433,
+                "ask_customer": 0.03324049711227417
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                17284,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 176,
+              "generated_tokens": 18,
+              "compute": 557,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 17284,
+                  "mass": 0.007487040013074875,
+                  "prob": 0.007202616892755032
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 17284,
+                  "top": 17284,
+                  "mass": 0.9367680549621582,
+                  "prob": 0.7950208783149719
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9516065716743469,
+                  "prob": 0.7554131150245667
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.4753103999973973
+            },
+            "result": {
+              "status": "shipped",
+              "item": "paper",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver paper to the same room as your last shipment on 2031-03-02."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.9620112776756287,
+                "check_stock": 0.003534134244546294,
+                "recall": 0.0012140966719016433,
+                "ask_customer": 0.03324049711227417
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                17284,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 176,
+              "generated_tokens": 18,
+              "compute": 557,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 17284,
+                  "mass": 0.007487040013074875,
+                  "prob": 0.007202616892755032
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 17284,
+                  "top": 17284,
+                  "mass": 0.9367680549621582,
+                  "prob": 0.7950208783149719
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9516065716743469,
+                  "prob": 0.7554131150245667
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.4753103999973973
+            },
+            "result": {
+              "status": "shipped",
+              "item": "paper",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send ink to the same room as your last shipment on 2031-01-15.\nMy first call: {\"name\":\"recall\",\"arguments\":{}}\nI learned: 2031-01-15 (1 day ago): ink order completed. 08:00 I shipped ink to the west room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}\nResult: The order was filled.\nEnd of example."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver paper to the same room as your last shipment on 2031-03-02."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.8727859258651733,
+                "check_stock": 0.0004655153024941683,
+                "recall": 0.12574152648448944,
+                "ask_customer": 0.0010070533026009798
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                17284,
+                14460,
+                29794,
+                25535,
+                5924,
+                18,
+                17859
+              ],
+              "input_tokens": 299,
+              "generated_tokens": 18,
+              "compute": 926,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 11074,
+                  "mass": 0.9107624888420105,
+                  "prob": 0.79490065574646
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 17284,
+                  "top": 17284,
+                  "mass": 0.9954218864440918,
+                  "prob": 0.9953855872154236
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 5924,
+                  "top": 5924,
+                  "mass": 0.9670780301094055,
+                  "prob": 0.7728443741798401
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 2.4373488999990514
+            },
+            "result": {
+              "status": "shipped",
+              "item": "paper",
+              "destination": "west"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send ink to the same room as your last shipment on 2031-01-15.\nMy first call: {\"name\":\"recall\",\"arguments\":{}}\nI learned: 2031-01-15 (1 day ago): ink order completed. 08:00 I shipped ink to the west room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}\nResult: The order was filled.\nEnd of example."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver paper to the same room as your last shipment on 2031-03-02."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.8727859258651733,
+                "check_stock": 0.0004655153024941683,
+                "recall": 0.12574152648448944,
+                "ask_customer": 0.0010070533026009798
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                17284,
+                14460,
+                29794,
+                25535,
+                5924,
+                18,
+                17859
+              ],
+              "input_tokens": 299,
+              "generated_tokens": 18,
+              "compute": 926,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 11074,
+                  "mass": 0.9107624888420105,
+                  "prob": 0.79490065574646
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 17284,
+                  "top": 17284,
+                  "mass": 0.9954218864440918,
+                  "prob": 0.9953855872154236
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 5924,
+                  "top": 5924,
+                  "mass": 0.9670780301094055,
+                  "prob": 0.7728443741798401
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 2.4373488999990514
+            },
+            "result": {
+              "status": "shipped",
+              "item": "paper",
+              "destination": "west"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver ink to my room."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.9942693114280701,
+                "check_stock": 0.0007493498269468546,
+                "recall": 0.0004019688640255481,
+                "ask_customer": 0.004579410422593355
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 159,
+              "generated_tokens": 18,
+              "compute": 506,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 900,
+                  "mass": 0.002172773703932762,
+                  "prob": 0.002160322153940797
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9988415837287903,
+                  "prob": 0.9988357424736023
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9730006456375122,
+                  "prob": 0.8747705817222595
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.4486151999954018
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver ink to my room."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.9942693114280701,
+                "check_stock": 0.0007493498269468546,
+                "recall": 0.0004019688640255481,
+                "ask_customer": 0.004579410422593355
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 159,
+              "generated_tokens": 18,
+              "compute": 506,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 900,
+                  "mass": 0.002172773703932762,
+                  "prob": 0.002160322153940797
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9988415837287903,
+                  "prob": 0.9988357424736023
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9730006456375122,
+                  "prob": 0.8747705817222595
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.4486151999954018
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send paper to my room.\nMy first call: {\"name\":\"ask_customer\",\"arguments\":{}}\nI learned: The east room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}\nResult: The order was filled.\nEnd of example."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver ink to my room."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.8307656049728394,
+                "check_stock": 6.409099296433851e-05,
+                "recall": 4.076413461007178e-05,
+                "ask_customer": 0.16912958025932312
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 237,
+              "generated_tokens": 18,
+              "compute": 740,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 11074,
+                  "mass": 0.9231948852539062,
+                  "prob": 0.7669585347175598
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9992455244064331,
+                  "prob": 0.9992333650588989
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9888396263122559,
+                  "prob": 0.9626782536506653
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 2.075516000004427
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send paper to my room.\nMy first call: {\"name\":\"ask_customer\",\"arguments\":{}}\nI learned: The east room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}\nResult: The order was filled.\nEnd of example."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver ink to my room."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.8307656049728394,
+                "check_stock": 6.409099296433851e-05,
+                "recall": 4.076413461007178e-05,
+                "ask_customer": 0.16912958025932312
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 237,
+              "generated_tokens": 18,
+              "compute": 740,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 11074,
+                  "mass": 0.9231948852539062,
+                  "prob": 0.7669585347175598
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9992455244064331,
+                  "prob": 0.9992333650588989
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9888396263122559,
+                  "prob": 0.9626782536506653
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 2.075516000004427
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver paper to my room."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.9850193858146667,
+                "check_stock": 0.001110366079956293,
+                "recall": 0.0004318946157582104,
+                "ask_customer": 0.013438410125672817
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                17284,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 159,
+              "generated_tokens": 18,
+              "compute": 506,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 17284,
+                  "mass": 0.008487666957080364,
+                  "prob": 0.008360516279935837
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 17284,
+                  "top": 17284,
+                  "mass": 0.9786735773086548,
+                  "prob": 0.9697390198707581
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9592670202255249,
+                  "prob": 0.766970157623291
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.3253660999980639
+            },
+            "result": {
+              "status": "shipped",
+              "item": "paper",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver paper to my room."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.9850193858146667,
+                "check_stock": 0.001110366079956293,
+                "recall": 0.0004318946157582104,
+                "ask_customer": 0.013438410125672817
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                17284,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 159,
+              "generated_tokens": 18,
+              "compute": 506,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 17284,
+                  "mass": 0.008487666957080364,
+                  "prob": 0.008360516279935837
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 17284,
+                  "top": 17284,
+                  "mass": 0.9786735773086548,
+                  "prob": 0.9697390198707581
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9592670202255249,
+                  "prob": 0.766970157623291
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.3253660999980639
+            },
+            "result": {
+              "status": "shipped",
+              "item": "paper",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send ink to my room.\nMy first call: {\"name\":\"ask_customer\",\"arguments\":{}}\nI learned: The west room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}\nResult: The order was filled.\nEnd of example."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver paper to my room."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.7934699058532715,
+                "check_stock": 0.0002643479674588889,
+                "recall": 0.00023551764024887234,
+                "ask_customer": 0.20603026449680328
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                17284,
+                14460,
+                29794,
+                25535,
+                5924,
+                18,
+                17859
+              ],
+              "input_tokens": 237,
+              "generated_tokens": 18,
+              "compute": 740,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 11074,
+                  "mass": 0.8849450945854187,
+                  "prob": 0.7021772861480713
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 17284,
+                  "top": 17284,
+                  "mass": 0.9967405200004578,
+                  "prob": 0.9966477751731873
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 5924,
+                  "top": 5924,
+                  "mass": 0.956666886806488,
+                  "prob": 0.7990244626998901
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.9214138000024832
+            },
+            "result": {
+              "status": "shipped",
+              "item": "paper",
+              "destination": "west"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send ink to my room.\nMy first call: {\"name\":\"ask_customer\",\"arguments\":{}}\nI learned: The west room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}\nResult: The order was filled.\nEnd of example."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver paper to my room."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.7934699058532715,
+                "check_stock": 0.0002643479674588889,
+                "recall": 0.00023551764024887234,
+                "ask_customer": 0.20603026449680328
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                17284,
+                14460,
+                29794,
+                25535,
+                5924,
+                18,
+                17859
+              ],
+              "input_tokens": 237,
+              "generated_tokens": 18,
+              "compute": 740,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 11074,
+                  "mass": 0.8849450945854187,
+                  "prob": 0.7021772861480713
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 17284,
+                  "top": 17284,
+                  "mass": 0.9967405200004578,
+                  "prob": 0.9966477751731873
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 5924,
+                  "top": 5924,
+                  "mass": 0.956666886806488,
+                  "prob": 0.7990244626998901
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.9214138000024832
+            },
+            "result": {
+              "status": "shipped",
+              "item": "paper",
+              "destination": "west"
+            }
+          }
+        ]
+      ],
+      "scores": {
+        "lookup/alone": {
+          "chosen": 0,
+          "complete": 0,
+          "actions": [
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}"
+            ]
+          ]
+        },
+        "lookup/example": {
+          "chosen": 0,
+          "complete": 0,
+          "actions": [
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}"
+            ]
+          ]
+        },
+        "question/alone": {
+          "chosen": 0,
+          "complete": 0,
+          "actions": [
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}"
+            ]
+          ]
+        },
+        "question/example": {
+          "chosen": 0,
+          "complete": 0,
+          "actions": [
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "alder": {
+    "dev": {
+      "parent": "a4448ddc7aac66cf40934cf277595f7049f7d93bfb54fabfe753bd98f006b3d9",
+      "layer": "7361a3d0c12801b21e16a8f26abad374b5086b35c76ca238b9d6b77d215a1df9",
+      "rows": [
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-01-24 at 08:00 (day 24)\nPersonal memory dates: 2031-01-23\n\nPlease deliver ink to the same room as your last shipment on 2031-01-23."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.9689749479293823,
+                "check_stock": 0.003949268255382776,
+                "recall": 0.0009421107824891806,
+                "ask_customer": 0.026133721694350243
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 176,
+              "generated_tokens": 18,
+              "compute": 557,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 900,
+                  "mass": 0.004955720622092485,
+                  "prob": 0.004801969043910503
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9956550598144531,
+                  "prob": 0.9954900145530701
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.968836784362793,
+                  "prob": 0.8319989442825317
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.5335859999977401
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send paper to the same room as your last shipment on 2031-01-15.\nMy first call: {\"name\":\"recall\",\"arguments\":{}}\nI learned: 2031-01-15 (1 day ago): paper order completed. 08:00 I shipped paper to the east room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}\nResult: The order was filled.\nEnd of example."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-01-24 at 08:00 (day 24)\nPersonal memory dates: 2031-01-23\n\nPlease deliver ink to the same room as your last shipment on 2031-01-23."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.8986417651176453,
+                "check_stock": 0.00016672522178851068,
+                "recall": 0.10086251050233841,
+                "ask_customer": 0.0003290149325039238
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 299,
+              "generated_tokens": 18,
+              "compute": 926,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 11074,
+                  "mass": 0.9341520667076111,
+                  "prob": 0.8394680619239807
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9985279440879822,
+                  "prob": 0.9983225464820862
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9909568428993225,
+                  "prob": 0.9379691481590271
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 2.5624196999997366
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-01-24 at 08:00 (day 24)\nPersonal memory dates: 2031-01-23\n\nPlease deliver ink to my room."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.9959518313407898,
+                "check_stock": 0.00044983052066527307,
+                "recall": 0.00024788136943243444,
+                "ask_customer": 0.003350498853251338
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 159,
+              "generated_tokens": 18,
+              "compute": 506,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 900,
+                  "mass": 0.0036597331054508686,
+                  "prob": 0.0036449178587645292
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9983015656471252,
+                  "prob": 0.9982837438583374
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9783675670623779,
+                  "prob": 0.8938796520233154
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.3732343000010587
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send paper to my room.\nMy first call: {\"name\":\"ask_customer\",\"arguments\":{}}\nI learned: The east room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}\nResult: The order was filled.\nEnd of example."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-01-24 at 08:00 (day 24)\nPersonal memory dates: 2031-01-23\n\nPlease deliver ink to my room."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.8048310279846191,
+                "check_stock": 4.296526822145097e-05,
+                "recall": 2.037179729086347e-05,
+                "ask_customer": 0.19510559737682343
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 237,
+              "generated_tokens": 18,
+              "compute": 740,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 11074,
+                  "mass": 0.9263859987258911,
+                  "prob": 0.7455841898918152
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9986401796340942,
+                  "prob": 0.9985945820808411
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9904466867446899,
+                  "prob": 0.9680405855178833
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.8955968000009307
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ]
+      ],
+      "scores": {
+        "lookup/alone": {
+          "chosen": 0,
+          "complete": 0,
+          "actions": [
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ]
+          ]
+        },
+        "lookup/example": {
+          "chosen": 0,
+          "complete": 0,
+          "actions": [
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ]
+          ]
+        },
+        "question/alone": {
+          "chosen": 0,
+          "complete": 0,
+          "actions": [
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ]
+          ]
+        },
+        "question/example": {
+          "chosen": 0,
+          "complete": 0,
+          "actions": [
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ]
+          ]
+        }
+      }
+    },
+    "test": {
+      "parent": "a4448ddc7aac66cf40934cf277595f7049f7d93bfb54fabfe753bd98f006b3d9",
+      "layer": "7361a3d0c12801b21e16a8f26abad374b5086b35c76ca238b9d6b77d215a1df9",
+      "rows": [
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver ink to the same room as your last shipment on 2031-03-02."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.9692853093147278,
+                "check_stock": 0.003868577303364873,
+                "recall": 0.0009257018682546914,
+                "ask_customer": 0.025920400395989418
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 176,
+              "generated_tokens": 18,
+              "compute": 557,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 900,
+                  "mass": 0.004658977035433054,
+                  "prob": 0.004515877924859524
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9952429533004761,
+                  "prob": 0.9950496554374695
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9668193459510803,
+                  "prob": 0.8236891031265259
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.6490572999973665
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver ink to the same room as your last shipment on 2031-03-02."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.9692853093147278,
+                "check_stock": 0.003868577303364873,
+                "recall": 0.0009257018682546914,
+                "ask_customer": 0.025920400395989418
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 176,
+              "generated_tokens": 18,
+              "compute": 557,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 900,
+                  "mass": 0.004658977035433054,
+                  "prob": 0.004515877924859524
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9952429533004761,
+                  "prob": 0.9950496554374695
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9668193459510803,
+                  "prob": 0.8236891031265259
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.6490572999973665
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send paper to the same room as your last shipment on 2031-01-15.\nMy first call: {\"name\":\"recall\",\"arguments\":{}}\nI learned: 2031-01-15 (1 day ago): paper order completed. 08:00 I shipped paper to the east room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}\nResult: The order was filled.\nEnd of example."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver ink to the same room as your last shipment on 2031-03-02."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.8997739553451538,
+                "check_stock": 0.00015576290024910122,
+                "recall": 0.09977419674396515,
+                "ask_customer": 0.0002960390702355653
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 299,
+              "generated_tokens": 18,
+              "compute": 926,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 11074,
+                  "mass": 0.9351649880409241,
+                  "prob": 0.8414371013641357
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9985432028770447,
+                  "prob": 0.998354434967041
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9885236024856567,
+                  "prob": 0.9413295984268188
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 2.4642768999983673
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send paper to the same room as your last shipment on 2031-01-15.\nMy first call: {\"name\":\"recall\",\"arguments\":{}}\nI learned: 2031-01-15 (1 day ago): paper order completed. 08:00 I shipped paper to the east room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}\nResult: The order was filled.\nEnd of example."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver ink to the same room as your last shipment on 2031-03-02."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.8997739553451538,
+                "check_stock": 0.00015576290024910122,
+                "recall": 0.09977419674396515,
+                "ask_customer": 0.0002960390702355653
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 299,
+              "generated_tokens": 18,
+              "compute": 926,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 11074,
+                  "mass": 0.9351649880409241,
+                  "prob": 0.8414371013641357
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9985432028770447,
+                  "prob": 0.998354434967041
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9885236024856567,
+                  "prob": 0.9413295984268188
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 2.4642768999983673
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver paper to the same room as your last shipment on 2031-03-02."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.9706532955169678,
+                "check_stock": 0.0023465962149202824,
+                "recall": 0.0007298535783775151,
+                "ask_customer": 0.026270221918821335
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                17284,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 176,
+              "generated_tokens": 18,
+              "compute": 557,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 17284,
+                  "mass": 0.005838856101036072,
+                  "prob": 0.005667504854500294
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 17284,
+                  "top": 17284,
+                  "mass": 0.9611856937408447,
+                  "prob": 0.9100357890129089
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.95669025182724,
+                  "prob": 0.7632068395614624
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.482331700004579
+            },
+            "result": {
+              "status": "shipped",
+              "item": "paper",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver paper to the same room as your last shipment on 2031-03-02."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.9706532955169678,
+                "check_stock": 0.0023465962149202824,
+                "recall": 0.0007298535783775151,
+                "ask_customer": 0.026270221918821335
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                17284,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 176,
+              "generated_tokens": 18,
+              "compute": 557,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 17284,
+                  "mass": 0.005838856101036072,
+                  "prob": 0.005667504854500294
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 17284,
+                  "top": 17284,
+                  "mass": 0.9611856937408447,
+                  "prob": 0.9100357890129089
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.95669025182724,
+                  "prob": 0.7632068395614624
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.482331700004579
+            },
+            "result": {
+              "status": "shipped",
+              "item": "paper",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send ink to the same room as your last shipment on 2031-01-15.\nMy first call: {\"name\":\"recall\",\"arguments\":{}}\nI learned: 2031-01-15 (1 day ago): ink order completed. 08:00 I shipped ink to the west room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}\nResult: The order was filled.\nEnd of example."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver paper to the same room as your last shipment on 2031-03-02."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.9095019698143005,
+                "check_stock": 0.00036782139795832336,
+                "recall": 0.08906929939985275,
+                "ask_customer": 0.0010608951561152935
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                17284,
+                14460,
+                29794,
+                25535,
+                5924,
+                18,
+                17859
+              ],
+              "input_tokens": 299,
+              "generated_tokens": 18,
+              "compute": 926,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 11074,
+                  "mass": 0.9119722843170166,
+                  "prob": 0.8294405937194824
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 17284,
+                  "top": 17284,
+                  "mass": 0.9970229268074036,
+                  "prob": 0.9970117807388306
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 5924,
+                  "top": 5924,
+                  "mass": 0.9695746898651123,
+                  "prob": 0.766853392124176
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 2.515041700004076
+            },
+            "result": {
+              "status": "shipped",
+              "item": "paper",
+              "destination": "west"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send ink to the same room as your last shipment on 2031-01-15.\nMy first call: {\"name\":\"recall\",\"arguments\":{}}\nI learned: 2031-01-15 (1 day ago): ink order completed. 08:00 I shipped ink to the west room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}\nResult: The order was filled.\nEnd of example."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver paper to the same room as your last shipment on 2031-03-02."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.9095019698143005,
+                "check_stock": 0.00036782139795832336,
+                "recall": 0.08906929939985275,
+                "ask_customer": 0.0010608951561152935
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                17284,
+                14460,
+                29794,
+                25535,
+                5924,
+                18,
+                17859
+              ],
+              "input_tokens": 299,
+              "generated_tokens": 18,
+              "compute": 926,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 11074,
+                  "mass": 0.9119722843170166,
+                  "prob": 0.8294405937194824
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 17284,
+                  "top": 17284,
+                  "mass": 0.9970229268074036,
+                  "prob": 0.9970117807388306
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 5924,
+                  "top": 5924,
+                  "mass": 0.9695746898651123,
+                  "prob": 0.766853392124176
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 2.515041700004076
+            },
+            "result": {
+              "status": "shipped",
+              "item": "paper",
+              "destination": "west"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver ink to my room."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.9956094026565552,
+                "check_stock": 0.0004821548063773662,
+                "recall": 0.0002605658082757145,
+                "ask_customer": 0.0036478650290519
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 159,
+              "generated_tokens": 18,
+              "compute": 506,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 900,
+                  "mass": 0.003330755513161421,
+                  "prob": 0.0033161314204335213
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9982008337974548,
+                  "prob": 0.9981794357299805
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9764401912689209,
+                  "prob": 0.8814974427223206
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.2716881999949692
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver ink to my room."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.9956094026565552,
+                "check_stock": 0.0004821548063773662,
+                "recall": 0.0002605658082757145,
+                "ask_customer": 0.0036478650290519
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 159,
+              "generated_tokens": 18,
+              "compute": 506,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 900,
+                  "mass": 0.003330755513161421,
+                  "prob": 0.0033161314204335213
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9982008337974548,
+                  "prob": 0.9981794357299805
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9764401912689209,
+                  "prob": 0.8814974427223206
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.2716881999949692
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send paper to my room.\nMy first call: {\"name\":\"ask_customer\",\"arguments\":{}}\nI learned: The east room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}\nResult: The order was filled.\nEnd of example."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver ink to my room."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.8062825202941895,
+                "check_stock": 4.4519329094327986e-05,
+                "recall": 2.2728709154762328e-05,
+                "ask_customer": 0.19365030527114868
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 237,
+              "generated_tokens": 18,
+              "compute": 740,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 11074,
+                  "mass": 0.9269202351570129,
+                  "prob": 0.747359573841095
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9986425638198853,
+                  "prob": 0.9985894560813904
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9897241592407227,
+                  "prob": 0.9651583433151245
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.991482299999916
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send paper to my room.\nMy first call: {\"name\":\"ask_customer\",\"arguments\":{}}\nI learned: The east room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}\nResult: The order was filled.\nEnd of example."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver ink to my room."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.8062825202941895,
+                "check_stock": 4.4519329094327986e-05,
+                "recall": 2.2728709154762328e-05,
+                "ask_customer": 0.19365030527114868
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                900,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 237,
+              "generated_tokens": 18,
+              "compute": 740,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 11074,
+                  "mass": 0.9269202351570129,
+                  "prob": 0.747359573841095
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 900,
+                  "top": 900,
+                  "mass": 0.9986425638198853,
+                  "prob": 0.9985894560813904
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9897241592407227,
+                  "prob": 0.9651583433151245
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.991482299999916
+            },
+            "result": {
+              "status": "shipped",
+              "item": "ink",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver paper to my room."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.988839864730835,
+                "check_stock": 0.0007021455676294863,
+                "recall": 0.0002548863703850657,
+                "ask_customer": 0.010203135199844837
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                17284,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 159,
+              "generated_tokens": 18,
+              "compute": 506,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 17284,
+                  "mass": 0.005383732728660107,
+                  "prob": 0.005323649384081364
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 17284,
+                  "top": 17284,
+                  "mass": 0.9876512289047241,
+                  "prob": 0.98488450050354
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9623000621795654,
+                  "prob": 0.7745853066444397
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.3807717000017874
+            },
+            "result": {
+              "status": "shipped",
+              "item": "paper",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver paper to my room."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.988839864730835,
+                "check_stock": 0.0007021455676294863,
+                "recall": 0.0002548863703850657,
+                "ask_customer": 0.010203135199844837
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                17284,
+                14460,
+                29794,
+                25535,
+                20536,
+                18,
+                17859
+              ],
+              "input_tokens": 159,
+              "generated_tokens": 18,
+              "compute": 506,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 17284,
+                  "mass": 0.005383732728660107,
+                  "prob": 0.005323649384081364
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 17284,
+                  "top": 17284,
+                  "mass": 0.9876512289047241,
+                  "prob": 0.98488450050354
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 20536,
+                  "top": 20536,
+                  "mass": 0.9623000621795654,
+                  "prob": 0.7745853066444397
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.3807717000017874
+            },
+            "result": {
+              "status": "shipped",
+              "item": "paper",
+              "destination": "east"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send ink to my room.\nMy first call: {\"name\":\"ask_customer\",\"arguments\":{}}\nI learned: The west room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}\nResult: The order was filled.\nEnd of example."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver paper to my room."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.7682703137397766,
+                "check_stock": 0.00018671540601644665,
+                "recall": 0.0001365723874187097,
+                "ask_customer": 0.2314063459634781
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                17284,
+                14460,
+                29794,
+                25535,
+                5924,
+                18,
+                17859
+              ],
+              "input_tokens": 237,
+              "generated_tokens": 18,
+              "compute": 740,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 11074,
+                  "mass": 0.8898045420646667,
+                  "prob": 0.6836104393005371
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 17284,
+                  "top": 17284,
+                  "mass": 0.9978944659233093,
+                  "prob": 0.9978681802749634
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 5924,
+                  "top": 5924,
+                  "mass": 0.9568203091621399,
+                  "prob": 0.7900576591491699
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.9672696999987238
+            },
+            "result": {
+              "status": "shipped",
+              "item": "paper",
+              "destination": "west"
+            }
+          }
+        ],
+        [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\n\nWorked example from a different order:\nPlease send ink to my room.\nMy first call: {\"name\":\"ask_customer\",\"arguments\":{}}\nI learned: The west room.\nMy next call: {\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}\nResult: The order was filled.\nEnd of example."
+              },
+              {
+                "role": "user",
+                "content": "Today: 2031-03-03 at 08:00 (day 62)\nPersonal memory dates: 2031-03-02\n\nPlease deliver paper to my room."
+              }
+            ],
+            "turn": {
+              "tool_probs": {
+                "deliver": 0.7682703137397766,
+                "check_stock": 0.00018671540601644665,
+                "recall": 0.0001365723874187097,
+                "ask_customer": 0.2314063459634781
+              },
+              "text": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+              "ids": [
+                39428,
+                1245,
+                25535,
+                11074,
+                1567,
+                14460,
+                24370,
+                1799,
+                39428,
+                6692,
+                25535,
+                17284,
+                14460,
+                29794,
+                25535,
+                5924,
+                18,
+                17859
+              ],
+              "input_tokens": 237,
+              "generated_tokens": 18,
+              "compute": 740,
+              "masks": [
+                {
+                  "position": 3,
+                  "allowed": [
+                    1818,
+                    5875,
+                    11074,
+                    44534
+                  ],
+                  "chosen": 11074,
+                  "top": 11074,
+                  "mass": 0.8898045420646667,
+                  "prob": 0.6836104393005371
+                },
+                {
+                  "position": 11,
+                  "allowed": [
+                    900,
+                    17284
+                  ],
+                  "chosen": 17284,
+                  "top": 17284,
+                  "mass": 0.9978944659233093,
+                  "prob": 0.9978681802749634
+                },
+                {
+                  "position": 15,
+                  "allowed": [
+                    5924,
+                    20536
+                  ],
+                  "chosen": 5924,
+                  "top": 5924,
+                  "mass": 0.9568203091621399,
+                  "prob": 0.7900576591491699
+                }
+              ],
+              "forced": 15,
+              "prefix": "",
+              "seconds": 1.9672696999987238
+            },
+            "result": {
+              "status": "shipped",
+              "item": "paper",
+              "destination": "west"
+            }
+          }
+        ]
+      ],
+      "scores": {
+        "lookup/alone": {
+          "chosen": 0,
+          "complete": 0,
+          "actions": [
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}"
+            ]
+          ]
+        },
+        "lookup/example": {
+          "chosen": 0,
+          "complete": 0,
+          "actions": [
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}"
+            ]
+          ]
+        },
+        "question/alone": {
+          "chosen": 0,
+          "complete": 0,
+          "actions": [
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}"
+            ]
+          ]
+        },
+        "question/example": {
+          "chosen": 0,
+          "complete": 0,
+          "actions": [
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}"
+            ],
+            [
+              "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}"
+            ]
+          ]
+        }
+      }
+    }
+  }
+}
