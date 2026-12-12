@@ -1,6 +1,6 @@
 # EvoMind development priorities
 
-The immediate development handoff is [species releases and independent individual creation](species-and-individuals.md). The longitudinal experience loop, adaptive practice queue and gallery are implemented. Continue their development before multi-block edits, pruning or new protection-method comparisons. Older next-test suggestions are historical, not an active queue.
+The current handoff is [Evo-002](Evo-002.md). The goal is for an organism to understand its environment well enough to act on it, use feedback and improve its ability to achieve goals through experience. Start reports with what changed in that ability. Preserving every inherited SmolLM2 fact is optional. Judge tradeoffs by their effect on useful behavior. Define mission-relevant retention criteria prospectively.
 
 These decisions guide future studies. The original foundation and historical protocols and results remain intact.
 
@@ -93,10 +93,7 @@ The owner selected a persistent verified-experience queue, bounded adaptive prac
 
 Evo-001 designates the species; Calendar Learner is the founding individual. Starting an individual from a species release must create fresh individual and lineage identities while recording inherited weights/configuration. Restoring a backup preserves the existing individual and its history. The current backup is the founding source, but still contains individual history; the separate v1 species package and creation workflow now use its pinned founding weights. See [definitions, pinned founding source and acceptance requirements](species-and-individuals.md). Do not rename existing UUIDs, rewrite old archives or credit inherited capabilities as new learning.
 
-Current handoff is [MC-01](MC-01-report.md). Willow and Alder passed native development gates but failed protected completion. Preserve inherited snapshots and reviewed evidence. MC-02 is a proposal only.
 
 ## Interface design principle
 
 Delegate deterministic responsibilities such as serialization, type checking, permission enforcement and arithmetic to software. Reserve neural decisions for choosing resources, supplying arguments, asking meaningful questions, interpreting evidence and communicating. Attribute any syntax guaranteed by a grammar to that grammar. Compare the same weights with and without assistance, count inference cost and test practical completion independently of protocol compliance. Never infer that a structurally valid call expresses a correct plan.
-Current handoff is [PA-02](PA-02-report.md). Apply [prompt quality review](prompt-quality.md) before future studies. Calculator invocation remains unresolved.
-Current handoff is [RC-01](RC-01-report.md). Preserve both experimental recovery snapshots. Protect prior skills during future correction.

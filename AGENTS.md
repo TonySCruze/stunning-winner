@@ -20,9 +20,8 @@ In reports, handoffs and chat recaps, put a legend directly below every table. D
 
 Use [AutoResearch v0.1](research/autoresearch.md) for routine work. Run `python -m autoresearch check` for compact unit checks. Register each new study and use develop, then review and commit choices before evaluate. Use verify for explicit archive checks. Read compact summaries first, retaining full logs and investigating anomalies. Preserve negative findings and scientific review gates.
 
-Current handoff is [MC-01](research/MC-01-report.md). Willow and Alder passed native development gates but failed protected completion. Preserve inherited snapshots and reviewed evidence. MC-02 is a proposal only.
-Current handoff is [MC-02](research/MC-02-report.md). Inference-only comparison closed. Preserve all checkpoints. Further studies require new registration.
-Current handoff is [MC-03](research/MC-03-report.md). Independent probes and composition complete. MC-04 is a proposal only.
-Current handoff is [PA-01 prompt pipeline audit](research/PA-01-report.md) following [MC-04](research/MC-04-report.md). Preserve frozen results. Check role boundaries, unrestricted outputs, caps, order and allowed mass before interpreting constrained choices.
-Current handoff is [PA-02](research/PA-02-report.md). Follow [prompt review](research/prompt-quality.md) before each new study. Natural task mode is the default. Preserve historical interfaces, distinguish operator-supplied prefixes and model outputs, and review unresolved prose separately.
-Current handoff is [RC-01 recovery](research/RC-01-report.md). Both rejected candidates improved, but lost an author control. Preserve checkpoints and Rowan as a clean alternative. Do not resume fitting automatically.
+## Current handoff
+
+Follow [Evo-002](research/Evo-002.md). Willow and Alder at rc01-recovery are the current developmental references. Confirm the exact parent hash for future branches. Rowan is optional. Preserve historical gates, records and identities.
+
+Lead with the goal, the actions the organism selected, how it used feedback and whether it succeeded in the environment. Measure transfer and costs. Treat losses of incidental pretrained facts as diagnostics. Before training, define which earlier capabilities still matter for these goals and how to assess tradeoffs. Avoid making unrelated trivia a universal veto. Follow [prompt review](research/prompt-quality.md) for new studies. Keep original scientific verdicts distinct from current project priorities.

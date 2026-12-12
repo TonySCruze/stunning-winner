@@ -2,6 +2,8 @@
 
 Owner decision: use **Evo-001** as the species designation. A person can start an individual of that species from its founding release, then let that individual accumulate its own experiences and evolve independently. This is EvoMind's software classification.
 
+[Evo-002](Evo-002.md) labels the current developmental milestone shared by Willow and Alder. The founding release remains Evo-001 v1.
+
 ## Identity and inheritance
 
 - **Species:** the shared inherited architecture, founding weights and learning configuration, identified by a species ID and an immutable release version.

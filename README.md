@@ -1,5 +1,7 @@
 # EvoMind
 
+**[Evo-002 developmental milestone](research/Evo-002.md)** — Willow and Alder at `rc01-recovery` are the current references for goal-directed behavior. Select that snapshot explicitly. Both retain Evo-001 ancestry. Rowan is an unused starter.
+
 A local CPU laboratory for studying how much a finite neural network can learn and reuse. The project began by asking whether a network could apply two familiar actions together when it had never seen that ordered pair.
 
 The original language-model studies used SmolLM2-135M Base. The owner has selected SmolLM2-135M-Instruct for subsequent work; the pinned instruction model is installed and reference-verified. See the [development diagnostics](research/instruct-diagnostic-report.md). [Development priorities](research/development-priorities.md) describe the goal of improving useful combined-system capabilities through experience within finite neural capacity, including learning supported by tools and memory.
