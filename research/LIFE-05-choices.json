@@ -1,0 +1,49 @@
+{
+  "parents": {
+    "willow": "b33acef2508bc290c9df7b78609183682fbd8e336fc8baac640b301f98a9de7c",
+    "alder": "64f5850aab19f5333584d50fbfd2b3c53cf8e41572e12bc61ee35449a01ad7f8"
+  },
+  "dev": {
+    "willow": {
+      "original": {
+        "sha": "43dc4421c42280d504c92a8ffdad6a2b28591068ffda71f08a40f6dbd252c6ee",
+        "done": 3,
+        "valid": 4,
+        "pairs": null
+      },
+      "sections": {
+        "sha": "be9dd8da5a40947be366a49811cc76f81cba38d797c9a489804f5ce6e5f74b67",
+        "done": 3,
+        "valid": 4,
+        "pairs": null
+      },
+      "brief": {
+        "sha": "91dc60e4fbd89c510ecf8bd94fb4ca0b31af9dcb7900a9472be14987677a2371",
+        "done": 3,
+        "valid": 4,
+        "pairs": null
+      }
+    },
+    "alder": {
+      "original": {
+        "sha": "09944583e101e08b0ed3e24a85983775673444137ac06911d773e2f9a87170a2",
+        "done": 2,
+        "valid": 4,
+        "pairs": null
+      },
+      "sections": {
+        "sha": "b1d8638d316484f416d961bca7bf32b0dcf52cdafc6675c00d617317740c2a3f",
+        "done": 2,
+        "valid": 4,
+        "pairs": null
+      },
+      "brief": {
+        "sha": "800dda350d331cb79b275a8c3ea309ebe5e5115b4ffcda05f8b2cc50c2095c16",
+        "done": 2,
+        "valid": 4,
+        "pairs": null
+      }
+    }
+  },
+  "selected": "brief"
+}
