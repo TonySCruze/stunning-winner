@@ -58,7 +58,7 @@ python -m organism_gallery verify-bundle organisms/backups/evo-001-first.zip
 python -m organism_gallery --root restored-organisms restore organisms/backups/evo-001-first.zip evo-001-copy
 ```
 
-This export is an individual backup. Restore preserves that individual identity; an alternate destination key such as `evo-001-copy` is a restored copy, not a newborn individual. Species-only distribution and fresh individual creation are separate planned operations.
+This export is an individual backup. Restore preserves that individual identity; an alternate destination key such as `evo-001-copy` is a restored copy, not a newborn individual. See [species packages and fresh creation](species-and-individuals.md#using-evo-001-v1).
 
 The default bundle includes the organism, all locally preserved checkpoint files, conversations and checks, pinned baseline model/tokenizer files, reference verification artifacts, vendored local dependencies, Python/package version information, exact Git source archive and checksums. `--lean` omits baseline/runtime artifacts and requires those to be retained separately. Restore refuses overwrites and verifies the member roster and all hashes before extracting the organism. The source/runtime files remain in the portable bundle: on another machine restore the archived source and runtime paths into a compatible workspace before loading the organism. Python and compatible dependencies are still required; this is not a full operating-system image. Copy a verified bundle to independent storage for protection from loss of this machine. No remote backup is claimed.
 

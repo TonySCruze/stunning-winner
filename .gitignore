@@ -12,3 +12,4 @@ organisms/*/sessions/
 organisms/*/tests/
 organisms/backups/
 organisms/**/writer.lock
+organisms/releases/

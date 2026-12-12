@@ -1,15 +1,19 @@
+from contextlib import contextmanager
+from . import species
 from pathlib import Path
 from copy import deepcopy
 from datetime import datetime,timezone
 import json,re,uuid,subprocess,zipfile,hashlib,shutil,tempfile,platform
 from importlib import metadata
 from lineage.store import Store,digest
-from lineage.engine import Lineage,event
+from lineage.engine import Lineage,event,remember_capabilities
+from lineage.practice import Practice
 
 
 def now():return datetime.now(timezone.utc).isoformat()
 def safe_id(value):
     if not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,63}",value):raise ValueError("Use a short lowercase organism ID")
+    species.check_names([value])
     return value
 
 class Record(Store):
@@ -25,6 +29,10 @@ class Gallery:
     def metadata(self,key):return Record(self.path(key),"organism.json")
     def detail(self,key):
         meta=self.metadata(key).read();state=Store(self.path(key)).read()
+        for pin in species.registry().values():
+            if meta["identity"] == pin["founder"] and state["id"] == pin["lineage"]:
+                meta.update(species=pin["species"],release=pin["release"],founding_checkpoint=pin["checkpoint"])
+                break
         snapshots=deepcopy(meta["snapshots"])
         known={row["checkpoint"] for row in snapshots}
         for sha in state["generations"]:
@@ -116,26 +124,30 @@ class Gallery:
             # These are local archives, including exact source/runtime requirements for future inspection.
             commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
             code=subprocess.check_output(['git','archive','--format=zip','HEAD'])
-            manifest=dict(schema=1,organism=key,created=now(),commit=commit,includes_model=include_model,
+            manifest=dict(schema=1,artifact="individual",organism=key,created=now(),commit=commit,includes_model=include_model,
                 files={n:digest(p) for n,p in files.items()},code_sha256=hashlib.sha256(code).hexdigest())
             manifest['environment']=dict(python=platform.python_version(),platform=platform.platform(),
                 torch=metadata.version('torch'),
                 local_dependencies={d.metadata['Name']:d.version for d in metadata.distributions(path=['local_deps'])})
             destination.parent.mkdir(parents=True,exist_ok=True)
-            temp=destination.with_name(destination.name+'.tmp')
-            try:
+            with tempfile.TemporaryDirectory(dir=destination.parent) as folder:
+                temp=Path(folder)/"backup.zip"
                 with zipfile.ZipFile(temp,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=1) as z:
                     for name,p in files.items():z.write(p,name)
                     z.writestr('source.zip',code);z.writestr('manifest.json',json.dumps(manifest,indent=2))
-                self.verify_bundle(temp);temp.replace(destination)
-            finally:temp.unlink(missing_ok=True)
+                self.verify_bundle(temp)
+                species.publish(temp,destination)
         return dict(path=str(destination.resolve()),bytes=destination.stat().st_size,includes_model=include_model)
     @staticmethod
     def verify_bundle(path):
         with zipfile.ZipFile(path) as z:
             names=z.namelist()
-            if len(set(names))!=len(names) or any(n.startswith('/') or '..' in Path(n).parts or '\\' in n or ':' in n for n in names):raise ValueError("Unsafe archive member")
+            species.check_names(names)
+            if 'species.json' in names:
+                raise ValueError("Species packages require create, not restore")
             m=json.loads(z.read('manifest.json'))
+            if m.get('artifact','individual')!='individual' or 'organism/organism.json' not in m['files']:
+                raise ValueError("Expected an individual backup")
             if set(names)!=set(m['files'])|{'source.zip','manifest.json'}:raise ValueError("Archive roster mismatch")
             for n,sha in m['files'].items():
                 h=hashlib.sha256()
@@ -144,20 +156,91 @@ class Gallery:
                 if h.hexdigest()!=sha:raise ValueError("Archive checksum mismatch: "+n)
             if hashlib.sha256(z.read('source.zip')).hexdigest()!=m['code_sha256']:raise ValueError("Source checksum mismatch")
             return m
-    def restore(self,bundle,key):
-        safe_id(key);m=self.verify_bundle(bundle)
+    @contextmanager
+    def destination(self,key):
+        target=self.path(key)
         with self.index.writer():
-            if self.path(key).exists():raise FileExistsError(self.path(key))
-            self.path(key).mkdir(parents=True)
-            with zipfile.ZipFile(bundle) as z:
+            index=self.index.read() if self.index.manifest.exists() else dict(schema=1,organisms=[])
+            if target.exists() or target.is_symlink() or key in index["organisms"]:
+                raise FileExistsError(target)
+            with tempfile.TemporaryDirectory(dir=self.root) as folder:
+                stage=Path(folder)/"individual"
+                stage.mkdir()
+                yield stage
+                stage.rename(target)
+                index["organisms"].append(key)
+                try:
+                    self.index.write(index)
+                except Exception:
+                    target.rename(stage)
+                    raise
+
+    def history(self,key):
+        state=Store(self.path(key)).read()
+        def records(folder):
+            return [json.loads(p.read_text(encoding="utf8")) for p in sorted((self.path(key)/folder).glob("*.json"))]
+        return dict(events=state["events"],sessions=records("sessions"),tests=records("tests"),
+                    baseline=state.get("baseline"),practice=state.get("practice"))
+
+    def create(self,bundle,key,name,backend=None,expected_release=None):
+        if not name.strip():
+            raise ValueError("Display name required")
+        with self.destination(key) as stage:
+            checkpoint=stage/"founding.pt"
+            m=species.verify(bundle,checkpoint)
+            if expected_release and m["release"] != expected_release:
+                raise ValueError("Package differs from selected release")
+            if "runtime/lineage/practice.py" in m["files"]:
+                practice_sha=hashlib.sha256(Path(__file__).parents[1].joinpath("lineage/practice.py").read_text().encode()).hexdigest()
+                if practice_sha != m["files"]["runtime/lineage/practice.py"]:
+                    raise ValueError("Release practice implementation differs")
+            if backend is None:
+                from lineage.smollm import SmolLM
+                backend=SmolLM()
+            if backend.signature != m["backend"]:
+                raise ValueError("Install the matching release runtime before creation")
+            if hasattr(backend,"layer") and sum(p.numel() for p in backend.layer.parameters()) != m["trainable"]:
+                raise ValueError("Unexpected training scope")
+            line=Lineage(stage,backend)
+            state=line.create(checkpoint,m["public_development"]["controls"])
+            checkpoint.unlink()
+            born=state["events"][0]["time"]
+            ancestry={k:m[k] for k in ("species","release","founder","lineage","checkpoint","archive_sha256")}
+            identity=uuid.uuid4().hex
+            state.update(ancestry=ancestry,individual=identity,born=born,learning=m["learning"])
+            Practice.sync(state)
+            outcomes=backend.evaluate(line.store.checkpoint(state["active"]),state["controls"])
+            state["baseline"]=dict(checkpoint=state["active"],outcomes=outcomes,source="inherited")
+            remember_capabilities(state,outcomes,state["controls"],state["active"])
+            event(state,"inherited_baseline",release=m["release"],checkpoint=state["active"])
+            line.store.write(state)
+            Record(stage,"organism.json").write(dict(schema=1,id=key,name=name,identity=identity,
+                lineage_identity=state["id"],born=born,created=born,designation="individual",
+                description="Inherited release baseline. Independent practice history.",
+                species=m["species"],release=m["release"],founding_checkpoint=state["active"],
+                provenance=ancestry,runtime=m["environment"],source_commit=m["source_commit"],notes=[],
+                snapshots=[dict(id="inherited",checkpoint=state["active"],status="accepted",recorded=born)]))
+        return self.detail(key)
+
+    def restore(self,bundle,key,name=None):
+        with self.destination(key) as stage, Path(bundle).open("rb") as stream:
+            m=self.verify_bundle(stream)
+            with zipfile.ZipFile(stream) as z:
                 for n in m['files']:
                     if n.startswith('organism/'):
-                        target=self.path(key)/n[len('organism/'):];target.parent.mkdir(parents=True,exist_ok=True)
-                        with z.open(n) as src,target.open('wb') as dst:shutil.copyfileobj(src,dst)
-            meta=self.metadata(key);data=meta.read();data['restored_from']=dict(bundle=str(Path(bundle).resolve()),original_id=data['id'],at=now());data['id']=key;meta.write(data)
-            state=Store(self.path(key)).read()
+                        target=stage/n[len('organism/'):]
+                        target.parent.mkdir(parents=True,exist_ok=True)
+                        with z.open(n) as src,target.open('xb') as dst:shutil.copyfileobj(src,dst)
+            meta=Record(stage,"organism.json")
+            data=meta.read()
+            data['restored_from']=dict(bundle=str(Path(bundle).resolve()),original_id=data['id'],at=now())
+            data['id']=key
+            if name:
+                data["name"]=name
+            meta.write(data)
+            state=Store(stage).read()
+            if state["id"]!=data["lineage_identity"]:
+                raise ValueError("Backup lineage identity mismatch")
             hashes=set(state['generations'])|{r['checkpoint'] for r in data['snapshots']}|{r['checkpoint'] for r in state['candidates'].values() if 'checkpoint' in r}
-            for sha in hashes:Store(self.path(key)).checkpoint(sha)
-            index=self.index.read() if self.index.manifest.exists() else dict(schema=1,organisms=[])
-            index['organisms'].append(key);self.index.write(index)
+            for sha in hashes|{state["active"]}:Store(stage).checkpoint(sha)
         return self.detail(key)

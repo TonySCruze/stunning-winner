@@ -23,7 +23,7 @@ Founding source archive: `organisms/backups/evo-001-preserved.zip`.
 - Architecture: pinned native SmolLM2-135M-Instruct, 134,515,008 total parameters, with 3,540,096 existing final-block parameters eligible for training.
 - Learning configuration: verified experience, bounded native-block updates, rehearsal, capability checks, candidate acceptance/recovery and a persistent practice queue. Record exact defaults and code/runtime fingerprints per release.
 
-The existing archive also contains the first individual's memories, interactions, practice state and historical snapshots, including rejected style candidates. It remains an intact individual preservation archive and the source for the founding species release. It is not yet a dedicated species-only distribution. When creating an individual, select the founding checkpoint explicitly; never select a rejected candidate merely because it is included in the archive. Preserve [the original archive receipt](organism-preservation.json) and all earlier research findings.
+The existing archive also contains the first individual's memories, interactions, practice state and historical snapshots, including rejected style candidates. It remains an intact individual preservation archive and the source for the founding species release. Keep it separate from the species-only distribution. When creating an individual, select the founding checkpoint explicitly; never select a rejected candidate merely because it is included in the archive. Preserve [the original archive receipt](organism-preservation.json) and all earlier research findings.
 
 ## Two distinct operations
 
@@ -33,14 +33,50 @@ The existing archive also contains the first individual's memories, interactions
 
 An explicit fork of an existing individual would also need fresh identities and a recorded parent identity/checkpoint. It must state which memories were intentionally inherited. It is distinct from restoring that individual.
 
-## Immediate development handoff
+## Using Evo-001 v1
 
-The persistent practice queue and gallery are implemented. The next implementation target is the species release and individual creation workflow:
+Run from the EvoMind root with the pinned runtime installed. The local package is already built. To rebuild in a fresh checkout with the original preservation archive, use the export command once. Existing files are refused.
 
-1. Add explicit species/release metadata to the gallery while preserving current individual IDs and compatibility paths.
-2. Produce a versioned, verified species package from the pinned founding checkpoint, model files, configuration and code/runtime reference. Keep individual backups as a separate artifact type.
-3. Add a separate creation command that assigns fresh individual and lineage identities. Do not repurpose the existing restore command.
-4. Verify two individuals can start with identical inherited weights while their experiences, queues, conversations and later descendants remain independent. Check restoration still preserves identity and rejected snapshots remain rejected.
-5. Resume bounded adaptive practice on the unfinished source-grounded list lesson, retaining rehearsal and cumulative preservation checks. Register a new prospective study before making new protected learning claims.
+```powershell
+python -m organism_gallery releases
+python -m organism_gallery export-species evo-001-v1 organisms/releases/evo-001-v1.zip
+python -m organism_gallery verify-species organisms/releases/evo-001-v1.zip
+```
 
-These are implementation requirements, not claims that species export or individual creation already exist. This documentation update changes no weights, runtime identities, source archives or frozen research decisions, and starts no training. Keep the current parameter count and final-block training scope.
+Start an individual in an unused folder. Creation checks the package and model, copies the founding block, evaluates the inherited baseline on CPU and registers the individual after success.
+
+```powershell
+python -m organism_gallery create organisms/releases/evo-001-v1.zip willow "Willow"
+python -m organism_gallery wake willow
+python -m organism_gallery chat willow "Which city hosts the Orchid festival?"
+python -m organism_gallery test willow
+python -m organism_gallery history willow
+python -m lineage.practice_cli organisms/willow status
+python -m organism_gallery serve --port 8765
+```
+
+The local gallery offers releases present at `organisms/releases/<release>.zip`. Choose a release, enter an unused lowercase key and a display name, then select Create individual. Power up, chat, inspect history or check capabilities. History includes private transcripts. Keep personal gallery files out of public commits.
+
+To recover an individual, use an individual backup. The optional display name and new key leave identity, birth time and lineage intact.
+
+```powershell
+python -m organism_gallery export willow organisms/backups/willow.zip
+python -m organism_gallery --root recovered restore organisms/backups/willow.zip willow-copy --name "Willow"
+python -m organism_gallery --root recovered show willow-copy
+```
+
+## Release contract
+
+The trusted [registry](../organism_gallery/releases.json) binds the release ID to the SHA-256 of the exact species.json bytes. This manifest inventories every other ZIP member by SHA-256. ZIP timestamps and compression can differ between exports. Reject duplicate registry keys, extra files, unsafe paths and changed payloads. Publish changes under a new ID after reviewing the contents and recording a new manifest digest. Keep the registry in a trusted checkout. Individual backups carry integrity checks but do not authenticate their origin.
+
+The builder reads only the pinned archive. It packages the original model and tokenizer, reference reconstruction files, vendored dependencies, native lineage code, minimal model and tensor hash helpers, and one accepted final block. The public development material comprises the six general controls and two probes per N10 festival. No teaching rows are distributed. These questions become retention controls. Correct inherited answers seed cumulative references, unresolved answers remain unresolved and the existing candidate review gates apply. The new queue is empty. Rehearsal uses the individual's own verified accepted experience. Learning advances its lineage while keeping its species attribution.
+
+For another compatible Windows machine, retain this gallery checkout, Python 3.13.2 and compatible PyTorch (tested with 2.10.0+cu126 on CPU). Verify the ZIP first. In a fresh directory extract the runtime folder, copy the checkout's organism_gallery folder beside lineage inside runtime, and run creation there with the absolute ZIP path. The reduced runtime supports the model and practice without research study modules. Use a full Git checkout for individual export, which archives Git source. The archive is neither a Python installation nor an off-machine backup.
+
+## Engineering evidence
+
+[Smoke receipt](species-smoke.json) records the local ZIP hash, size, 3,841 members including the manifest, and both births. The packaged runtime loaded Fern and Ash in runs/species-smoke/gallery with separate checkpoint files and fresh sessions. Both answered the Orchid question with Lisbon and established 12 correct development references. These are inherited observations. No neural updates or protected evaluations ran in this smoke. The checkout also powered up Ash. The original archive restored to runs/species-smoke/restored/calendar-copy with unchanged UUIDs and all 12 non-metadata organism files byte-identical. Both style snapshots remained rejected.
+
+The unfinished source-grounded list lesson stays with Calendar Learner. Any future protected learning claim requires a new prospective study.
+
+AutoResearch passed 122 tests (runs/autoresearch/20261211-234234-644032). A deterministic fixture exercised independent candidate acceptance, queue state, conversation isolation and renamed backup recovery. The gallery script passed a Node syntax check. Browser interaction was not manually tested.

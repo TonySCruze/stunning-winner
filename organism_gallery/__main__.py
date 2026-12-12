@@ -1,6 +1,7 @@
 import argparse,json
 from pathlib import Path
 from .core import Gallery
+from . import species
 
 def main():
     parser=argparse.ArgumentParser(description="EvoMind long-lived organism gallery")
@@ -17,6 +18,17 @@ def main():
     export=sub.add_parser('export');export.add_argument('id');export.add_argument('destination',type=Path);export.add_argument('--lean',action='store_true')
     verify=sub.add_parser('verify-bundle');verify.add_argument('bundle',type=Path)
     restore=sub.add_parser('restore');restore.add_argument('bundle',type=Path);restore.add_argument('id')
+    restore.add_argument('--name')
+    sub.add_parser('releases')
+    publish=sub.add_parser('export-species')
+    publish.add_argument('release',choices=species.registry())
+    publish.add_argument('destination',type=Path)
+    sub.add_parser('verify-species').add_argument('bundle',type=Path)
+    create=sub.add_parser('create')
+    create.add_argument('bundle',type=Path)
+    create.add_argument('id')
+    create.add_argument('name')
+    sub.add_parser('history').add_argument('id')
     serve=sub.add_parser('serve');serve.add_argument('--port',type=int,default=8765)
     args=parser.parse_args();gallery=Gallery(args.root)
     if args.action=='serve':
@@ -31,7 +43,14 @@ def main():
     elif args.action=='snapshot':result=gallery.snapshot(args.id,args.name,args.checkpoint,args.status,args.note)
     elif args.action=='export':result=gallery.export(args.id,args.destination,not args.lean)
     elif args.action=='verify-bundle':result=gallery.verify_bundle(args.bundle)
-    elif args.action=='restore':result=gallery.restore(args.bundle,args.id)
+    elif args.action=='restore':result=gallery.restore(args.bundle,args.id,args.name)
+    elif args.action=='releases':result=list(species.registry().values())
+    elif args.action=='export-species':result=species.export_release(args.release,args.destination)
+    elif args.action=='verify-species':
+        manifest=species.verify(args.bundle)
+        result=dict(verified_members=len(manifest.pop("files")),**manifest)
+    elif args.action=='create':result=gallery.create(args.bundle,args.id,args.name)
+    elif args.action=='history':result=gallery.history(args.id)
     else:
         from lineage.smollm import SmolLM
         backend=SmolLM()
@@ -56,4 +75,9 @@ def main():
                     result=gallery.chat(args.id,backend,text,session,args.snapshot);session=result['session'];print('Organism> '+result['text'])
             return
     print(json.dumps(result,indent=2))
-if __name__=='__main__':main()
+if __name__=='__main__':
+    import zipfile
+    try:
+        main()
+    except (ValueError, KeyError, OSError, zipfile.BadZipFile) as error:
+        raise SystemExit(f"Gallery error: {error}")

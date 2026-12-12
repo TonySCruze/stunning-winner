@@ -8,7 +8,7 @@ The cumulative-learning study, [LM-N05](research/LM-N05-report.md), extended lea
 
 ## Species, individuals and the gallery
 
-**Evo-001 is our first species. Calendar Learner is its founding individual.** [Definitions and current implementation handoff](research/species-and-individuals.md) distinguish creating a new individual from restoring an existing one. The current restore command preserves identity; separate species creation is planned.
+**Evo-001 is our first species. Calendar Learner is its founding individual.** [Definitions and current implementation handoff](research/species-and-individuals.md) distinguish creating a new individual from restoring an existing one. Use [release, creation and restoration commands](research/species-and-individuals.md#using-evo-001-v1) to start an independent individual or recover an existing one.
 
 Run `python -m organism_gallery serve --port 8765` and open http://127.0.0.1:8765 to revisit preserved organisms, select historical versions, chat and check capabilities. `python -m lineage.practice_cli organisms/evo-001 plan` shows the bounded practice/rehearsal queue. [Usage, recovery and portable backups](research/organism-gallery-and-practice.md).
 

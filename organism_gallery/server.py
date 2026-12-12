@@ -1,3 +1,4 @@
+from . import species
 """Local gallery UI; one model instance with serialized checkpoint access."""
 from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
 from pathlib import Path
@@ -9,6 +10,14 @@ class Application:
         self.gallery=gallery;self.backend_factory=backend_factory;self.backend=None;self.lock=threading.Lock()
     def call(self,action,data):
         key=data['id']
+        if action=='history':
+            return self.gallery.history(key)
+        if action=='create':
+            release=data["release"]
+            if release not in species.registry():
+                raise ValueError("Unknown release")
+            with self.lock:
+                return self.gallery.create(species.PACKAGES/(release+".zip"),key,data["name"],self.backend,expected_release=release)
         if action=='plan':
             from lineage.practice import Practice
             return Practice(self.gallery.path(key)).plan()
@@ -33,6 +42,7 @@ def handler(app):
             try:
                 path=urlparse(self.path).path
                 if path=='/':return self.reply(200,Path(__file__).with_name('index.html').read_bytes(),'text/html; charset=utf-8')
+                if path=='/api/releases':return self.reply(200,species.available())
                 if path=='/api/organisms':return self.reply(200,app.gallery.listing())
                 self.reply(404,dict(error='Not found'))
             except Exception as exc:self.reply(400,dict(error=str(exc)))

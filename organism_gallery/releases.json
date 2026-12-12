@@ -1,0 +1,11 @@
+[
+  {
+    "species": "Evo-001",
+    "release": "evo-001-v1",
+    "founder": "ec9e57eb7b9f428fbb67448744e0179f",
+    "lineage": "791eee3ae1224650af4e88e995d4d90f",
+    "checkpoint": "5d0c7d5a4da02f3fdc6e97f0fd362a39e1c8c11c62f611b293ce2f963c9931ca",
+    "archive_sha256": "2d0e4b96a1639baef719600fbdbc613c34cfa3c962259b3d4db36cc866cb5090",
+    "manifest_sha256": "d2733d8335fb6c28c0c90ae39fcdb9eb479358d1a1a0b9084c6c724811172732"
+  }
+]

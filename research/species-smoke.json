@@ -1,0 +1,29 @@
+{
+  "package_sha256": "cc4e69f6437b2b1d3154e412395f2db5a96f704ecc449c4da3a59d3cf31b80e8",
+  "bytes": 268798657,
+  "members": 3841,
+  "parameters": 134515008,
+  "trainable": 3540096,
+  "individuals": [
+    {
+      "id": "fern",
+      "individual": "1ee12dc48d4142048e3c857af2b6218c",
+      "lineage": "8b460ee4260744e98d226b4ab64662c0",
+      "born": "2026-12-12T04:39:57.022280+00:00",
+      "checkpoint": "5d0c7d5a4da02f3fdc6e97f0fd362a39e1c8c11c62f611b293ce2f963c9931ca",
+      "correct_references": 12,
+      "unresolved": [],
+      "answer": "The Orchid festival takes place in Lisbon."
+    },
+    {
+      "id": "ash",
+      "individual": "8aff7dccafcc4f31a2617b4aba4ba338",
+      "lineage": "94852e9cf6804e28a9c158bb8c09949f",
+      "born": "2026-12-12T04:40:19.997435+00:00",
+      "checkpoint": "5d0c7d5a4da02f3fdc6e97f0fd362a39e1c8c11c62f611b293ce2f963c9931ca",
+      "correct_references": 12,
+      "unresolved": [],
+      "answer": "The Orchid festival takes place in Lisbon."
+    }
+  ]
+}
