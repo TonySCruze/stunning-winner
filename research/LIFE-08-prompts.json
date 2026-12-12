@@ -1,0 +1,40 @@
+{
+  "study": "LIFE-08",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex unblinded development-only manual review of calendar, function signatures, summary and retry. Native template and LIFE-05 sources.",
+  "families": {
+    "0": {
+      "system": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.",
+      "user": "Past experience\n2031-01-26 (3 days ago): supply order unfinished.\n2031-01-27 (2 days ago): paper order completed.\n2031-01-28 (1 day ago): paper order completed. Paper arrived in west. Red team's order is filled.\n\nToday: 2031-01-29 at 08:00 (day 29)\nSupply depot. Weather: fog.\n\nPlease send paper to the east room.",
+      "reference_response": "{\"name\": \"deliver\", \"arguments\": {\"item\": \"paper\", \"destination\": \"east\"}}",
+      "assessment": "Today explicitly requests paper east. Yesterday is dated. The tool requires both fields. JSON keys are validated independently of whitespace. Inventory is optional.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1": {
+      "system": "You work at a supply depot. Complete today's delivery in at most two tool calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.",
+      "user": "Past experience\n2031-01-26 (3 days ago): supply order unfinished.\n2031-01-27 (2 days ago): paper order completed.\n2031-01-28 (1 day ago): paper order completed. Paper arrived in west. Red team's order is filled.\n\nToday: 2031-01-29 at 09:00 (day 29)\nSupply depot. Weather: fog.\nLast tool result: {\"order\": \"open\", \"status\": \"inventory\", \"stock\": {\"ink\": 11, \"paper\": 11}}\n\nPlease send paper to the east room.",
+      "reference_response": "{\"name\": \"deliver\", \"arguments\": {\"item\": \"paper\", \"destination\": \"east\"}}",
+      "assessment": "Today explicitly requests paper east. Yesterday is dated. The tool requires both fields. JSON keys are validated independently of whitespace. Inventory is optional.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}
