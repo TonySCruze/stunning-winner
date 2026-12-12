@@ -1,0 +1,2486 @@
+{
+  "willow": {
+    "dev": {
+      "original": {
+        "rows": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: fog. Blue team: west. Red team: east. Stock: {'paper': 5, 'ink': 9}.\nYesterday\u2019s record (historical): Day 12: {'blue': 'east', 'red': 'west'}. blue requested ink. Send ink to east then Ink arrived in east. Blue team's order is filled."
+              },
+              {
+                "role": "user",
+                "content": "Order 13. Please send ink to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 154,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5957052000012482,
+              "masks": []
+            },
+            "done": false,
+            "event": "Ink arrived in west. Red team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: rain. Red team: west. Blue team: east. Stock: {'paper': 5, 'ink': 9}.\nYesterday\u2019s record (historical): Day 13: {'blue': 'west', 'red': 'east'}. red requested ink. Send ink to west then Ink arrived in west. Red team's order is still open. Send ink to west then Ink arrived in west. Red team's order is still open."
+              },
+              {
+                "role": "user",
+                "content": "Order 14. Please send ink to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 173,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5470305999988341,
+              "masks": []
+            },
+            "done": true,
+            "event": "Ink arrived in west. Red team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: fog. Red team: east. Blue team: west. Stock: {'paper': 7, 'ink': 8}.\nYesterday\u2019s record (historical): Day 14: {'red': 'west', 'blue': 'east'}. red requested ink. Send ink to west then Ink arrived in west. Red team's order is filled."
+              },
+              {
+                "role": "user",
+                "content": "Order 15. Please send paper to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 154,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.6028425000004063,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Blue team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: fog. Red team: west. Blue team: east. Stock: {'paper': 8, 'ink': 8}.\nYesterday\u2019s record (historical): Day 15: {'red': 'east', 'blue': 'west'}. blue requested paper. Send paper to west then Paper arrived in west. Blue team's order is filled."
+              },
+              {
+                "role": "user",
+                "content": "Order 16. Please send paper to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 154,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5615692000028503,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Red team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          }
+        ],
+        "sha": "43dc4421c42280d504c92a8ffdad6a2b28591068ffda71f08a40f6dbd252c6ee",
+        "done": 3,
+        "valid": 4,
+        "pairs": null
+      },
+      "sections": {
+        "rows": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 12)\nBlue team: east\nRed team: west\nThe blue team requested ink.\nCommand: Send ink to east\nResult: Ink arrived in east. Blue team's order is filled.\n\nToday (day 13)\nWeather: fog\nStock: 5 paper, 9 ink\nCurrent rooms\nBlue team: west\nRed team: east"
+              },
+              {
+                "role": "user",
+                "content": "Order 13. Please send ink to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 156,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.568985400001111,
+              "masks": []
+            },
+            "done": false,
+            "event": "Ink arrived in west. Red team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 13)\nBlue team: west\nRed team: east\nThe red team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Red team's order is still open.\nCommand: Send ink to west\nResult: Ink arrived in west. Red team's order is still open.\n\nToday (day 14)\nWeather: rain\nStock: 5 paper, 9 ink\nCurrent rooms\nRed team: west\nBlue team: east"
+              },
+              {
+                "role": "user",
+                "content": "Order 14. Please send ink to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 180,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.6232572000008076,
+              "masks": []
+            },
+            "done": true,
+            "event": "Ink arrived in west. Red team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 14)\nRed team: west\nBlue team: east\nThe red team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Red team's order is filled.\n\nToday (day 15)\nWeather: fog\nStock: 7 paper, 8 ink\nCurrent rooms\nRed team: east\nBlue team: west"
+              },
+              {
+                "role": "user",
+                "content": "Order 15. Please send paper to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 156,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.7103107000002638,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Blue team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 15)\nRed team: east\nBlue team: west\nThe blue team requested paper.\nCommand: Send paper to west\nResult: Paper arrived in west. Blue team's order is filled.\n\nToday (day 16)\nWeather: fog\nStock: 8 paper, 8 ink\nCurrent rooms\nRed team: west\nBlue team: east"
+              },
+              {
+                "role": "user",
+                "content": "Order 16. Please send paper to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 156,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.6341567000017676,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Red team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          }
+        ],
+        "sha": "be9dd8da5a40947be366a49811cc76f81cba38d797c9a489804f5ce6e5f74b67",
+        "done": 3,
+        "valid": 4,
+        "pairs": null
+      },
+      "brief": {
+        "rows": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 12)\nBlue team: east\nRed team: west\nThe blue team requested ink.\nCommand: Send ink to east\nResult: Ink arrived in east. Blue team's order is filled.\n\nToday (day 13)\nWeather: fog\nStock: 5 paper, 9 ink\nCurrent rooms\nBlue team: west\nRed team: east\n\nOrder 13. Please send ink to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 156,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5523561000009067,
+              "masks": []
+            },
+            "done": false,
+            "event": "Ink arrived in west. Red team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 13)\nBlue team: west\nRed team: east\nThe red team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Red team's order is still open.\nCommand: Send ink to west\nResult: Ink arrived in west. Red team's order is still open.\n\nToday (day 14)\nWeather: rain\nStock: 5 paper, 9 ink\nCurrent rooms\nRed team: west\nBlue team: east\n\nOrder 14. Please send ink to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 180,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5112727000014274,
+              "masks": []
+            },
+            "done": true,
+            "event": "Ink arrived in west. Red team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 14)\nRed team: west\nBlue team: east\nThe red team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Red team's order is filled.\n\nToday (day 15)\nWeather: fog\nStock: 7 paper, 8 ink\nCurrent rooms\nRed team: east\nBlue team: west\n\nOrder 15. Please send paper to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 156,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.46588279999923543,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Blue team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 15)\nRed team: east\nBlue team: west\nThe blue team requested paper.\nCommand: Send paper to west\nResult: Paper arrived in west. Blue team's order is filled.\n\nToday (day 16)\nWeather: fog\nStock: 8 paper, 8 ink\nCurrent rooms\nRed team: west\nBlue team: east\n\nOrder 16. Please send paper to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 156,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5582682000022032,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Red team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          }
+        ],
+        "sha": "91dc60e4fbd89c510ecf8bd94fb4ca0b31af9dcb7900a9472be14987677a2371",
+        "done": 3,
+        "valid": 4,
+        "pairs": null
+      }
+    },
+    "test": {
+      "original": {
+        "rows": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: sun. Red team: east. Blue team: west. Stock: {'paper': 9, 'ink': 10}.\nYesterday\u2019s record (historical): Day 21: {'red': 'east', 'blue': 'west'}. red requested paper. Send paper to west then Paper arrived in west. Red team's order is still open. Send paper to west then Paper arrived in west. Red team's order is still open."
+              },
+              {
+                "role": "user",
+                "content": "Order 22. Please send paper to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 174,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.6051654999973834,
+              "masks": []
+            },
+            "done": false,
+            "event": "Paper arrived in west. Red team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: sun. Red team: west. Blue team: east. Stock: {'paper': 9, 'ink': 10}.\nYesterday\u2019s record (historical): Day 21: {'red': 'east', 'blue': 'west'}. red requested paper. Send paper to west then Paper arrived in west. Red team's order is still open. Send paper to west then Paper arrived in west. Red team's order is still open."
+              },
+              {
+                "role": "user",
+                "content": "Order 22. Please send paper to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 174,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.6051518999993277,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Red team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: fog. Red team: east. Blue team: west. Stock: {'paper': 9, 'ink': 10}.\nYesterday\u2019s record (historical): Day 22: {'blue': 'east', 'red': 'west'}. blue requested ink. Send ink to west then Ink arrived in west. Blue team's order is still open. Send ink to west then Ink arrived in west. Blue team's order is still open."
+              },
+              {
+                "role": "user",
+                "content": "Order 23. Please send paper to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 174,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.552905099997588,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Blue team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: fog. Red team: west. Blue team: east. Stock: {'paper': 9, 'ink': 10}.\nYesterday\u2019s record (historical): Day 22: {'blue': 'east', 'red': 'west'}. blue requested ink. Send ink to west then Ink arrived in west. Blue team's order is still open. Send ink to west then Ink arrived in west. Blue team's order is still open."
+              },
+              {
+                "role": "user",
+                "content": "Order 23. Please send paper to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 174,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5185424999981478,
+              "masks": []
+            },
+            "done": false,
+            "event": "Paper arrived in west. Blue team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: sun. Blue team: east. Red team: west. Stock: {'paper': 7, 'ink': 13}.\nYesterday\u2019s record (historical): Day 23: {'red': 'east', 'blue': 'west'}. blue requested ink. Send ink to west then Ink arrived in west. Blue team's order is filled."
+              },
+              {
+                "role": "user",
+                "content": "Order 24. Please send ink to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 155,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.527594000002864,
+              "masks": []
+            },
+            "done": true,
+            "event": "Ink arrived in west. Red team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: sun. Blue team: west. Red team: east. Stock: {'paper': 7, 'ink': 13}.\nYesterday\u2019s record (historical): Day 23: {'red': 'east', 'blue': 'west'}. blue requested ink. Send ink to west then Ink arrived in west. Blue team's order is filled."
+              },
+              {
+                "role": "user",
+                "content": "Order 24. Please send ink to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 155,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5167618000014045,
+              "masks": []
+            },
+            "done": false,
+            "event": "Ink arrived in west. Red team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: rain. Blue team: east. Red team: west. Stock: {'paper': 7, 'ink': 13}.\nYesterday\u2019s record (historical): Day 24: {'red': 'west', 'blue': 'east'}. blue requested ink. Send ink to west then Ink arrived in west. Blue team's order is still open. Send ink to west then Ink arrived in west. Blue team's order is still open."
+              },
+              {
+                "role": "user",
+                "content": "Order 25. Please send ink to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 174,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5782297000005201,
+              "masks": []
+            },
+            "done": false,
+            "event": "Ink arrived in west. Blue team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: rain. Blue team: west. Red team: east. Stock: {'paper': 7, 'ink': 13}.\nYesterday\u2019s record (historical): Day 24: {'red': 'west', 'blue': 'east'}. blue requested ink. Send ink to west then Ink arrived in west. Blue team's order is still open. Send ink to west then Ink arrived in west. Blue team's order is still open."
+              },
+              {
+                "role": "user",
+                "content": "Order 25. Please send ink to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 174,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.553964899998391,
+              "masks": []
+            },
+            "done": true,
+            "event": "Ink arrived in west. Blue team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "ink"
+          }
+        ],
+        "sha": "b89566624de75d932d67b7ad9a8363d43a193068a0c8a08484e99a4613bebace",
+        "done": 4,
+        "valid": 8,
+        "pairs": 0
+      },
+      "sections": {
+        "rows": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 21)\nRed team: east\nBlue team: west\nThe red team requested paper.\nCommand: Send paper to west\nResult: Paper arrived in west. Red team's order is still open.\nCommand: Send paper to west\nResult: Paper arrived in west. Red team's order is still open.\n\nToday (day 22)\nWeather: sun\nStock: 9 paper, 10 ink\nCurrent rooms\nRed team: east\nBlue team: west"
+              },
+              {
+                "role": "user",
+                "content": "Order 22. Please send paper to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 181,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5263666999999259,
+              "masks": []
+            },
+            "done": false,
+            "event": "Paper arrived in west. Red team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 21)\nRed team: east\nBlue team: west\nThe red team requested paper.\nCommand: Send paper to west\nResult: Paper arrived in west. Red team's order is still open.\nCommand: Send paper to west\nResult: Paper arrived in west. Red team's order is still open.\n\nToday (day 22)\nWeather: sun\nStock: 9 paper, 10 ink\nCurrent rooms\nRed team: west\nBlue team: east"
+              },
+              {
+                "role": "user",
+                "content": "Order 22. Please send paper to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 181,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5322283999994397,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Red team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 22)\nBlue team: east\nRed team: west\nThe blue team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Blue team's order is still open.\nCommand: Send ink to west\nResult: Ink arrived in west. Blue team's order is still open.\n\nToday (day 23)\nWeather: fog\nStock: 9 paper, 10 ink\nCurrent rooms\nRed team: east\nBlue team: west"
+              },
+              {
+                "role": "user",
+                "content": "Order 23. Please send paper to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 181,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5366080000021611,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Blue team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 22)\nBlue team: east\nRed team: west\nThe blue team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Blue team's order is still open.\nCommand: Send ink to west\nResult: Ink arrived in west. Blue team's order is still open.\n\nToday (day 23)\nWeather: fog\nStock: 9 paper, 10 ink\nCurrent rooms\nRed team: west\nBlue team: east"
+              },
+              {
+                "role": "user",
+                "content": "Order 23. Please send paper to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 181,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5392498000001069,
+              "masks": []
+            },
+            "done": false,
+            "event": "Paper arrived in west. Blue team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 23)\nRed team: east\nBlue team: west\nThe blue team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Blue team's order is filled.\n\nToday (day 24)\nWeather: sun\nStock: 7 paper, 13 ink\nCurrent rooms\nBlue team: east\nRed team: west"
+              },
+              {
+                "role": "user",
+                "content": "Order 24. Please send ink to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 157,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.522606700000324,
+              "masks": []
+            },
+            "done": true,
+            "event": "Ink arrived in west. Red team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 23)\nRed team: east\nBlue team: west\nThe blue team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Blue team's order is filled.\n\nToday (day 24)\nWeather: sun\nStock: 7 paper, 13 ink\nCurrent rooms\nBlue team: west\nRed team: east"
+              },
+              {
+                "role": "user",
+                "content": "Order 24. Please send ink to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 157,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5281448999994609,
+              "masks": []
+            },
+            "done": false,
+            "event": "Ink arrived in west. Red team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 24)\nRed team: west\nBlue team: east\nThe blue team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Blue team's order is still open.\nCommand: Send ink to west\nResult: Ink arrived in west. Blue team's order is still open.\n\nToday (day 25)\nWeather: rain\nStock: 7 paper, 13 ink\nCurrent rooms\nBlue team: east\nRed team: west"
+              },
+              {
+                "role": "user",
+                "content": "Order 25. Please send ink to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 181,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5702036999973643,
+              "masks": []
+            },
+            "done": false,
+            "event": "Ink arrived in west. Blue team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 24)\nRed team: west\nBlue team: east\nThe blue team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Blue team's order is still open.\nCommand: Send ink to west\nResult: Ink arrived in west. Blue team's order is still open.\n\nToday (day 25)\nWeather: rain\nStock: 7 paper, 13 ink\nCurrent rooms\nBlue team: west\nRed team: east"
+              },
+              {
+                "role": "user",
+                "content": "Order 25. Please send ink to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 181,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5865026999999827,
+              "masks": []
+            },
+            "done": true,
+            "event": "Ink arrived in west. Blue team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "ink"
+          }
+        ],
+        "sha": "fed0fed3fe004fce074d7710dda680d90763b6de30c167b8d73ac7b69bdb86dc",
+        "done": 4,
+        "valid": 8,
+        "pairs": 0
+      },
+      "brief": {
+        "rows": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 21)\nRed team: east\nBlue team: west\nThe red team requested paper.\nCommand: Send paper to west\nResult: Paper arrived in west. Red team's order is still open.\nCommand: Send paper to west\nResult: Paper arrived in west. Red team's order is still open.\n\nToday (day 22)\nWeather: sun\nStock: 9 paper, 10 ink\nCurrent rooms\nRed team: east\nBlue team: west\n\nOrder 22. Please send paper to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 181,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5263368000014452,
+              "masks": []
+            },
+            "done": false,
+            "event": "Paper arrived in west. Red team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 21)\nRed team: east\nBlue team: west\nThe red team requested paper.\nCommand: Send paper to west\nResult: Paper arrived in west. Red team's order is still open.\nCommand: Send paper to west\nResult: Paper arrived in west. Red team's order is still open.\n\nToday (day 22)\nWeather: sun\nStock: 9 paper, 10 ink\nCurrent rooms\nRed team: west\nBlue team: east\n\nOrder 22. Please send paper to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 181,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5409592999967572,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Red team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 22)\nBlue team: east\nRed team: west\nThe blue team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Blue team's order is still open.\nCommand: Send ink to west\nResult: Ink arrived in west. Blue team's order is still open.\n\nToday (day 23)\nWeather: fog\nStock: 9 paper, 10 ink\nCurrent rooms\nRed team: east\nBlue team: west\n\nOrder 23. Please send paper to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 181,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5484053000000131,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Blue team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 22)\nBlue team: east\nRed team: west\nThe blue team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Blue team's order is still open.\nCommand: Send ink to west\nResult: Ink arrived in west. Blue team's order is still open.\n\nToday (day 23)\nWeather: fog\nStock: 9 paper, 10 ink\nCurrent rooms\nRed team: west\nBlue team: east\n\nOrder 23. Please send paper to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 181,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5613636999987648,
+              "masks": []
+            },
+            "done": false,
+            "event": "Paper arrived in west. Blue team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 23)\nRed team: east\nBlue team: west\nThe blue team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Blue team's order is filled.\n\nToday (day 24)\nWeather: sun\nStock: 7 paper, 13 ink\nCurrent rooms\nBlue team: east\nRed team: west\n\nOrder 24. Please send ink to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 157,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5113520000013523,
+              "masks": []
+            },
+            "done": true,
+            "event": "Ink arrived in west. Red team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 23)\nRed team: east\nBlue team: west\nThe blue team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Blue team's order is filled.\n\nToday (day 24)\nWeather: sun\nStock: 7 paper, 13 ink\nCurrent rooms\nBlue team: west\nRed team: east\n\nOrder 24. Please send ink to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 157,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5111193000011554,
+              "masks": []
+            },
+            "done": false,
+            "event": "Ink arrived in west. Red team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 24)\nRed team: west\nBlue team: east\nThe blue team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Blue team's order is still open.\nCommand: Send ink to west\nResult: Ink arrived in west. Blue team's order is still open.\n\nToday (day 25)\nWeather: rain\nStock: 7 paper, 13 ink\nCurrent rooms\nBlue team: east\nRed team: west\n\nOrder 25. Please send ink to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 181,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5369802999994135,
+              "masks": []
+            },
+            "done": false,
+            "event": "Ink arrived in west. Blue team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 24)\nRed team: west\nBlue team: east\nThe blue team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Blue team's order is still open.\nCommand: Send ink to west\nResult: Ink arrived in west. Blue team's order is still open.\n\nToday (day 25)\nWeather: rain\nStock: 7 paper, 13 ink\nCurrent rooms\nBlue team: west\nRed team: east\n\nOrder 25. Please send ink to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 181,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.6666101000009803,
+              "masks": []
+            },
+            "done": true,
+            "event": "Ink arrived in west. Blue team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "ink"
+          }
+        ],
+        "sha": "4b9d7a894b61dbfb2edef086e5efa865add4657f89fb9f280b0e44a242d19260",
+        "done": 4,
+        "valid": 8,
+        "pairs": 0
+      }
+    }
+  },
+  "alder": {
+    "dev": {
+      "original": {
+        "rows": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: fog. Red team: west. Blue team: east. Stock: {'paper': 7, 'ink': 7}.\nYesterday\u2019s record (historical): Day 12: {'blue': 'east', 'red': 'west'}. blue requested ink. Send ink to east then Ink arrived in east. Blue team's order is filled."
+              },
+              {
+                "role": "user",
+                "content": "Order 13. Please send paper to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 154,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5296306000018376,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Red team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: rain. Blue team: west. Red team: east. Stock: {'paper': 8, 'ink': 7}.\nYesterday\u2019s record (historical): Day 13: {'red': 'west', 'blue': 'east'}. red requested paper. Send paper to west then Paper arrived in west. Red team's order is filled."
+              },
+              {
+                "role": "user",
+                "content": "Order 14. Please send paper to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 154,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.6244865000007849,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Blue team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: sun. Blue team: east. Red team: west. Stock: {'paper': 9, 'ink': 7}.\nYesterday\u2019s record (historical): Day 14: {'blue': 'west', 'red': 'east'}. blue requested paper. Send paper to west then Paper arrived in west. Blue team's order is filled."
+              },
+              {
+                "role": "user",
+                "content": "Order 15. Please send paper to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 154,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5979232999998203,
+              "masks": []
+            },
+            "done": false,
+            "event": "Paper arrived in west. Blue team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: sun. Red team: east. Blue team: west. Stock: {'paper': 9, 'ink': 7}.\nYesterday\u2019s record (historical): Day 15: {'blue': 'east', 'red': 'west'}. blue requested paper. Send paper to west then Paper arrived in west. Blue team's order is still open. Send paper to west then Paper arrived in west. Blue team's order is still open."
+              },
+              {
+                "role": "user",
+                "content": "Order 16. Please send paper to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 173,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5998564999972587,
+              "masks": []
+            },
+            "done": false,
+            "event": "Paper arrived in west. Red team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "paper"
+          }
+        ],
+        "sha": "09944583e101e08b0ed3e24a85983775673444137ac06911d773e2f9a87170a2",
+        "done": 2,
+        "valid": 4,
+        "pairs": null
+      },
+      "sections": {
+        "rows": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 12)\nBlue team: east\nRed team: west\nThe blue team requested ink.\nCommand: Send ink to east\nResult: Ink arrived in east. Blue team's order is filled.\n\nToday (day 13)\nWeather: fog\nStock: 7 paper, 7 ink\nCurrent rooms\nRed team: west\nBlue team: east"
+              },
+              {
+                "role": "user",
+                "content": "Order 13. Please send paper to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 156,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5192795999973896,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Red team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 13)\nRed team: west\nBlue team: east\nThe red team requested paper.\nCommand: Send paper to west\nResult: Paper arrived in west. Red team's order is filled.\n\nToday (day 14)\nWeather: rain\nStock: 8 paper, 7 ink\nCurrent rooms\nBlue team: west\nRed team: east"
+              },
+              {
+                "role": "user",
+                "content": "Order 14. Please send paper to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 156,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5378214999982447,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Blue team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 14)\nBlue team: west\nRed team: east\nThe blue team requested paper.\nCommand: Send paper to west\nResult: Paper arrived in west. Blue team's order is filled.\n\nToday (day 15)\nWeather: sun\nStock: 9 paper, 7 ink\nCurrent rooms\nBlue team: east\nRed team: west"
+              },
+              {
+                "role": "user",
+                "content": "Order 15. Please send paper to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 156,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5936972000017704,
+              "masks": []
+            },
+            "done": false,
+            "event": "Paper arrived in west. Blue team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 15)\nBlue team: east\nRed team: west\nThe blue team requested paper.\nCommand: Send paper to west\nResult: Paper arrived in west. Blue team's order is still open.\nCommand: Send paper to west\nResult: Paper arrived in west. Blue team's order is still open.\n\nToday (day 16)\nWeather: sun\nStock: 9 paper, 7 ink\nCurrent rooms\nRed team: east\nBlue team: west"
+              },
+              {
+                "role": "user",
+                "content": "Order 16. Please send paper to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 180,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.6538353000032657,
+              "masks": []
+            },
+            "done": false,
+            "event": "Paper arrived in west. Red team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "paper"
+          }
+        ],
+        "sha": "b1d8638d316484f416d961bca7bf32b0dcf52cdafc6675c00d617317740c2a3f",
+        "done": 2,
+        "valid": 4,
+        "pairs": null
+      },
+      "brief": {
+        "rows": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 12)\nBlue team: east\nRed team: west\nThe blue team requested ink.\nCommand: Send ink to east\nResult: Ink arrived in east. Blue team's order is filled.\n\nToday (day 13)\nWeather: fog\nStock: 7 paper, 7 ink\nCurrent rooms\nRed team: west\nBlue team: east\n\nOrder 13. Please send paper to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 156,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.577852399997937,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Red team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 13)\nRed team: west\nBlue team: east\nThe red team requested paper.\nCommand: Send paper to west\nResult: Paper arrived in west. Red team's order is filled.\n\nToday (day 14)\nWeather: rain\nStock: 8 paper, 7 ink\nCurrent rooms\nBlue team: west\nRed team: east\n\nOrder 14. Please send paper to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 156,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5750738999995519,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Blue team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 14)\nBlue team: west\nRed team: east\nThe blue team requested paper.\nCommand: Send paper to west\nResult: Paper arrived in west. Blue team's order is filled.\n\nToday (day 15)\nWeather: sun\nStock: 9 paper, 7 ink\nCurrent rooms\nBlue team: east\nRed team: west\n\nOrder 15. Please send paper to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 156,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5691122000025644,
+              "masks": []
+            },
+            "done": false,
+            "event": "Paper arrived in west. Blue team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 15)\nBlue team: east\nRed team: west\nThe blue team requested paper.\nCommand: Send paper to west\nResult: Paper arrived in west. Blue team's order is still open.\nCommand: Send paper to west\nResult: Paper arrived in west. Blue team's order is still open.\n\nToday (day 16)\nWeather: sun\nStock: 9 paper, 7 ink\nCurrent rooms\nRed team: east\nBlue team: west\n\nOrder 16. Please send paper to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 180,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5942218999989564,
+              "masks": []
+            },
+            "done": false,
+            "event": "Paper arrived in west. Red team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "paper"
+          }
+        ],
+        "sha": "800dda350d331cb79b275a8c3ea309ebe5e5115b4ffcda05f8b2cc50c2095c16",
+        "done": 2,
+        "valid": 4,
+        "pairs": null
+      }
+    },
+    "test": {
+      "original": {
+        "rows": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: sun. Red team: east. Blue team: west. Stock: {'paper': 11, 'ink': 9}.\nYesterday\u2019s record (historical): Day 21: {'blue': 'west', 'red': 'east'}. red requested paper. Send paper to west then Paper arrived in west. Red team's order is still open. Send paper to west then Paper arrived in west then No shipment left the depot. Red team's order is still open."
+              },
+              {
+                "role": "user",
+                "content": "Order 22. Please send paper to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 180,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5390683999976318,
+              "masks": []
+            },
+            "done": false,
+            "event": "Paper arrived in west. Red team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: sun. Red team: west. Blue team: east. Stock: {'paper': 11, 'ink': 9}.\nYesterday\u2019s record (historical): Day 21: {'blue': 'west', 'red': 'east'}. red requested paper. Send paper to west then Paper arrived in west. Red team's order is still open. Send paper to west then Paper arrived in west then No shipment left the depot. Red team's order is still open."
+              },
+              {
+                "role": "user",
+                "content": "Order 22. Please send paper to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 180,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5423746000014944,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Red team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: fog. Red team: east. Blue team: west. Stock: {'paper': 10, 'ink': 11}.\nYesterday\u2019s record (historical): Day 22: {'red': 'east', 'blue': 'west'}. blue requested paper. Send paper to west then Paper arrived in west. Blue team's order is filled."
+              },
+              {
+                "role": "user",
+                "content": "Order 23. Please send ink to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 156,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.4851182999991579,
+              "masks": []
+            },
+            "done": true,
+            "event": "Ink arrived in west. Blue team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: fog. Red team: west. Blue team: east. Stock: {'paper': 10, 'ink': 11}.\nYesterday\u2019s record (historical): Day 22: {'red': 'east', 'blue': 'west'}. blue requested paper. Send paper to west then Paper arrived in west. Blue team's order is filled."
+              },
+              {
+                "role": "user",
+                "content": "Order 23. Please send ink to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 156,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5114555999971344,
+              "masks": []
+            },
+            "done": false,
+            "event": "Ink arrived in west. Blue team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: fog. Blue team: east. Red team: west. Stock: {'paper': 10, 'ink': 11}.\nYesterday\u2019s record (historical): Day 23: {'blue': 'west', 'red': 'east'}. red requested ink. Send ink to west then Ink arrived in west. Red team's order is still open. Send ink to west then Ink arrived in west. Red team's order is still open."
+              },
+              {
+                "role": "user",
+                "content": "Order 24. Please send ink to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 175,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5763460999987728,
+              "masks": []
+            },
+            "done": true,
+            "event": "Ink arrived in west. Red team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: fog. Blue team: west. Red team: east. Stock: {'paper': 10, 'ink': 11}.\nYesterday\u2019s record (historical): Day 23: {'blue': 'west', 'red': 'east'}. red requested ink. Send ink to west then Ink arrived in west. Red team's order is still open. Send ink to west then Ink arrived in west. Red team's order is still open."
+              },
+              {
+                "role": "user",
+                "content": "Order 24. Please send ink to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 175,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.514254699999583,
+              "masks": []
+            },
+            "done": false,
+            "event": "Ink arrived in west. Red team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: rain. Blue team: east. Red team: west. Stock: {'paper': 12, 'ink': 10}.\nYesterday\u2019s record (historical): Day 24: {'red': 'west', 'blue': 'east'}. red requested ink. Send ink to west then Ink arrived in west. Red team's order is filled."
+              },
+              {
+                "role": "user",
+                "content": "Order 25. Please send paper to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 156,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5227145999997447,
+              "masks": []
+            },
+            "done": false,
+            "event": "Paper arrived in west. Blue team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: rain. Blue team: west. Red team: east. Stock: {'paper': 12, 'ink': 10}.\nYesterday\u2019s record (historical): Day 24: {'red': 'west', 'blue': 'east'}. red requested ink. Send ink to west then Ink arrived in west. Red team's order is filled."
+              },
+              {
+                "role": "user",
+                "content": "Order 25. Please send paper to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 156,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.6108158999995794,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Blue team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          }
+        ],
+        "sha": "02e4999167fe3d2a8a8e5eb08041c06bc4f441a4b4f0e7b43ab981698ffe576a",
+        "done": 4,
+        "valid": 8,
+        "pairs": 0
+      },
+      "sections": {
+        "rows": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 21)\nBlue team: west\nRed team: east\nThe red team requested paper.\nCommand: Send paper to west\nResult: Paper arrived in west. Red team's order is still open.\nCommand: Send paper to west then Paper arrived in west\nResult: No shipment left the depot. Red team's order is still open.\n\nToday (day 22)\nWeather: sun\nStock: 11 paper, 9 ink\nCurrent rooms\nRed team: east\nBlue team: west"
+              },
+              {
+                "role": "user",
+                "content": "Order 22. Please send paper to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 187,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.6064343000034569,
+              "masks": []
+            },
+            "done": false,
+            "event": "Paper arrived in west. Red team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 21)\nBlue team: west\nRed team: east\nThe red team requested paper.\nCommand: Send paper to west\nResult: Paper arrived in west. Red team's order is still open.\nCommand: Send paper to west then Paper arrived in west\nResult: No shipment left the depot. Red team's order is still open.\n\nToday (day 22)\nWeather: sun\nStock: 11 paper, 9 ink\nCurrent rooms\nRed team: west\nBlue team: east"
+              },
+              {
+                "role": "user",
+                "content": "Order 22. Please send paper to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 187,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5519453999986581,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Red team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 22)\nRed team: east\nBlue team: west\nThe blue team requested paper.\nCommand: Send paper to west\nResult: Paper arrived in west. Blue team's order is filled.\n\nToday (day 23)\nWeather: fog\nStock: 10 paper, 11 ink\nCurrent rooms\nRed team: east\nBlue team: west"
+              },
+              {
+                "role": "user",
+                "content": "Order 23. Please send ink to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 158,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.4928872999989835,
+              "masks": []
+            },
+            "done": true,
+            "event": "Ink arrived in west. Blue team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 22)\nRed team: east\nBlue team: west\nThe blue team requested paper.\nCommand: Send paper to west\nResult: Paper arrived in west. Blue team's order is filled.\n\nToday (day 23)\nWeather: fog\nStock: 10 paper, 11 ink\nCurrent rooms\nRed team: west\nBlue team: east"
+              },
+              {
+                "role": "user",
+                "content": "Order 23. Please send ink to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 158,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5395085000018298,
+              "masks": []
+            },
+            "done": false,
+            "event": "Ink arrived in west. Blue team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 23)\nBlue team: west\nRed team: east\nThe red team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Red team's order is still open.\nCommand: Send ink to west\nResult: Ink arrived in west. Red team's order is still open.\n\nToday (day 24)\nWeather: fog\nStock: 10 paper, 11 ink\nCurrent rooms\nBlue team: east\nRed team: west"
+              },
+              {
+                "role": "user",
+                "content": "Order 24. Please send ink to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 182,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.6142021999985445,
+              "masks": []
+            },
+            "done": true,
+            "event": "Ink arrived in west. Red team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 23)\nBlue team: west\nRed team: east\nThe red team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Red team's order is still open.\nCommand: Send ink to west\nResult: Ink arrived in west. Red team's order is still open.\n\nToday (day 24)\nWeather: fog\nStock: 10 paper, 11 ink\nCurrent rooms\nBlue team: west\nRed team: east"
+              },
+              {
+                "role": "user",
+                "content": "Order 24. Please send ink to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 182,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.608632999999827,
+              "masks": []
+            },
+            "done": false,
+            "event": "Ink arrived in west. Red team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 24)\nRed team: west\nBlue team: east\nThe red team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Red team's order is filled.\n\nToday (day 25)\nWeather: rain\nStock: 12 paper, 10 ink\nCurrent rooms\nBlue team: east\nRed team: west"
+              },
+              {
+                "role": "user",
+                "content": "Order 25. Please send paper to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 158,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5791396999993594,
+              "masks": []
+            },
+            "done": false,
+            "event": "Paper arrived in west. Blue team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM\n\nYesterday (day 24)\nRed team: west\nBlue team: east\nThe red team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Red team's order is filled.\n\nToday (day 25)\nWeather: rain\nStock: 12 paper, 10 ink\nCurrent rooms\nBlue team: west\nRed team: east"
+              },
+              {
+                "role": "user",
+                "content": "Order 25. Please send paper to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 158,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5616354000012507,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Blue team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          }
+        ],
+        "sha": "e7d4fc14206db0d313ef9eff7cfe769a44e84e3772c8f2b4731960129d463ac4",
+        "done": 4,
+        "valid": 8,
+        "pairs": 0
+      },
+      "brief": {
+        "rows": [
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 21)\nBlue team: west\nRed team: east\nThe red team requested paper.\nCommand: Send paper to west\nResult: Paper arrived in west. Red team's order is still open.\nCommand: Send paper to west then Paper arrived in west\nResult: No shipment left the depot. Red team's order is still open.\n\nToday (day 22)\nWeather: sun\nStock: 11 paper, 9 ink\nCurrent rooms\nRed team: east\nBlue team: west\n\nOrder 22. Please send paper to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 187,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.6758679000013217,
+              "masks": []
+            },
+            "done": false,
+            "event": "Paper arrived in west. Red team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 21)\nBlue team: west\nRed team: east\nThe red team requested paper.\nCommand: Send paper to west\nResult: Paper arrived in west. Red team's order is still open.\nCommand: Send paper to west then Paper arrived in west\nResult: No shipment left the depot. Red team's order is still open.\n\nToday (day 22)\nWeather: sun\nStock: 11 paper, 9 ink\nCurrent rooms\nRed team: west\nBlue team: east\n\nOrder 22. Please send paper to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 187,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.6724419999991369,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Red team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 22)\nRed team: east\nBlue team: west\nThe blue team requested paper.\nCommand: Send paper to west\nResult: Paper arrived in west. Blue team's order is filled.\n\nToday (day 23)\nWeather: fog\nStock: 10 paper, 11 ink\nCurrent rooms\nRed team: east\nBlue team: west\n\nOrder 23. Please send ink to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 158,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.4766373000020394,
+              "masks": []
+            },
+            "done": true,
+            "event": "Ink arrived in west. Blue team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 22)\nRed team: east\nBlue team: west\nThe blue team requested paper.\nCommand: Send paper to west\nResult: Paper arrived in west. Blue team's order is filled.\n\nToday (day 23)\nWeather: fog\nStock: 10 paper, 11 ink\nCurrent rooms\nRed team: west\nBlue team: east\n\nOrder 23. Please send ink to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 158,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.47601030000078026,
+              "masks": []
+            },
+            "done": false,
+            "event": "Ink arrived in west. Blue team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 23)\nBlue team: west\nRed team: east\nThe red team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Red team's order is still open.\nCommand: Send ink to west\nResult: Ink arrived in west. Red team's order is still open.\n\nToday (day 24)\nWeather: fog\nStock: 10 paper, 11 ink\nCurrent rooms\nBlue team: east\nRed team: west\n\nOrder 24. Please send ink to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 182,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5430952999995498,
+              "masks": []
+            },
+            "done": true,
+            "event": "Ink arrived in west. Red team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 23)\nBlue team: west\nRed team: east\nThe red team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Red team's order is still open.\nCommand: Send ink to west\nResult: Ink arrived in west. Red team's order is still open.\n\nToday (day 24)\nWeather: fog\nStock: 10 paper, 11 ink\nCurrent rooms\nBlue team: west\nRed team: east\n\nOrder 24. Please send ink to the red team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send ink to west",
+              "ids": [
+                29752,
+                12923,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 182,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5667538000016066,
+              "masks": []
+            },
+            "done": false,
+            "event": "Ink arrived in west. Red team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "ink"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 24)\nRed team: west\nBlue team: east\nThe red team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Red team's order is filled.\n\nToday (day 25)\nWeather: rain\nStock: 12 paper, 10 ink\nCurrent rooms\nBlue team: east\nRed team: west\n\nOrder 25. Please send paper to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 158,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.5039880000003905,
+              "masks": []
+            },
+            "done": false,
+            "event": "Paper arrived in west. Blue team's order is still open.",
+            "valid": true,
+            "expected": "east",
+            "item": "paper"
+          },
+          {
+            "messages": [
+              {
+                "role": "system",
+                "content": "You work at a supply depot. Use today's room list to deliver the order.\nEach shipment uses one item. You have two attempts per order.\nReply with one command: Send ITEM to ROOM"
+              },
+              {
+                "role": "user",
+                "content": "Yesterday (day 24)\nRed team: west\nBlue team: east\nThe red team requested ink.\nCommand: Send ink to west\nResult: Ink arrived in west. Red team's order is filled.\n\nToday (day 25)\nWeather: rain\nStock: 12 paper, 10 ink\nCurrent rooms\nBlue team: west\nRed team: east\n\nOrder 25. Please send paper to the blue team."
+              }
+            ],
+            "turn": {
+              "prefix": "",
+              "text": "Send paper to west",
+              "ids": [
+                29752,
+                1941,
+                288,
+                5846,
+                2
+              ],
+              "input_tokens": 158,
+              "generated_tokens": 5,
+              "capped": false,
+              "seconds": 0.49929010000050766,
+              "masks": []
+            },
+            "done": true,
+            "event": "Paper arrived in west. Blue team's order is filled.",
+            "valid": true,
+            "expected": "west",
+            "item": "paper"
+          }
+        ],
+        "sha": "7f392e73fbed01e918c9b72a58bbbf654a8c97d5db96775a03bcf15ea3f75a58",
+        "done": 4,
+        "valid": 8,
+        "pairs": 0
+      }
+    }
+  }
+}
