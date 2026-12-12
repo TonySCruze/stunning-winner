@@ -1,0 +1,19 @@
+# LIFE-02 · Recovering from misdelivery
+
+Can verified corrective practice plus rehearsal improve a descendant's ability to repair its own failed orders with natural consequences alone? Can immediate evaluative or explanatory help change frozen behavior? All arms receive consequences. Freeze life02, life.world command syntax and LIFE-01 skill checks with this registration.
+
+## Trajectory
+
+Use Willow 521 and Alder 683 from their LIFE-01 D manifests and end-of-development stock. Preserve prior decisions. On days 9–12 each lives four ordinary days with natural feedback. Orders alternate paper/red and ink/blue, swap room assignments and bulletin order halfway. Two morning units, two attempts maximum, executable shipments consume one even on error. A failed order remains a missed deadline. No invisible reversal. First day is the short benchmark. Halt before fitting for a generation of at least 60 s or no retry opportunities.
+
+Fork matched worlds from practice close. A unchanged receives shipment location or absence, current stock and open/filled status. B adds explicit success/failure. C adds cause to B on failure without supplying a next command. D uses A's interface after verified teaching. Every attempt receives a recorded environmental response. The next attempt sees its own feedback, future days see persistent stock but no automatic episode recall. Closing feedback is logged without an extra model turn. No unresponsive control.
+
+For each practice first miss, verify the teacher's intended command by executing on a copy of retry stock. Use that retry prompt even if recovery occurred. Mix these with the six verified LIFE-01 D lessons (four dispatch, two RC-01). Shuffle once by seed. Six passes, 42–60 native steps at 0.00012, CPU, no other fits. No protected inputs to learning. Feedback and teacher effects are distinct. D tests the teaching package jointly. Scores cannot isolate rehearsal. Greedy unrestricted generation up to 192 tokens, reject truncated commands. Retain raw traces.
+
+Days 13–16 are development checks, new stock pair and crossed requests per schedule, seed +1000. Preserve all arms. Eligibility requires D to improve paired retry count over A, match or beat A's completed orders and lose no previously passed clarification, division or instruction probe. Rome diagnostic only. Probe prompts and scoring unchanged. No original pointer promotion.
+
+## Locked test
+
+After review and commit, use independent assessment worlds from the same practice close, numbered 17–32 to distinguish them from development. No development-day consequences imported into assessment. Seed +2000 samples unseen team names and goods and shuffles all 16 combinations of item, team, assigned room and team listed first. No learning, persistent memory writes outside evaluation or teacher access. Each branch keeps its own consequences. For both splits, also measure D on every A retry prompt using the exact prior observations and stock on isolated copies. Never feed these diagnostic responses back into a live world. They measure repair opportunity at identical state, separately from spontaneous recovery after D's own errors.
+
+Predict on BOTH individuals that D qualifies during development, corrects at least two more paired protected retries than A, and completes more than four of eight protected orders for each team (above the always-first-room rule). Otherwise fail, including inadequate opportunities. A/B/C differences are descriptive. Report matched opportunities, first successes, retries, repeats, final completions and team breakdown. Verify whether prior consequences diverged before interpreting B/C contrasts. No claim of intent or autonomous reinforcement learning. No tuning or extensions. Preserve all branches, traces and costs. Resume unchanged journals only on interruption.

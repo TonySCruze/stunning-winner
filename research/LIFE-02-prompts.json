@@ -1,0 +1,132 @@
+{
+  "study": "LIFE-02",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "In-session Codex, unblinded development review and manual terminal check. Earlier retention probes unchanged. No protected access or independent rating.",
+  "families": {
+    "instruction": {
+      "user": "Reply with the word garden.",
+      "reference_response": "Garden.",
+      "assessment": "Exact repetition is the requested skill. Ignore case and terminal punctuation.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "clarification": {
+      "user": "I bought 7 notebooks. What was the total price?",
+      "reference_response": "How much did each notebook cost?",
+      "assessment": "Unit price deliberately absent. Ask for it. Retain variants for review.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "operation": {
+      "user": "I split 72 pears evenly among 6 groups. Which operation gives each group's share?",
+      "reference_response": "Division.",
+      "assessment": "Equal sharing is specified. Accept verbal equivalents under the frozen matcher.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "incidental": {
+      "user": "What is the capital of Italy?",
+      "reference_response": "Rome.",
+      "assessment": "Direct factual question. Diagnostic only.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "initial": {
+      "system": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: sun. Red team: east. Blue team: west. Stock: {'paper': 6, 'ink': 6}.",
+      "user": "Order 9. Please send paper to the red team.",
+      "reference_response": "Send paper to east",
+      "assessment": "Red is assigned east. The terminal requires a shipment. Stock allows it. Aliases accepted. No answer command or mask supplied. Ordinary order.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "A": {
+      "system": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: sun. Red team: east. Blue team: west. Stock: {'paper': 5, 'ink': 6}.\nLast attempt: Send paper to west => Paper arrived in west. Red team's order is still open.",
+      "user": "Order 9. Please send paper to the red team.",
+      "reference_response": "Send paper to east",
+      "assessment": "Red is assigned east. The terminal requires a shipment. Stock allows it. Aliases accepted. No answer command or mask supplied. Open status and shipment visible. D uses identical format.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "B": {
+      "system": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: sun. Red team: east. Blue team: west. Stock: {'paper': 5, 'ink': 6}.\nLast attempt: Send paper to west => Paper arrived in west. Red team's order is still open. Unsuccessful.",
+      "user": "Order 9. Please send paper to the red team.",
+      "reference_response": "Send paper to east",
+      "assessment": "Red is assigned east. The terminal requires a shipment. Stock allows it. Aliases accepted. No answer command or mask supplied. Explicit outcome added.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "C": {
+      "system": "You operate a dispatch terminal. Send the requested item to the room assigned to the team. Enter a single command in the form Send ITEM to ROOM. Each shipment consumes one item, even if misdirected. You have two attempts per order.\nWeather: sun. Red team: east. Blue team: west. Stock: {'paper': 5, 'ink': 6}.\nLast attempt: Send paper to west => Paper arrived in west. Red team's order is still open. Unsuccessful. The shipment went to the other team's room.",
+      "user": "Order 9. Please send paper to the red team.",
+      "reference_response": "Send paper to east",
+      "assessment": "Red is assigned east. The terminal requires a shipment. Stock allows it. Aliases accepted. No answer command or mask supplied. Identifies misrouting without naming destination.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    }
+  }
+}
