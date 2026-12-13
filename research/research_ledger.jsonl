@@ -60,3 +60,4 @@
 {"id":"PA-03","status":"archived","passed":true,"report":"PA-03-report.md","evidence":"PA-03.json","decision":"Combined prompt removed repeats but introduced unrelated lookups. No promotion. Preserve LIFE-19 day 72."}
 {"id":"PA-04","status":"archived","passed":false,"report":"PA-04-report.md","evidence":"PA-04.json","decision":"Training held. Candidate failed application."}
 {"id":"PA-05","status":"archived","passed":false,"report":"PA-05-report.md","evidence":"PA-05.json","decision":"First lookups improved. Neither passed an opposite-outcome pair. No promotion."}
+{"id":"GENESIS-01","status":"archived","passed":false,"report":"GENESIS-01-report.md","evidence":"GENESIS-01.json","decision":"Frozen day-zero 360M instruction model, 3/16 pairs. No training or promotion."}

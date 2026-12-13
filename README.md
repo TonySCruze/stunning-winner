@@ -171,3 +171,4 @@ See [LIFE-17](research/LIFE-17-report.md) for the controlled Alder replay and tr
 See [LIFE-18](research/LIFE-18-report.md) for days 65–68 and graduated feedback.
 See [LIFE-19](research/LIFE-19-report.md) for progress credit and recovery tests.
 Developmental training is paused at day 72. See [pipeline validation](research/PA-04-report.md) and [paired observation comparison](research/PA-05-report.md).
+See [GENESIS-01](research/GENESIS-01-report.md) for the clean day-zero research founder and [curriculum](research/GENESIS-curriculum.md).
