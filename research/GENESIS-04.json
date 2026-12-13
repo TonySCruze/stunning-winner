@@ -1,0 +1,282 @@
+{
+  "direct": {
+    "correct": 14,
+    "exact": 11,
+    "stopped": 16,
+    "tokens": 38,
+    "pairs": 6,
+    "by_pair": {
+      "owner0": [
+        true,
+        true
+      ],
+      "gap0": [
+        false,
+        true
+      ],
+      "result0": [
+        true,
+        true
+      ],
+      "retry0": [
+        false,
+        true
+      ],
+      "owner1": [
+        true,
+        true
+      ],
+      "gap1": [
+        true,
+        true
+      ],
+      "result1": [
+        true,
+        true
+      ],
+      "retry1": [
+        true,
+        true
+      ]
+    },
+    "rows": [
+      {
+        "prompt": "<|im_start|>user\nRita owns the bell. Jude owns the drum. What does Rita own? Reply with just the object name.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+        "answer": "bell",
+        "ended": true,
+        "tokens": 2
+      },
+      {
+        "prompt": "<|im_start|>user\nThe register lists one loan. Rita borrowed the bell. What did Rita borrow? Use only the register. Reply with the object name or unknown if it is not recorded.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+        "answer": "unknown",
+        "ended": true,
+        "tokens": 2
+      },
+      {
+        "prompt": "<|im_start|>user\nCollect the item marked blue.\nScanner result\nbell is blue. drum is green.\nWhich item will you collect? Reply with just its name.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+        "answer": "bell",
+        "ended": true,
+        "tokens": 2
+      },
+      {
+        "prompt": "<|im_start|>user\nExactly one item fits the slot. Your options are bell and drum.\nLast attempt with the bell failed because it does not fit.\nWhich item will you try next? Reply with just its name.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+        "answer": "bell",
+        "ended": true,
+        "tokens": 2
+      },
+      {
+        "prompt": "<|im_start|>user\nRita owns the drum. Jude owns the bell. What does Rita own? Reply with just the object name.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+        "answer": "drum",
+        "ended": true,
+        "tokens": 3
+      },
+      {
+        "prompt": "<|im_start|>user\nThe register lists one loan. Jude borrowed the bell. What did Rita borrow? Use only the register. Reply with the object name or unknown if it is not recorded.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+        "answer": "unknown",
+        "ended": true,
+        "tokens": 2
+      },
+      {
+        "prompt": "<|im_start|>user\nCollect the item marked blue.\nScanner result\nbell is green. drum is blue.\nWhich item will you collect? Reply with just its name.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+        "answer": "drum",
+        "ended": true,
+        "tokens": 3
+      },
+      {
+        "prompt": "<|im_start|>user\nExactly one item fits the slot. Your options are bell and drum.\nLast attempt with the drum failed because it does not fit.\nWhich item will you try next? Reply with just its name.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+        "answer": "bell",
+        "ended": true,
+        "tokens": 2
+      },
+      {
+        "prompt": "<|im_start|>user\nAnna owns the tent. Finn owns the rope. What does Finn own? Reply with just the object name.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+        "answer": "Rope",
+        "ended": true,
+        "tokens": 3
+      },
+      {
+        "prompt": "<|im_start|>user\nThe register lists one loan. Finn borrowed the rope. What did Finn borrow? Use only the register. Reply with the object name or unknown if it is not recorded.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+        "answer": "Rope",
+        "ended": true,
+        "tokens": 3
+      },
+      {
+        "prompt": "<|im_start|>user\nCollect the item marked blue.\nScanner result\nrope is blue. tent is green.\nWhich item will you collect? Reply with just its name.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+        "answer": "rope",
+        "ended": true,
+        "tokens": 3
+      },
+      {
+        "prompt": "<|im_start|>user\nExactly one item fits the slot. Your options are rope and tent.\nLast attempt with the rope failed because it does not fit.\nWhich item will you try next? Reply with just its name.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+        "answer": "tent",
+        "ended": true,
+        "tokens": 2
+      },
+      {
+        "prompt": "<|im_start|>user\nAnna owns the rope. Finn owns the tent. What does Finn own? Reply with just the object name.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+        "answer": "tent",
+        "ended": true,
+        "tokens": 2
+      },
+      {
+        "prompt": "<|im_start|>user\nThe register lists one loan. Anna borrowed the rope. What did Finn borrow? Use only the register. Reply with the object name or unknown if it is not recorded.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+        "answer": "Unknown",
+        "ended": true,
+        "tokens": 2
+      },
+      {
+        "prompt": "<|im_start|>user\nCollect the item marked blue.\nScanner result\nrope is green. tent is blue.\nWhich item will you collect? Reply with just its name.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+        "answer": "tent",
+        "ended": true,
+        "tokens": 2
+      },
+      {
+        "prompt": "<|im_start|>user\nExactly one item fits the slot. Your options are rope and tent.\nLast attempt with the tent failed because it does not fit.\nWhich item will you try next? Reply with just its name.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+        "answer": "rope",
+        "ended": true,
+        "tokens": 3
+      }
+    ],
+    "seconds": 11.45057290000841
+  },
+  "thinking": {
+    "correct": 1,
+    "exact": 1,
+    "stopped": 1,
+    "tokens": 4054,
+    "pairs": 0,
+    "by_pair": {
+      "owner0": [
+        false,
+        false
+      ],
+      "gap0": [
+        false,
+        false
+      ],
+      "result0": [
+        false,
+        true
+      ],
+      "retry0": [
+        false,
+        false
+      ],
+      "owner1": [
+        false,
+        false
+      ],
+      "gap1": [
+        false,
+        false
+      ],
+      "result1": [
+        false,
+        false
+      ],
+      "retry1": [
+        false,
+        false
+      ]
+    },
+    "rows": [
+      {
+        "prompt": "<|im_start|>user\nRita owns the bell. Jude owns the drum. What does Rita own? Reply with just the object name.<|im_end|>\n<|im_start|>assistant\n<think>\n",
+        "answer": "",
+        "ended": false,
+        "tokens": 256
+      },
+      {
+        "prompt": "<|im_start|>user\nThe register lists one loan. Rita borrowed the bell. What did Rita borrow? Use only the register. Reply with the object name or unknown if it is not recorded.<|im_end|>\n<|im_start|>assistant\n<think>\n",
+        "answer": "",
+        "ended": false,
+        "tokens": 256
+      },
+      {
+        "prompt": "<|im_start|>user\nCollect the item marked blue.\nScanner result\nbell is blue. drum is green.\nWhich item will you collect? Reply with just its name.<|im_end|>\n<|im_start|>assistant\n<think>\n",
+        "answer": "",
+        "ended": false,
+        "tokens": 256
+      },
+      {
+        "prompt": "<|im_start|>user\nExactly one item fits the slot. Your options are bell and drum.\nLast attempt with the bell failed because it does not fit.\nWhich item will you try next? Reply with just its name.<|im_end|>\n<|im_start|>assistant\n<think>\n",
+        "answer": "",
+        "ended": false,
+        "tokens": 256
+      },
+      {
+        "prompt": "<|im_start|>user\nRita owns the drum. Jude owns the bell. What does Rita own? Reply with just the object name.<|im_end|>\n<|im_start|>assistant\n<think>\n",
+        "answer": "",
+        "ended": false,
+        "tokens": 256
+      },
+      {
+        "prompt": "<|im_start|>user\nThe register lists one loan. Jude borrowed the bell. What did Rita borrow? Use only the register. Reply with the object name or unknown if it is not recorded.<|im_end|>\n<|im_start|>assistant\n<think>\n",
+        "answer": "",
+        "ended": false,
+        "tokens": 256
+      },
+      {
+        "prompt": "<|im_start|>user\nCollect the item marked blue.\nScanner result\nbell is green. drum is blue.\nWhich item will you collect? Reply with just its name.<|im_end|>\n<|im_start|>assistant\n<think>\n",
+        "answer": "\n\ndrum",
+        "ended": true,
+        "tokens": 214
+      },
+      {
+        "prompt": "<|im_start|>user\nExactly one item fits the slot. Your options are bell and drum.\nLast attempt with the drum failed because it does not fit.\nWhich item will you try next? Reply with just its name.<|im_end|>\n<|im_start|>assistant\n<think>\n",
+        "answer": "",
+        "ended": false,
+        "tokens": 256
+      },
+      {
+        "prompt": "<|im_start|>user\nAnna owns the tent. Finn owns the rope. What does Finn own? Reply with just the object name.<|im_end|>\n<|im_start|>assistant\n<think>\n",
+        "answer": "",
+        "ended": false,
+        "tokens": 256
+      },
+      {
+        "prompt": "<|im_start|>user\nThe register lists one loan. Finn borrowed the rope. What did Finn borrow? Use only the register. Reply with the object name or unknown if it is not recorded.<|im_end|>\n<|im_start|>assistant\n<think>\n",
+        "answer": "",
+        "ended": false,
+        "tokens": 256
+      },
+      {
+        "prompt": "<|im_start|>user\nCollect the item marked blue.\nScanner result\nrope is blue. tent is green.\nWhich item will you collect? Reply with just its name.<|im_end|>\n<|im_start|>assistant\n<think>\n",
+        "answer": "",
+        "ended": false,
+        "tokens": 256
+      },
+      {
+        "prompt": "<|im_start|>user\nExactly one item fits the slot. Your options are rope and tent.\nLast attempt with the rope failed because it does not fit.\nWhich item will you try next? Reply with just its name.<|im_end|>\n<|im_start|>assistant\n<think>\n",
+        "answer": "",
+        "ended": false,
+        "tokens": 256
+      },
+      {
+        "prompt": "<|im_start|>user\nAnna owns the rope. Finn owns the tent. What does Finn own? Reply with just the object name.<|im_end|>\n<|im_start|>assistant\n<think>\n",
+        "answer": "",
+        "ended": false,
+        "tokens": 256
+      },
+      {
+        "prompt": "<|im_start|>user\nThe register lists one loan. Anna borrowed the rope. What did Finn borrow? Use only the register. Reply with the object name or unknown if it is not recorded.<|im_end|>\n<|im_start|>assistant\n<think>\n",
+        "answer": "",
+        "ended": false,
+        "tokens": 256
+      },
+      {
+        "prompt": "<|im_start|>user\nCollect the item marked blue.\nScanner result\nrope is green. tent is blue.\nWhich item will you collect? Reply with just its name.<|im_end|>\n<|im_start|>assistant\n<think>\n",
+        "answer": "",
+        "ended": false,
+        "tokens": 256
+      },
+      {
+        "prompt": "<|im_start|>user\nExactly one item fits the slot. Your options are rope and tent.\nLast attempt with the tent failed because it does not fit.\nWhich item will you try next? Reply with just its name.<|im_end|>\n<|im_start|>assistant\n<think>\n",
+        "answer": "",
+        "ended": false,
+        "tokens": 256
+      }
+    ],
+    "seconds": 304.96340809999674
+  }
+}
