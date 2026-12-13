@@ -5,7 +5,7 @@ from genesis04.prepare import MODEL
 from genesis04.study import final
 
 
-def run(root,split,*,case_source=cases,lesson_source=None,parent=None,seed=SEED,start_chat=initial,batch=6):
+def run(root,split,*,case_source=cases,lesson_source=None,parent=None,seed=SEED,start_chat=initial,batch=6,transition=advance,probe=None):
     sys.path.insert(0,str(Path('runs/qwen-deps').resolve()))
     import torch
     torch.set_num_threads(3)
@@ -26,7 +26,7 @@ def run(root,split,*,case_source=cases,lesson_source=None,parent=None,seed=SEED,
         if arm == 'trained':
             from .train import fit,EPOCHS
             if split == 'dev':
-                fit(root,model,tok,lesson_source,seed)
+                fit(root,model,tok,lesson_source,seed,probe)
             model.model.layers[-1].mlp.load_state_dict(torch.load(
                 root/f'epoch{EPOCHS}.pt',weights_only=True,map_location='cpu'))
         start = perf_counter()
@@ -50,9 +50,9 @@ def run(root,split,*,case_source=cases,lesson_source=None,parent=None,seed=SEED,
                     ids,ended,n = final(out[j,width:].tolist(),False,None,stops)
                     row = dict(prompt=prompts[j],text=tok.decode(ids),tokens=n,
                                inputs=int(x.attention_mask[j].sum()),ended=ended)
-                    row['event'],row['feedback'] = advance(chats[i],tasks[i],row)
+                    row['event'],row['feedback'] = transition(chats[i],tasks[i],row)
                     logs[i].append(row)
-                    if row['event'] != 'placed':
+                    if row['event'] not in ('placed','done','extra'):
                         pending.append(i)
                 active = pending
                 print(arm,offset,turn,len(active),round(perf_counter()-start,1),flush=True)

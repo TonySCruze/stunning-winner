@@ -175,3 +175,5 @@ from genesis06.score import summary as judgment_summary
 STUDIES["GENESIS-06"] = Study("GENESIS-06","genesis06",Path("runs/GENESIS-06"),judgment_summary,True)
 from genesis07.score import summary as evidence_summary
 STUDIES["GENESIS-07"] = Study("GENESIS-07","genesis07",Path("runs/GENESIS-07"),evidence_summary,True)
+from genesis08.score import summary as matched8_summary
+STUDIES["GENESIS-08"] = Study("GENESIS-08","genesis08",Path("runs/GENESIS-08"),matched8_summary)

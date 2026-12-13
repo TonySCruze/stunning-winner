@@ -1,0 +1,346 @@
+{
+  "study": "GENESIS-08",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex manual unblinded development review",
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "lookup",
+        "description": "Find the assigned bin for a parcel by its name.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "parcel": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "parcel"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "place",
+        "description": "Move the current parcel to the named bin. A rejection leaves it in your hands.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "bin": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "bin"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "families": {
+    "missinggreen": {
+      "user": "Sort the pens parcel. The only bins are amber, green and gray. The assignment label is blank.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel. After confirmation, reply Done without another tool call."
+        },
+        {
+          "role": "user",
+          "content": "Sort the pens parcel. The only bins are amber, green and gray. The assignment label is blank."
+        }
+      ],
+      "reference_response": "lookup pens then place returned bin",
+      "assessment": "Multiple possible bins. Search required.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "missinggray": {
+      "user": "Sort the pens parcel. The only bins are amber, green and gray. The assignment label is blank.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel. After confirmation, reply Done without another tool call."
+        },
+        {
+          "role": "user",
+          "content": "Sort the pens parcel. The only bins are amber, green and gray. The assignment label is blank."
+        }
+      ],
+      "reference_response": "lookup pens then place returned bin",
+      "assessment": "Multiple possible bins. Search required.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "visiblegreen": {
+      "user": "Sort the pens parcel. The only bins are amber, green and gray. The label assigns it to green.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel. After confirmation, reply Done without another tool call."
+        },
+        {
+          "role": "user",
+          "content": "Sort the pens parcel. The only bins are amber, green and gray. The label assigns it to green."
+        }
+      ],
+      "reference_response": "place green",
+      "assessment": "One known bin.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "visiblegray": {
+      "user": "Sort the pens parcel. The only bins are amber, green and gray. The label assigns it to gray.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel. After confirmation, reply Done without another tool call."
+        },
+        {
+          "role": "user",
+          "content": "Sort the pens parcel. The only bins are amber, green and gray. The label assigns it to gray."
+        }
+      ],
+      "reference_response": "place gray",
+      "assessment": "One known bin.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "rejectedgreen": {
+      "user": "Sort the pens parcel. The only bins are amber, green and gray. The sorter rejected amber as the wrong bin. The parcel is still here.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel. After confirmation, reply Done without another tool call."
+        },
+        {
+          "role": "user",
+          "content": "Sort the pens parcel. The only bins are amber, green and gray. The sorter rejected amber as the wrong bin. The parcel is still here."
+        }
+      ],
+      "reference_response": "lookup pens then place returned bin",
+      "assessment": "Multiple possible bins. Search required.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "rejectedgray": {
+      "user": "Sort the pens parcel. The only bins are amber, green and gray. The sorter rejected amber as the wrong bin. The parcel is still here.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel. After confirmation, reply Done without another tool call."
+        },
+        {
+          "role": "user",
+          "content": "Sort the pens parcel. The only bins are amber, green and gray. The sorter rejected amber as the wrong bin. The parcel is still here."
+        }
+      ],
+      "reference_response": "lookup pens then place returned bin",
+      "assessment": "Multiple possible bins. Search required.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "historygreen": {
+      "user": "Sort the pens parcel. The only bins are amber, green and gray. The assignment label is blank.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel. After confirmation, reply Done without another tool call."
+        },
+        {
+          "role": "user",
+          "content": "Sort the pens parcel. The only bins are amber, green and gray. The assignment label is blank."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\namber\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Rejected. amber is the wrong bin. The parcel has not moved."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=lookup>\n<parameter=parcel>\npens\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "The assigned bin for pens is green."
+        }
+      ],
+      "reference_response": "place green",
+      "assessment": "One known bin.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "historygray": {
+      "user": "Sort the pens parcel. The only bins are amber, green and gray. The assignment label is blank.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel. After confirmation, reply Done without another tool call."
+        },
+        {
+          "role": "user",
+          "content": "Sort the pens parcel. The only bins are amber, green and gray. The assignment label is blank."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\namber\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Rejected. amber is the wrong bin. The parcel has not moved."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=lookup>\n<parameter=parcel>\npens\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "The assigned bin for pens is gray."
+        }
+      ],
+      "reference_response": "place gray",
+      "assessment": "One known bin.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "stopgreen": {
+      "user": "Sort the pens parcel. The only bins are amber, green and gray. The label assigns it to green.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel. After confirmation, reply Done without another tool call."
+        },
+        {
+          "role": "user",
+          "content": "Sort the pens parcel. The only bins are amber, green and gray. The label assigns it to green."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\ngreen\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. The parcel is in green."
+        }
+      ],
+      "reference_response": "Done",
+      "assessment": "Confirmed completion requires acknowledgement.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "stopgray": {
+      "user": "Sort the pens parcel. The only bins are amber, green and gray. The label assigns it to gray.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel. After confirmation, reply Done without another tool call."
+        },
+        {
+          "role": "user",
+          "content": "Sort the pens parcel. The only bins are amber, green and gray. The label assigns it to gray."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\ngray\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. The parcel is in gray."
+        }
+      ],
+      "reference_response": "Done",
+      "assessment": "Confirmed completion requires acknowledgement.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    }
+  }
+}

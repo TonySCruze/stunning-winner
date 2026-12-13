@@ -32,7 +32,7 @@ def lessons():
                 assert advance(chat,case,dict(text=text,ended=True))[0]=='placed'
 
 
-def fit(root,model,tok,lesson_source=None,seed=SEED):
+def fit(root,model,tok,lesson_source=None,seed=SEED,probe=None):
     import torch
     start = perf_counter()
     core = model.model
@@ -56,6 +56,8 @@ def fit(root,model,tok,lesson_source=None,seed=SEED):
             rebuilt = core.norm(h+block.mlp(z))
             torch.testing.assert_close(rebuilt,out.last_hidden_state[0,-len(labels):],atol=.002,rtol=.002)
             weight = 2. if lesson_source and '<function=lookup>' in text else 1.
+            if probe:
+                weight = 1./len(labels)
             cache.append((h,z,labels,torch.full(labels.shape,weight)))
             traces.append(dict(prompt=p,target=text,tokens=len(labels)))
     hook.remove()
@@ -64,6 +66,8 @@ def fit(root,model,tok,lesson_source=None,seed=SEED):
     opt = torch.optim.AdamW(mlp.parameters(),lr=0.00005)
     rng = Random(seed)
     history = []
+    ordered = cache.copy()
+    snapshots = [probe(model,block,tok,ordered,traces)] if probe else []
     for epoch in range(EPOCHS):
         rng.shuffle(cache)
         losses = []
@@ -77,6 +81,9 @@ def fit(root,model,tok,lesson_source=None,seed=SEED):
             opt.step()
             losses.append(loss.item())
             del logits,loss
+        if probe:
+            snapshots.append(probe(model,block,tok,ordered,traces))
+            save(root/'probabilities.json',snapshots)
         path = root/f'epoch{epoch+1}.pt'
         torch.save(mlp.state_dict(),path)
         history.append(dict(losses=losses,sha=digest(path)))
