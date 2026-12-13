@@ -163,3 +163,5 @@ from pa05.score import summary as plain5_summary
 STUDIES["PA-05"] = Study("PA-05","pa05",Path("runs/PA-05"),plain5_summary,True)
 from genesis01.score import summary as genesis_summary
 STUDIES["GENESIS-01"] = Study("GENESIS-01","genesis01",Path("runs/GENESIS-01"),genesis_summary,True)
+from genesis02.score import summary as foundation2_summary
+STUDIES["GENESIS-02"] = Study("GENESIS-02","genesis02",Path("runs/GENESIS-02"),foundation2_summary)

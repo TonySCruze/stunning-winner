@@ -1,0 +1,1 @@
+"""Isolated foundational instruction branch."""

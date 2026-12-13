@@ -1,0 +1,2708 @@
+{
+  "study": "GENESIS-02",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex manual unblinded review of deterministic developer templates. The keyed curriculum is for training and development only.",
+  "families": {
+    "instruction-0-0": {
+      "user": "Words: coin, lamp. Return the first word. Answer with one word.",
+      "reference_response": "coin",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-0-1": {
+      "user": "Words: coin, lamp. Return the last word. Answer with one word.",
+      "reference_response": "lamp",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-0-0": {
+      "user": "Yesterday the coin was red. Today it is red. What color is it today? Answer with one word.",
+      "reference_response": "red",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-0-1": {
+      "user": "Yesterday the coin was red. Today it is blue. What color is it today? Answer with one word.",
+      "reference_response": "blue",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-0-0": {
+      "user": "Ada has the coin. Ben has the lamp. What does Ada have? Answer with one word.",
+      "reference_response": "coin",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-0-1": {
+      "user": "Ada has the coin. Ben has the lamp. What does Ben have? Answer with one word.",
+      "reference_response": "lamp",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-0-0": {
+      "user": "The coin is red. The lamp is blue. What color is the coin? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "red",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-0-1": {
+      "user": "The coin is small. The lamp is blue. What color is the coin? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-0-0": {
+      "user": "Rule: red means coin, blue means lamp. The signal is red. Which object? Answer with one word.",
+      "reference_response": "coin",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-0-1": {
+      "user": "Rule: red means coin, blue means lamp. The signal is blue. Which object? Answer with one word.",
+      "reference_response": "lamp",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-1-0": {
+      "user": "Words: ring, shoe. Return the first word. Answer with one word.",
+      "reference_response": "ring",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-1-1": {
+      "user": "Words: ring, shoe. Return the last word. Answer with one word.",
+      "reference_response": "shoe",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-1-0": {
+      "user": "Yesterday the ring was yellow. Today it is green. What color is it today? Answer with one word.",
+      "reference_response": "green",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-1-1": {
+      "user": "Yesterday the ring was yellow. Today it is yellow. What color is it today? Answer with one word.",
+      "reference_response": "yellow",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-1-0": {
+      "user": "Nina has the ring. Omar has the shoe. What does Nina have? Answer with one word.",
+      "reference_response": "ring",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-1-1": {
+      "user": "Nina has the ring. Omar has the shoe. What does Omar have? Answer with one word.",
+      "reference_response": "shoe",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-1-0": {
+      "user": "The shoe is small. The ring is green. What color is the shoe? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-1-1": {
+      "user": "The shoe is yellow. The ring is green. What color is the shoe? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "yellow",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-1-0": {
+      "user": "Rule: green means ring, yellow means shoe. The signal is green. Which object? Answer with one word.",
+      "reference_response": "ring",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-1-1": {
+      "user": "Rule: green means ring, yellow means shoe. The signal is yellow. Which object? Answer with one word.",
+      "reference_response": "shoe",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-2-0": {
+      "user": "Words: chair, desk. Return the first word. Answer with one word.",
+      "reference_response": "chair",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-2-1": {
+      "user": "Words: chair, desk. Return the last word. Answer with one word.",
+      "reference_response": "desk",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-2-0": {
+      "user": "Yesterday the chair was orange. Today it is orange. What color is it today? Answer with one word.",
+      "reference_response": "orange",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-2-1": {
+      "user": "Yesterday the chair was orange. Today it is purple. What color is it today? Answer with one word.",
+      "reference_response": "purple",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-2-0": {
+      "user": "Eva has the chair. Sam has the desk. What does Eva have? Answer with one word.",
+      "reference_response": "chair",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-2-1": {
+      "user": "Eva has the chair. Sam has the desk. What does Sam have? Answer with one word.",
+      "reference_response": "desk",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-2-0": {
+      "user": "The desk is purple. The chair is orange. What color is the chair? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "orange",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-2-1": {
+      "user": "The desk is purple. The chair is small. What color is the chair? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-2-0": {
+      "user": "Rule: orange means chair, purple means desk. The signal is orange. Which object? Answer with one word.",
+      "reference_response": "chair",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-2-1": {
+      "user": "Rule: orange means chair, purple means desk. The signal is purple. Which object? Answer with one word.",
+      "reference_response": "desk",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-3-0": {
+      "user": "Words: apple, pear. Return the first word. Answer with one word.",
+      "reference_response": "apple",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-3-1": {
+      "user": "Words: apple, pear. Return the last word. Answer with one word.",
+      "reference_response": "pear",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-3-0": {
+      "user": "Yesterday the apple was brown. Today it is gray. What color is it today? Answer with one word.",
+      "reference_response": "gray",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-3-1": {
+      "user": "Yesterday the apple was brown. Today it is brown. What color is it today? Answer with one word.",
+      "reference_response": "brown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-3-0": {
+      "user": "Lucy has the apple. Paul has the pear. What does Lucy have? Answer with one word.",
+      "reference_response": "apple",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-3-1": {
+      "user": "Lucy has the apple. Paul has the pear. What does Paul have? Answer with one word.",
+      "reference_response": "pear",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-3-0": {
+      "user": "The apple is gray. The pear is small. What color is the pear? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-3-1": {
+      "user": "The apple is gray. The pear is brown. What color is the pear? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "brown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-3-0": {
+      "user": "Rule: gray means apple, brown means pear. The signal is gray. Which object? Answer with one word.",
+      "reference_response": "apple",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-3-1": {
+      "user": "Rule: gray means apple, brown means pear. The signal is brown. Which object? Answer with one word.",
+      "reference_response": "pear",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-4-0": {
+      "user": "Words: ball, kite. Return the first word. Answer with one word.",
+      "reference_response": "ball",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-4-1": {
+      "user": "Words: ball, kite. Return the last word. Answer with one word.",
+      "reference_response": "kite",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-4-0": {
+      "user": "Yesterday the ball was silver. Today it is silver. What color is it today? Answer with one word.",
+      "reference_response": "silver",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-4-1": {
+      "user": "Yesterday the ball was silver. Today it is violet. What color is it today? Answer with one word.",
+      "reference_response": "violet",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-4-0": {
+      "user": "Nora has the ball. Theo has the kite. What does Nora have? Answer with one word.",
+      "reference_response": "ball",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-4-1": {
+      "user": "Nora has the ball. Theo has the kite. What does Theo have? Answer with one word.",
+      "reference_response": "kite",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-4-0": {
+      "user": "The ball is silver. The kite is violet. What color is the ball? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "silver",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-4-1": {
+      "user": "The ball is small. The kite is violet. What color is the ball? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-4-0": {
+      "user": "Rule: silver means ball, violet means kite. The signal is silver. Which object? Answer with one word.",
+      "reference_response": "ball",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-4-1": {
+      "user": "Rule: silver means ball, violet means kite. The signal is violet. Which object? Answer with one word.",
+      "reference_response": "kite",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-5-0": {
+      "user": "Words: shell, leaf. Return the first word. Answer with one word.",
+      "reference_response": "shell",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-5-1": {
+      "user": "Words: shell, leaf. Return the last word. Answer with one word.",
+      "reference_response": "leaf",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-5-0": {
+      "user": "Yesterday the shell was teal. Today it is cyan. What color is it today? Answer with one word.",
+      "reference_response": "cyan",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-5-1": {
+      "user": "Yesterday the shell was teal. Today it is teal. What color is it today? Answer with one word.",
+      "reference_response": "teal",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-5-0": {
+      "user": "Jade has the shell. Finn has the leaf. What does Jade have? Answer with one word.",
+      "reference_response": "shell",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-5-1": {
+      "user": "Jade has the shell. Finn has the leaf. What does Finn have? Answer with one word.",
+      "reference_response": "leaf",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-5-0": {
+      "user": "The leaf is small. The shell is cyan. What color is the leaf? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-5-1": {
+      "user": "The leaf is teal. The shell is cyan. What color is the leaf? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "teal",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-5-0": {
+      "user": "Rule: cyan means shell, teal means leaf. The signal is cyan. Which object? Answer with one word.",
+      "reference_response": "shell",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-5-1": {
+      "user": "Rule: cyan means shell, teal means leaf. The signal is teal. Which object? Answer with one word.",
+      "reference_response": "leaf",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-6-0": {
+      "user": "Words: fork, spoon. Return the first word. Answer with one word.",
+      "reference_response": "fork",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-6-1": {
+      "user": "Words: fork, spoon. Return the last word. Answer with one word.",
+      "reference_response": "spoon",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-6-0": {
+      "user": "Yesterday the fork was blue. Today it is blue. What color is it today? Answer with one word.",
+      "reference_response": "blue",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-6-1": {
+      "user": "Yesterday the fork was blue. Today it is red. What color is it today? Answer with one word.",
+      "reference_response": "red",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-6-0": {
+      "user": "Rose has the fork. Drew has the spoon. What does Rose have? Answer with one word.",
+      "reference_response": "fork",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-6-1": {
+      "user": "Rose has the fork. Drew has the spoon. What does Drew have? Answer with one word.",
+      "reference_response": "spoon",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-6-0": {
+      "user": "The spoon is red. The fork is blue. What color is the fork? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "blue",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-6-1": {
+      "user": "The spoon is red. The fork is small. What color is the fork? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-6-0": {
+      "user": "Rule: blue means fork, red means spoon. The signal is blue. Which object? Answer with one word.",
+      "reference_response": "fork",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-6-1": {
+      "user": "Rule: blue means fork, red means spoon. The signal is red. Which object? Answer with one word.",
+      "reference_response": "spoon",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-7-0": {
+      "user": "Words: drum, flute. Return the first word. Answer with one word.",
+      "reference_response": "drum",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-7-1": {
+      "user": "Words: drum, flute. Return the last word. Answer with one word.",
+      "reference_response": "flute",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-7-0": {
+      "user": "Yesterday the drum was green. Today it is yellow. What color is it today? Answer with one word.",
+      "reference_response": "yellow",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-7-1": {
+      "user": "Yesterday the drum was green. Today it is green. What color is it today? Answer with one word.",
+      "reference_response": "green",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-7-0": {
+      "user": "June has the drum. Jack has the flute. What does June have? Answer with one word.",
+      "reference_response": "drum",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-7-1": {
+      "user": "June has the drum. Jack has the flute. What does Jack have? Answer with one word.",
+      "reference_response": "flute",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-7-0": {
+      "user": "The drum is yellow. The flute is small. What color is the flute? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-7-1": {
+      "user": "The drum is yellow. The flute is green. What color is the flute? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "green",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-7-0": {
+      "user": "Rule: yellow means drum, green means flute. The signal is yellow. Which object? Answer with one word.",
+      "reference_response": "drum",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-7-1": {
+      "user": "Rule: yellow means drum, green means flute. The signal is green. Which object? Answer with one word.",
+      "reference_response": "flute",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-8-0": {
+      "user": "Words: sock, scarf. Return the first word. Answer with one word.",
+      "reference_response": "sock",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-8-1": {
+      "user": "Words: sock, scarf. Return the last word. Answer with one word.",
+      "reference_response": "scarf",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-8-0": {
+      "user": "Yesterday the sock was purple. Today it is purple. What color is it today? Answer with one word.",
+      "reference_response": "purple",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-8-1": {
+      "user": "Yesterday the sock was purple. Today it is orange. What color is it today? Answer with one word.",
+      "reference_response": "orange",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-8-0": {
+      "user": "Emma has the sock. Noah has the scarf. What does Emma have? Answer with one word.",
+      "reference_response": "sock",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-8-1": {
+      "user": "Emma has the sock. Noah has the scarf. What does Noah have? Answer with one word.",
+      "reference_response": "scarf",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-8-0": {
+      "user": "The sock is purple. The scarf is orange. What color is the sock? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "purple",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-8-1": {
+      "user": "The sock is small. The scarf is orange. What color is the sock? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-8-0": {
+      "user": "Rule: purple means sock, orange means scarf. The signal is purple. Which object? Answer with one word.",
+      "reference_response": "sock",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-8-1": {
+      "user": "Rule: purple means sock, orange means scarf. The signal is orange. Which object? Answer with one word.",
+      "reference_response": "scarf",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-9-0": {
+      "user": "Words: plate, bowl. Return the first word. Answer with one word.",
+      "reference_response": "plate",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-9-1": {
+      "user": "Words: plate, bowl. Return the last word. Answer with one word.",
+      "reference_response": "bowl",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-9-0": {
+      "user": "Yesterday the plate was gray. Today it is brown. What color is it today? Answer with one word.",
+      "reference_response": "brown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-9-1": {
+      "user": "Yesterday the plate was gray. Today it is gray. What color is it today? Answer with one word.",
+      "reference_response": "gray",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-9-0": {
+      "user": "Ruby has the plate. Mike has the bowl. What does Ruby have? Answer with one word.",
+      "reference_response": "plate",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-9-1": {
+      "user": "Ruby has the plate. Mike has the bowl. What does Mike have? Answer with one word.",
+      "reference_response": "bowl",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-9-0": {
+      "user": "The bowl is small. The plate is brown. What color is the bowl? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-9-1": {
+      "user": "The bowl is gray. The plate is brown. What color is the bowl? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "gray",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-9-0": {
+      "user": "Rule: brown means plate, gray means bowl. The signal is brown. Which object? Answer with one word.",
+      "reference_response": "plate",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-9-1": {
+      "user": "Rule: brown means plate, gray means bowl. The signal is gray. Which object? Answer with one word.",
+      "reference_response": "bowl",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-10-0": {
+      "user": "Words: star, moon. Return the first word. Answer with one word.",
+      "reference_response": "star",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-10-1": {
+      "user": "Words: star, moon. Return the last word. Answer with one word.",
+      "reference_response": "moon",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-10-0": {
+      "user": "Yesterday the star was violet. Today it is violet. What color is it today? Answer with one word.",
+      "reference_response": "violet",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-10-1": {
+      "user": "Yesterday the star was violet. Today it is silver. What color is it today? Answer with one word.",
+      "reference_response": "silver",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-10-0": {
+      "user": "Anna has the star. Luke has the moon. What does Anna have? Answer with one word.",
+      "reference_response": "star",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-10-1": {
+      "user": "Anna has the star. Luke has the moon. What does Luke have? Answer with one word.",
+      "reference_response": "moon",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-10-0": {
+      "user": "The moon is silver. The star is violet. What color is the star? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "violet",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-10-1": {
+      "user": "The moon is silver. The star is small. What color is the star? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-10-0": {
+      "user": "Rule: violet means star, silver means moon. The signal is violet. Which object? Answer with one word.",
+      "reference_response": "star",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-10-1": {
+      "user": "Rule: violet means star, silver means moon. The signal is silver. Which object? Answer with one word.",
+      "reference_response": "moon",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-11-0": {
+      "user": "Words: train, boat. Return the first word. Answer with one word.",
+      "reference_response": "train",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-11-1": {
+      "user": "Words: train, boat. Return the last word. Answer with one word.",
+      "reference_response": "boat",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-11-0": {
+      "user": "Yesterday the train was cyan. Today it is teal. What color is it today? Answer with one word.",
+      "reference_response": "teal",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-11-1": {
+      "user": "Yesterday the train was cyan. Today it is cyan. What color is it today? Answer with one word.",
+      "reference_response": "cyan",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-11-0": {
+      "user": "Kate has the train. Mark has the boat. What does Kate have? Answer with one word.",
+      "reference_response": "train",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-11-1": {
+      "user": "Kate has the train. Mark has the boat. What does Mark have? Answer with one word.",
+      "reference_response": "boat",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-11-0": {
+      "user": "The train is teal. The boat is small. What color is the boat? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-11-1": {
+      "user": "The train is teal. The boat is cyan. What color is the boat? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "cyan",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-11-0": {
+      "user": "Rule: teal means train, cyan means boat. The signal is teal. Which object? Answer with one word.",
+      "reference_response": "train",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-11-1": {
+      "user": "Rule: teal means train, cyan means boat. The signal is cyan. Which object? Answer with one word.",
+      "reference_response": "boat",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-12-0": {
+      "user": "Words: brush, comb. Return the first word. Answer with one word.",
+      "reference_response": "brush",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-12-1": {
+      "user": "Words: brush, comb. Return the last word. Answer with one word.",
+      "reference_response": "comb",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-12-0": {
+      "user": "Yesterday the brush was red. Today it is red. What color is it today? Answer with one word.",
+      "reference_response": "red",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-12-1": {
+      "user": "Yesterday the brush was red. Today it is blue. What color is it today? Answer with one word.",
+      "reference_response": "blue",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-12-0": {
+      "user": "Beth has the brush. Evan has the comb. What does Beth have? Answer with one word.",
+      "reference_response": "brush",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-12-1": {
+      "user": "Beth has the brush. Evan has the comb. What does Evan have? Answer with one word.",
+      "reference_response": "comb",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-12-0": {
+      "user": "The brush is red. The comb is blue. What color is the brush? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "red",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-12-1": {
+      "user": "The brush is small. The comb is blue. What color is the brush? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-12-0": {
+      "user": "Rule: red means brush, blue means comb. The signal is red. Which object? Answer with one word.",
+      "reference_response": "brush",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-12-1": {
+      "user": "Rule: red means brush, blue means comb. The signal is blue. Which object? Answer with one word.",
+      "reference_response": "comb",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-13-0": {
+      "user": "Words: shirt, coat. Return the first word. Answer with one word.",
+      "reference_response": "shirt",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-13-1": {
+      "user": "Words: shirt, coat. Return the last word. Answer with one word.",
+      "reference_response": "coat",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-13-0": {
+      "user": "Yesterday the shirt was yellow. Today it is green. What color is it today? Answer with one word.",
+      "reference_response": "green",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-13-1": {
+      "user": "Yesterday the shirt was yellow. Today it is yellow. What color is it today? Answer with one word.",
+      "reference_response": "yellow",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-13-0": {
+      "user": "Jane has the shirt. Pete has the coat. What does Jane have? Answer with one word.",
+      "reference_response": "shirt",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-13-1": {
+      "user": "Jane has the shirt. Pete has the coat. What does Pete have? Answer with one word.",
+      "reference_response": "coat",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-13-0": {
+      "user": "The coat is small. The shirt is green. What color is the coat? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-13-1": {
+      "user": "The coat is yellow. The shirt is green. What color is the coat? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "yellow",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-13-0": {
+      "user": "Rule: green means shirt, yellow means coat. The signal is green. Which object? Answer with one word.",
+      "reference_response": "shirt",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-13-1": {
+      "user": "Rule: green means shirt, yellow means coat. The signal is yellow. Which object? Answer with one word.",
+      "reference_response": "coat",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-14-0": {
+      "user": "Words: duck, swan. Return the first word. Answer with one word.",
+      "reference_response": "duck",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-14-1": {
+      "user": "Words: duck, swan. Return the last word. Answer with one word.",
+      "reference_response": "swan",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-14-0": {
+      "user": "Yesterday the duck was orange. Today it is orange. What color is it today? Answer with one word.",
+      "reference_response": "orange",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-14-1": {
+      "user": "Yesterday the duck was orange. Today it is purple. What color is it today? Answer with one word.",
+      "reference_response": "purple",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-14-0": {
+      "user": "Alice has the duck. David has the swan. What does Alice have? Answer with one word.",
+      "reference_response": "duck",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-14-1": {
+      "user": "Alice has the duck. David has the swan. What does David have? Answer with one word.",
+      "reference_response": "swan",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-14-0": {
+      "user": "The swan is purple. The duck is orange. What color is the duck? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "orange",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-14-1": {
+      "user": "The swan is purple. The duck is small. What color is the duck? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-14-0": {
+      "user": "Rule: orange means duck, purple means swan. The signal is orange. Which object? Answer with one word.",
+      "reference_response": "duck",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-14-1": {
+      "user": "Rule: orange means duck, purple means swan. The signal is purple. Which object? Answer with one word.",
+      "reference_response": "swan",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-15-0": {
+      "user": "Words: bike, car. Return the first word. Answer with one word.",
+      "reference_response": "bike",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-15-1": {
+      "user": "Words: bike, car. Return the last word. Answer with one word.",
+      "reference_response": "car",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-15-0": {
+      "user": "Yesterday the bike was brown. Today it is gray. What color is it today? Answer with one word.",
+      "reference_response": "gray",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-15-1": {
+      "user": "Yesterday the bike was brown. Today it is brown. What color is it today? Answer with one word.",
+      "reference_response": "brown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-15-0": {
+      "user": "Sarah has the bike. Henry has the car. What does Sarah have? Answer with one word.",
+      "reference_response": "bike",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-15-1": {
+      "user": "Sarah has the bike. Henry has the car. What does Henry have? Answer with one word.",
+      "reference_response": "car",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-15-0": {
+      "user": "The bike is gray. The car is small. What color is the car? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-15-1": {
+      "user": "The bike is gray. The car is brown. What color is the car? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "brown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-15-0": {
+      "user": "Rule: gray means bike, brown means car. The signal is gray. Which object? Answer with one word.",
+      "reference_response": "bike",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-15-1": {
+      "user": "Rule: gray means bike, brown means car. The signal is brown. Which object? Answer with one word.",
+      "reference_response": "car",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-16-0": {
+      "user": "Words: lock, crown. Return the first word. Answer with one word.",
+      "reference_response": "lock",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-16-1": {
+      "user": "Words: lock, crown. Return the last word. Answer with one word.",
+      "reference_response": "crown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-16-0": {
+      "user": "Yesterday the lock was silver. Today it is silver. What color is it today? Answer with one word.",
+      "reference_response": "silver",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-16-1": {
+      "user": "Yesterday the lock was silver. Today it is violet. What color is it today? Answer with one word.",
+      "reference_response": "violet",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-16-0": {
+      "user": "Clara has the lock. Felix has the crown. What does Clara have? Answer with one word.",
+      "reference_response": "lock",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-16-1": {
+      "user": "Clara has the lock. Felix has the crown. What does Felix have? Answer with one word.",
+      "reference_response": "crown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-16-0": {
+      "user": "The lock is silver. The crown is violet. What color is the lock? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "silver",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-16-1": {
+      "user": "The lock is small. The crown is violet. What color is the lock? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-16-0": {
+      "user": "Rule: silver means lock, violet means crown. The signal is silver. Which object? Answer with one word.",
+      "reference_response": "lock",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-16-1": {
+      "user": "Rule: silver means lock, violet means crown. The signal is violet. Which object? Answer with one word.",
+      "reference_response": "crown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-17-0": {
+      "user": "Words: wheel, drumstick. Return the first word. Answer with one word.",
+      "reference_response": "wheel",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "instruction-17-1": {
+      "user": "Words: wheel, drumstick. Return the last word. Answer with one word.",
+      "reference_response": "drumstick",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-17-0": {
+      "user": "Yesterday the wheel was teal. Today it is cyan. What color is it today? Answer with one word.",
+      "reference_response": "cyan",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "present-17-1": {
+      "user": "Yesterday the wheel was teal. Today it is teal. What color is it today? Answer with one word.",
+      "reference_response": "teal",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-17-0": {
+      "user": "Rita has the wheel. Luis has the drumstick. What does Rita have? Answer with one word.",
+      "reference_response": "wheel",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "relevance-17-1": {
+      "user": "Rita has the wheel. Luis has the drumstick. What does Luis have? Answer with one word.",
+      "reference_response": "drumstick",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-17-0": {
+      "user": "The drumstick is small. The wheel is cyan. What color is the drumstick? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "gap-17-1": {
+      "user": "The drumstick is teal. The wheel is cyan. What color is the drumstick? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "teal",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-17-0": {
+      "user": "Rule: cyan means wheel, teal means drumstick. The signal is cyan. Which object? Answer with one word.",
+      "reference_response": "wheel",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "mapping-17-1": {
+      "user": "Rule: cyan means wheel, teal means drumstick. The signal is teal. Which object? Answer with one word.",
+      "reference_response": "drumstick",
+      "approved": true,
+      "assessment": "Contrast the requested field or decisive fact. One word target. Inspect semantic and format separately.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}
