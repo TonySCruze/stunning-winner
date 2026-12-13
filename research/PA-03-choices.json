@@ -1,0 +1,17 @@
+{
+  "checkpoints": {
+    "willow": "90feb77729b39edb9c900449138b3cb853f4dd37edd0b54770bbbfc091f14ce1",
+    "alder": "09293c6e1d3c6552d5fb856d0c44901b4947f52776167660bc30781c3169bbc9"
+  },
+  "inventory": {
+    "willow": "591050235ea56aa2ab019c2f0f92c87623c5c10addbdc1b4545ea3abcb2ca533",
+    "alder": "07ba0e4330b6cb2b42cecadcc44800aad25d0410912d7a6486f3226515318b5a"
+  },
+  "arms": [
+    "original",
+    "history",
+    "last",
+    "brief"
+  ],
+  "rendered": "336e77946b754cf47ec16787db3cd56f88edd16a9466bbb4c69585294f0f9095"
+}
