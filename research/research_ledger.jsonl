@@ -61,3 +61,4 @@
 {"id":"PA-04","status":"archived","passed":false,"report":"PA-04-report.md","evidence":"PA-04.json","decision":"Training held. Candidate failed application."}
 {"id":"PA-05","status":"archived","passed":false,"report":"PA-05-report.md","evidence":"PA-05.json","decision":"First lookups improved. Neither passed an opposite-outcome pair. No promotion."}
 {"id":"GENESIS-01","status":"archived","passed":false,"report":"GENESIS-01-report.md","evidence":"GENESIS-01.json","decision":"Frozen day-zero 360M instruction model, 3/16 pairs. No training or promotion."}
+{"id":"GENESIS-02","status":"archived","passed":false,"report":"GENESIS-02-report.md","evidence":"GENESIS-02.json","decision":"Trained isolated branch. Better format, weaker semantic transfer. Preserve founder."}
