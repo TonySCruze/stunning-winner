@@ -1,0 +1,3 @@
+# LIFE-15 development review
+
+175 tests passed. After interruption the completed development receipt, checkpoint chains and both sets of four daily journals reproduced the original choices. No refitting. Willow completed five of eight jobs and Alder six. Both executed three complete plant sequences. Willow queried the wrong tag for basil and Alder for rose. Both identified the correct blue stamp record but shipped east twice despite the current west entry. The lookup retained positive credit. All 22 Willow and 21 Alder actions entered both branches. Keep all four endpoints per individual without selection. Assess fixed trajectories, with mixed rehearsal active and the recent-only copy offline. No protected calls enter practice.
