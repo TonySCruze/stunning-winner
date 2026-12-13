@@ -1,0 +1,25 @@
+{
+  "endpoints": {
+    "original": "8a9482fd2a58e587436b1fafb9f4f249720735a44ac0eb5603b3f1ba75fb7075",
+    "corrected": "a7166b604400f5b7dba8eade0c26c1cee86c1e1620c04dff4c72820b9579603b",
+    "split": "892bf5eaf7ea634829c6557b4521268f58e1eb13759e0bd50003403383ed06f8"
+  },
+  "hashes": {
+    "original": "bb5786bc2bdb5cd6e7ae1b4dce3811550bdcacbf1eef0cea931e0a976571496f",
+    "corrected": "fc408e0b7a76ba604a18bd42c0cf1c064af36444e0626727d3fccdf2ee18a163",
+    "split": "219f620995be4ca73bc19a076113dbae126c93e0632ff5412a88a1dc12b1acb0"
+  },
+  "meta": {
+    "source": "92b8d7857cda5628aad4d348a20e9c58d3dfb1ccae95bd01b8d5c2a9352d766d",
+    "parent": "da730ff70268e95433d755cdab22a3d64c7e92c66d8e3ce187be90ccdca74ae4",
+    "original": "8a9482fd2a58e587436b1fafb9f4f249720735a44ac0eb5603b3f1ba75fb7075",
+    "awake": 17,
+    "fixed": [
+      true,
+      false,
+      false,
+      true,
+      true
+    ]
+  }
+}
