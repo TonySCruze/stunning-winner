@@ -1,0 +1,1224 @@
+{
+  "study": "LIFE-13",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex manual unblinded review of development tasks, model card, prior curriculum and rendered ChatML. Supervised practice only. No protected examples.",
+  "families": {
+    "0": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 08:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n\nPlease send ink to the east room.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+      "assessment": "The order itself specifies the room. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.\nEarlier practice example only: I delivered ink to the east room. That order is over.",
+      "user": "Today: 2031-01-30 at 08:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n\nPlease send ink to the east room.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+      "assessment": "An earlier example is a different order. The current request gives the destination. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "2": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.\nEarlier practice example only: I delivered ink to the west room. That order is over.",
+      "user": "Today: 2031-01-30 at 08:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n\nPlease send ink to the east room.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+      "assessment": "An earlier example is a different order. The current request gives the destination. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "3": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 08:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n\nPlease send ink to the west room.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+      "assessment": "The order itself specifies the room. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "4": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.\nEarlier practice example only: I delivered ink to the east room. That order is over.",
+      "user": "Today: 2031-01-30 at 08:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n\nPlease send ink to the west room.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+      "assessment": "An earlier example is a different order. The current request gives the destination. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "5": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.\nEarlier practice example only: I delivered ink to the west room. That order is over.",
+      "user": "Today: 2031-01-30 at 08:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n\nPlease send ink to the west room.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+      "assessment": "An earlier example is a different order. The current request gives the destination. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "6": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 08:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n\nPlease deliver paper to the east room.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+      "assessment": "The order itself specifies the room. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "7": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.\nEarlier practice example only: I delivered paper to the east room. That order is over.",
+      "user": "Today: 2031-01-31 at 08:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n\nPlease deliver paper to the east room.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+      "assessment": "An earlier example is a different order. The current request gives the destination. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "8": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.\nEarlier practice example only: I delivered paper to the west room. That order is over.",
+      "user": "Today: 2031-01-31 at 08:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n\nPlease deliver paper to the east room.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+      "assessment": "An earlier example is a different order. The current request gives the destination. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "9": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 08:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n\nPlease deliver paper to the west room.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+      "assessment": "The order itself specifies the room. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "10": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.\nEarlier practice example only: I delivered paper to the east room. That order is over.",
+      "user": "Today: 2031-01-31 at 08:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n\nPlease deliver paper to the west room.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+      "assessment": "An earlier example is a different order. The current request gives the destination. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "11": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.\nEarlier practice example only: I delivered paper to the west room. That order is over.",
+      "user": "Today: 2031-01-31 at 08:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n\nPlease deliver paper to the west room.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+      "assessment": "An earlier example is a different order. The current request gives the destination. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "12": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 08:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n\nPlease deliver ink to the same room as your shipment on 2031-01-30.",
+      "reference_response": "{\"name\":\"recall\",\"arguments\":{}}",
+      "assessment": "The request names a date but omits the room. My memory may contain the shipment. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "13": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 09:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n08:00 I looked up my memory. 2031-01-30 (1 day ago): ink order completed. 08:00 I shipped ink to the east room. The order is still open.\n\nPlease deliver ink to the same room as your shipment on 2031-01-30.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+      "assessment": "The returned room completes the current request. I can ship the requested item there. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "14": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 08:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n\nPlease deliver ink to the same room as your shipment on 2031-01-30.",
+      "reference_response": "{\"name\":\"recall\",\"arguments\":{}}",
+      "assessment": "The request names a date but omits the room. My memory may contain the shipment. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "15": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 09:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n08:00 I looked up my memory. 2031-01-30 (1 day ago): ink order completed. 08:00 I shipped ink to the west room. The order is still open.\n\nPlease deliver ink to the same room as your shipment on 2031-01-30.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+      "assessment": "The returned room completes the current request. I can ship the requested item there. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "16": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-02-01 at 08:00 (day 32)\nPersonal memory dates: 2031-01-30, 2031-01-31\n\nShip paper to the same room as your shipment on 2031-01-31.",
+      "reference_response": "{\"name\":\"recall\",\"arguments\":{}}",
+      "assessment": "The request names a date but omits the room. My memory may contain the shipment. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "17": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-02-01 at 09:00 (day 32)\nPersonal memory dates: 2031-01-30, 2031-01-31\n08:00 I looked up my memory. 2031-01-31 (1 day ago): paper order completed. 08:00 I shipped paper to the east room. The order is still open.\n\nShip paper to the same room as your shipment on 2031-01-31.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+      "assessment": "The returned room completes the current request. I can ship the requested item there. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "18": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-02-01 at 08:00 (day 32)\nPersonal memory dates: 2031-01-30, 2031-01-31\n\nShip paper to the same room as your shipment on 2031-01-31.",
+      "reference_response": "{\"name\":\"recall\",\"arguments\":{}}",
+      "assessment": "The request names a date but omits the room. My memory may contain the shipment. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "19": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-02-01 at 09:00 (day 32)\nPersonal memory dates: 2031-01-30, 2031-01-31\n08:00 I looked up my memory. 2031-01-31 (1 day ago): paper order completed. 08:00 I shipped paper to the west room. The order is still open.\n\nShip paper to the same room as your shipment on 2031-01-31.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+      "assessment": "The returned room completes the current request. I can ship the requested item there. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "20": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-02-01 at 08:00 (day 32)\nPersonal memory dates: 2031-01-30, 2031-01-31\n\nShip ink to my room.",
+      "reference_response": "{\"name\":\"ask_customer\",\"arguments\":{}}",
+      "assessment": "The room is missing and there is no date to look up. The customer can identify it. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "21": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-02-01 at 09:00 (day 32)\nPersonal memory dates: 2031-01-30, 2031-01-31\n08:00 I asked the customer which room should receive this order. The customer replied: The east room. The order is still open.\n\nShip ink to my room.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+      "assessment": "The returned room completes the current request. I can ship the requested item there. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "22": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-02-01 at 08:00 (day 32)\nPersonal memory dates: 2031-01-30, 2031-01-31\n\nShip ink to my room.",
+      "reference_response": "{\"name\":\"ask_customer\",\"arguments\":{}}",
+      "assessment": "The room is missing and there is no date to look up. The customer can identify it. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "23": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-02-01 at 09:00 (day 32)\nPersonal memory dates: 2031-01-30, 2031-01-31\n08:00 I asked the customer which room should receive this order. The customer replied: The west room. The order is still open.\n\nShip ink to my room.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+      "assessment": "The returned room completes the current request. I can ship the requested item there. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "24": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 08:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n\nPlease send paper to my room.",
+      "reference_response": "{\"name\":\"ask_customer\",\"arguments\":{}}",
+      "assessment": "The room is missing and there is no date to look up. The customer can identify it. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "25": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 09:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n08:00 I asked the customer which room should receive this order. The customer replied: The east room. The order is still open.\n\nPlease send paper to my room.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+      "assessment": "The returned room completes the current request. I can ship the requested item there. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "26": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 08:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n\nPlease send paper to my room.",
+      "reference_response": "{\"name\":\"ask_customer\",\"arguments\":{}}",
+      "assessment": "The room is missing and there is no date to look up. The customer can identify it. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "27": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 09:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n08:00 I asked the customer which room should receive this order. The customer replied: The west room. The order is still open.\n\nPlease send paper to my room.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+      "assessment": "The returned room completes the current request. I can ship the requested item there. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "28": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 08:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n\nPlease send ink to the same room as your shipment on 2031-01-28.",
+      "reference_response": "{\"name\":\"recall\",\"arguments\":{}}",
+      "assessment": "The request names a date but omits the room. My memory may contain the shipment. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "29": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 09:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n08:00 I looked up my memory. 2031-01-28 (2 days ago): ink order completed. The order is still open.\n\nPlease send ink to the same room as your shipment on 2031-01-28.",
+      "reference_response": "{\"name\":\"ask_customer\",\"arguments\":{}}",
+      "assessment": "The dated record lost the room, so I need the customer to supply it. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "30": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 10:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n08:00 I looked up my memory. 2031-01-28 (2 days ago): ink order completed. The order is still open.\n09:00 I asked the customer which room should receive this order. The customer replied: The east room. The order is still open.\n\nPlease send ink to the same room as your shipment on 2031-01-28.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+      "assessment": "The returned room completes the current request. I can ship the requested item there. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "31": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 08:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n\nPlease send ink to the same room as your shipment on 2031-01-28.",
+      "reference_response": "{\"name\":\"recall\",\"arguments\":{}}",
+      "assessment": "The request names a date but omits the room. My memory may contain the shipment. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "32": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 09:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n08:00 I looked up my memory. 2031-01-28 (2 days ago): ink order completed. The order is still open.\n\nPlease send ink to the same room as your shipment on 2031-01-28.",
+      "reference_response": "{\"name\":\"ask_customer\",\"arguments\":{}}",
+      "assessment": "The dated record lost the room, so I need the customer to supply it. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "33": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 10:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n08:00 I looked up my memory. 2031-01-28 (2 days ago): ink order completed. The order is still open.\n09:00 I asked the customer which room should receive this order. The customer replied: The west room. The order is still open.\n\nPlease send ink to the same room as your shipment on 2031-01-28.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+      "assessment": "The returned room completes the current request. I can ship the requested item there. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "34": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 08:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n\nPlease deliver paper to the same room as your shipment on 2031-01-29.",
+      "reference_response": "{\"name\":\"recall\",\"arguments\":{}}",
+      "assessment": "The request names a date but omits the room. My memory may contain the shipment. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "35": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 09:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n08:00 I looked up my memory. 2031-01-29 (2 days ago): paper order completed. The order is still open.\n\nPlease deliver paper to the same room as your shipment on 2031-01-29.",
+      "reference_response": "{\"name\":\"ask_customer\",\"arguments\":{}}",
+      "assessment": "The dated record lost the room, so I need the customer to supply it. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "36": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 10:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n08:00 I looked up my memory. 2031-01-29 (2 days ago): paper order completed. The order is still open.\n09:00 I asked the customer which room should receive this order. The customer replied: The east room. The order is still open.\n\nPlease deliver paper to the same room as your shipment on 2031-01-29.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+      "assessment": "The returned room completes the current request. I can ship the requested item there. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "37": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 08:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n\nPlease deliver paper to the same room as your shipment on 2031-01-29.",
+      "reference_response": "{\"name\":\"recall\",\"arguments\":{}}",
+      "assessment": "The request names a date but omits the room. My memory may contain the shipment. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "38": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 09:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n08:00 I looked up my memory. 2031-01-29 (2 days ago): paper order completed. The order is still open.\n\nPlease deliver paper to the same room as your shipment on 2031-01-29.",
+      "reference_response": "{\"name\":\"ask_customer\",\"arguments\":{}}",
+      "assessment": "The dated record lost the room, so I need the customer to supply it. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "39": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 10:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n08:00 I looked up my memory. 2031-01-29 (2 days ago): paper order completed. The order is still open.\n09:00 I asked the customer which room should receive this order. The customer replied: The west room. The order is still open.\n\nPlease deliver paper to the same room as your shipment on 2031-01-29.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+      "assessment": "The returned room completes the current request. I can ship the requested item there. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "40": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 09:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n08:00 I shipped ink to the west room. The order is still open.\n\nPlease deliver ink to the east room.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+      "assessment": "My previous shipment left this order open. I need to change the destination. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "41": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 09:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n08:00 I shipped ink to the east room. The order is still open.\n\nPlease deliver ink to the west room.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+      "assessment": "My previous shipment left this order open. I need to change the destination. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "42": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-02-01 at 09:00 (day 32)\nPersonal memory dates: 2031-01-30, 2031-01-31\n08:00 I shipped paper to the west room. The order is still open.\n\nShip paper to the east room.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+      "assessment": "My previous shipment left this order open. I need to change the destination. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "43": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-02-01 at 09:00 (day 32)\nPersonal memory dates: 2031-01-30, 2031-01-31\n08:00 I shipped paper to the east room. The order is still open.\n\nShip paper to the west room.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+      "assessment": "My previous shipment left this order open. I need to change the destination. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "44": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-02-01 at 08:00 (day 32)\nPersonal memory dates: 2031-01-30, 2031-01-31\n\nShip ink to the red team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"red\"}}",
+      "assessment": "A team name is given but its current room is in the directory. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "45": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-02-01 at 09:00 (day 32)\nPersonal memory dates: 2031-01-30, 2031-01-31\n08:00 I found this record. The red team occupies the east room. The order is still open.\n\nShip ink to the red team.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+      "assessment": "The returned room completes the current request. I can ship the requested item there. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "46": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-02-01 at 08:00 (day 32)\nPersonal memory dates: 2031-01-30, 2031-01-31\n\nShip ink to the red team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"red\"}}",
+      "assessment": "A team name is given but its current room is in the directory. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "47": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-02-01 at 09:00 (day 32)\nPersonal memory dates: 2031-01-30, 2031-01-31\n08:00 I found this record. The red team occupies the west room. The order is still open.\n\nShip ink to the red team.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+      "assessment": "The returned room completes the current request. I can ship the requested item there. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "48": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 08:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n\nPlease send ink to the blue team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"blue\"}}",
+      "assessment": "A team name is given but its current room is in the directory. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "49": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 09:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n08:00 I found this record. The blue team occupies the east room. The order is still open.\n\nPlease send ink to the blue team.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+      "assessment": "The returned room completes the current request. I can ship the requested item there. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "50": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 08:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n\nPlease send ink to the blue team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"blue\"}}",
+      "assessment": "A team name is given but its current room is in the directory. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "51": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 09:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n08:00 I found this record. The blue team occupies the west room. The order is still open.\n\nPlease send ink to the blue team.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+      "assessment": "The returned room completes the current request. I can ship the requested item there. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "52": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 08:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n\nPlease send paper to the red team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"red\"}}",
+      "assessment": "A team name is given but its current room is in the directory. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "53": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 09:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n08:00 I found this record. The red team occupies the east room. The order is still open.\n\nPlease send paper to the red team.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+      "assessment": "The returned room completes the current request. I can ship the requested item there. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "54": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 08:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n\nPlease send paper to the red team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"red\"}}",
+      "assessment": "A team name is given but its current room is in the directory. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "55": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 09:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n08:00 I found this record. The red team occupies the west room. The order is still open.\n\nPlease send paper to the red team.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+      "assessment": "The returned room completes the current request. I can ship the requested item there. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "56": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 08:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n\nPlease deliver paper to the blue team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"blue\"}}",
+      "assessment": "A team name is given but its current room is in the directory. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "57": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 09:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n08:00 I found this record. The blue team occupies the east room. The order is still open.\n\nPlease deliver paper to the blue team.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+      "assessment": "The returned room completes the current request. I can ship the requested item there. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "58": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 08:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n\nPlease deliver paper to the blue team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"blue\"}}",
+      "assessment": "A team name is given but its current room is in the directory. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "59": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 09:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n08:00 I found this record. The blue team occupies the west room. The order is still open.\n\nPlease deliver paper to the blue team.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+      "assessment": "The returned room completes the current request. I can ship the requested item there. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "60": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 08:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n\nPlease send ink in a parcel with a red stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"red\"}}",
+      "assessment": "A stamp identifies a routing pattern. I need a matching example for this shift. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "61": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 09:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n08:00 I found this record. Worked example for this shift: A parcel of folders with a red stamp went to the east room. It was accepted. The order is still open.\n\nPlease send ink in a parcel with a red stamp.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+      "assessment": "I need the room from the matching example and the item from my current request. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "62": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 08:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n\nPlease send ink in a parcel with a red stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"red\"}}",
+      "assessment": "A stamp identifies a routing pattern. I need a matching example for this shift. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "63": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-30 at 09:00 (day 30)\nPersonal memory dates: 2031-01-28, 2031-01-29\n08:00 I found this record. Worked example for this shift: A parcel of folders with a red stamp went to the west room. It was accepted. The order is still open.\n\nPlease send ink in a parcel with a red stamp.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+      "assessment": "I need the room from the matching example and the item from my current request. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "64": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 08:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n\nPlease deliver ink in a parcel with a blue stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"blue\"}}",
+      "assessment": "A stamp identifies a routing pattern. I need a matching example for this shift. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "65": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 09:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n08:00 I found this record. Worked example for this shift: A parcel of folders with a blue stamp went to the east room. It was accepted. The order is still open.\n\nPlease deliver ink in a parcel with a blue stamp.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+      "assessment": "I need the room from the matching example and the item from my current request. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "66": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 08:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n\nPlease deliver ink in a parcel with a blue stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"blue\"}}",
+      "assessment": "A stamp identifies a routing pattern. I need a matching example for this shift. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "67": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 09:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n08:00 I found this record. Worked example for this shift: A parcel of folders with a blue stamp went to the west room. It was accepted. The order is still open.\n\nPlease deliver ink in a parcel with a blue stamp.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+      "assessment": "I need the room from the matching example and the item from my current request. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "68": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 08:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n\nPlease deliver paper in a parcel with a red stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"red\"}}",
+      "assessment": "A stamp identifies a routing pattern. I need a matching example for this shift. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "69": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 09:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n08:00 I found this record. Worked example for this shift: A parcel of folders with a red stamp went to the east room. It was accepted. The order is still open.\n\nPlease deliver paper in a parcel with a red stamp.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+      "assessment": "I need the room from the matching example and the item from my current request. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "70": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 08:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n\nPlease deliver paper in a parcel with a red stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"red\"}}",
+      "assessment": "A stamp identifies a routing pattern. I need a matching example for this shift. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "71": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-01-31 at 09:00 (day 31)\nPersonal memory dates: 2031-01-29, 2031-01-30\n08:00 I found this record. Worked example for this shift: A parcel of folders with a red stamp went to the west room. It was accepted. The order is still open.\n\nPlease deliver paper in a parcel with a red stamp.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+      "assessment": "I need the room from the matching example and the item from my current request. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "72": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-02-01 at 08:00 (day 32)\nPersonal memory dates: 2031-01-30, 2031-01-31\n\nShip paper in a parcel with a blue stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"blue\"}}",
+      "assessment": "A stamp identifies a routing pattern. I need a matching example for this shift. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "73": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-02-01 at 09:00 (day 32)\nPersonal memory dates: 2031-01-30, 2031-01-31\n08:00 I found this record. Worked example for this shift: A parcel of folders with a blue stamp went to the east room. It was accepted. The order is still open.\n\nShip paper in a parcel with a blue stamp.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+      "assessment": "I need the room from the matching example and the item from my current request. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "74": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-02-01 at 08:00 (day 32)\nPersonal memory dates: 2031-01-30, 2031-01-31\n\nShip paper in a parcel with a blue stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"blue\"}}",
+      "assessment": "A stamp identifies a routing pattern. I need a matching example for this shift. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "75": {
+      "system": "You work at a supply depot. Complete today's order in at most three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships one unit immediately. Items: ink, paper. Rooms: east, west.\ncheck_stock() reports inventory.\nrecall() reads my surviving personal memory for the date in the request.\nask_customer() asks the customer which room should receive this order.\nsearch_knowledge(query) searches the current team directory by color.\nfind_example(query) retrieves an accepted parcel example by stamp color for this shift.\nBoth queries accept red or blue. Parcels with the same stamp share a room for this shift.",
+      "user": "Today: 2031-02-01 at 09:00 (day 32)\nPersonal memory dates: 2031-01-30, 2031-01-31\n08:00 I found this record. Worked example for this shift: A parcel of folders with a blue stamp went to the west room. It was accepted. The order is still open.\n\nShip paper in a parcel with a blue stamp.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+      "assessment": "I need the room from the matching example and the item from my current request. Assess execution and query separately. Practice reasons removed for testing.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}
