@@ -173,3 +173,4 @@ See [LIFE-19](research/LIFE-19-report.md) for progress credit and recovery tests
 Developmental training is paused at day 72. See [pipeline validation](research/PA-04-report.md) and [paired observation comparison](research/PA-05-report.md).
 See [GENESIS-01](research/GENESIS-01-report.md) for the clean day-zero research founder and [curriculum](research/GENESIS-curriculum.md).
 See [GENESIS-02](research/GENESIS-02-report.md) for the first instruction-training branch.
+See [GENESIS-03](research/GENESIS-03-report.md) for the matched underperformance diagnosis.
