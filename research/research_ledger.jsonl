@@ -64,3 +64,4 @@
 {"id":"GENESIS-02","status":"archived","passed":false,"report":"GENESIS-02-report.md","evidence":"GENESIS-02.json","decision":"Trained isolated branch. Better format, weaker semantic transfer. Preserve founder."}
 {"id":"GENESIS-03","status":"archived","passed":false,"report":"GENESIS-03-report.md","evidence":"GENESIS-03.json","decision":"No robust novel wording improvement. Semantic scoring sensitivity and ownership regression. No promotion."}
 {"id":"GENESIS-04","status":"archived","passed":true,"report":"GENESIS-04-report.md","evidence":"GENESIS-04.json","decision":"Use frozen Qwen3.5-0.8B direct mode for new candidate work. No promotion or training."}
+{"id":"GENESIS-05","status":"archived","passed":false,"report":"GENESIS-05-report.md","evidence":"GENESIS-05.json","decision":"Retain isolated branch. More completions, no independent retrieval."}

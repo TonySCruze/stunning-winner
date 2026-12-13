@@ -63,3 +63,4 @@ Read [GENESIS-01](research/GENESIS-01-report.md) and [curriculum](research/GENES
 GENESIS-02 was authorized on an isolated branch. Read research/GENESIS-02-report.md. Retain both epochs, preserve day zero and the LIFE hold. Format improved but semantic transfer failed. Keep held-out examples out of teaching.
 Read [GENESIS-03](research/GENESIS-03-report.md) for isolated diagnostic comparisons. No promotion. Preserve the day-zero founder and LIFE hold. Keep scoring sensitivity separate from the original verdict.
 Read [GENESIS-04](research/GENESIS-04-report.md). Use Qwen3.5-0.8B direct mode for new candidate work. Keep earlier identities. The owner lifted the project-wide training hold for GENESIS-05. This supersedes earlier pause instructions. Historical base-model comparisons require restoring pinned copies.
+Read research/GENESIS-05-report.md. Training enabled. Preserve all three checkpoints. Completion improved but lookup regressed. No promotion.
