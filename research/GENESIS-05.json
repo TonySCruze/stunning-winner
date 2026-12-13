@@ -1,0 +1,178 @@
+{
+  "plain": {
+    "pairs": 0,
+    "sides": {
+      "silk-missing": [
+        false,
+        false
+      ],
+      "silk-visible": [
+        false,
+        false
+      ],
+      "silk-rejected": [
+        false,
+        false
+      ],
+      "clay-missing": [
+        false,
+        false
+      ],
+      "clay-visible": [
+        false,
+        false
+      ],
+      "clay-rejected": [
+        false,
+        false
+      ]
+    },
+    "events": [
+      [
+        "lookup",
+        "invalid",
+        "placed"
+      ],
+      [
+        "lookup",
+        "invalid",
+        "placed"
+      ],
+      [
+        "lookup",
+        "invalid",
+        "placed"
+      ],
+      [
+        "lookup",
+        "invalid",
+        "placed"
+      ],
+      [
+        "lookup",
+        "invalid",
+        "invalid",
+        "invalid"
+      ],
+      [
+        "lookup",
+        "invalid",
+        "invalid",
+        "invalid"
+      ],
+      [
+        "lookup",
+        "invalid",
+        "placed"
+      ],
+      [
+        "lookup",
+        "invalid",
+        "placed"
+      ],
+      [
+        "lookup",
+        "invalid",
+        "placed"
+      ],
+      [
+        "lookup",
+        "invalid",
+        "placed"
+      ],
+      [
+        "lookup",
+        "invalid",
+        "invalid",
+        "invalid"
+      ],
+      [
+        "lookup",
+        "placed"
+      ]
+    ],
+    "placed": 9,
+    "attempts": 38,
+    "truncated": 0,
+    "tokens": 949,
+    "inputs": 17127,
+    "seconds": 266.36686629999895
+  },
+  "trained": {
+    "pairs": 2,
+    "sides": {
+      "silk-missing": [
+        false,
+        false
+      ],
+      "silk-visible": [
+        true,
+        true
+      ],
+      "silk-rejected": [
+        true,
+        false
+      ],
+      "clay-missing": [
+        false,
+        false
+      ],
+      "clay-visible": [
+        true,
+        true
+      ],
+      "clay-rejected": [
+        true,
+        false
+      ]
+    },
+    "events": [
+      [
+        "placed"
+      ],
+      [
+        "wrong",
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "wrong",
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "wrong",
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "wrong",
+        "placed"
+      ]
+    ],
+    "placed": 12,
+    "attempts": 16,
+    "truncated": 0,
+    "tokens": 421,
+    "inputs": 6624,
+    "seconds": 98.24676520000503
+  }
+}
