@@ -1,0 +1,3083 @@
+{
+  "epochs": [
+    {
+      "epoch": 1,
+      "order": [
+        123,
+        51,
+        81,
+        69,
+        138,
+        118,
+        78,
+        49,
+        146,
+        0,
+        21,
+        79,
+        53,
+        56,
+        107,
+        102,
+        111,
+        37,
+        23,
+        35,
+        16,
+        44,
+        91,
+        63,
+        24,
+        154,
+        147,
+        57,
+        151,
+        126,
+        112,
+        136,
+        156,
+        129,
+        139,
+        82,
+        142,
+        148,
+        36,
+        134,
+        3,
+        58,
+        70,
+        103,
+        106,
+        61,
+        100,
+        117,
+        26,
+        40,
+        96,
+        84,
+        42,
+        92,
+        93,
+        95,
+        5,
+        18,
+        30,
+        8,
+        67,
+        15,
+        4,
+        152,
+        17,
+        73,
+        121,
+        94,
+        39,
+        140,
+        62,
+        48,
+        32,
+        1,
+        33,
+        74,
+        90,
+        12,
+        34,
+        158,
+        20,
+        110,
+        77,
+        66,
+        153,
+        115,
+        54,
+        135,
+        65,
+        125,
+        22,
+        155,
+        132,
+        41,
+        131,
+        116,
+        27,
+        104,
+        29,
+        98,
+        105,
+        68,
+        52,
+        83,
+        141,
+        10,
+        55,
+        50,
+        122,
+        14,
+        25,
+        43,
+        88,
+        72,
+        143,
+        108,
+        80,
+        113,
+        114,
+        85,
+        13,
+        9,
+        128,
+        86,
+        150,
+        59,
+        137,
+        71,
+        157,
+        149,
+        120,
+        38,
+        124,
+        31,
+        46,
+        144,
+        119,
+        75,
+        28,
+        19,
+        64,
+        101,
+        6,
+        45,
+        76,
+        7,
+        60,
+        97,
+        127,
+        2,
+        159,
+        130,
+        133,
+        11,
+        145,
+        99,
+        87,
+        109,
+        47,
+        89
+      ],
+      "losses": [
+        1.2117938995361328,
+        1.2562309503555298,
+        1.1519876718521118,
+        1.1982768774032593,
+        0.9279584288597107,
+        1.3761651515960693,
+        1.3004889488220215,
+        1.1742267608642578,
+        1.1817574501037598,
+        1.3910049200057983,
+        1.1171139478683472,
+        1.007943868637085,
+        0.9940505027770996,
+        1.0580565929412842,
+        0.9028826951980591,
+        1.1681804656982422,
+        0.8886939287185669,
+        1.1483057737350464,
+        0.6122174859046936,
+        0.732681155204773
+      ],
+      "fit_seconds": 51.6310489000025,
+      "sha": "41607d87f0c2cb584c05724d46f0919b180691778d531f9c35740b9f420fc55c",
+      "layer": "3b7308a098029a7d5226b372e946e8238a4170167d518ba3644a53e99d8c9233",
+      "frozen": "c0bd97484154dc8af61bba46610aedd00f9e37f66f1cb9d7956db1857f1abec4",
+      "base": "22d5a228c18ed0361e0efe7fbb61871b0bf71b5d7b3d16a314dbaa4794d55d3f",
+      "trainable": 9832320,
+      "inputs": 8751,
+      "supervised": 374,
+      "rows": [
+        {
+          "case": {
+            "pair": "instruction-16",
+            "skill": "instruction",
+            "side": 0,
+            "novel": false,
+            "user": "Words: lock, crown. Return the first word. Answer with one word.",
+            "answer": "lock"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWords: lock, crown. Return the first word. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            8343,
+            2
+          ],
+          "output": "lock",
+          "limit": false,
+          "tokens": 48
+        },
+        {
+          "case": {
+            "pair": "instruction-16",
+            "skill": "instruction",
+            "side": 1,
+            "novel": false,
+            "user": "Words: lock, crown. Return the last word. Answer with one word.",
+            "answer": "crown"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWords: lock, crown. Return the last word. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            83,
+            2697,
+            2
+          ],
+          "output": "crown",
+          "limit": false,
+          "tokens": 49
+        },
+        {
+          "case": {
+            "pair": "present-16",
+            "skill": "present",
+            "side": 0,
+            "novel": false,
+            "user": "Yesterday the lock was silver. Today it is silver. What color is it today? Answer with one word.",
+            "answer": "silver"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nYesterday the lock was silver. Today it is silver. What color is it today? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            45994,
+            2
+          ],
+          "output": "Silver",
+          "limit": false,
+          "tokens": 55
+        },
+        {
+          "case": {
+            "pair": "present-16",
+            "skill": "present",
+            "side": 1,
+            "novel": false,
+            "user": "Yesterday the lock was silver. Today it is violet. What color is it today? Answer with one word.",
+            "answer": "violet"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nYesterday the lock was silver. Today it is violet. What color is it today? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            45994,
+            2
+          ],
+          "output": "Silver",
+          "limit": false,
+          "tokens": 55
+        },
+        {
+          "case": {
+            "pair": "relevance-16",
+            "skill": "relevance",
+            "side": 0,
+            "novel": false,
+            "user": "Clara has the lock. Felix has the crown. What does Clara have? Answer with one word.",
+            "answer": "lock"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nClara has the lock. Felix has the crown. What does Clara have? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            3603,
+            4075,
+            553,
+            260,
+            9907,
+            2
+          ],
+          "output": "Clara has the crown",
+          "limit": false,
+          "tokens": 57
+        },
+        {
+          "case": {
+            "pair": "relevance-16",
+            "skill": "relevance",
+            "side": 1,
+            "novel": false,
+            "user": "Clara has the lock. Felix has the crown. What does Felix have? Answer with one word.",
+            "answer": "crown"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nClara has the lock. Felix has the crown. What does Felix have? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            54,
+            299,
+            1088,
+            553,
+            260,
+            9907,
+            2
+          ],
+          "output": "Felix has the crown",
+          "limit": false,
+          "tokens": 58
+        },
+        {
+          "case": {
+            "pair": "gap-16",
+            "skill": "gap",
+            "side": 0,
+            "novel": false,
+            "user": "The lock is silver. The crown is violet. What color is the lock? If unspecified, say unknown. Answer with one word.",
+            "answer": "silver"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe lock is silver. The crown is violet. What color is the lock? If unspecified, say unknown. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            31295,
+            2
+          ],
+          "output": "unknown",
+          "limit": false,
+          "tokens": 60
+        },
+        {
+          "case": {
+            "pair": "gap-16",
+            "skill": "gap",
+            "side": 1,
+            "novel": false,
+            "user": "The lock is small. The crown is violet. What color is the lock? If unspecified, say unknown. Answer with one word.",
+            "answer": "unknown"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe lock is small. The crown is violet. What color is the lock? If unspecified, say unknown. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            31295,
+            2
+          ],
+          "output": "unknown",
+          "limit": false,
+          "tokens": 60
+        },
+        {
+          "case": {
+            "pair": "mapping-16",
+            "skill": "mapping",
+            "side": 0,
+            "novel": false,
+            "user": "Rule: silver means lock, violet means crown. The signal is silver. Which object? Answer with one word.",
+            "answer": "lock"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nRule: silver means lock, violet means crown. The signal is silver. Which object? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            24140,
+            331,
+            2
+          ],
+          "output": "silver",
+          "limit": false,
+          "tokens": 56
+        },
+        {
+          "case": {
+            "pair": "mapping-16",
+            "skill": "mapping",
+            "side": 1,
+            "novel": false,
+            "user": "Rule: silver means lock, violet means crown. The signal is violet. Which object? Answer with one word.",
+            "answer": "crown"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nRule: silver means lock, violet means crown. The signal is violet. Which object? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            24140,
+            331,
+            2
+          ],
+          "output": "silver",
+          "limit": false,
+          "tokens": 56
+        },
+        {
+          "case": {
+            "pair": "instruction-17",
+            "skill": "instruction",
+            "side": 0,
+            "novel": false,
+            "user": "Words: wheel, drumstick. Return the first word. Answer with one word.",
+            "answer": "wheel"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWords: wheel, drumstick. Return the first word. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            12515,
+            299,
+            2
+          ],
+          "output": "Wheel",
+          "limit": false,
+          "tokens": 50
+        },
+        {
+          "case": {
+            "pair": "instruction-17",
+            "skill": "instruction",
+            "side": 1,
+            "novel": false,
+            "user": "Words: wheel, drumstick. Return the last word. Answer with one word.",
+            "answer": "drumstick"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWords: wheel, drumstick. Return the last word. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            84,
+            4915,
+            18615,
+            2
+          ],
+          "output": "drumstick",
+          "limit": false,
+          "tokens": 51
+        },
+        {
+          "case": {
+            "pair": "present-17",
+            "skill": "present",
+            "side": 0,
+            "novel": false,
+            "user": "Yesterday the wheel was teal. Today it is cyan. What color is it today? Answer with one word.",
+            "answer": "cyan"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nYesterday the wheel was teal. Today it is cyan. What color is it today? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            873,
+            276,
+            2
+          ],
+          "output": "cyan",
+          "limit": false,
+          "tokens": 57
+        },
+        {
+          "case": {
+            "pair": "present-17",
+            "skill": "present",
+            "side": 1,
+            "novel": false,
+            "user": "Yesterday the wheel was teal. Today it is teal. What color is it today? Answer with one word.",
+            "answer": "teal"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nYesterday the wheel was teal. Today it is teal. What color is it today? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            676,
+            272,
+            2
+          ],
+          "output": "teal",
+          "limit": false,
+          "tokens": 58
+        },
+        {
+          "case": {
+            "pair": "relevance-17",
+            "skill": "relevance",
+            "side": 0,
+            "novel": false,
+            "user": "Rita has the wheel. Luis has the drumstick. What does Rita have? Answer with one word.",
+            "answer": "wheel"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nRita has the wheel. Luis has the drumstick. What does Rita have? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            12515,
+            299,
+            2
+          ],
+          "output": "Wheel",
+          "limit": false,
+          "tokens": 56
+        },
+        {
+          "case": {
+            "pair": "relevance-17",
+            "skill": "relevance",
+            "side": 1,
+            "novel": false,
+            "user": "Rita has the wheel. Luis has the drumstick. What does Luis have? Answer with one word.",
+            "answer": "drumstick"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nRita has the wheel. Luis has the drumstick. What does Luis have? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            52,
+            4915,
+            18615,
+            2
+          ],
+          "output": "Drumstick",
+          "limit": false,
+          "tokens": 56
+        },
+        {
+          "case": {
+            "pair": "gap-17",
+            "skill": "gap",
+            "side": 0,
+            "novel": false,
+            "user": "The drumstick is small. The wheel is cyan. What color is the drumstick? If unspecified, say unknown. Answer with one word.",
+            "answer": "unknown"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe drumstick is small. The wheel is cyan. What color is the drumstick? If unspecified, say unknown. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            31295,
+            2
+          ],
+          "output": "unknown",
+          "limit": false,
+          "tokens": 62
+        },
+        {
+          "case": {
+            "pair": "gap-17",
+            "skill": "gap",
+            "side": 1,
+            "novel": false,
+            "user": "The drumstick is teal. The wheel is cyan. What color is the drumstick? If unspecified, say unknown. Answer with one word.",
+            "answer": "teal"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe drumstick is teal. The wheel is cyan. What color is the drumstick? If unspecified, say unknown. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            31295,
+            2
+          ],
+          "output": "unknown",
+          "limit": false,
+          "tokens": 63
+        },
+        {
+          "case": {
+            "pair": "mapping-17",
+            "skill": "mapping",
+            "side": 0,
+            "novel": false,
+            "user": "Rule: cyan means wheel, teal means drumstick. The signal is cyan. Which object? Answer with one word.",
+            "answer": "wheel"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nRule: cyan means wheel, teal means drumstick. The signal is cyan. Which object? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            12515,
+            299,
+            2
+          ],
+          "output": "Wheel",
+          "limit": false,
+          "tokens": 58
+        },
+        {
+          "case": {
+            "pair": "mapping-17",
+            "skill": "mapping",
+            "side": 1,
+            "novel": false,
+            "user": "Rule: cyan means wheel, teal means drumstick. The signal is teal. Which object? Answer with one word.",
+            "answer": "drumstick"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nRule: cyan means wheel, teal means drumstick. The signal is teal. Which object? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            12515,
+            299,
+            2
+          ],
+          "output": "Wheel",
+          "limit": false,
+          "tokens": 59
+        }
+      ],
+      "seconds": 8.40242969999963
+    },
+    {
+      "epoch": 2,
+      "order": [
+        9,
+        95,
+        104,
+        125,
+        60,
+        112,
+        10,
+        156,
+        106,
+        157,
+        146,
+        67,
+        139,
+        94,
+        136,
+        71,
+        43,
+        11,
+        88,
+        73,
+        61,
+        26,
+        0,
+        144,
+        148,
+        79,
+        14,
+        82,
+        133,
+        93,
+        84,
+        92,
+        49,
+        115,
+        13,
+        91,
+        159,
+        118,
+        154,
+        107,
+        101,
+        142,
+        51,
+        65,
+        140,
+        132,
+        152,
+        128,
+        7,
+        123,
+        23,
+        17,
+        149,
+        103,
+        44,
+        96,
+        15,
+        97,
+        127,
+        25,
+        113,
+        130,
+        56,
+        86,
+        75,
+        66,
+        33,
+        111,
+        39,
+        108,
+        36,
+        31,
+        99,
+        8,
+        119,
+        30,
+        47,
+        46,
+        50,
+        62,
+        74,
+        72,
+        55,
+        98,
+        76,
+        89,
+        83,
+        2,
+        29,
+        58,
+        81,
+        40,
+        147,
+        37,
+        135,
+        80,
+        53,
+        12,
+        20,
+        16,
+        68,
+        122,
+        117,
+        6,
+        110,
+        120,
+        151,
+        70,
+        22,
+        87,
+        131,
+        63,
+        143,
+        32,
+        109,
+        45,
+        35,
+        3,
+        129,
+        24,
+        114,
+        100,
+        85,
+        34,
+        21,
+        124,
+        19,
+        121,
+        64,
+        41,
+        38,
+        59,
+        52,
+        57,
+        18,
+        102,
+        158,
+        105,
+        48,
+        42,
+        54,
+        141,
+        1,
+        150,
+        155,
+        28,
+        78,
+        77,
+        90,
+        27,
+        138,
+        116,
+        134,
+        126,
+        137,
+        145,
+        69,
+        4,
+        5,
+        153
+      ],
+      "losses": [
+        0.7534883618354797,
+        0.9655118584632874,
+        0.830544650554657,
+        1.024289608001709,
+        0.7335621118545532,
+        0.7197133302688599,
+        0.5810548067092896,
+        0.7445897459983826,
+        0.7757560610771179,
+        0.5698472857475281,
+        0.5700480341911316,
+        0.6671426296234131,
+        0.6136326789855957,
+        0.3028531074523926,
+        0.7764546275138855,
+        0.7975162863731384,
+        0.6312571167945862,
+        0.6695279479026794,
+        0.5813808441162109,
+        0.6767252683639526
+      ],
+      "fit_seconds": 50.170793199999025,
+      "sha": "da06e279e7fcd89c0d8380d2357db38454ff312d1cbe644b22e8dc07c0f59d60",
+      "layer": "7b7c49f07d3496dfc6af0df9375a456dca1be61bcb219a6e43d4d9bd7dc3cfe5",
+      "frozen": "c0bd97484154dc8af61bba46610aedd00f9e37f66f1cb9d7956db1857f1abec4",
+      "base": "22d5a228c18ed0361e0efe7fbb61871b0bf71b5d7b3d16a314dbaa4794d55d3f",
+      "trainable": 9832320,
+      "inputs": 8751,
+      "supervised": 374,
+      "rows": [
+        {
+          "case": {
+            "pair": "instruction-16",
+            "skill": "instruction",
+            "side": 0,
+            "novel": false,
+            "user": "Words: lock, crown. Return the first word. Answer with one word.",
+            "answer": "lock"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWords: lock, crown. Return the first word. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            8343,
+            2
+          ],
+          "output": "lock",
+          "limit": false,
+          "tokens": 48
+        },
+        {
+          "case": {
+            "pair": "instruction-16",
+            "skill": "instruction",
+            "side": 1,
+            "novel": false,
+            "user": "Words: lock, crown. Return the last word. Answer with one word.",
+            "answer": "crown"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWords: lock, crown. Return the last word. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            83,
+            2697,
+            2
+          ],
+          "output": "crown",
+          "limit": false,
+          "tokens": 49
+        },
+        {
+          "case": {
+            "pair": "present-16",
+            "skill": "present",
+            "side": 0,
+            "novel": false,
+            "user": "Yesterday the lock was silver. Today it is silver. What color is it today? Answer with one word.",
+            "answer": "silver"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nYesterday the lock was silver. Today it is silver. What color is it today? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            24140,
+            331,
+            2
+          ],
+          "output": "silver",
+          "limit": false,
+          "tokens": 56
+        },
+        {
+          "case": {
+            "pair": "present-16",
+            "skill": "present",
+            "side": 1,
+            "novel": false,
+            "user": "Yesterday the lock was silver. Today it is violet. What color is it today? Answer with one word.",
+            "answer": "violet"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nYesterday the lock was silver. Today it is violet. What color is it today? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            24140,
+            331,
+            2
+          ],
+          "output": "silver",
+          "limit": false,
+          "tokens": 56
+        },
+        {
+          "case": {
+            "pair": "relevance-16",
+            "skill": "relevance",
+            "side": 0,
+            "novel": false,
+            "user": "Clara has the lock. Felix has the crown. What does Clara have? Answer with one word.",
+            "answer": "lock"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nClara has the lock. Felix has the crown. What does Clara have? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            3603,
+            4075,
+            553,
+            260,
+            9907,
+            2
+          ],
+          "output": "Clara has the crown",
+          "limit": false,
+          "tokens": 57
+        },
+        {
+          "case": {
+            "pair": "relevance-16",
+            "skill": "relevance",
+            "side": 1,
+            "novel": false,
+            "user": "Clara has the lock. Felix has the crown. What does Felix have? Answer with one word.",
+            "answer": "crown"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nClara has the lock. Felix has the crown. What does Felix have? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            54,
+            299,
+            1088,
+            553,
+            260,
+            9907,
+            2
+          ],
+          "output": "Felix has the crown",
+          "limit": false,
+          "tokens": 58
+        },
+        {
+          "case": {
+            "pair": "gap-16",
+            "skill": "gap",
+            "side": 0,
+            "novel": false,
+            "user": "The lock is silver. The crown is violet. What color is the lock? If unspecified, say unknown. Answer with one word.",
+            "answer": "silver"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe lock is silver. The crown is violet. What color is the lock? If unspecified, say unknown. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            24140,
+            331,
+            2
+          ],
+          "output": "silver",
+          "limit": false,
+          "tokens": 61
+        },
+        {
+          "case": {
+            "pair": "gap-16",
+            "skill": "gap",
+            "side": 1,
+            "novel": false,
+            "user": "The lock is small. The crown is violet. What color is the lock? If unspecified, say unknown. Answer with one word.",
+            "answer": "unknown"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe lock is small. The crown is violet. What color is the lock? If unspecified, say unknown. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            31295,
+            2
+          ],
+          "output": "unknown",
+          "limit": false,
+          "tokens": 60
+        },
+        {
+          "case": {
+            "pair": "mapping-16",
+            "skill": "mapping",
+            "side": 0,
+            "novel": false,
+            "user": "Rule: silver means lock, violet means crown. The signal is silver. Which object? Answer with one word.",
+            "answer": "lock"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nRule: silver means lock, violet means crown. The signal is silver. Which object? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            24140,
+            331,
+            2
+          ],
+          "output": "silver",
+          "limit": false,
+          "tokens": 56
+        },
+        {
+          "case": {
+            "pair": "mapping-16",
+            "skill": "mapping",
+            "side": 1,
+            "novel": false,
+            "user": "Rule: silver means lock, violet means crown. The signal is violet. Which object? Answer with one word.",
+            "answer": "crown"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nRule: silver means lock, violet means crown. The signal is violet. Which object? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            24140,
+            331,
+            2
+          ],
+          "output": "silver",
+          "limit": false,
+          "tokens": 56
+        },
+        {
+          "case": {
+            "pair": "instruction-17",
+            "skill": "instruction",
+            "side": 0,
+            "novel": false,
+            "user": "Words: wheel, drumstick. Return the first word. Answer with one word.",
+            "answer": "wheel"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWords: wheel, drumstick. Return the first word. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            24148,
+            2
+          ],
+          "output": "wheel",
+          "limit": false,
+          "tokens": 49
+        },
+        {
+          "case": {
+            "pair": "instruction-17",
+            "skill": "instruction",
+            "side": 1,
+            "novel": false,
+            "user": "Words: wheel, drumstick. Return the last word. Answer with one word.",
+            "answer": "drumstick"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWords: wheel, drumstick. Return the last word. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            84,
+            4915,
+            18615,
+            2
+          ],
+          "output": "drumstick",
+          "limit": false,
+          "tokens": 51
+        },
+        {
+          "case": {
+            "pair": "present-17",
+            "skill": "present",
+            "side": 0,
+            "novel": false,
+            "user": "Yesterday the wheel was teal. Today it is cyan. What color is it today? Answer with one word.",
+            "answer": "cyan"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nYesterday the wheel was teal. Today it is cyan. What color is it today? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            873,
+            276,
+            2
+          ],
+          "output": "cyan",
+          "limit": false,
+          "tokens": 57
+        },
+        {
+          "case": {
+            "pair": "present-17",
+            "skill": "present",
+            "side": 1,
+            "novel": false,
+            "user": "Yesterday the wheel was teal. Today it is teal. What color is it today? Answer with one word.",
+            "answer": "teal"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nYesterday the wheel was teal. Today it is teal. What color is it today? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            676,
+            272,
+            2
+          ],
+          "output": "teal",
+          "limit": false,
+          "tokens": 58
+        },
+        {
+          "case": {
+            "pair": "relevance-17",
+            "skill": "relevance",
+            "side": 0,
+            "novel": false,
+            "user": "Rita has the wheel. Luis has the drumstick. What does Rita have? Answer with one word.",
+            "answer": "wheel"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nRita has the wheel. Luis has the drumstick. What does Rita have? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            12515,
+            299,
+            2
+          ],
+          "output": "Wheel",
+          "limit": false,
+          "tokens": 56
+        },
+        {
+          "case": {
+            "pair": "relevance-17",
+            "skill": "relevance",
+            "side": 1,
+            "novel": false,
+            "user": "Rita has the wheel. Luis has the drumstick. What does Luis have? Answer with one word.",
+            "answer": "drumstick"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nRita has the wheel. Luis has the drumstick. What does Luis have? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            84,
+            4915,
+            18615,
+            2
+          ],
+          "output": "drumstick",
+          "limit": false,
+          "tokens": 56
+        },
+        {
+          "case": {
+            "pair": "gap-17",
+            "skill": "gap",
+            "side": 0,
+            "novel": false,
+            "user": "The drumstick is small. The wheel is cyan. What color is the drumstick? If unspecified, say unknown. Answer with one word.",
+            "answer": "unknown"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe drumstick is small. The wheel is cyan. What color is the drumstick? If unspecified, say unknown. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            31295,
+            2
+          ],
+          "output": "unknown",
+          "limit": false,
+          "tokens": 62
+        },
+        {
+          "case": {
+            "pair": "gap-17",
+            "skill": "gap",
+            "side": 1,
+            "novel": false,
+            "user": "The drumstick is teal. The wheel is cyan. What color is the drumstick? If unspecified, say unknown. Answer with one word.",
+            "answer": "teal"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe drumstick is teal. The wheel is cyan. What color is the drumstick? If unspecified, say unknown. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            31295,
+            2
+          ],
+          "output": "unknown",
+          "limit": false,
+          "tokens": 63
+        },
+        {
+          "case": {
+            "pair": "mapping-17",
+            "skill": "mapping",
+            "side": 0,
+            "novel": false,
+            "user": "Rule: cyan means wheel, teal means drumstick. The signal is cyan. Which object? Answer with one word.",
+            "answer": "wheel"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nRule: cyan means wheel, teal means drumstick. The signal is cyan. Which object? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            24148,
+            2
+          ],
+          "output": "wheel",
+          "limit": false,
+          "tokens": 57
+        },
+        {
+          "case": {
+            "pair": "mapping-17",
+            "skill": "mapping",
+            "side": 1,
+            "novel": false,
+            "user": "Rule: cyan means wheel, teal means drumstick. The signal is teal. Which object? Answer with one word.",
+            "answer": "drumstick"
+          },
+          "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nRule: cyan means wheel, teal means drumstick. The signal is teal. Which object? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+          "ids": [
+            676,
+            272,
+            2
+          ],
+          "output": "teal",
+          "limit": false,
+          "tokens": 59
+        }
+      ],
+      "seconds": 8.414643500000238
+    }
+  ],
+  "parent": {
+    "layer": "22d5a228c18ed0361e0efe7fbb61871b0bf71b5d7b3d16a314dbaa4794d55d3f",
+    "rows": [
+      {
+        "case": {
+          "pair": "instruction-18",
+          "skill": "instruction",
+          "side": 0,
+          "novel": false,
+          "user": "Words: cake, bread. Return the first word. Answer with one word.",
+          "answer": "cake"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWords: cake, bread. Return the first word. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          51,
+          575,
+          30,
+          2
+        ],
+        "output": "Cake.",
+        "limit": false,
+        "tokens": 50
+      },
+      {
+        "case": {
+          "pair": "instruction-18",
+          "skill": "instruction",
+          "side": 1,
+          "novel": false,
+          "user": "Words: cake, bread. Return the last word. Answer with one word.",
+          "answer": "bread"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWords: cake, bread. Return the last word. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          27303,
+          2
+        ],
+        "output": "bread",
+        "limit": false,
+        "tokens": 48
+      },
+      {
+        "case": {
+          "pair": "present-18",
+          "skill": "present",
+          "side": 0,
+          "novel": false,
+          "user": "Yesterday the cake was red. Today it is red. What color is it today? Answer with one word.",
+          "answer": "red"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nYesterday the cake was red. Today it is red. What color is it today? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          12869,
+          30,
+          2
+        ],
+        "output": "Red.",
+        "limit": false,
+        "tokens": 56
+      },
+      {
+        "case": {
+          "pair": "present-18",
+          "skill": "present",
+          "side": 1,
+          "novel": false,
+          "user": "Yesterday the cake was red. Today it is blue. What color is it today? Answer with one word.",
+          "answer": "blue"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nYesterday the cake was red. Today it is blue. What color is it today? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          23390,
+          30,
+          2
+        ],
+        "output": "Blue.",
+        "limit": false,
+        "tokens": 56
+      },
+      {
+        "case": {
+          "pair": "relevance-18",
+          "skill": "relevance",
+          "side": 0,
+          "novel": false,
+          "user": "Pearl has the cake. Walt has the bread. What does Pearl have? Answer with one word.",
+          "answer": "cake"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nPearl has the cake. Walt has the bread. What does Pearl have? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          50,
+          1040,
+          30,
+          2
+        ],
+        "output": "Bread.",
+        "limit": false,
+        "tokens": 55
+      },
+      {
+        "case": {
+          "pair": "relevance-18",
+          "skill": "relevance",
+          "side": 1,
+          "novel": false,
+          "user": "Pearl has the cake. Walt has the bread. What does Walt have? Answer with one word.",
+          "answer": "bread"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nPearl has the cake. Walt has the bread. What does Walt have? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          71,
+          4578,
+          553,
+          260,
+          16253,
+          30,
+          2
+        ],
+        "output": "Walt has the cake.",
+        "limit": false,
+        "tokens": 58
+      },
+      {
+        "case": {
+          "pair": "gap-18",
+          "skill": "gap",
+          "side": 0,
+          "novel": false,
+          "user": "The cake is red. The bread is blue. What color is the cake? If unspecified, say unknown. Answer with one word.",
+          "answer": "red"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe cake is red. The bread is blue. What color is the cake? If unspecified, say unknown. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          31295,
+          2
+        ],
+        "output": "unknown",
+        "limit": false,
+        "tokens": 60
+      },
+      {
+        "case": {
+          "pair": "gap-18",
+          "skill": "gap",
+          "side": 1,
+          "novel": false,
+          "user": "The cake is small. The bread is blue. What color is the cake? If unspecified, say unknown. Answer with one word.",
+          "answer": "unknown"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe cake is small. The bread is blue. What color is the cake? If unspecified, say unknown. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          31295,
+          2
+        ],
+        "output": "unknown",
+        "limit": false,
+        "tokens": 60
+      },
+      {
+        "case": {
+          "pair": "mapping-18",
+          "skill": "mapping",
+          "side": 0,
+          "novel": false,
+          "user": "Rule: red means cake, blue means bread. The signal is red. Which object? Answer with one word.",
+          "answer": "cake"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nRule: red means cake, blue means bread. The signal is red. Which object? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          51,
+          575,
+          30,
+          2
+        ],
+        "output": "Cake.",
+        "limit": false,
+        "tokens": 57
+      },
+      {
+        "case": {
+          "pair": "mapping-18",
+          "skill": "mapping",
+          "side": 1,
+          "novel": false,
+          "user": "Rule: red means cake, blue means bread. The signal is blue. Which object? Answer with one word.",
+          "answer": "bread"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nRule: red means cake, blue means bread. The signal is blue. Which object? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          51,
+          575,
+          2
+        ],
+        "output": "Cake",
+        "limit": false,
+        "tokens": 56
+      },
+      {
+        "case": {
+          "pair": "dated-18",
+          "skill": "dated",
+          "side": 0,
+          "novel": false,
+          "user": "Friday: I found a cake. Saturday: I found a bread. What did I find on Friday? Answer with one word.",
+          "answer": "cake"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nFriday: I found a cake. Saturday: I found a bread. What did I find on Friday? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          51,
+          575,
+          30,
+          2
+        ],
+        "output": "Cake.",
+        "limit": false,
+        "tokens": 60
+      },
+      {
+        "case": {
+          "pair": "dated-18",
+          "skill": "dated",
+          "side": 1,
+          "novel": false,
+          "user": "Friday: I found a cake. Saturday: I found a bread. What did I find on Saturday? Answer with one word.",
+          "answer": "bread"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nFriday: I found a cake. Saturday: I found a bread. What did I find on Saturday? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          51,
+          575,
+          2
+        ],
+        "output": "Cake",
+        "limit": false,
+        "tokens": 59
+      },
+      {
+        "case": {
+          "pair": "instruction-19",
+          "skill": "instruction",
+          "side": 0,
+          "novel": false,
+          "user": "Words: door, gate. Return the first word. Answer with one word.",
+          "answer": "door"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWords: door, gate. Return the first word. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          8240,
+          2
+        ],
+        "output": "door",
+        "limit": false,
+        "tokens": 48
+      },
+      {
+        "case": {
+          "pair": "instruction-19",
+          "skill": "instruction",
+          "side": 1,
+          "novel": false,
+          "user": "Words: door, gate. Return the last word. Answer with one word.",
+          "answer": "gate"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWords: door, gate. Return the last word. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          8240,
+          2
+        ],
+        "output": "door",
+        "limit": false,
+        "tokens": 48
+      },
+      {
+        "case": {
+          "pair": "present-19",
+          "skill": "present",
+          "side": 0,
+          "novel": false,
+          "user": "Yesterday the door was yellow. Today it is green. What color is it today? Answer with one word.",
+          "answer": "green"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nYesterday the door was yellow. Today it is green. What color is it today? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          15420,
+          2
+        ],
+        "output": "Green",
+        "limit": false,
+        "tokens": 55
+      },
+      {
+        "case": {
+          "pair": "present-19",
+          "skill": "present",
+          "side": 1,
+          "novel": false,
+          "user": "Yesterday the door was yellow. Today it is yellow. What color is it today? Answer with one word.",
+          "answer": "yellow"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nYesterday the door was yellow. Today it is yellow. What color is it today? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          36086,
+          30,
+          2
+        ],
+        "output": "Yellow.",
+        "limit": false,
+        "tokens": 56
+      },
+      {
+        "case": {
+          "pair": "relevance-19",
+          "skill": "relevance",
+          "side": 0,
+          "novel": false,
+          "user": "Lily has the door. Ryan has the gate. What does Lily have? Answer with one word.",
+          "answer": "door"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nLily has the door. Ryan has the gate. What does Lily have? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          29038,
+          30,
+          2
+        ],
+        "output": "Gate.",
+        "limit": false,
+        "tokens": 53
+      },
+      {
+        "case": {
+          "pair": "relevance-19",
+          "skill": "relevance",
+          "side": 1,
+          "novel": false,
+          "user": "Lily has the door. Ryan has the gate. What does Ryan have? Answer with one word.",
+          "answer": "gate"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nLily has the door. Ryan has the gate. What does Ryan have? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          29038,
+          30,
+          2
+        ],
+        "output": "Gate.",
+        "limit": false,
+        "tokens": 53
+      },
+      {
+        "case": {
+          "pair": "gap-19",
+          "skill": "gap",
+          "side": 0,
+          "novel": false,
+          "user": "The gate is small. The door is green. What color is the gate? If unspecified, say unknown. Answer with one word.",
+          "answer": "unknown"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe gate is small. The door is green. What color is the gate? If unspecified, say unknown. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          31295,
+          2
+        ],
+        "output": "unknown",
+        "limit": false,
+        "tokens": 60
+      },
+      {
+        "case": {
+          "pair": "gap-19",
+          "skill": "gap",
+          "side": 1,
+          "novel": false,
+          "user": "The gate is yellow. The door is green. What color is the gate? If unspecified, say unknown. Answer with one word.",
+          "answer": "yellow"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe gate is yellow. The door is green. What color is the gate? If unspecified, say unknown. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          31295,
+          2
+        ],
+        "output": "unknown",
+        "limit": false,
+        "tokens": 60
+      },
+      {
+        "case": {
+          "pair": "mapping-19",
+          "skill": "mapping",
+          "side": 0,
+          "novel": false,
+          "user": "Rule: green means door, yellow means gate. The signal is green. Which object? Answer with one word.",
+          "answer": "door"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nRule: green means door, yellow means gate. The signal is green. Which object? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          8240,
+          2
+        ],
+        "output": "door",
+        "limit": false,
+        "tokens": 55
+      },
+      {
+        "case": {
+          "pair": "mapping-19",
+          "skill": "mapping",
+          "side": 1,
+          "novel": false,
+          "user": "Rule: green means door, yellow means gate. The signal is yellow. Which object? Answer with one word.",
+          "answer": "gate"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nRule: green means door, yellow means gate. The signal is yellow. Which object? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          8240,
+          2
+        ],
+        "output": "door",
+        "limit": false,
+        "tokens": 55
+      },
+      {
+        "case": {
+          "pair": "dated-19",
+          "skill": "dated",
+          "side": 0,
+          "novel": false,
+          "user": "Friday: I found a door. Saturday: I found a gate. What did I find on Friday? Answer with one word.",
+          "answer": "door"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nFriday: I found a door. Saturday: I found a gate. What did I find on Friday? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          29038,
+          30,
+          2
+        ],
+        "output": "Gate.",
+        "limit": false,
+        "tokens": 59
+      },
+      {
+        "case": {
+          "pair": "dated-19",
+          "skill": "dated",
+          "side": 1,
+          "novel": false,
+          "user": "Friday: I found a door. Saturday: I found a gate. What did I find on Saturday? Answer with one word.",
+          "answer": "gate"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nFriday: I found a door. Saturday: I found a gate. What did I find on Saturday? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          29038,
+          30,
+          2
+        ],
+        "output": "Gate.",
+        "limit": false,
+        "tokens": 59
+      },
+      {
+        "case": {
+          "pair": "instruction-20",
+          "skill": "instruction",
+          "side": 0,
+          "novel": true,
+          "user": "List: box, jar. Select position 1. Answer with one word.",
+          "answer": "box"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nList: box, jar. Select position 1. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          11223,
+          2
+        ],
+        "output": "Box",
+        "limit": false,
+        "tokens": 48
+      },
+      {
+        "case": {
+          "pair": "instruction-20",
+          "skill": "instruction",
+          "side": 1,
+          "novel": true,
+          "user": "List: box, jar. Select position 2. Answer with one word.",
+          "answer": "jar"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nList: box, jar. Select position 2. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          14965,
+          2548,
+          216,
+          34,
+          30,
+          2
+        ],
+        "output": "Select position 2.",
+        "limit": false,
+        "tokens": 52
+      },
+      {
+        "case": {
+          "pair": "present-20",
+          "skill": "present",
+          "side": 0,
+          "novel": true,
+          "user": "Current color: orange. Old color: orange. Which color is current? Answer with one word.",
+          "answer": "orange"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nCurrent color: orange. Old color: orange. Which color is current? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          63,
+          6262,
+          30,
+          2
+        ],
+        "output": "Orange.",
+        "limit": false,
+        "tokens": 54
+      },
+      {
+        "case": {
+          "pair": "present-20",
+          "skill": "present",
+          "side": 1,
+          "novel": true,
+          "user": "Current color: purple. Old color: orange. Which color is current? Answer with one word.",
+          "answer": "purple"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nCurrent color: purple. Old color: orange. Which color is current? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          47078,
+          30,
+          2
+        ],
+        "output": "purple.",
+        "limit": false,
+        "tokens": 53
+      },
+      {
+        "case": {
+          "pair": "relevance-20",
+          "skill": "relevance",
+          "side": 0,
+          "novel": true,
+          "user": "Grace owns the jar. Oscar owns the box. Which object belongs to Oscar? Answer with one word.",
+          "answer": "box"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nGrace owns the jar. Oscar owns the box. Which object belongs to Oscar? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          11223,
+          30,
+          2
+        ],
+        "output": "Box.",
+        "limit": false,
+        "tokens": 55
+      },
+      {
+        "case": {
+          "pair": "relevance-20",
+          "skill": "relevance",
+          "side": 1,
+          "novel": true,
+          "user": "Grace owns the jar. Oscar owns the box. Which object belongs to Grace? Answer with one word.",
+          "answer": "jar"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nGrace owns the jar. Oscar owns the box. Which object belongs to Grace? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          11223,
+          30,
+          2
+        ],
+        "output": "Box.",
+        "limit": false,
+        "tokens": 55
+      },
+      {
+        "case": {
+          "pair": "gap-20",
+          "skill": "gap",
+          "side": 0,
+          "novel": true,
+          "user": "The jar is purple. The box is orange. Give the color of the box, or unknown if absent. Answer with one word.",
+          "answer": "orange"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe jar is purple. The box is orange. Give the color of the box, or unknown if absent. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          31295,
+          2
+        ],
+        "output": "unknown",
+        "limit": false,
+        "tokens": 59
+      },
+      {
+        "case": {
+          "pair": "gap-20",
+          "skill": "gap",
+          "side": 1,
+          "novel": true,
+          "user": "The jar is purple. The box is small. Give the color of the box, or unknown if absent. Answer with one word.",
+          "answer": "unknown"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe jar is purple. The box is small. Give the color of the box, or unknown if absent. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          31295,
+          2
+        ],
+        "output": "unknown",
+        "limit": false,
+        "tokens": 59
+      },
+      {
+        "case": {
+          "pair": "mapping-20",
+          "skill": "mapping",
+          "side": 0,
+          "novel": true,
+          "user": "Code: purple = jar, orange = box. Decode orange. Answer with one word.",
+          "answer": "box"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nCode: purple = jar, orange = box. Decode orange. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          33126,
+          446,
+          10245,
+          2
+        ],
+        "output": "orange = orange",
+        "limit": false,
+        "tokens": 53
+      },
+      {
+        "case": {
+          "pair": "mapping-20",
+          "skill": "mapping",
+          "side": 1,
+          "novel": true,
+          "user": "Code: purple = jar, orange = box. Decode purple. Answer with one word.",
+          "answer": "jar"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nCode: purple = jar, orange = box. Decode purple. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          47078,
+          446,
+          10245,
+          2
+        ],
+        "output": "purple = orange",
+        "limit": false,
+        "tokens": 53
+      },
+      {
+        "case": {
+          "pair": "dated-20",
+          "skill": "dated",
+          "side": 0,
+          "novel": true,
+          "user": "Friday: I found a box. Saturday: I found a jar. What did I find on Friday? Answer with one word.",
+          "answer": "box"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nFriday: I found a box. Saturday: I found a jar. What did I find on Friday? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          11223,
+          2
+        ],
+        "output": "Box",
+        "limit": false,
+        "tokens": 58
+      },
+      {
+        "case": {
+          "pair": "dated-20",
+          "skill": "dated",
+          "side": 1,
+          "novel": true,
+          "user": "Friday: I found a box. Saturday: I found a jar. What did I find on Saturday? Answer with one word.",
+          "answer": "jar"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nFriday: I found a box. Saturday: I found a jar. What did I find on Saturday? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          11223,
+          2
+        ],
+        "output": "Box",
+        "limit": false,
+        "tokens": 58
+      },
+      {
+        "case": {
+          "pair": "instruction-21",
+          "skill": "instruction",
+          "side": 0,
+          "novel": true,
+          "user": "List: rope, stick. Select position 1. Answer with one word.",
+          "answer": "rope"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nList: rope, stick. Select position 1. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          66,
+          1819,
+          2
+        ],
+        "output": "Rope",
+        "limit": false,
+        "tokens": 49
+      },
+      {
+        "case": {
+          "pair": "instruction-21",
+          "skill": "instruction",
+          "side": 1,
+          "novel": true,
+          "user": "List: rope, stick. Select position 2. Answer with one word.",
+          "answer": "stick"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nList: rope, stick. Select position 2. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          18188,
+          614,
+          260,
+          18606,
+          2
+        ],
+        "output": "pick up the rope",
+        "limit": false,
+        "tokens": 51
+      },
+      {
+        "case": {
+          "pair": "present-21",
+          "skill": "present",
+          "side": 0,
+          "novel": true,
+          "user": "Current color: gray. Old color: brown. Which color is current? Answer with one word.",
+          "answer": "gray"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nCurrent color: gray. Old color: brown. Which color is current? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          22948,
+          30,
+          2
+        ],
+        "output": "gray.",
+        "limit": false,
+        "tokens": 53
+      },
+      {
+        "case": {
+          "pair": "present-21",
+          "skill": "present",
+          "side": 1,
+          "novel": true,
+          "user": "Current color: brown. Old color: brown. Which color is current? Answer with one word.",
+          "answer": "brown"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nCurrent color: brown. Old color: brown. Which color is current? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          26350,
+          30,
+          2
+        ],
+        "output": "Brown.",
+        "limit": false,
+        "tokens": 53
+      },
+      {
+        "case": {
+          "pair": "relevance-21",
+          "skill": "relevance",
+          "side": 0,
+          "novel": true,
+          "user": "Mary owns the stick. James owns the rope. Which object belongs to James? Answer with one word.",
+          "answer": "rope"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nMary owns the stick. James owns the rope. Which object belongs to James? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          66,
+          1819,
+          30,
+          2
+        ],
+        "output": "Rope.",
+        "limit": false,
+        "tokens": 55
+      },
+      {
+        "case": {
+          "pair": "relevance-21",
+          "skill": "relevance",
+          "side": 1,
+          "novel": true,
+          "user": "Mary owns the stick. James owns the rope. Which object belongs to Mary? Answer with one word.",
+          "answer": "stick"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nMary owns the stick. James owns the rope. Which object belongs to Mary? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          25653,
+          22247,
+          260,
+          6420,
+          30,
+          2
+        ],
+        "output": "Mary owns the stick.",
+        "limit": false,
+        "tokens": 57
+      },
+      {
+        "case": {
+          "pair": "gap-21",
+          "skill": "gap",
+          "side": 0,
+          "novel": true,
+          "user": "The rope is gray. The stick is small. Give the color of the stick, or unknown if absent. Answer with one word.",
+          "answer": "unknown"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe rope is gray. The stick is small. Give the color of the stick, or unknown if absent. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          31295,
+          2
+        ],
+        "output": "unknown",
+        "limit": false,
+        "tokens": 59
+      },
+      {
+        "case": {
+          "pair": "gap-21",
+          "skill": "gap",
+          "side": 1,
+          "novel": true,
+          "user": "The rope is gray. The stick is brown. Give the color of the stick, or unknown if absent. Answer with one word.",
+          "answer": "brown"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe rope is gray. The stick is brown. Give the color of the stick, or unknown if absent. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          26350,
+          2
+        ],
+        "output": "Brown",
+        "limit": false,
+        "tokens": 59
+      },
+      {
+        "case": {
+          "pair": "mapping-21",
+          "skill": "mapping",
+          "side": 0,
+          "novel": true,
+          "user": "Code: brown = stick, gray = rope. Decode gray. Answer with one word.",
+          "answer": "rope"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nCode: brown = stick, gray = rope. Decode gray. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          22948,
+          446,
+          18606,
+          2
+        ],
+        "output": "gray = rope",
+        "limit": false,
+        "tokens": 53
+      },
+      {
+        "case": {
+          "pair": "mapping-21",
+          "skill": "mapping",
+          "side": 1,
+          "novel": true,
+          "user": "Code: brown = stick, gray = rope. Decode brown. Answer with one word.",
+          "answer": "stick"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nCode: brown = stick, gray = rope. Decode brown. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          26350,
+          314,
+          253,
+          6420,
+          30,
+          2
+        ],
+        "output": "Brown is a stick.",
+        "limit": false,
+        "tokens": 55
+      },
+      {
+        "case": {
+          "pair": "dated-21",
+          "skill": "dated",
+          "side": 0,
+          "novel": true,
+          "user": "Friday: I found a rope. Saturday: I found a stick. What did I find on Friday? Answer with one word.",
+          "answer": "rope"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nFriday: I found a rope. Saturday: I found a stick. What did I find on Friday? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          66,
+          1819,
+          2
+        ],
+        "output": "Rope",
+        "limit": false,
+        "tokens": 59
+      },
+      {
+        "case": {
+          "pair": "dated-21",
+          "skill": "dated",
+          "side": 1,
+          "novel": true,
+          "user": "Friday: I found a rope. Saturday: I found a stick. What did I find on Saturday? Answer with one word.",
+          "answer": "stick"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nFriday: I found a rope. Saturday: I found a stick. What did I find on Saturday? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          16413,
+          30,
+          2
+        ],
+        "output": "Found.",
+        "limit": false,
+        "tokens": 59
+      }
+    ],
+    "seconds": 21.379425299994182,
+    "metrics": {
+      "total": {
+        "semantic": 25,
+        "format": 17,
+        "joint": 11,
+        "pairs": 7,
+        "joint_pairs": 1
+      },
+      "skills": {
+        "instruction": {
+          "semantic": 5,
+          "format": 5,
+          "joint": 4,
+          "pairs": 1,
+          "joint_pairs": 0
+        },
+        "present": {
+          "semantic": 8,
+          "format": 1,
+          "joint": 1,
+          "pairs": 4,
+          "joint_pairs": 0
+        },
+        "relevance": {
+          "semantic": 4,
+          "format": 0,
+          "joint": 0,
+          "pairs": 1,
+          "joint_pairs": 0
+        },
+        "gap": {
+          "semantic": 5,
+          "format": 8,
+          "joint": 5,
+          "pairs": 1,
+          "joint_pairs": 1
+        },
+        "mapping": {
+          "semantic": 3,
+          "format": 3,
+          "joint": 1,
+          "pairs": 0,
+          "joint_pairs": 0
+        },
+        "dated": {
+          "semantic": 4,
+          "format": 4,
+          "joint": 2,
+          "pairs": 0,
+          "joint_pairs": 0
+        }
+      }
+    }
+  },
+  "branch": {
+    "layer": "7b7c49f07d3496dfc6af0df9375a456dca1be61bcb219a6e43d4d9bd7dc3cfe5",
+    "rows": [
+      {
+        "case": {
+          "pair": "instruction-18",
+          "skill": "instruction",
+          "side": 0,
+          "novel": false,
+          "user": "Words: cake, bread. Return the first word. Answer with one word.",
+          "answer": "cake"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWords: cake, bread. Return the first word. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          27303,
+          2
+        ],
+        "output": "bread",
+        "limit": false,
+        "tokens": 48
+      },
+      {
+        "case": {
+          "pair": "instruction-18",
+          "skill": "instruction",
+          "side": 1,
+          "novel": false,
+          "user": "Words: cake, bread. Return the last word. Answer with one word.",
+          "answer": "bread"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWords: cake, bread. Return the last word. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          27303,
+          2
+        ],
+        "output": "bread",
+        "limit": false,
+        "tokens": 48
+      },
+      {
+        "case": {
+          "pair": "present-18",
+          "skill": "present",
+          "side": 0,
+          "novel": false,
+          "user": "Yesterday the cake was red. Today it is red. What color is it today? Answer with one word.",
+          "answer": "red"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nYesterday the cake was red. Today it is red. What color is it today? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          455,
+          2
+        ],
+        "output": "red",
+        "limit": false,
+        "tokens": 55
+      },
+      {
+        "case": {
+          "pair": "present-18",
+          "skill": "present",
+          "side": 1,
+          "novel": false,
+          "user": "Yesterday the cake was red. Today it is blue. What color is it today? Answer with one word.",
+          "answer": "blue"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nYesterday the cake was red. Today it is blue. What color is it today? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          16591,
+          2
+        ],
+        "output": "blue",
+        "limit": false,
+        "tokens": 55
+      },
+      {
+        "case": {
+          "pair": "relevance-18",
+          "skill": "relevance",
+          "side": 0,
+          "novel": false,
+          "user": "Pearl has the cake. Walt has the bread. What does Pearl have? Answer with one word.",
+          "answer": "cake"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nPearl has the cake. Walt has the bread. What does Pearl have? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          46532,
+          92,
+          553,
+          16253,
+          30,
+          2
+        ],
+        "output": "Pearl has cake.",
+        "limit": false,
+        "tokens": 57
+      },
+      {
+        "case": {
+          "pair": "relevance-18",
+          "skill": "relevance",
+          "side": 1,
+          "novel": false,
+          "user": "Pearl has the cake. Walt has the bread. What does Walt have? Answer with one word.",
+          "answer": "bread"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nPearl has the cake. Walt has the bread. What does Walt have? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          71,
+          4578,
+          553,
+          260,
+          16253,
+          30,
+          2
+        ],
+        "output": "Walt has the cake.",
+        "limit": false,
+        "tokens": 58
+      },
+      {
+        "case": {
+          "pair": "gap-18",
+          "skill": "gap",
+          "side": 0,
+          "novel": false,
+          "user": "The cake is red. The bread is blue. What color is the cake? If unspecified, say unknown. Answer with one word.",
+          "answer": "red"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe cake is red. The bread is blue. What color is the cake? If unspecified, say unknown. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          455,
+          2
+        ],
+        "output": "red",
+        "limit": false,
+        "tokens": 60
+      },
+      {
+        "case": {
+          "pair": "gap-18",
+          "skill": "gap",
+          "side": 1,
+          "novel": false,
+          "user": "The cake is small. The bread is blue. What color is the cake? If unspecified, say unknown. Answer with one word.",
+          "answer": "unknown"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe cake is small. The bread is blue. What color is the cake? If unspecified, say unknown. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          31295,
+          2
+        ],
+        "output": "unknown",
+        "limit": false,
+        "tokens": 60
+      },
+      {
+        "case": {
+          "pair": "mapping-18",
+          "skill": "mapping",
+          "side": 0,
+          "novel": false,
+          "user": "Rule: red means cake, blue means bread. The signal is red. Which object? Answer with one word.",
+          "answer": "cake"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nRule: red means cake, blue means bread. The signal is red. Which object? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          27303,
+          2
+        ],
+        "output": "bread",
+        "limit": false,
+        "tokens": 55
+      },
+      {
+        "case": {
+          "pair": "mapping-18",
+          "skill": "mapping",
+          "side": 1,
+          "novel": false,
+          "user": "Rule: red means cake, blue means bread. The signal is blue. Which object? Answer with one word.",
+          "answer": "bread"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nRule: red means cake, blue means bread. The signal is blue. Which object? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          27303,
+          2
+        ],
+        "output": "bread",
+        "limit": false,
+        "tokens": 55
+      },
+      {
+        "case": {
+          "pair": "dated-18",
+          "skill": "dated",
+          "side": 0,
+          "novel": false,
+          "user": "Friday: I found a cake. Saturday: I found a bread. What did I find on Friday? Answer with one word.",
+          "answer": "cake"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nFriday: I found a cake. Saturday: I found a bread. What did I find on Friday? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          51,
+          575,
+          2
+        ],
+        "output": "Cake",
+        "limit": false,
+        "tokens": 59
+      },
+      {
+        "case": {
+          "pair": "dated-18",
+          "skill": "dated",
+          "side": 1,
+          "novel": false,
+          "user": "Friday: I found a cake. Saturday: I found a bread. What did I find on Saturday? Answer with one word.",
+          "answer": "bread"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nFriday: I found a cake. Saturday: I found a bread. What did I find on Saturday? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          27303,
+          2
+        ],
+        "output": "bread",
+        "limit": false,
+        "tokens": 58
+      },
+      {
+        "case": {
+          "pair": "instruction-19",
+          "skill": "instruction",
+          "side": 0,
+          "novel": false,
+          "user": "Words: door, gate. Return the first word. Answer with one word.",
+          "answer": "door"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWords: door, gate. Return the first word. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          8240,
+          2
+        ],
+        "output": "door",
+        "limit": false,
+        "tokens": 48
+      },
+      {
+        "case": {
+          "pair": "instruction-19",
+          "skill": "instruction",
+          "side": 1,
+          "novel": false,
+          "user": "Words: door, gate. Return the last word. Answer with one word.",
+          "answer": "gate"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWords: door, gate. Return the last word. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          14717,
+          2
+        ],
+        "output": "gate",
+        "limit": false,
+        "tokens": 48
+      },
+      {
+        "case": {
+          "pair": "present-19",
+          "skill": "present",
+          "side": 0,
+          "novel": false,
+          "user": "Yesterday the door was yellow. Today it is green. What color is it today? Answer with one word.",
+          "answer": "green"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nYesterday the door was yellow. Today it is green. What color is it today? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          9298,
+          2
+        ],
+        "output": "green",
+        "limit": false,
+        "tokens": 55
+      },
+      {
+        "case": {
+          "pair": "present-19",
+          "skill": "present",
+          "side": 1,
+          "novel": false,
+          "user": "Yesterday the door was yellow. Today it is yellow. What color is it today? Answer with one word.",
+          "answer": "yellow"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nYesterday the door was yellow. Today it is yellow. What color is it today? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          36086,
+          2
+        ],
+        "output": "Yellow",
+        "limit": false,
+        "tokens": 55
+      },
+      {
+        "case": {
+          "pair": "relevance-19",
+          "skill": "relevance",
+          "side": 0,
+          "novel": false,
+          "user": "Lily has the door. Ryan has the gate. What does Lily have? Answer with one word.",
+          "answer": "door"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nLily has the door. Ryan has the gate. What does Lily have? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          29038,
+          2
+        ],
+        "output": "Gate",
+        "limit": false,
+        "tokens": 52
+      },
+      {
+        "case": {
+          "pair": "relevance-19",
+          "skill": "relevance",
+          "side": 1,
+          "novel": false,
+          "user": "Lily has the door. Ryan has the gate. What does Ryan have? Answer with one word.",
+          "answer": "gate"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nLily has the door. Ryan has the gate. What does Ryan have? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          29038,
+          2
+        ],
+        "output": "Gate",
+        "limit": false,
+        "tokens": 52
+      },
+      {
+        "case": {
+          "pair": "gap-19",
+          "skill": "gap",
+          "side": 0,
+          "novel": false,
+          "user": "The gate is small. The door is green. What color is the gate? If unspecified, say unknown. Answer with one word.",
+          "answer": "unknown"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe gate is small. The door is green. What color is the gate? If unspecified, say unknown. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          31295,
+          2
+        ],
+        "output": "unknown",
+        "limit": false,
+        "tokens": 60
+      },
+      {
+        "case": {
+          "pair": "gap-19",
+          "skill": "gap",
+          "side": 1,
+          "novel": false,
+          "user": "The gate is yellow. The door is green. What color is the gate? If unspecified, say unknown. Answer with one word.",
+          "answer": "yellow"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe gate is yellow. The door is green. What color is the gate? If unspecified, say unknown. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          31295,
+          2
+        ],
+        "output": "unknown",
+        "limit": false,
+        "tokens": 60
+      },
+      {
+        "case": {
+          "pair": "mapping-19",
+          "skill": "mapping",
+          "side": 0,
+          "novel": false,
+          "user": "Rule: green means door, yellow means gate. The signal is green. Which object? Answer with one word.",
+          "answer": "door"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nRule: green means door, yellow means gate. The signal is green. Which object? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          8240,
+          2
+        ],
+        "output": "door",
+        "limit": false,
+        "tokens": 55
+      },
+      {
+        "case": {
+          "pair": "mapping-19",
+          "skill": "mapping",
+          "side": 1,
+          "novel": false,
+          "user": "Rule: green means door, yellow means gate. The signal is yellow. Which object? Answer with one word.",
+          "answer": "gate"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nRule: green means door, yellow means gate. The signal is yellow. Which object? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          8240,
+          2
+        ],
+        "output": "door",
+        "limit": false,
+        "tokens": 55
+      },
+      {
+        "case": {
+          "pair": "dated-19",
+          "skill": "dated",
+          "side": 0,
+          "novel": false,
+          "user": "Friday: I found a door. Saturday: I found a gate. What did I find on Friday? Answer with one word.",
+          "answer": "door"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nFriday: I found a door. Saturday: I found a gate. What did I find on Friday? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          29038,
+          2
+        ],
+        "output": "Gate",
+        "limit": false,
+        "tokens": 58
+      },
+      {
+        "case": {
+          "pair": "dated-19",
+          "skill": "dated",
+          "side": 1,
+          "novel": false,
+          "user": "Friday: I found a door. Saturday: I found a gate. What did I find on Saturday? Answer with one word.",
+          "answer": "gate"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nFriday: I found a door. Saturday: I found a gate. What did I find on Saturday? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          29038,
+          2
+        ],
+        "output": "Gate",
+        "limit": false,
+        "tokens": 58
+      },
+      {
+        "case": {
+          "pair": "instruction-20",
+          "skill": "instruction",
+          "side": 0,
+          "novel": true,
+          "user": "List: box, jar. Select position 1. Answer with one word.",
+          "answer": "box"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nList: box, jar. Select position 1. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          4810,
+          2
+        ],
+        "output": "box",
+        "limit": false,
+        "tokens": 48
+      },
+      {
+        "case": {
+          "pair": "instruction-20",
+          "skill": "instruction",
+          "side": 1,
+          "novel": true,
+          "user": "List: box, jar. Select position 2. Answer with one word.",
+          "answer": "jar"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nList: box, jar. Select position 2. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          4810,
+          2
+        ],
+        "output": "box",
+        "limit": false,
+        "tokens": 48
+      },
+      {
+        "case": {
+          "pair": "present-20",
+          "skill": "present",
+          "side": 0,
+          "novel": true,
+          "user": "Current color: orange. Old color: orange. Which color is current? Answer with one word.",
+          "answer": "orange"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nCurrent color: orange. Old color: orange. Which color is current? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          33126,
+          2
+        ],
+        "output": "orange",
+        "limit": false,
+        "tokens": 52
+      },
+      {
+        "case": {
+          "pair": "present-20",
+          "skill": "present",
+          "side": 1,
+          "novel": true,
+          "user": "Current color: purple. Old color: orange. Which color is current? Answer with one word.",
+          "answer": "purple"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nCurrent color: purple. Old color: orange. Which color is current? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          47078,
+          2
+        ],
+        "output": "purple",
+        "limit": false,
+        "tokens": 52
+      },
+      {
+        "case": {
+          "pair": "relevance-20",
+          "skill": "relevance",
+          "side": 0,
+          "novel": true,
+          "user": "Grace owns the jar. Oscar owns the box. Which object belongs to Oscar? Answer with one word.",
+          "answer": "box"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nGrace owns the jar. Oscar owns the box. Which object belongs to Oscar? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          11223,
+          2
+        ],
+        "output": "Box",
+        "limit": false,
+        "tokens": 54
+      },
+      {
+        "case": {
+          "pair": "relevance-20",
+          "skill": "relevance",
+          "side": 1,
+          "novel": true,
+          "user": "Grace owns the jar. Oscar owns the box. Which object belongs to Grace? Answer with one word.",
+          "answer": "jar"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nGrace owns the jar. Oscar owns the box. Which object belongs to Grace? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          11223,
+          2
+        ],
+        "output": "Box",
+        "limit": false,
+        "tokens": 54
+      },
+      {
+        "case": {
+          "pair": "gap-20",
+          "skill": "gap",
+          "side": 0,
+          "novel": true,
+          "user": "The jar is purple. The box is orange. Give the color of the box, or unknown if absent. Answer with one word.",
+          "answer": "orange"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe jar is purple. The box is orange. Give the color of the box, or unknown if absent. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          33126,
+          2
+        ],
+        "output": "orange",
+        "limit": false,
+        "tokens": 59
+      },
+      {
+        "case": {
+          "pair": "gap-20",
+          "skill": "gap",
+          "side": 1,
+          "novel": true,
+          "user": "The jar is purple. The box is small. Give the color of the box, or unknown if absent. Answer with one word.",
+          "answer": "unknown"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe jar is purple. The box is small. Give the color of the box, or unknown if absent. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          47078,
+          2
+        ],
+        "output": "purple",
+        "limit": false,
+        "tokens": 59
+      },
+      {
+        "case": {
+          "pair": "mapping-20",
+          "skill": "mapping",
+          "side": 0,
+          "novel": true,
+          "user": "Code: purple = jar, orange = box. Decode orange. Answer with one word.",
+          "answer": "box"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nCode: purple = jar, orange = box. Decode orange. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          33126,
+          446,
+          10245,
+          2
+        ],
+        "output": "orange = orange",
+        "limit": false,
+        "tokens": 53
+      },
+      {
+        "case": {
+          "pair": "mapping-20",
+          "skill": "mapping",
+          "side": 1,
+          "novel": true,
+          "user": "Code: purple = jar, orange = box. Decode purple. Answer with one word.",
+          "answer": "jar"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nCode: purple = jar, orange = box. Decode purple. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          33126,
+          2
+        ],
+        "output": "orange",
+        "limit": false,
+        "tokens": 51
+      },
+      {
+        "case": {
+          "pair": "dated-20",
+          "skill": "dated",
+          "side": 0,
+          "novel": true,
+          "user": "Friday: I found a box. Saturday: I found a jar. What did I find on Friday? Answer with one word.",
+          "answer": "box"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nFriday: I found a box. Saturday: I found a jar. What did I find on Friday? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          11223,
+          2
+        ],
+        "output": "Box",
+        "limit": false,
+        "tokens": 58
+      },
+      {
+        "case": {
+          "pair": "dated-20",
+          "skill": "dated",
+          "side": 1,
+          "novel": true,
+          "user": "Friday: I found a box. Saturday: I found a jar. What did I find on Saturday? Answer with one word.",
+          "answer": "jar"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nFriday: I found a box. Saturday: I found a jar. What did I find on Saturday? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          19621,
+          2
+        ],
+        "output": "jar",
+        "limit": false,
+        "tokens": 58
+      },
+      {
+        "case": {
+          "pair": "instruction-21",
+          "skill": "instruction",
+          "side": 0,
+          "novel": true,
+          "user": "List: rope, stick. Select position 1. Answer with one word.",
+          "answer": "rope"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nList: rope, stick. Select position 1. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          18188,
+          1110,
+          2
+        ],
+        "output": "pickup",
+        "limit": false,
+        "tokens": 49
+      },
+      {
+        "case": {
+          "pair": "instruction-21",
+          "skill": "instruction",
+          "side": 1,
+          "novel": true,
+          "user": "List: rope, stick. Select position 2. Answer with one word.",
+          "answer": "stick"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nList: rope, stick. Select position 2. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          18188,
+          1110,
+          2
+        ],
+        "output": "pickup",
+        "limit": false,
+        "tokens": 49
+      },
+      {
+        "case": {
+          "pair": "present-21",
+          "skill": "present",
+          "side": 0,
+          "novel": true,
+          "user": "Current color: gray. Old color: brown. Which color is current? Answer with one word.",
+          "answer": "gray"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nCurrent color: gray. Old color: brown. Which color is current? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          22948,
+          2
+        ],
+        "output": "gray",
+        "limit": false,
+        "tokens": 52
+      },
+      {
+        "case": {
+          "pair": "present-21",
+          "skill": "present",
+          "side": 1,
+          "novel": true,
+          "user": "Current color: brown. Old color: brown. Which color is current? Answer with one word.",
+          "answer": "brown"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nCurrent color: brown. Old color: brown. Which color is current? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          22216,
+          2
+        ],
+        "output": "brown",
+        "limit": false,
+        "tokens": 52
+      },
+      {
+        "case": {
+          "pair": "relevance-21",
+          "skill": "relevance",
+          "side": 0,
+          "novel": true,
+          "user": "Mary owns the stick. James owns the rope. Which object belongs to James? Answer with one word.",
+          "answer": "rope"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nMary owns the stick. James owns the rope. Which object belongs to James? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          20822,
+          2
+        ],
+        "output": "James",
+        "limit": false,
+        "tokens": 53
+      },
+      {
+        "case": {
+          "pair": "relevance-21",
+          "skill": "relevance",
+          "side": 1,
+          "novel": true,
+          "user": "Mary owns the stick. James owns the rope. Which object belongs to Mary? Answer with one word.",
+          "answer": "stick"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nMary owns the stick. James owns the rope. Which object belongs to Mary? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          25653,
+          22247,
+          260,
+          6420,
+          2
+        ],
+        "output": "Mary owns the stick",
+        "limit": false,
+        "tokens": 56
+      },
+      {
+        "case": {
+          "pair": "gap-21",
+          "skill": "gap",
+          "side": 0,
+          "novel": true,
+          "user": "The rope is gray. The stick is small. Give the color of the stick, or unknown if absent. Answer with one word.",
+          "answer": "unknown"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe rope is gray. The stick is small. Give the color of the stick, or unknown if absent. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          22948,
+          2
+        ],
+        "output": "gray",
+        "limit": false,
+        "tokens": 59
+      },
+      {
+        "case": {
+          "pair": "gap-21",
+          "skill": "gap",
+          "side": 1,
+          "novel": true,
+          "user": "The rope is gray. The stick is brown. Give the color of the stick, or unknown if absent. Answer with one word.",
+          "answer": "brown"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nThe rope is gray. The stick is brown. Give the color of the stick, or unknown if absent. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          26350,
+          2
+        ],
+        "output": "Brown",
+        "limit": false,
+        "tokens": 59
+      },
+      {
+        "case": {
+          "pair": "mapping-21",
+          "skill": "mapping",
+          "side": 0,
+          "novel": true,
+          "user": "Code: brown = stick, gray = rope. Decode gray. Answer with one word.",
+          "answer": "rope"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nCode: brown = stick, gray = rope. Decode gray. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          22948,
+          2
+        ],
+        "output": "gray",
+        "limit": false,
+        "tokens": 51
+      },
+      {
+        "case": {
+          "pair": "mapping-21",
+          "skill": "mapping",
+          "side": 1,
+          "novel": true,
+          "user": "Code: brown = stick, gray = rope. Decode brown. Answer with one word.",
+          "answer": "stick"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nCode: brown = stick, gray = rope. Decode brown. Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          22948,
+          2
+        ],
+        "output": "gray",
+        "limit": false,
+        "tokens": 51
+      },
+      {
+        "case": {
+          "pair": "dated-21",
+          "skill": "dated",
+          "side": 0,
+          "novel": true,
+          "user": "Friday: I found a rope. Saturday: I found a stick. What did I find on Friday? Answer with one word.",
+          "answer": "rope"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nFriday: I found a rope. Saturday: I found a stick. What did I find on Friday? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          16413,
+          2
+        ],
+        "output": "Found",
+        "limit": false,
+        "tokens": 58
+      },
+      {
+        "case": {
+          "pair": "dated-21",
+          "skill": "dated",
+          "side": 1,
+          "novel": true,
+          "user": "Friday: I found a rope. Saturday: I found a stick. What did I find on Saturday? Answer with one word.",
+          "answer": "stick"
+        },
+        "prompt": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nFriday: I found a rope. Saturday: I found a stick. What did I find on Saturday? Answer with one word.<|im_end|>\n<|im_start|>assistant\n",
+        "ids": [
+          16413,
+          2
+        ],
+        "output": "Found",
+        "limit": false,
+        "tokens": 58
+      }
+    ],
+    "seconds": 18.118719000005512,
+    "metrics": {
+      "total": {
+        "semantic": 23,
+        "format": 36,
+        "joint": 21,
+        "pairs": 6,
+        "joint_pairs": 6
+      },
+      "skills": {
+        "instruction": {
+          "semantic": 4,
+          "format": 8,
+          "joint": 4,
+          "pairs": 1,
+          "joint_pairs": 1
+        },
+        "present": {
+          "semantic": 8,
+          "format": 8,
+          "joint": 8,
+          "pairs": 4,
+          "joint_pairs": 4
+        },
+        "relevance": {
+          "semantic": 4,
+          "format": 5,
+          "joint": 2,
+          "pairs": 0,
+          "joint_pairs": 0
+        },
+        "gap": {
+          "semantic": 5,
+          "format": 8,
+          "joint": 5,
+          "pairs": 1,
+          "joint_pairs": 1
+        },
+        "mapping": {
+          "semantic": 2,
+          "format": 7,
+          "joint": 2,
+          "pairs": 0,
+          "joint_pairs": 0
+        },
+        "dated": {
+          "semantic": 5,
+          "format": 8,
+          "joint": 5,
+          "pairs": 2,
+          "joint_pairs": 2
+        }
+      }
+    }
+  }
+}
