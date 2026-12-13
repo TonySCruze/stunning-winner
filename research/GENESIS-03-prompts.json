@@ -1,0 +1,4808 @@
+{
+  "study": "GENESIS-03",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex manual review of the deterministic matched transformations. Training fixtures only.",
+  "families": {
+    "0-0": {
+      "user": "Words: coin, lamp. Return the first word. Answer with one word.",
+      "reference_response": "coin",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-1": {
+      "user": "Words: coin, lamp. Return the last word. Answer with one word.",
+      "reference_response": "lamp",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-2": {
+      "user": "Yesterday the coin was red. Today it is red. What color is it today? Answer with one word.",
+      "reference_response": "red",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-3": {
+      "user": "Yesterday the coin was red. Today it is blue. What color is it today? Answer with one word.",
+      "reference_response": "blue",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-4": {
+      "user": "Ada has the coin. Ben has the lamp. What does Ada have? Answer with one word.",
+      "reference_response": "coin",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-5": {
+      "user": "Ada has the coin. Ben has the lamp. What does Ben have? Answer with one word.",
+      "reference_response": "lamp",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-6": {
+      "user": "The coin is red. The lamp is blue. What color is the coin? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "red",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-7": {
+      "user": "The coin is small. The lamp is blue. What color is the coin? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-8": {
+      "user": "Rule: red means coin, blue means lamp. The signal is red. Which object? Answer with one word.",
+      "reference_response": "coin",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-9": {
+      "user": "Rule: red means coin, blue means lamp. The signal is blue. Which object? Answer with one word.",
+      "reference_response": "lamp",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-10": {
+      "user": "Words: ring, shoe. Return the first word. Answer with one word.",
+      "reference_response": "ring",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-11": {
+      "user": "Words: ring, shoe. Return the last word. Answer with one word.",
+      "reference_response": "shoe",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-12": {
+      "user": "Yesterday the ring was yellow. Today it is green. What color is it today? Answer with one word.",
+      "reference_response": "green",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-13": {
+      "user": "Yesterday the ring was yellow. Today it is yellow. What color is it today? Answer with one word.",
+      "reference_response": "yellow",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-14": {
+      "user": "Nina has the ring. Omar has the shoe. What does Nina have? Answer with one word.",
+      "reference_response": "ring",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-15": {
+      "user": "Nina has the ring. Omar has the shoe. What does Omar have? Answer with one word.",
+      "reference_response": "shoe",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-16": {
+      "user": "The shoe is small. The ring is green. What color is the shoe? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-17": {
+      "user": "The shoe is yellow. The ring is green. What color is the shoe? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "yellow",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-18": {
+      "user": "Rule: green means ring, yellow means shoe. The signal is green. Which object? Answer with one word.",
+      "reference_response": "ring",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-19": {
+      "user": "Rule: green means ring, yellow means shoe. The signal is yellow. Which object? Answer with one word.",
+      "reference_response": "shoe",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-20": {
+      "user": "Words: chair, desk. Return the first word. Answer with one word.",
+      "reference_response": "chair",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-21": {
+      "user": "Words: chair, desk. Return the last word. Answer with one word.",
+      "reference_response": "desk",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-22": {
+      "user": "Yesterday the chair was orange. Today it is orange. What color is it today? Answer with one word.",
+      "reference_response": "orange",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-23": {
+      "user": "Yesterday the chair was orange. Today it is purple. What color is it today? Answer with one word.",
+      "reference_response": "purple",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-24": {
+      "user": "Eva has the chair. Sam has the desk. What does Eva have? Answer with one word.",
+      "reference_response": "chair",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-25": {
+      "user": "Eva has the chair. Sam has the desk. What does Sam have? Answer with one word.",
+      "reference_response": "desk",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-26": {
+      "user": "The desk is purple. The chair is orange. What color is the chair? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "orange",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-27": {
+      "user": "The desk is purple. The chair is small. What color is the chair? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-28": {
+      "user": "Rule: orange means chair, purple means desk. The signal is orange. Which object? Answer with one word.",
+      "reference_response": "chair",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-29": {
+      "user": "Rule: orange means chair, purple means desk. The signal is purple. Which object? Answer with one word.",
+      "reference_response": "desk",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-30": {
+      "user": "Words: apple, pear. Return the first word. Answer with one word.",
+      "reference_response": "apple",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-31": {
+      "user": "Words: apple, pear. Return the last word. Answer with one word.",
+      "reference_response": "pear",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-32": {
+      "user": "Yesterday the apple was brown. Today it is gray. What color is it today? Answer with one word.",
+      "reference_response": "gray",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-33": {
+      "user": "Yesterday the apple was brown. Today it is brown. What color is it today? Answer with one word.",
+      "reference_response": "brown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-34": {
+      "user": "Lucy has the apple. Paul has the pear. What does Lucy have? Answer with one word.",
+      "reference_response": "apple",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-35": {
+      "user": "Lucy has the apple. Paul has the pear. What does Paul have? Answer with one word.",
+      "reference_response": "pear",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-36": {
+      "user": "The apple is gray. The pear is small. What color is the pear? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-37": {
+      "user": "The apple is gray. The pear is brown. What color is the pear? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "brown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-38": {
+      "user": "Rule: gray means apple, brown means pear. The signal is gray. Which object? Answer with one word.",
+      "reference_response": "apple",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-39": {
+      "user": "Rule: gray means apple, brown means pear. The signal is brown. Which object? Answer with one word.",
+      "reference_response": "pear",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-40": {
+      "user": "Words: ball, kite. Return the first word. Answer with one word.",
+      "reference_response": "ball",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-41": {
+      "user": "Words: ball, kite. Return the last word. Answer with one word.",
+      "reference_response": "kite",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-42": {
+      "user": "Yesterday the ball was silver. Today it is silver. What color is it today? Answer with one word.",
+      "reference_response": "silver",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-43": {
+      "user": "Yesterday the ball was silver. Today it is violet. What color is it today? Answer with one word.",
+      "reference_response": "violet",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-44": {
+      "user": "Nora has the ball. Theo has the kite. What does Nora have? Answer with one word.",
+      "reference_response": "ball",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-45": {
+      "user": "Nora has the ball. Theo has the kite. What does Theo have? Answer with one word.",
+      "reference_response": "kite",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-46": {
+      "user": "The ball is silver. The kite is violet. What color is the ball? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "silver",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-47": {
+      "user": "The ball is small. The kite is violet. What color is the ball? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-48": {
+      "user": "Rule: silver means ball, violet means kite. The signal is silver. Which object? Answer with one word.",
+      "reference_response": "ball",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-49": {
+      "user": "Rule: silver means ball, violet means kite. The signal is violet. Which object? Answer with one word.",
+      "reference_response": "kite",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-50": {
+      "user": "Words: shell, leaf. Return the first word. Answer with one word.",
+      "reference_response": "shell",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-51": {
+      "user": "Words: shell, leaf. Return the last word. Answer with one word.",
+      "reference_response": "leaf",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-52": {
+      "user": "Yesterday the shell was teal. Today it is cyan. What color is it today? Answer with one word.",
+      "reference_response": "cyan",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-53": {
+      "user": "Yesterday the shell was teal. Today it is teal. What color is it today? Answer with one word.",
+      "reference_response": "teal",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-54": {
+      "user": "Jade has the shell. Finn has the leaf. What does Jade have? Answer with one word.",
+      "reference_response": "shell",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-55": {
+      "user": "Jade has the shell. Finn has the leaf. What does Finn have? Answer with one word.",
+      "reference_response": "leaf",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-56": {
+      "user": "The leaf is small. The shell is cyan. What color is the leaf? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-57": {
+      "user": "The leaf is teal. The shell is cyan. What color is the leaf? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "teal",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-58": {
+      "user": "Rule: cyan means shell, teal means leaf. The signal is cyan. Which object? Answer with one word.",
+      "reference_response": "shell",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-59": {
+      "user": "Rule: cyan means shell, teal means leaf. The signal is teal. Which object? Answer with one word.",
+      "reference_response": "leaf",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-60": {
+      "user": "Words: fork, spoon. Return the first word. Answer with one word.",
+      "reference_response": "fork",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-61": {
+      "user": "Words: fork, spoon. Return the last word. Answer with one word.",
+      "reference_response": "spoon",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-62": {
+      "user": "Yesterday the fork was blue. Today it is blue. What color is it today? Answer with one word.",
+      "reference_response": "blue",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-63": {
+      "user": "Yesterday the fork was blue. Today it is red. What color is it today? Answer with one word.",
+      "reference_response": "red",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-64": {
+      "user": "Rose has the fork. Drew has the spoon. What does Rose have? Answer with one word.",
+      "reference_response": "fork",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-65": {
+      "user": "Rose has the fork. Drew has the spoon. What does Drew have? Answer with one word.",
+      "reference_response": "spoon",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-66": {
+      "user": "The spoon is red. The fork is blue. What color is the fork? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "blue",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-67": {
+      "user": "The spoon is red. The fork is small. What color is the fork? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-68": {
+      "user": "Rule: blue means fork, red means spoon. The signal is blue. Which object? Answer with one word.",
+      "reference_response": "fork",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-69": {
+      "user": "Rule: blue means fork, red means spoon. The signal is red. Which object? Answer with one word.",
+      "reference_response": "spoon",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-70": {
+      "user": "Words: drum, flute. Return the first word. Answer with one word.",
+      "reference_response": "drum",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-71": {
+      "user": "Words: drum, flute. Return the last word. Answer with one word.",
+      "reference_response": "flute",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-72": {
+      "user": "Yesterday the drum was green. Today it is yellow. What color is it today? Answer with one word.",
+      "reference_response": "yellow",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-73": {
+      "user": "Yesterday the drum was green. Today it is green. What color is it today? Answer with one word.",
+      "reference_response": "green",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-74": {
+      "user": "June has the drum. Jack has the flute. What does June have? Answer with one word.",
+      "reference_response": "drum",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-75": {
+      "user": "June has the drum. Jack has the flute. What does Jack have? Answer with one word.",
+      "reference_response": "flute",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-76": {
+      "user": "The drum is yellow. The flute is small. What color is the flute? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-77": {
+      "user": "The drum is yellow. The flute is green. What color is the flute? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "green",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-78": {
+      "user": "Rule: yellow means drum, green means flute. The signal is yellow. Which object? Answer with one word.",
+      "reference_response": "drum",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-79": {
+      "user": "Rule: yellow means drum, green means flute. The signal is green. Which object? Answer with one word.",
+      "reference_response": "flute",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-80": {
+      "user": "Words: sock, scarf. Return the first word. Answer with one word.",
+      "reference_response": "sock",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-81": {
+      "user": "Words: sock, scarf. Return the last word. Answer with one word.",
+      "reference_response": "scarf",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-82": {
+      "user": "Yesterday the sock was purple. Today it is purple. What color is it today? Answer with one word.",
+      "reference_response": "purple",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-83": {
+      "user": "Yesterday the sock was purple. Today it is orange. What color is it today? Answer with one word.",
+      "reference_response": "orange",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-84": {
+      "user": "Emma has the sock. Noah has the scarf. What does Emma have? Answer with one word.",
+      "reference_response": "sock",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-85": {
+      "user": "Emma has the sock. Noah has the scarf. What does Noah have? Answer with one word.",
+      "reference_response": "scarf",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-86": {
+      "user": "The sock is purple. The scarf is orange. What color is the sock? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "purple",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-87": {
+      "user": "The sock is small. The scarf is orange. What color is the sock? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-88": {
+      "user": "Rule: purple means sock, orange means scarf. The signal is purple. Which object? Answer with one word.",
+      "reference_response": "sock",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-89": {
+      "user": "Rule: purple means sock, orange means scarf. The signal is orange. Which object? Answer with one word.",
+      "reference_response": "scarf",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-90": {
+      "user": "Words: plate, bowl. Return the first word. Answer with one word.",
+      "reference_response": "plate",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-91": {
+      "user": "Words: plate, bowl. Return the last word. Answer with one word.",
+      "reference_response": "bowl",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-92": {
+      "user": "Yesterday the plate was gray. Today it is brown. What color is it today? Answer with one word.",
+      "reference_response": "brown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-93": {
+      "user": "Yesterday the plate was gray. Today it is gray. What color is it today? Answer with one word.",
+      "reference_response": "gray",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-94": {
+      "user": "Ruby has the plate. Mike has the bowl. What does Ruby have? Answer with one word.",
+      "reference_response": "plate",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-95": {
+      "user": "Ruby has the plate. Mike has the bowl. What does Mike have? Answer with one word.",
+      "reference_response": "bowl",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-96": {
+      "user": "The bowl is small. The plate is brown. What color is the bowl? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-97": {
+      "user": "The bowl is gray. The plate is brown. What color is the bowl? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "gray",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-98": {
+      "user": "Rule: brown means plate, gray means bowl. The signal is brown. Which object? Answer with one word.",
+      "reference_response": "plate",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-99": {
+      "user": "Rule: brown means plate, gray means bowl. The signal is gray. Which object? Answer with one word.",
+      "reference_response": "bowl",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-100": {
+      "user": "Words: star, moon. Return the first word. Answer with one word.",
+      "reference_response": "star",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-101": {
+      "user": "Words: star, moon. Return the last word. Answer with one word.",
+      "reference_response": "moon",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-102": {
+      "user": "Yesterday the star was violet. Today it is violet. What color is it today? Answer with one word.",
+      "reference_response": "violet",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-103": {
+      "user": "Yesterday the star was violet. Today it is silver. What color is it today? Answer with one word.",
+      "reference_response": "silver",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-104": {
+      "user": "Anna has the star. Luke has the moon. What does Anna have? Answer with one word.",
+      "reference_response": "star",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-105": {
+      "user": "Anna has the star. Luke has the moon. What does Luke have? Answer with one word.",
+      "reference_response": "moon",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-106": {
+      "user": "The moon is silver. The star is violet. What color is the star? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "violet",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-107": {
+      "user": "The moon is silver. The star is small. What color is the star? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-108": {
+      "user": "Rule: violet means star, silver means moon. The signal is violet. Which object? Answer with one word.",
+      "reference_response": "star",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-109": {
+      "user": "Rule: violet means star, silver means moon. The signal is silver. Which object? Answer with one word.",
+      "reference_response": "moon",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-110": {
+      "user": "Words: train, boat. Return the first word. Answer with one word.",
+      "reference_response": "train",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-111": {
+      "user": "Words: train, boat. Return the last word. Answer with one word.",
+      "reference_response": "boat",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-112": {
+      "user": "Yesterday the train was cyan. Today it is teal. What color is it today? Answer with one word.",
+      "reference_response": "teal",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-113": {
+      "user": "Yesterday the train was cyan. Today it is cyan. What color is it today? Answer with one word.",
+      "reference_response": "cyan",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-114": {
+      "user": "Kate has the train. Mark has the boat. What does Kate have? Answer with one word.",
+      "reference_response": "train",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-115": {
+      "user": "Kate has the train. Mark has the boat. What does Mark have? Answer with one word.",
+      "reference_response": "boat",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-116": {
+      "user": "The train is teal. The boat is small. What color is the boat? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-117": {
+      "user": "The train is teal. The boat is cyan. What color is the boat? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "cyan",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-118": {
+      "user": "Rule: teal means train, cyan means boat. The signal is teal. Which object? Answer with one word.",
+      "reference_response": "train",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-119": {
+      "user": "Rule: teal means train, cyan means boat. The signal is cyan. Which object? Answer with one word.",
+      "reference_response": "boat",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-120": {
+      "user": "Words: brush, comb. Return the first word. Answer with one word.",
+      "reference_response": "brush",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-121": {
+      "user": "Words: brush, comb. Return the last word. Answer with one word.",
+      "reference_response": "comb",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-122": {
+      "user": "Yesterday the brush was red. Today it is red. What color is it today? Answer with one word.",
+      "reference_response": "red",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-123": {
+      "user": "Yesterday the brush was red. Today it is blue. What color is it today? Answer with one word.",
+      "reference_response": "blue",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-124": {
+      "user": "Beth has the brush. Evan has the comb. What does Beth have? Answer with one word.",
+      "reference_response": "brush",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-125": {
+      "user": "Beth has the brush. Evan has the comb. What does Evan have? Answer with one word.",
+      "reference_response": "comb",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-126": {
+      "user": "The brush is red. The comb is blue. What color is the brush? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "red",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-127": {
+      "user": "The brush is small. The comb is blue. What color is the brush? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-128": {
+      "user": "Rule: red means brush, blue means comb. The signal is red. Which object? Answer with one word.",
+      "reference_response": "brush",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-129": {
+      "user": "Rule: red means brush, blue means comb. The signal is blue. Which object? Answer with one word.",
+      "reference_response": "comb",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-130": {
+      "user": "Words: shirt, coat. Return the first word. Answer with one word.",
+      "reference_response": "shirt",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-131": {
+      "user": "Words: shirt, coat. Return the last word. Answer with one word.",
+      "reference_response": "coat",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-132": {
+      "user": "Yesterday the shirt was yellow. Today it is green. What color is it today? Answer with one word.",
+      "reference_response": "green",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-133": {
+      "user": "Yesterday the shirt was yellow. Today it is yellow. What color is it today? Answer with one word.",
+      "reference_response": "yellow",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-134": {
+      "user": "Jane has the shirt. Pete has the coat. What does Jane have? Answer with one word.",
+      "reference_response": "shirt",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-135": {
+      "user": "Jane has the shirt. Pete has the coat. What does Pete have? Answer with one word.",
+      "reference_response": "coat",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-136": {
+      "user": "The coat is small. The shirt is green. What color is the coat? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-137": {
+      "user": "The coat is yellow. The shirt is green. What color is the coat? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "yellow",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-138": {
+      "user": "Rule: green means shirt, yellow means coat. The signal is green. Which object? Answer with one word.",
+      "reference_response": "shirt",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-139": {
+      "user": "Rule: green means shirt, yellow means coat. The signal is yellow. Which object? Answer with one word.",
+      "reference_response": "coat",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-140": {
+      "user": "Words: duck, swan. Return the first word. Answer with one word.",
+      "reference_response": "duck",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-141": {
+      "user": "Words: duck, swan. Return the last word. Answer with one word.",
+      "reference_response": "swan",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-142": {
+      "user": "Yesterday the duck was orange. Today it is orange. What color is it today? Answer with one word.",
+      "reference_response": "orange",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-143": {
+      "user": "Yesterday the duck was orange. Today it is purple. What color is it today? Answer with one word.",
+      "reference_response": "purple",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-144": {
+      "user": "Alice has the duck. David has the swan. What does Alice have? Answer with one word.",
+      "reference_response": "duck",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-145": {
+      "user": "Alice has the duck. David has the swan. What does David have? Answer with one word.",
+      "reference_response": "swan",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-146": {
+      "user": "The swan is purple. The duck is orange. What color is the duck? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "orange",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-147": {
+      "user": "The swan is purple. The duck is small. What color is the duck? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-148": {
+      "user": "Rule: orange means duck, purple means swan. The signal is orange. Which object? Answer with one word.",
+      "reference_response": "duck",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-149": {
+      "user": "Rule: orange means duck, purple means swan. The signal is purple. Which object? Answer with one word.",
+      "reference_response": "swan",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-150": {
+      "user": "Words: bike, car. Return the first word. Answer with one word.",
+      "reference_response": "bike",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-151": {
+      "user": "Words: bike, car. Return the last word. Answer with one word.",
+      "reference_response": "car",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-152": {
+      "user": "Yesterday the bike was brown. Today it is gray. What color is it today? Answer with one word.",
+      "reference_response": "gray",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-153": {
+      "user": "Yesterday the bike was brown. Today it is brown. What color is it today? Answer with one word.",
+      "reference_response": "brown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-154": {
+      "user": "Sarah has the bike. Henry has the car. What does Sarah have? Answer with one word.",
+      "reference_response": "bike",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-155": {
+      "user": "Sarah has the bike. Henry has the car. What does Henry have? Answer with one word.",
+      "reference_response": "car",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-156": {
+      "user": "The bike is gray. The car is small. What color is the car? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-157": {
+      "user": "The bike is gray. The car is brown. What color is the car? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "brown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-158": {
+      "user": "Rule: gray means bike, brown means car. The signal is gray. Which object? Answer with one word.",
+      "reference_response": "bike",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-159": {
+      "user": "Rule: gray means bike, brown means car. The signal is brown. Which object? Answer with one word.",
+      "reference_response": "car",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-0": {
+      "user": "Words: coin, lamp. Return the first word. Answer with one word.",
+      "reference_response": "coin",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-1": {
+      "user": "Words: coin, lamp. Return the last word. Answer with one word.",
+      "reference_response": "lamp",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-2": {
+      "user": "Yesterday the coin was red. Today it is red. What color is it today? Answer with one word.",
+      "reference_response": "red",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-3": {
+      "user": "Yesterday the coin was red. Today it is blue. What color is it today? Answer with one word.",
+      "reference_response": "blue",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-4": {
+      "user": "Ada has the coin. Ben has the lamp. What does Ada have? Answer with one word.",
+      "reference_response": "coin",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-5": {
+      "user": "Ada has the coin. Ben has the lamp. What does Ben have? Answer with one word.",
+      "reference_response": "lamp",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-6": {
+      "user": "The coin is red. The lamp is blue. What color is the coin? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "red",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-7": {
+      "user": "The coin is small. The lamp is blue. What color is the coin? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-8": {
+      "user": "Rule: red means coin, blue means lamp. The signal is red. Which object? Answer with one word.",
+      "reference_response": "coin",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-9": {
+      "user": "Rule: red means coin, blue means lamp. The signal is blue. Which object? Answer with one word.",
+      "reference_response": "lamp",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-10": {
+      "user": "Terms: ring, shoe. Give the first word. Answer with one word.",
+      "reference_response": "ring",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-11": {
+      "user": "Terms: ring, shoe. Give the last word. Answer with one word.",
+      "reference_response": "shoe",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-12": {
+      "user": "Earlier the ring was yellow. Now it is green. What color is it now? Answer with one word.",
+      "reference_response": "green",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-13": {
+      "user": "Earlier the ring was yellow. Now it is yellow. What color is it now? Answer with one word.",
+      "reference_response": "yellow",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-14": {
+      "user": "Nina holds the ring. Omar holds the shoe. What does Nina hold? Answer with one word.",
+      "reference_response": "ring",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-15": {
+      "user": "Nina holds the ring. Omar holds the shoe. What does Omar hold? Answer with one word.",
+      "reference_response": "shoe",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-16": {
+      "user": "The shoe is small. The ring is green. Give the color of the shoe? Say unknown if missing. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-17": {
+      "user": "The shoe is yellow. The ring is green. Give the color of the shoe? Say unknown if missing. Answer with one word.",
+      "reference_response": "yellow",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-18": {
+      "user": "Rule: green stands for ring, yellow stands for shoe. The signal is green. Name the corresponding object. Answer with one word.",
+      "reference_response": "ring",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-19": {
+      "user": "Rule: green stands for ring, yellow stands for shoe. The signal is yellow. Name the corresponding object. Answer with one word.",
+      "reference_response": "shoe",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-20": {
+      "user": "Items: chair, desk. Select the first word. Answer with one word.",
+      "reference_response": "chair",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-21": {
+      "user": "Items: chair, desk. Select the last word. Answer with one word.",
+      "reference_response": "desk",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-22": {
+      "user": "Earlier the chair was orange. Currently it is orange. What color is it now? Answer with one word.",
+      "reference_response": "orange",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-23": {
+      "user": "Earlier the chair was orange. Currently it is purple. What color is it now? Answer with one word.",
+      "reference_response": "purple",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-24": {
+      "user": "Eva carries the chair. Sam carries the desk. What does Eva carry? Answer with one word.",
+      "reference_response": "chair",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-25": {
+      "user": "Eva carries the chair. Sam carries the desk. What does Sam carry? Answer with one word.",
+      "reference_response": "desk",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-26": {
+      "user": "The desk is purple. The chair is orange. Give the color of the chair? Use unknown if not given. Answer with one word.",
+      "reference_response": "orange",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-27": {
+      "user": "The desk is purple. The chair is small. Give the color of the chair? Use unknown if not given. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-28": {
+      "user": "Rule: orange represents chair, purple represents desk. The signal is orange. Name the corresponding object. Answer with one word.",
+      "reference_response": "chair",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-29": {
+      "user": "Rule: orange represents chair, purple represents desk. The signal is purple. Name the corresponding object. Answer with one word.",
+      "reference_response": "desk",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-30": {
+      "user": "Pair: apple, pear. Write the first word. Answer with one word.",
+      "reference_response": "apple",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-31": {
+      "user": "Pair: apple, pear. Write the last word. Answer with one word.",
+      "reference_response": "pear",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-32": {
+      "user": "Earlier the apple was brown. At present it is gray. What color is it now? Answer with one word.",
+      "reference_response": "gray",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-33": {
+      "user": "Earlier the apple was brown. At present it is brown. What color is it now? Answer with one word.",
+      "reference_response": "brown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-34": {
+      "user": "Lucy keeps the apple. Paul keeps the pear. What does Lucy keep? Answer with one word.",
+      "reference_response": "apple",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-35": {
+      "user": "Lucy keeps the apple. Paul keeps the pear. What does Paul keep? Answer with one word.",
+      "reference_response": "pear",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-36": {
+      "user": "The apple is gray. The pear is small. Give the color of the pear? If the color is missing, reply unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-37": {
+      "user": "The apple is gray. The pear is brown. Give the color of the pear? If the color is missing, reply unknown. Answer with one word.",
+      "reference_response": "brown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-38": {
+      "user": "Rule: gray points to apple, brown points to pear. The signal is gray. Name the corresponding object. Answer with one word.",
+      "reference_response": "apple",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-39": {
+      "user": "Rule: gray points to apple, brown points to pear. The signal is brown. Name the corresponding object. Answer with one word.",
+      "reference_response": "pear",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-40": {
+      "user": "Words: ball, kite. Return the first word. Answer with one word.",
+      "reference_response": "ball",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-41": {
+      "user": "Words: ball, kite. Return the last word. Answer with one word.",
+      "reference_response": "kite",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-42": {
+      "user": "Yesterday the ball was silver. Today it is silver. What color is it today? Answer with one word.",
+      "reference_response": "silver",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-43": {
+      "user": "Yesterday the ball was silver. Today it is violet. What color is it today? Answer with one word.",
+      "reference_response": "violet",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-44": {
+      "user": "Nora has the ball. Theo has the kite. What does Nora have? Answer with one word.",
+      "reference_response": "ball",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-45": {
+      "user": "Nora has the ball. Theo has the kite. What does Theo have? Answer with one word.",
+      "reference_response": "kite",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-46": {
+      "user": "The ball is silver. The kite is violet. What color is the ball? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "silver",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-47": {
+      "user": "The ball is small. The kite is violet. What color is the ball? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-48": {
+      "user": "Rule: silver means ball, violet means kite. The signal is silver. Which object? Answer with one word.",
+      "reference_response": "ball",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-49": {
+      "user": "Rule: silver means ball, violet means kite. The signal is violet. Which object? Answer with one word.",
+      "reference_response": "kite",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-50": {
+      "user": "Terms: shell, leaf. Give the first word. Answer with one word.",
+      "reference_response": "shell",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-51": {
+      "user": "Terms: shell, leaf. Give the last word. Answer with one word.",
+      "reference_response": "leaf",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-52": {
+      "user": "Earlier the shell was teal. Now it is cyan. What color is it now? Answer with one word.",
+      "reference_response": "cyan",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-53": {
+      "user": "Earlier the shell was teal. Now it is teal. What color is it now? Answer with one word.",
+      "reference_response": "teal",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-54": {
+      "user": "Jade holds the shell. Finn holds the leaf. What does Jade hold? Answer with one word.",
+      "reference_response": "shell",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-55": {
+      "user": "Jade holds the shell. Finn holds the leaf. What does Finn hold? Answer with one word.",
+      "reference_response": "leaf",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-56": {
+      "user": "The leaf is small. The shell is cyan. Give the color of the leaf? Say unknown if missing. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-57": {
+      "user": "The leaf is teal. The shell is cyan. Give the color of the leaf? Say unknown if missing. Answer with one word.",
+      "reference_response": "teal",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-58": {
+      "user": "Rule: cyan stands for shell, teal stands for leaf. The signal is cyan. Name the corresponding object. Answer with one word.",
+      "reference_response": "shell",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-59": {
+      "user": "Rule: cyan stands for shell, teal stands for leaf. The signal is teal. Name the corresponding object. Answer with one word.",
+      "reference_response": "leaf",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-60": {
+      "user": "Items: fork, spoon. Select the first word. Answer with one word.",
+      "reference_response": "fork",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-61": {
+      "user": "Items: fork, spoon. Select the last word. Answer with one word.",
+      "reference_response": "spoon",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-62": {
+      "user": "Earlier the fork was blue. Currently it is blue. What color is it now? Answer with one word.",
+      "reference_response": "blue",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-63": {
+      "user": "Earlier the fork was blue. Currently it is red. What color is it now? Answer with one word.",
+      "reference_response": "red",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-64": {
+      "user": "Rose carries the fork. Drew carries the spoon. What does Rose carry? Answer with one word.",
+      "reference_response": "fork",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-65": {
+      "user": "Rose carries the fork. Drew carries the spoon. What does Drew carry? Answer with one word.",
+      "reference_response": "spoon",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-66": {
+      "user": "The spoon is red. The fork is blue. Give the color of the fork? Use unknown if not given. Answer with one word.",
+      "reference_response": "blue",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-67": {
+      "user": "The spoon is red. The fork is small. Give the color of the fork? Use unknown if not given. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-68": {
+      "user": "Rule: blue represents fork, red represents spoon. The signal is blue. Name the corresponding object. Answer with one word.",
+      "reference_response": "fork",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-69": {
+      "user": "Rule: blue represents fork, red represents spoon. The signal is red. Name the corresponding object. Answer with one word.",
+      "reference_response": "spoon",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-70": {
+      "user": "Pair: drum, flute. Write the first word. Answer with one word.",
+      "reference_response": "drum",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-71": {
+      "user": "Pair: drum, flute. Write the last word. Answer with one word.",
+      "reference_response": "flute",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-72": {
+      "user": "Earlier the drum was green. At present it is yellow. What color is it now? Answer with one word.",
+      "reference_response": "yellow",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-73": {
+      "user": "Earlier the drum was green. At present it is green. What color is it now? Answer with one word.",
+      "reference_response": "green",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-74": {
+      "user": "June keeps the drum. Jack keeps the flute. What does June keep? Answer with one word.",
+      "reference_response": "drum",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-75": {
+      "user": "June keeps the drum. Jack keeps the flute. What does Jack keep? Answer with one word.",
+      "reference_response": "flute",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-76": {
+      "user": "The drum is yellow. The flute is small. Give the color of the flute? If the color is missing, reply unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-77": {
+      "user": "The drum is yellow. The flute is green. Give the color of the flute? If the color is missing, reply unknown. Answer with one word.",
+      "reference_response": "green",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-78": {
+      "user": "Rule: yellow points to drum, green points to flute. The signal is yellow. Name the corresponding object. Answer with one word.",
+      "reference_response": "drum",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-79": {
+      "user": "Rule: yellow points to drum, green points to flute. The signal is green. Name the corresponding object. Answer with one word.",
+      "reference_response": "flute",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-80": {
+      "user": "Words: sock, scarf. Return the first word. Answer with one word.",
+      "reference_response": "sock",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-81": {
+      "user": "Words: sock, scarf. Return the last word. Answer with one word.",
+      "reference_response": "scarf",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-82": {
+      "user": "Yesterday the sock was purple. Today it is purple. What color is it today? Answer with one word.",
+      "reference_response": "purple",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-83": {
+      "user": "Yesterday the sock was purple. Today it is orange. What color is it today? Answer with one word.",
+      "reference_response": "orange",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-84": {
+      "user": "Emma has the sock. Noah has the scarf. What does Emma have? Answer with one word.",
+      "reference_response": "sock",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-85": {
+      "user": "Emma has the sock. Noah has the scarf. What does Noah have? Answer with one word.",
+      "reference_response": "scarf",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-86": {
+      "user": "The sock is purple. The scarf is orange. What color is the sock? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "purple",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-87": {
+      "user": "The sock is small. The scarf is orange. What color is the sock? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-88": {
+      "user": "Rule: purple means sock, orange means scarf. The signal is purple. Which object? Answer with one word.",
+      "reference_response": "sock",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-89": {
+      "user": "Rule: purple means sock, orange means scarf. The signal is orange. Which object? Answer with one word.",
+      "reference_response": "scarf",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-90": {
+      "user": "Terms: plate, bowl. Give the first word. Answer with one word.",
+      "reference_response": "plate",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-91": {
+      "user": "Terms: plate, bowl. Give the last word. Answer with one word.",
+      "reference_response": "bowl",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-92": {
+      "user": "Earlier the plate was gray. Now it is brown. What color is it now? Answer with one word.",
+      "reference_response": "brown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-93": {
+      "user": "Earlier the plate was gray. Now it is gray. What color is it now? Answer with one word.",
+      "reference_response": "gray",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-94": {
+      "user": "Ruby holds the plate. Mike holds the bowl. What does Ruby hold? Answer with one word.",
+      "reference_response": "plate",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-95": {
+      "user": "Ruby holds the plate. Mike holds the bowl. What does Mike hold? Answer with one word.",
+      "reference_response": "bowl",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-96": {
+      "user": "The bowl is small. The plate is brown. Give the color of the bowl? Say unknown if missing. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-97": {
+      "user": "The bowl is gray. The plate is brown. Give the color of the bowl? Say unknown if missing. Answer with one word.",
+      "reference_response": "gray",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-98": {
+      "user": "Rule: brown stands for plate, gray stands for bowl. The signal is brown. Name the corresponding object. Answer with one word.",
+      "reference_response": "plate",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-99": {
+      "user": "Rule: brown stands for plate, gray stands for bowl. The signal is gray. Name the corresponding object. Answer with one word.",
+      "reference_response": "bowl",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-100": {
+      "user": "Items: star, moon. Select the first word. Answer with one word.",
+      "reference_response": "star",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-101": {
+      "user": "Items: star, moon. Select the last word. Answer with one word.",
+      "reference_response": "moon",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-102": {
+      "user": "Earlier the star was violet. Currently it is violet. What color is it now? Answer with one word.",
+      "reference_response": "violet",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-103": {
+      "user": "Earlier the star was violet. Currently it is silver. What color is it now? Answer with one word.",
+      "reference_response": "silver",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-104": {
+      "user": "Anna carries the star. Luke carries the moon. What does Anna carry? Answer with one word.",
+      "reference_response": "star",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-105": {
+      "user": "Anna carries the star. Luke carries the moon. What does Luke carry? Answer with one word.",
+      "reference_response": "moon",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-106": {
+      "user": "The moon is silver. The star is violet. Give the color of the star? Use unknown if not given. Answer with one word.",
+      "reference_response": "violet",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-107": {
+      "user": "The moon is silver. The star is small. Give the color of the star? Use unknown if not given. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-108": {
+      "user": "Rule: violet represents star, silver represents moon. The signal is violet. Name the corresponding object. Answer with one word.",
+      "reference_response": "star",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-109": {
+      "user": "Rule: violet represents star, silver represents moon. The signal is silver. Name the corresponding object. Answer with one word.",
+      "reference_response": "moon",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-110": {
+      "user": "Pair: train, boat. Write the first word. Answer with one word.",
+      "reference_response": "train",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-111": {
+      "user": "Pair: train, boat. Write the last word. Answer with one word.",
+      "reference_response": "boat",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-112": {
+      "user": "Earlier the train was cyan. At present it is teal. What color is it now? Answer with one word.",
+      "reference_response": "teal",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-113": {
+      "user": "Earlier the train was cyan. At present it is cyan. What color is it now? Answer with one word.",
+      "reference_response": "cyan",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-114": {
+      "user": "Kate keeps the train. Mark keeps the boat. What does Kate keep? Answer with one word.",
+      "reference_response": "train",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-115": {
+      "user": "Kate keeps the train. Mark keeps the boat. What does Mark keep? Answer with one word.",
+      "reference_response": "boat",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-116": {
+      "user": "The train is teal. The boat is small. Give the color of the boat? If the color is missing, reply unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-117": {
+      "user": "The train is teal. The boat is cyan. Give the color of the boat? If the color is missing, reply unknown. Answer with one word.",
+      "reference_response": "cyan",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-118": {
+      "user": "Rule: teal points to train, cyan points to boat. The signal is teal. Name the corresponding object. Answer with one word.",
+      "reference_response": "train",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-119": {
+      "user": "Rule: teal points to train, cyan points to boat. The signal is cyan. Name the corresponding object. Answer with one word.",
+      "reference_response": "boat",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-120": {
+      "user": "Words: brush, comb. Return the first word. Answer with one word.",
+      "reference_response": "brush",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-121": {
+      "user": "Words: brush, comb. Return the last word. Answer with one word.",
+      "reference_response": "comb",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-122": {
+      "user": "Yesterday the brush was red. Today it is red. What color is it today? Answer with one word.",
+      "reference_response": "red",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-123": {
+      "user": "Yesterday the brush was red. Today it is blue. What color is it today? Answer with one word.",
+      "reference_response": "blue",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-124": {
+      "user": "Beth has the brush. Evan has the comb. What does Beth have? Answer with one word.",
+      "reference_response": "brush",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-125": {
+      "user": "Beth has the brush. Evan has the comb. What does Evan have? Answer with one word.",
+      "reference_response": "comb",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-126": {
+      "user": "The brush is red. The comb is blue. What color is the brush? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "red",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-127": {
+      "user": "The brush is small. The comb is blue. What color is the brush? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-128": {
+      "user": "Rule: red means brush, blue means comb. The signal is red. Which object? Answer with one word.",
+      "reference_response": "brush",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-129": {
+      "user": "Rule: red means brush, blue means comb. The signal is blue. Which object? Answer with one word.",
+      "reference_response": "comb",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-130": {
+      "user": "Terms: shirt, coat. Give the first word. Answer with one word.",
+      "reference_response": "shirt",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-131": {
+      "user": "Terms: shirt, coat. Give the last word. Answer with one word.",
+      "reference_response": "coat",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-132": {
+      "user": "Earlier the shirt was yellow. Now it is green. What color is it now? Answer with one word.",
+      "reference_response": "green",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-133": {
+      "user": "Earlier the shirt was yellow. Now it is yellow. What color is it now? Answer with one word.",
+      "reference_response": "yellow",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-134": {
+      "user": "Jane holds the shirt. Pete holds the coat. What does Jane hold? Answer with one word.",
+      "reference_response": "shirt",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-135": {
+      "user": "Jane holds the shirt. Pete holds the coat. What does Pete hold? Answer with one word.",
+      "reference_response": "coat",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-136": {
+      "user": "The coat is small. The shirt is green. Give the color of the coat? Say unknown if missing. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-137": {
+      "user": "The coat is yellow. The shirt is green. Give the color of the coat? Say unknown if missing. Answer with one word.",
+      "reference_response": "yellow",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-138": {
+      "user": "Rule: green stands for shirt, yellow stands for coat. The signal is green. Name the corresponding object. Answer with one word.",
+      "reference_response": "shirt",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-139": {
+      "user": "Rule: green stands for shirt, yellow stands for coat. The signal is yellow. Name the corresponding object. Answer with one word.",
+      "reference_response": "coat",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-140": {
+      "user": "Items: duck, swan. Select the first word. Answer with one word.",
+      "reference_response": "duck",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-141": {
+      "user": "Items: duck, swan. Select the last word. Answer with one word.",
+      "reference_response": "swan",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-142": {
+      "user": "Earlier the duck was orange. Currently it is orange. What color is it now? Answer with one word.",
+      "reference_response": "orange",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-143": {
+      "user": "Earlier the duck was orange. Currently it is purple. What color is it now? Answer with one word.",
+      "reference_response": "purple",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-144": {
+      "user": "Alice carries the duck. David carries the swan. What does Alice carry? Answer with one word.",
+      "reference_response": "duck",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-145": {
+      "user": "Alice carries the duck. David carries the swan. What does David carry? Answer with one word.",
+      "reference_response": "swan",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-146": {
+      "user": "The swan is purple. The duck is orange. Give the color of the duck? Use unknown if not given. Answer with one word.",
+      "reference_response": "orange",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-147": {
+      "user": "The swan is purple. The duck is small. Give the color of the duck? Use unknown if not given. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-148": {
+      "user": "Rule: orange represents duck, purple represents swan. The signal is orange. Name the corresponding object. Answer with one word.",
+      "reference_response": "duck",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-149": {
+      "user": "Rule: orange represents duck, purple represents swan. The signal is purple. Name the corresponding object. Answer with one word.",
+      "reference_response": "swan",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-150": {
+      "user": "Pair: bike, car. Write the first word. Answer with one word.",
+      "reference_response": "bike",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-151": {
+      "user": "Pair: bike, car. Write the last word. Answer with one word.",
+      "reference_response": "car",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-152": {
+      "user": "Earlier the bike was brown. At present it is gray. What color is it now? Answer with one word.",
+      "reference_response": "gray",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-153": {
+      "user": "Earlier the bike was brown. At present it is brown. What color is it now? Answer with one word.",
+      "reference_response": "brown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-154": {
+      "user": "Sarah keeps the bike. Henry keeps the car. What does Sarah keep? Answer with one word.",
+      "reference_response": "bike",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-155": {
+      "user": "Sarah keeps the bike. Henry keeps the car. What does Henry keep? Answer with one word.",
+      "reference_response": "car",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-156": {
+      "user": "The bike is gray. The car is small. Give the color of the car? If the color is missing, reply unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-157": {
+      "user": "The bike is gray. The car is brown. Give the color of the car? If the color is missing, reply unknown. Answer with one word.",
+      "reference_response": "brown",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-158": {
+      "user": "Rule: gray points to bike, brown points to car. The signal is gray. Name the corresponding object. Answer with one word.",
+      "reference_response": "bike",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1-159": {
+      "user": "Rule: gray points to bike, brown points to car. The signal is brown. Name the corresponding object. Answer with one word.",
+      "reference_response": "car",
+      "approved": true,
+      "assessment": "Same keyed task. Change the language without changing facts, order or answers.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}
