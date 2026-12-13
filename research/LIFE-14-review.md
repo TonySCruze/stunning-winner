@@ -1,0 +1,3 @@
+# LIFE-14 development review
+
+172 tests passed. Both lived all four days and completed 3/8. Both used the correct team records on day 53. Both skipped the second search on day 54, repeated incorrect light settings, shipped west without searching on day 55, and shipped paper while attempting plant jobs on day 56. Alder's final blue tag example matched basil but there was no preceding tag search and no correct setting. Neither can meet the five discovery requirement. Unrestricted opening probes repeated Python-like text. Lock all stages without changes. Complete the planned before and after comparison to measure what changed, retaining failures and prior checkpoints. Do not attribute effects specifically to any single update component.

@@ -1,0 +1,54 @@
+{
+  "willow": {
+    "hashes": [
+      "68f46f58ea72adb9799ea4671d24814d6cb5bc3e4fa623aed6290d76af2d4a1a",
+      "a6a52f135281e6dc49f17835056780f2db13fcce843d1141e5e3015e5c7a6504",
+      "0a228e601007eff60a0d49177694ac846015cf6b30fbee57daf40aea4dccf59a",
+      "147eabba240dccd1e1b10b9a696ec8e2f78b85a2de228e4b000d12fe7cce735b",
+      "389a8a5d41c187447100bed8dcff361342c553397428a37c77c65c29f10d3926"
+    ],
+    "journals": [
+      "acf36e82f4f1d8538dcbbd0951f46cccc1bec8e96b22259a351186d306f3ae04",
+      "4561468e232c2155232b4ccbdc57f09bae812d3be53e38630d48ef0d31c608ec",
+      "b151a08c543ac68315c44553aef0253fee718e679eee56fdeefa248719c29902",
+      "753a96c1adfed20a8b65acd3b153868b65778846ad90ffbeb7515a575ab8a2a5",
+      "af4cc09bcb614a2fb415163a583d9b6762facab633a989c10288fc83587acbf6"
+    ],
+    "filled": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false
+    ]
+  },
+  "alder": {
+    "hashes": [
+      "9e67d99e115cdd921c735e5847c84ebba49f2eb6592632dfe3346664bec45547",
+      "54ee821474c7b0be6036fdf013804bfba39ec708873a13fbc6f63ef3ed2febd4",
+      "155aed1072afffb5c5a38a93727ac7055fea53ea32801af41e5deb91b7805ece",
+      "8e27808a121c18fbee708a0f32ac8fe4c38d683ce760bcdb09fcbca5b78d76da",
+      "cdd80acccbb95b79416d9263d885e5875c3219b4e052a0e7eff69da1bbe9b120"
+    ],
+    "journals": [
+      "acf36e82f4f1d8538dcbbd0951f46cccc1bec8e96b22259a351186d306f3ae04",
+      "e2accc80eb58027a1e8a4f01296e80f6245dc6869e5a7d43b5b8e3c39025ff98",
+      "087ab7af5e47ea45148a0ed838cc165168411dda549c6d8144df5c0688f367c6",
+      "ba166c1b1a015ec10c171f5c2ff212dbb1cead27624807c892c772fc1ddc38be",
+      "66abb170a35a2aff8fcd74d61e72c0c3391e286ca5e030e8cc919060b83ad6ea"
+    ],
+    "filled": [
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ]
+  }
+}
