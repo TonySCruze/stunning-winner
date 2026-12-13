@@ -160,4 +160,4 @@ STUDIES["PA-03"] = Study("PA-03","pa03",Path("runs/PA-03"),prompt3_summary,True)
 from pa04.score import summary as pipeline4_summary
 STUDIES["PA-04"] = Study("PA-04","pa04",Path("runs/PA-04"),pipeline4_summary,True)
 from pa05.score import summary as plain5_summary
-STUDIES["PA-05"] = Study("PA-05","pa05",Path("runs/PA-05"),plain5_summary)
+STUDIES["PA-05"] = Study("PA-05","pa05",Path("runs/PA-05"),plain5_summary,True)
