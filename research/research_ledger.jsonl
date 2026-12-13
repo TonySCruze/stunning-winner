@@ -67,3 +67,4 @@
 {"id":"GENESIS-05","status":"archived","passed":false,"report":"GENESIS-05-report.md","evidence":"GENESIS-05.json","decision":"Retain isolated branch. More completions, no independent retrieval."}
 {"id":"GENESIS-06","status":"archived","passed":true,"report":"GENESIS-06-report.md","evidence":"GENESIS-06.json","decision":"Conditional lookup improved, one failed recovery. Preserve branch."}
 {"id":"GENESIS-07","status":"archived","passed":false,"report":"GENESIS-07-report.md","evidence":"GENESIS-07.json","decision":"Increased lookup, weaker completion. Preserve GENESIS-06 reference."}
+{"id":"GENESIS-08","status":"archived","passed":false,"report":"GENESIS-08-report.md","evidence":"GENESIS-08.json","decision":"Retain GENESIS-06 sorting reference. Acknowledgement improved but retrieval overuse persisted."}
