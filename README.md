@@ -165,3 +165,4 @@ See [LIFE-02 recovery results](research/LIFE-02-report.md) and the [side-by-side
 [LIFE-12 foundational training](research/LIFE-12-report.md) · [Decision journal](research/LIFE-12-journal.md)
 [LIFE-13 independent library retrieval](research/LIFE-13-report.md) · [Decision journal](research/LIFE-13-journal.md)
 [LIFE-14 campus learning](research/LIFE-14-report.md) · [Daily and overnight journal](research/LIFE-14-journal.md)
+[LIFE-15 rehearsal and greenhouse transfer](research/LIFE-15-report.md) · [Action and credit journal](research/LIFE-15-journal.md)
