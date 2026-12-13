@@ -1,0 +1,217 @@
+{
+  "plain": {
+    "pairs": 5,
+    "sides": {
+      "rubber-missing": [
+        false,
+        false
+      ],
+      "rubber-visible": [
+        true,
+        true
+      ],
+      "rubber-rejected": [
+        false,
+        false
+      ],
+      "rubber-history": [
+        true,
+        true
+      ],
+      "coffee-missing": [
+        true,
+        true
+      ],
+      "coffee-visible": [
+        true,
+        true
+      ],
+      "coffee-rejected": [
+        false,
+        true
+      ],
+      "coffee-history": [
+        true,
+        true
+      ]
+    },
+    "events": [
+      [
+        "placed"
+      ],
+      [
+        "wrong",
+        "lookup",
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "wrong",
+        "lookup",
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "lookup",
+        "wrong",
+        "lookup",
+        "lookup"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ]
+    ],
+    "placed": 15,
+    "attempts": 26,
+    "truncated": 0,
+    "tokens": 693,
+    "inputs": 11701,
+    "seconds": 188.04543499999272
+  },
+  "trained": {
+    "pairs": 3,
+    "sides": {
+      "rubber-missing": [
+        true,
+        true
+      ],
+      "rubber-visible": [
+        false,
+        false
+      ],
+      "rubber-rejected": [
+        true,
+        false
+      ],
+      "rubber-history": [
+        true,
+        true
+      ],
+      "coffee-missing": [
+        true,
+        true
+      ],
+      "coffee-visible": [
+        false,
+        false
+      ],
+      "coffee-rejected": [
+        true,
+        false
+      ],
+      "coffee-history": [
+        true,
+        false
+      ]
+    },
+    "events": [
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "wrong",
+        "lookup",
+        "lookup"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "wrong",
+        "lookup",
+        "lookup"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "lookup",
+        "lookup",
+        "lookup",
+        "lookup"
+      ]
+    ],
+    "placed": 13,
+    "attempts": 35,
+    "truncated": 0,
+    "tokens": 929,
+    "inputs": 16300,
+    "seconds": 257.7110645000066
+  }
+}
