@@ -158,4 +158,4 @@ STUDIES["LIFE-19"] = Study("LIFE-19","life19",Path("runs/LIFE-19"),reconsider_su
 from pa03.score import summary as prompt3_summary
 STUDIES["PA-03"] = Study("PA-03","pa03",Path("runs/PA-03"),prompt3_summary,True)
 from pa04.score import summary as pipeline4_summary
-STUDIES["PA-04"] = Study("PA-04","pa04",Path("runs/PA-04"),pipeline4_summary)
+STUDIES["PA-04"] = Study("PA-04","pa04",Path("runs/PA-04"),pipeline4_summary,True)
