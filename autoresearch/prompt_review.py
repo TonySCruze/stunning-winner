@@ -28,4 +28,7 @@ def gate(study,read,committed):
     validate(data)
     if data.get("study")!=study.name:
         raise ValueError("Prompt review belongs to another study")
+    if study.name.startswith('LIFE-'):
+        from .campus_review import check_manifest
+        check_manifest(data)
     return revision

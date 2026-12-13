@@ -32,3 +32,19 @@ class Audit(unittest.TestCase):
             require_ready(Template(),msgs['brief'],task,'x',True)
         with self.assertRaisesRegex(ValueError,'capacity'):
             require_ready(Template(),msgs['brief'],task,'x '*1025)
+
+    def test_future_campus_gate(self):
+        from autoresearch.campus_review import check_manifest
+        case,msgs=next(cases('willow',True))
+        row=dict(system=msgs['brief'][0]['content'],user=msgs['brief'][1]['content'],
+                 task=request(case['order']),simulation=False,reference_response=intended(case['order'],0))
+        review=dict(families=dict(example=row))
+        with self.assertRaisesRegex(ValueError,'one task fact'):
+            check_manifest(review,Template())
+        review['contrast_review']='Dev pair reviewed'
+        check_manifest(review,Template())
+        row['user']=msgs['original'][1]['content']
+        with self.assertRaisesRegex(ValueError,'structural review'):
+            check_manifest(review,Template())
+        row['structure_rationale']='Preserve baseline for a controlled diagnostic.'
+        check_manifest(review,Template())

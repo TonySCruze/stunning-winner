@@ -57,3 +57,4 @@ Read [LIFE-16](research/LIFE-16-report.md). Continue from runs/LIFE-16 per-indiv
 Read [LIFE-17](research/LIFE-17-report.md) for the isolated penalty replay. No promotion. Continue from LIFE-16 day 64.
 Read [LIFE-18](research/LIFE-18-report.md). Continue day 69 March 10 from runs/LIFE-18 per-individual active.json including levels. Keep the day 64 references and the failed recovery verdict.
 Read [LIFE-19](research/LIFE-19-report.md). Continue from runs/LIFE-19 day 72 with per-skill levels and stock. Day 73 is March 14, 2031. Preserve the failed verdict.
+Read [PA-03](research/PA-03-report.md) and [campus prompt quality](research/prompt-quality.md) before training or testing. Bind and inspect rendered development examples from both pipelines. PA-03 was read-only and no candidate was promoted. Continue from LIFE-19 day 72.

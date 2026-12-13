@@ -1,5 +1,5 @@
 """Prospective campus prompt checks shared by rollout and training builders."""
-from collections import Counter
+
 
 
 def inspect_prompt(tok,msg,task,raw,simulation=False):
@@ -34,3 +34,29 @@ def require_ready(tok,msg,task,raw,simulation=False):
     if result['issues']:
         raise ValueError(', '.join(result['issues']))
     return result
+
+def check_manifest(review,tok=None):
+    """Use development fixtures only. Never request protected messages in reviews."""
+    families=review.get('families',{})
+    campus={k:v for k,v in families.items()
+            if 'search_knowledge' in v.get('system','') and 'set_light' in v['system']}
+    if not campus:
+        return
+    if tok is None:
+        from lineage.smollm import AutoTokenizer
+        tok=AutoTokenizer.from_pretrained('models/SmolLM2-135M-Instruct',local_files_only=True)
+    from life14.library import language
+    calls=list(language())
+    longest=max(calls,key=lambda x:len(tok.encode(x,add_special_tokens=False)))
+    for name,row in campus.items():
+        task=row.get('task','').strip()
+        if not task or not isinstance(row.get('simulation'),bool):
+            raise ValueError(f'{name} needs an exact task and simulation flag')
+        if row['reference_response'] not in calls:
+            raise ValueError(f'{name} reference outside the campus grammar')
+        msg=[dict(role=role,content=row[role]) for role in ('system','user')]
+        stat=inspect_prompt(tok,msg,task,longest,row['simulation'])
+        if stat['issues'] and not row.get('structure_rationale','').strip():
+            raise ValueError(f"{name} needs structural review of {stat['issues']}")
+    if not review.get('contrast_review','').strip():
+        raise ValueError('Document frozen development behavior when one task fact changes')
