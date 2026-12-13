@@ -1,0 +1,190 @@
+{
+  "parent": "53acf805a6c73698c57336c64459d554964a4db346595c9413fa497321866967",
+  "candidate": "cc214545b6ee63c6681ed6e140344a78eff47310cac695a0abf83ca1347d4f1a",
+  "seed": 3707,
+  "review": "309237e3a2e6f84ee37a45ce5dc0ac8afdeeca13d98639ab8c7de1a2e914a2c2",
+  "fit": {
+    "history": [
+      {
+        "losses": [
+          0.045932836830616,
+          0.10677637159824371,
+          0.09458993375301361,
+          0.012693305499851704,
+          0.004358538892120123,
+          0.0518006905913353,
+          0.02461886592209339,
+          0.02419237047433853,
+          0.014007188379764557,
+          0.018760811537504196,
+          0.008440992794930935,
+          0.039866406470537186
+        ],
+        "sha": "e1ef652bedabbcf580d497fbc81a9a76f7904c2b43e74772c0ac13ada82a4160"
+      },
+      {
+        "losses": [
+          0.02217388153076172,
+          0.01735932193696499,
+          0.012706363573670387,
+          0.07222750782966614,
+          0.013951653614640236,
+          0.012278959155082703,
+          0.007942333817481995,
+          0.009054790250957012,
+          0.06629128009080887,
+          0.006911252159625292,
+          0.037511374801397324,
+          0.007158569060266018
+        ],
+        "sha": "0b389a75404419f61a9c3e119eb6e4e6ade57e1cb8b61472325fcb5e14a6ac45"
+      },
+      {
+        "losses": [
+          0.0014416927006095648,
+          0.013169386424124241,
+          0.022065982222557068,
+          0.04467441886663437,
+          0.001365050906315446,
+          0.010958774015307426,
+          0.009420901536941528,
+          0.008357536979019642,
+          0.02842341922223568,
+          0.003247789340093732,
+          0.003247210755944252,
+          0.049324605613946915
+        ],
+        "sha": "0fa8ddac338d5608c18ae9891a2e896468582513724de3f21b8ce241303e5ed9"
+      }
+    ],
+    "seconds": 264.02496700000484,
+    "trainable": 11010048,
+    "tokens": 1268
+  },
+  "lessons": "f543696df17d1ff62a1d88f2be60c6c409a8ded011ce13837ad649177cff6f11",
+  "development": "0730152a66674020113896637365bafd2f7d9ed0deec02ad3e7fedc901822703",
+  "results": {
+    "plain": {
+      "pairs": 3,
+      "sides": {
+        "paint-missing": [
+          true,
+          true
+        ],
+        "paint-visible": [
+          true,
+          true
+        ],
+        "paint-rejected": [
+          false,
+          false
+        ],
+        "paint-history": [
+          true,
+          true
+        ]
+      },
+      "events": [
+        [
+          "lookup",
+          "placed"
+        ],
+        [
+          "lookup",
+          "placed"
+        ],
+        [
+          "placed"
+        ],
+        [
+          "placed"
+        ],
+        [
+          "placed"
+        ],
+        [
+          "wrong",
+          "lookup",
+          "placed"
+        ],
+        [
+          "placed"
+        ],
+        [
+          "placed"
+        ]
+      ],
+      "placed": 8,
+      "attempts": 12,
+      "truncated": 0,
+      "tokens": 312,
+      "inputs": 5297,
+      "seconds": 92.69010989999515
+    },
+    "trained": {
+      "pairs": 2,
+      "sides": {
+        "paint-missing": [
+          true,
+          true
+        ],
+        "paint-visible": [
+          false,
+          false
+        ],
+        "paint-rejected": [
+          true,
+          true
+        ],
+        "paint-history": [
+          false,
+          false
+        ]
+      },
+      "events": [
+        [
+          "lookup",
+          "placed"
+        ],
+        [
+          "lookup",
+          "placed"
+        ],
+        [
+          "lookup",
+          "placed"
+        ],
+        [
+          "lookup",
+          "placed"
+        ],
+        [
+          "lookup",
+          "placed"
+        ],
+        [
+          "lookup",
+          "placed"
+        ],
+        [
+          "lookup",
+          "lookup",
+          "lookup",
+          "lookup"
+        ],
+        [
+          "lookup",
+          "lookup",
+          "lookup",
+          "lookup"
+        ]
+      ],
+      "placed": 6,
+      "attempts": 20,
+      "truncated": 0,
+      "tokens": 520,
+      "inputs": 9782,
+      "seconds": 149.0647309000051
+    }
+  }
+}
