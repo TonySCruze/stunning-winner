@@ -58,3 +58,5 @@
 {"id":"LIFE-18","status":"archived","passed":false,"report":"LIFE-18-report.md","evidence":"LIFE-18.json","decision":"Five waking completions each. No waking recovery. Alder briefly earned reduced depot help. Continue from day 68."}
 {"id":"LIFE-19","status":"archived","passed":false,"report":"LIFE-19-report.md","evidence":"LIFE-19.json","decision":"Team lookup gains. Exploration recovered two of four supplied failures each. Persistent repeated mistakes. Continue day 73."}
 {"id":"PA-03","status":"archived","passed":true,"report":"PA-03-report.md","evidence":"PA-03.json","decision":"Combined prompt removed repeats but introduced unrelated lookups. No promotion. Preserve LIFE-19 day 72."}
+{"id":"PA-04","status":"archived","passed":false,"report":"PA-04-report.md","evidence":"PA-04.json","decision":"Training held. Candidate failed application."}
+{"id":"PA-05","status":"archived","passed":false,"report":"PA-05-report.md","evidence":"PA-05.json","decision":"First lookups improved. Neither passed an opposite-outcome pair. No promotion."}

@@ -68,3 +68,21 @@ class Checks(unittest.TestCase):
         self.assertIn('east',recall(m,self.o))
         self.assertNotIn('east',recall(m,dict(self.o,day=46)))
         self.assertNotIn('east',recall(m,dict(self.o,day=48)))
+
+    def test_reject_tampered_credit_and_provenance(self):
+        j=Job('willow',self.o,self.cards,sandbox(),source='foundation')
+        j.step(self.t,lambda _:dict(text=wrong(self.o)))
+        j.rows[0]['credit']='progress'
+        with self.assertRaisesRegex(ValueError,'replay'):
+            list(prepare_rows(self.t,j))
+        j.source='waking'
+        with self.assertRaisesRegex(ValueError,'provenance'):
+            list(prepare_rows(self.t,j))
+
+    def test_replay_never_consumes_waking_stock(self):
+        cards,o=list(curriculum())[-1]
+        j=Job('alder',o,cards,sandbox(),source='waking')
+        j.step(self.t,lambda _:dict(text=wrong(o)))
+        stock=j.state['stock'].copy()
+        self.assertEqual(list(prepare_rows(self.t,j))[0]['weight'],-1)
+        self.assertEqual(stock,j.state['stock'])

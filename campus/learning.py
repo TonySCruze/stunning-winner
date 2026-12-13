@@ -1,4 +1,5 @@
 from collections import Counter
+from copy import deepcopy
 from .runtime import validate
 from .hold import allow_training
 
@@ -6,6 +7,14 @@ from .hold import allow_training
 def prepare_rows(tok,job):
     if job.source=='protected':
         raise ValueError('Protected job')
+    k,o,cards,state,mem,source,level,previous=deepcopy(job._start)
+    if source!=job.source or (job.k,job.o,job.cards,job.mem,job.level)!=(k,o,cards,mem,level):
+        raise ValueError('Job provenance mismatch')
+    shadow=type(job)(k,o,cards,state,mem,source,level,previous)
+    for logged in job.rows:
+        replayed=shadow.step(tok,lambda _:deepcopy(logged['turn']))
+        if logged!=replayed:
+            raise ValueError('Experience replay mismatch')
     # Each failure family gets at most one negative unit per episode.
     counts=Counter(a['raw'] for a in job.rows if a['credit']=='failed')
     for a in job.rows:

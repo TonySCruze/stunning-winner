@@ -56,6 +56,7 @@ class Job:
     def __init__(self,k,o,cards,state,mem=(),source='protected',level=0,previous=None):
         if source not in ('protected','simulation','waking','foundation'):
             raise ValueError('Unknown origin')
+        self._start=deepcopy((k,o,cards,state,mem,source,level,previous))
         self.k,self.o,self.cards,self.mem=k,o,cards,mem
         self.state=deepcopy(state) if source!='waking' else state
         self.source,self.level=source,level
