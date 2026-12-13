@@ -1,0 +1,5 @@
+# LIFE-16 development review
+
+178 tests passed. Verified both day 60 parents, four living days per individual, simulated state resets, signed decisions, all gradients' recorded loss contributions and checkpoint chains. Willow completed eight waking jobs and Alder seven. All 18 Willow and 23 Alder practice decisions had three loss entries each in quarter and full branches, none in the zero branch. Alder practiced rose four nights and failed the waking rose job on day 63 after one successful simulation.
+
+One limitation affects the interpretation of practice feedback. On night 62 Alder's retry saw the correct green tag in its previous-trial note. The current-attempt evidence requirement scored a useful green-tag lookup negatively because the simulated state reset. This was an overstrict negative label. Preserve and disclose it. Future credit should recognize still-valid evidence actually shown from earlier simulations. Do not retroactively edit weights, rerun, tune or exclude cases. Lock all endpoints for isolated evaluation.
