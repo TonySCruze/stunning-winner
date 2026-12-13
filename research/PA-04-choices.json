@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "willow": {
+      "day72": "90feb77729b39edb9c900449138b3cb853f4dd37edd0b54770bbbfc091f14ce1",
+      "day68": "948818191eb2c55390e79ee412a4ff618b9d028e693f9b4482977c76b5a37da0",
+      "active": "ef332c6b07eca283d3c77733c0d2103ad804f3ef77b7e180e2987c10514a41ee"
+    },
+    "alder": {
+      "day72": "09293c6e1d3c6552d5fb856d0c44901b4947f52776167660bc30781c3169bbc9",
+      "day68": "15768c3cd1dc38d8d22a2eeef5854ab26298a3cc68eca9ed073bab08f75ef828",
+      "active": "f9f7a612b20abfaeaff0254667e09b5bb1192966a901b4ab39ef37f3323bbe65"
+    }
+  },
+  "checks": "99e7d6dfcef3002d11cbd1c2f643780ea8f0f31b7eee2f10e9fcf6f51bdc51de"
+}
