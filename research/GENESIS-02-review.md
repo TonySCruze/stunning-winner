@@ -1,0 +1,1 @@
+Select epoch two by the preregistered rule. Development semantic pairs reached five of ten from four after epoch one. There were 14 correct meanings, 18 correct formats and 13 joint successes out of 20. Neither epoch solved a complete mapping pair. In one development pair the model returned silver for both objects. Freeze the branch for evaluation, without replacing the founder.

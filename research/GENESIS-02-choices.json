@@ -1,0 +1,28 @@
+{
+  "dev": [
+    {
+      "semantic": 13,
+      "format": 18,
+      "joint": 12,
+      "pairs": 4,
+      "joint_pairs": 4
+    },
+    {
+      "semantic": 14,
+      "format": 18,
+      "joint": 13,
+      "pairs": 5,
+      "joint_pairs": 5
+    }
+  ],
+  "file": "epoch2.pt",
+  "sha": "da06e279e7fcd89c0d8380d2357db38454ff312d1cbe644b22e8dc07c0f59d60",
+  "layer": "7b7c49f07d3496dfc6af0df9375a456dca1be61bcb219a6e43d4d9bd7dc3cfe5",
+  "base": "22d5a228c18ed0361e0efe7fbb61871b0bf71b5d7b3d16a314dbaa4794d55d3f",
+  "frozen": "c0bd97484154dc8af61bba46610aedd00f9e37f66f1cb9d7956db1857f1abec4",
+  "receipts": [
+    "a96f3003c5e0c3586096775fb3519c5676d938cd2f2a8c2039a8ab3588d00e23",
+    "8b39be2c369d689824ef96465076706f9ccef81db37514073a78bc6c55e2f455"
+  ],
+  "parent": "8603cbd7805825ec820941f49964a12a16570c5c8aa792f0f9df47235d1f988e"
+}
