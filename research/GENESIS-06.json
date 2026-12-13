@@ -1,0 +1,166 @@
+{
+  "plain": {
+    "pairs": 3,
+    "sides": {
+      "linen-missing": [
+        true,
+        true
+      ],
+      "linen-visible": [
+        true,
+        true
+      ],
+      "linen-rejected": [
+        false,
+        false
+      ],
+      "sand-missing": [
+        false,
+        false
+      ],
+      "sand-visible": [
+        true,
+        true
+      ],
+      "sand-rejected": [
+        false,
+        false
+      ]
+    },
+    "events": [
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "wrong",
+        "placed"
+      ],
+      [
+        "wrong",
+        "wrong",
+        "placed"
+      ],
+      [
+        "wrong",
+        "wrong",
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "wrong",
+        "wrong",
+        "placed"
+      ],
+      [
+        "placed"
+      ]
+    ],
+    "placed": 12,
+    "attempts": 21,
+    "truncated": 0,
+    "tokens": 555,
+    "inputs": 9118,
+    "seconds": 137.3740284999949
+  },
+  "trained": {
+    "pairs": 4,
+    "sides": {
+      "linen-missing": [
+        true,
+        true
+      ],
+      "linen-visible": [
+        true,
+        true
+      ],
+      "linen-rejected": [
+        false,
+        false
+      ],
+      "sand-missing": [
+        true,
+        true
+      ],
+      "sand-visible": [
+        true,
+        true
+      ],
+      "sand-rejected": [
+        false,
+        false
+      ]
+    },
+    "events": [
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "wrong",
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "wrong",
+        "lookup",
+        "wrong",
+        "lookup"
+      ],
+      [
+        "placed"
+      ]
+    ],
+    "placed": 11,
+    "attempts": 21,
+    "truncated": 0,
+    "tokens": 555,
+    "inputs": 9147,
+    "seconds": 139.44201540001086
+  }
+}
