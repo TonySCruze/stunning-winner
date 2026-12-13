@@ -63,7 +63,7 @@ def review():
 
 
 def validate():
-    families=read(Path('research/LIFE-18-prompts.json'))['families']
+    families=read(Path('research/LIFE-19-prompts.json'))['families']
     for key,a in review():
         f=families[key]
         assert [x['content'] for x in a['messages']]==[f['system'],f['user']]
@@ -76,3 +76,4 @@ if __name__=='__main__':
     for k in SEEDS:
         parent(k)
         save(root/f'{k}.json',origin(k))
+
