@@ -5,7 +5,7 @@ from genesis04.prepare import MODEL
 from genesis04.study import final
 
 
-def run(root,split,*,case_source=cases,lesson_source=None,parent=None,seed=SEED):
+def run(root,split,*,case_source=cases,lesson_source=None,parent=None,seed=SEED,start_chat=initial,batch=6):
     sys.path.insert(0,str(Path('runs/qwen-deps').resolve()))
     import torch
     torch.set_num_threads(3)
@@ -31,9 +31,9 @@ def run(root,split,*,case_source=cases,lesson_source=None,parent=None,seed=SEED)
                 root/f'epoch{EPOCHS}.pt',weights_only=True,map_location='cpu'))
         start = perf_counter()
         logs = [[] for c in tasks]
-        chats = [initial(c,arm) for c in tasks]
-        for offset in range(0,len(tasks),6):
-            active = list(range(offset,offset+6))
+        chats = [start_chat(c,arm) for c in tasks]
+        for offset in range(0,len(tasks),batch):
+            active = list(range(offset,min(len(tasks),offset+batch)))
             for turn in range(LIMIT):
                 if not active:
                     break

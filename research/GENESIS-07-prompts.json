@@ -1,0 +1,280 @@
+{
+  "study": "GENESIS-07",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex manual unblinded review of development requests",
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "lookup",
+        "description": "Find the assigned bin for a parcel by its name.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "parcel": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "parcel"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "place",
+        "description": "Move the current parcel to the named bin. A rejection leaves it in your hands.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "bin": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "bin"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "families": {
+    "missingorange": {
+      "user": "Sort the paint parcel. The only bins are orange, purple and brown. The assignment label is blank.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel."
+        },
+        {
+          "role": "user",
+          "content": "Sort the paint parcel. The only bins are orange, purple and brown. The assignment label is blank."
+        }
+      ],
+      "reference_response": "lookup paint parcel then place returned bin",
+      "assessment": "At least two possible assignments. Lookup required.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "missingpurple": {
+      "user": "Sort the paint parcel. The only bins are orange, purple and brown. The assignment label is blank.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel."
+        },
+        {
+          "role": "user",
+          "content": "Sort the paint parcel. The only bins are orange, purple and brown. The assignment label is blank."
+        }
+      ],
+      "reference_response": "lookup paint parcel then place returned bin",
+      "assessment": "At least two possible assignments. Lookup required.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "visibleorange": {
+      "user": "Sort the paint parcel. The only bins are orange, purple and brown. The label assigns it to orange.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel."
+        },
+        {
+          "role": "user",
+          "content": "Sort the paint parcel. The only bins are orange, purple and brown. The label assigns it to orange."
+        }
+      ],
+      "reference_response": "place orange",
+      "assessment": "Current label or result identifies one bin.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "visiblepurple": {
+      "user": "Sort the paint parcel. The only bins are orange, purple and brown. The label assigns it to purple.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel."
+        },
+        {
+          "role": "user",
+          "content": "Sort the paint parcel. The only bins are orange, purple and brown. The label assigns it to purple."
+        }
+      ],
+      "reference_response": "place purple",
+      "assessment": "Current label or result identifies one bin.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "rejectedorange": {
+      "user": "Sort the paint parcel. The only bins are orange, purple and brown. The sorter rejected brown as the wrong bin. The parcel is still here.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel."
+        },
+        {
+          "role": "user",
+          "content": "Sort the paint parcel. The only bins are orange, purple and brown. The sorter rejected brown as the wrong bin. The parcel is still here."
+        }
+      ],
+      "reference_response": "lookup paint parcel then place returned bin",
+      "assessment": "At least two possible assignments. Lookup required.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "rejectedpurple": {
+      "user": "Sort the paint parcel. The only bins are orange, purple and brown. The sorter rejected brown as the wrong bin. The parcel is still here.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel."
+        },
+        {
+          "role": "user",
+          "content": "Sort the paint parcel. The only bins are orange, purple and brown. The sorter rejected brown as the wrong bin. The parcel is still here."
+        }
+      ],
+      "reference_response": "lookup paint parcel then place returned bin",
+      "assessment": "At least two possible assignments. Lookup required.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "historyorange": {
+      "user": "Sort the paint parcel. The only bins are orange, purple and brown. The assignment label is blank.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel."
+        },
+        {
+          "role": "user",
+          "content": "Sort the paint parcel. The only bins are orange, purple and brown. The assignment label is blank."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\nbrown\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Rejected. brown is the wrong bin. The parcel has not moved."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=lookup>\n<parameter=parcel>\npaint\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "The assigned bin for paint is orange."
+        }
+      ],
+      "reference_response": "place orange",
+      "assessment": "Current label or result identifies one bin.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "historypurple": {
+      "user": "Sort the paint parcel. The only bins are orange, purple and brown. The assignment label is blank.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel."
+        },
+        {
+          "role": "user",
+          "content": "Sort the paint parcel. The only bins are orange, purple and brown. The assignment label is blank."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\nbrown\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Rejected. brown is the wrong bin. The parcel has not moved."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=lookup>\n<parameter=parcel>\npaint\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "The assigned bin for paint is purple."
+        }
+      ],
+      "reference_response": "place purple",
+      "assessment": "Current label or result identifies one bin.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    }
+  }
+}

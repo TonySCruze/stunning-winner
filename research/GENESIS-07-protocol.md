@@ -1,0 +1,7 @@
+# GENESIS-07 | Use new evidence after a rejection
+
+Continue from verified GENESIS-06 epoch three. Predict more efficient pairs than the parent, both supplied-history pairs, at least one independent rejection pair and at least three of four blank and visible control pairs. Fail if any condition is missed. Also report completion, repeated rejected actions and spontaneous recovery. No promotion.
+
+Two protected parcels, one development parcel, each with four paired conditions changing the correct bin. Visible labels require direct placement. Blank labels and described rejections require lookup then placement. In supplied history the harness executes a wrong placement then a correct lookup before generation. Only the tool result changes within that pair. Require immediate correct placement. These are assisted continuations, never autonomous searches. Score four new turns per task, including invalid calls, 64 generated tokens per turn. Greedy Qwen native tools. Same templates and new names. Single seed 3707. Keep protected data out of teaching.
+
+Six new training parcels, each with two direct placements, one blank, one described failure and one executed rejection followed by lookup and correct placement. Alternate descriptions. Mask failed actions. Continue the final MLP for three epochs of twelve updates with the GENESIS-06 optimizer, lookup weight two, batch four. Always assess epoch three. CPU float32 three threads, generation batches of eight, 30 minutes and 1 GB additional storage.
