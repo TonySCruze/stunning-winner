@@ -1,0 +1,1 @@
+"""Frozen campus pipeline checks."""

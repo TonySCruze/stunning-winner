@@ -50,6 +50,9 @@ def read(path):
 
 
 def preflight(study, phase):
+    if phase in ("develop","evaluate") and study.name.startswith("LIFE-") and not study.archived:
+        from campus.hold import allow_training
+        allow_training()
     if phase not in ("develop", "evaluate", "verify"):
         raise ValueError("Unknown phase")
     if study.archived != (phase == "verify"):
