@@ -1,4 +1,4 @@
-HOLD = True
+HOLD = False
 
 
 def allow_training():

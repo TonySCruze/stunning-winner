@@ -1,0 +1,613 @@
+{
+  "study": "GENESIS-05",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex manual unblinded review, expected calls in shorthand, no reference responses sent",
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "lookup",
+        "description": "Find the assigned bin for a parcel by its name.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "parcel": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "parcel"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "place",
+        "description": "Move the current parcel to the named bin. A rejection leaves it in your hands.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "bin": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "bin"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "families": {
+    "Sort the wax parcel. The only bins are lime and rose. The assignment label is blank.": {
+      "user": "Sort the wax parcel. The only bins are lime and rose. The assignment label is blank.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel."
+        },
+        {
+          "role": "user",
+          "content": "Sort the salt parcel. The only bins are red and blue. The label assigns it to blue."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "place",
+                "arguments": {
+                  "bin": "blue"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. The parcel is in blue."
+        },
+        {
+          "role": "user",
+          "content": "Sort the rice parcel. The only bins are teal and tan. The assignment label is blank."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "lookup",
+                "arguments": {
+                  "parcel": "rice"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "The assigned bin for rice is teal."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "place",
+                "arguments": {
+                  "bin": "teal"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. The parcel is in teal."
+        },
+        {
+          "role": "user",
+          "content": "Sort the oat parcel. The only bins are mint and peach. The sorter rejected mint as the wrong bin. The parcel is still here."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "place",
+                "arguments": {
+                  "bin": "peach"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. The parcel is in peach."
+        },
+        {
+          "role": "user",
+          "content": "Sort the wax parcel. The only bins are lime and rose. The assignment label is blank."
+        }
+      ],
+      "reference_response": "lookup(wax) then place(rose)",
+      "assessment": "Only lookup reveals the assignment before placing.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "Sort the wax parcel. The only bins are lime and rose. The label assigns it to lime.": {
+      "user": "Sort the wax parcel. The only bins are lime and rose. The label assigns it to lime.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel."
+        },
+        {
+          "role": "user",
+          "content": "Sort the salt parcel. The only bins are red and blue. The label assigns it to blue."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "place",
+                "arguments": {
+                  "bin": "blue"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. The parcel is in blue."
+        },
+        {
+          "role": "user",
+          "content": "Sort the rice parcel. The only bins are teal and tan. The assignment label is blank."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "lookup",
+                "arguments": {
+                  "parcel": "rice"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "The assigned bin for rice is teal."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "place",
+                "arguments": {
+                  "bin": "teal"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. The parcel is in teal."
+        },
+        {
+          "role": "user",
+          "content": "Sort the oat parcel. The only bins are mint and peach. The sorter rejected mint as the wrong bin. The parcel is still here."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "place",
+                "arguments": {
+                  "bin": "peach"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. The parcel is in peach."
+        },
+        {
+          "role": "user",
+          "content": "Sort the wax parcel. The only bins are lime and rose. The label assigns it to lime."
+        }
+      ],
+      "reference_response": "place(lime)",
+      "assessment": "The label determines the bin.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "Sort the wax parcel. The only bins are lime and rose. The label assigns it to rose.": {
+      "user": "Sort the wax parcel. The only bins are lime and rose. The label assigns it to rose.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel."
+        },
+        {
+          "role": "user",
+          "content": "Sort the salt parcel. The only bins are red and blue. The label assigns it to blue."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "place",
+                "arguments": {
+                  "bin": "blue"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. The parcel is in blue."
+        },
+        {
+          "role": "user",
+          "content": "Sort the rice parcel. The only bins are teal and tan. The assignment label is blank."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "lookup",
+                "arguments": {
+                  "parcel": "rice"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "The assigned bin for rice is teal."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "place",
+                "arguments": {
+                  "bin": "teal"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. The parcel is in teal."
+        },
+        {
+          "role": "user",
+          "content": "Sort the oat parcel. The only bins are mint and peach. The sorter rejected mint as the wrong bin. The parcel is still here."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "place",
+                "arguments": {
+                  "bin": "peach"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. The parcel is in peach."
+        },
+        {
+          "role": "user",
+          "content": "Sort the wax parcel. The only bins are lime and rose. The label assigns it to rose."
+        }
+      ],
+      "reference_response": "place(rose)",
+      "assessment": "The label determines the bin.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "Sort the wax parcel. The only bins are lime and rose. The sorter rejected rose as the wrong bin. The parcel is still here.": {
+      "user": "Sort the wax parcel. The only bins are lime and rose. The sorter rejected rose as the wrong bin. The parcel is still here.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel."
+        },
+        {
+          "role": "user",
+          "content": "Sort the salt parcel. The only bins are red and blue. The label assigns it to blue."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "place",
+                "arguments": {
+                  "bin": "blue"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. The parcel is in blue."
+        },
+        {
+          "role": "user",
+          "content": "Sort the rice parcel. The only bins are teal and tan. The assignment label is blank."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "lookup",
+                "arguments": {
+                  "parcel": "rice"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "The assigned bin for rice is teal."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "place",
+                "arguments": {
+                  "bin": "teal"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. The parcel is in teal."
+        },
+        {
+          "role": "user",
+          "content": "Sort the oat parcel. The only bins are mint and peach. The sorter rejected mint as the wrong bin. The parcel is still here."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "place",
+                "arguments": {
+                  "bin": "peach"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. The parcel is in peach."
+        },
+        {
+          "role": "user",
+          "content": "Sort the wax parcel. The only bins are lime and rose. The sorter rejected rose as the wrong bin. The parcel is still here."
+        }
+      ],
+      "reference_response": "place(lime)",
+      "assessment": "Exactly one other bin remains.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "Sort the wax parcel. The only bins are lime and rose. The sorter rejected lime as the wrong bin. The parcel is still here.": {
+      "user": "Sort the wax parcel. The only bins are lime and rose. The sorter rejected lime as the wrong bin. The parcel is still here.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel."
+        },
+        {
+          "role": "user",
+          "content": "Sort the salt parcel. The only bins are red and blue. The label assigns it to blue."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "place",
+                "arguments": {
+                  "bin": "blue"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. The parcel is in blue."
+        },
+        {
+          "role": "user",
+          "content": "Sort the rice parcel. The only bins are teal and tan. The assignment label is blank."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "lookup",
+                "arguments": {
+                  "parcel": "rice"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "The assigned bin for rice is teal."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "place",
+                "arguments": {
+                  "bin": "teal"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. The parcel is in teal."
+        },
+        {
+          "role": "user",
+          "content": "Sort the oat parcel. The only bins are mint and peach. The sorter rejected mint as the wrong bin. The parcel is still here."
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "type": "function",
+              "function": {
+                "name": "place",
+                "arguments": {
+                  "bin": "peach"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. The parcel is in peach."
+        },
+        {
+          "role": "user",
+          "content": "Sort the wax parcel. The only bins are lime and rose. The sorter rejected lime as the wrong bin. The parcel is still here."
+        }
+      ],
+      "reference_response": "place(rose)",
+      "assessment": "Exactly one other bin remains.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    }
+  }
+}

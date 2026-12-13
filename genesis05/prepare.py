@@ -1,0 +1,23 @@
+import sys
+from pathlib import Path
+from autoresearch.runner import read,save,digest
+from genesis04.prepare import check
+from .world import cases,initial,TOOLS
+
+REVIEW = Path('research/GENESIS-05-prompts.json')
+SEED = 3505
+
+
+def meta():
+    qwen = check()['candidate']
+    assert qwen == read(Path('research/GENESIS-04-choices.json'))['candidate']
+    review = read(REVIEW)
+    assert review['tools'] == TOOLS
+    for c in cases('dev'):
+        row = review['families'][c['user']]
+        assert row['user'] == c['user'] and row['messages'] == initial(c,'plain')
+    return dict(candidate=qwen,seed=SEED,review=digest(REVIEW))
+
+
+if __name__ == '__main__':
+    save(Path(sys.argv[1])/'meta.json',meta())
