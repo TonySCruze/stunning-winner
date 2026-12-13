@@ -1,0 +1,7 @@
+# LIFE-17 | Does the penalty explain the mistake?
+
+Offline copies of Alder only. Freeze LIFE-16 day 61 quarter-weight parent and the complete original night 62 bank, ordering, prompts including downstream feedback text, optimizer, seed 2193 and quarter practice weight. Require exact reproduction of all three losses and the layer fingerprint. Correct only the sign for the first action of trial two using visible evidence. A third copy also splits the two incorrect example queries into positive tool, negative color and positive topic losses. Positive paths already factor into positive decisions. No live promotion.
+
+Predict that correcting the sign alone changes the greedy second call on the recorded day 63 waking rose prompt to green tag. Separately predict that split credit increases conditional green tag probability over corrected and improves exact plant routes over corrected without reducing retained routes. Fail each prediction if any of its conditions fails. Report tool and exact query probabilities under grammar constraints. This is a familiar diagnostic. Replay the whole waking rose job from the original state too.
+
+Protected once per post-fit arm on campus seed 2371, day 97, lead Kindly, all four plants and indices 0 and 3 each of direct, dated, team and stamp. Three greedy calls maximum. LIFE-14 exact routes. No learning or selection. CPU SmolLM2 135M final block only, three fits of three updates, 36 protected jobs, 30 minutes and 1 GiB incremental disk limit. No living time passes.
