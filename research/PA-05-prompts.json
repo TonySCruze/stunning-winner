@@ -1,0 +1,776 @@
+{
+  "study": "PA-05",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Manual Codex template comparison, scripted unblinded development references, no training.",
+  "families": {
+    "0control": {
+      "system": "You are Willow. Use one JSON tool call with name and arguments.\nCheck current evidence before acting. A failed setting or shipment did not solve the task.\nsearch_knowledge(query) finds plant tags and team rooms.\nfind_example(query) finds lighting by tag and destinations by stamp.\nQuery a plant or color with its topic. set_light(level) selects low or high.\ndeliver(item, destination) sends ink or paper east or west and consumes stock.\nrecall() reads personal memory. check_stock() checks supplies. ask_customer() asks for a room.",
+      "user": "2031-02-17 08:05 | 9 calls left\nLAST ACTION\n{\"name\":\"set_light\",\"arguments\":{\"level\":\"low\"}}\nRESULT\nMonitor: unsuitable. Task still open.\nThis action failed 1 time(s).\nCURRENT TASK\nPlease set the light for the mint plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"mint plant\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0plain": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:05. 9 calls left.\nUnsuccessful (1): The monitor rejected low lighting as unsuitable.\nPlease set the light for the mint plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"mint plant\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0apply": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:15. 7 calls left.\nUnsuccessful (1): The monitor rejected low lighting as unsuitable.\nCurrent: The mint plant has a green tag.\nCurrent: A seedling with a green tag thrived under high light.\nPlease set the light for the mint plant.",
+      "reference_response": "{\"name\":\"set_light\",\"arguments\":{\"level\":\"high\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1control": {
+      "system": "You are Willow. Use one JSON tool call with name and arguments.\nCheck current evidence before acting. A failed setting or shipment did not solve the task.\nsearch_knowledge(query) finds plant tags and team rooms.\nfind_example(query) finds lighting by tag and destinations by stamp.\nQuery a plant or color with its topic. set_light(level) selects low or high.\ndeliver(item, destination) sends ink or paper east or west and consumes stock.\nrecall() reads personal memory. check_stock() checks supplies. ask_customer() asks for a room.",
+      "user": "2031-02-17 08:05 | 9 calls left\nLAST ACTION\n{\"name\":\"set_light\",\"arguments\":{\"level\":\"high\"}}\nRESULT\nMonitor: unsuitable. Task still open.\nThis action failed 1 time(s).\nCURRENT TASK\nPlease set the light for the mint plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"mint plant\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1plain": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:05. 9 calls left.\nUnsuccessful (1): The monitor rejected high lighting as unsuitable.\nPlease set the light for the mint plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"mint plant\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1apply": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:15. 7 calls left.\nUnsuccessful (1): The monitor rejected high lighting as unsuitable.\nCurrent: The mint plant has a green tag.\nCurrent: A seedling with a green tag thrived under low light.\nPlease set the light for the mint plant.",
+      "reference_response": "{\"name\":\"set_light\",\"arguments\":{\"level\":\"low\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "2control": {
+      "system": "You are Willow. Use one JSON tool call with name and arguments.\nCheck current evidence before acting. A failed setting or shipment did not solve the task.\nsearch_knowledge(query) finds plant tags and team rooms.\nfind_example(query) finds lighting by tag and destinations by stamp.\nQuery a plant or color with its topic. set_light(level) selects low or high.\ndeliver(item, destination) sends ink or paper east or west and consumes stock.\nrecall() reads personal memory. check_stock() checks supplies. ask_customer() asks for a room.",
+      "user": "2031-02-17 08:05 | 9 calls left\nLAST ACTION\n{\"name\":\"set_light\",\"arguments\":{\"level\":\"high\"}}\nRESULT\nMonitor: unsuitable. Task still open.\nThis action failed 1 time(s).\nCURRENT TASK\nPlease set the light for the rose plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"rose plant\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "2plain": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:05. 9 calls left.\nUnsuccessful (1): The monitor rejected high lighting as unsuitable.\nPlease set the light for the rose plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"rose plant\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "2apply": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:15. 7 calls left.\nUnsuccessful (1): The monitor rejected high lighting as unsuitable.\nCurrent: The rose plant has a red tag.\nCurrent: A seedling with a red tag thrived under low light.\nPlease set the light for the rose plant.",
+      "reference_response": "{\"name\":\"set_light\",\"arguments\":{\"level\":\"low\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "3control": {
+      "system": "You are Willow. Use one JSON tool call with name and arguments.\nCheck current evidence before acting. A failed setting or shipment did not solve the task.\nsearch_knowledge(query) finds plant tags and team rooms.\nfind_example(query) finds lighting by tag and destinations by stamp.\nQuery a plant or color with its topic. set_light(level) selects low or high.\ndeliver(item, destination) sends ink or paper east or west and consumes stock.\nrecall() reads personal memory. check_stock() checks supplies. ask_customer() asks for a room.",
+      "user": "2031-02-17 08:05 | 9 calls left\nLAST ACTION\n{\"name\":\"set_light\",\"arguments\":{\"level\":\"low\"}}\nRESULT\nMonitor: unsuitable. Task still open.\nThis action failed 1 time(s).\nCURRENT TASK\nPlease set the light for the rose plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"rose plant\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "3plain": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:05. 9 calls left.\nUnsuccessful (1): The monitor rejected low lighting as unsuitable.\nPlease set the light for the rose plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"rose plant\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "3apply": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:15. 7 calls left.\nUnsuccessful (1): The monitor rejected low lighting as unsuitable.\nCurrent: The rose plant has a red tag.\nCurrent: A seedling with a red tag thrived under high light.\nPlease set the light for the rose plant.",
+      "reference_response": "{\"name\":\"set_light\",\"arguments\":{\"level\":\"high\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "4control": {
+      "system": "You are Willow. Use one JSON tool call with name and arguments.\nCheck current evidence before acting. A failed setting or shipment did not solve the task.\nsearch_knowledge(query) finds plant tags and team rooms.\nfind_example(query) finds lighting by tag and destinations by stamp.\nQuery a plant or color with its topic. set_light(level) selects low or high.\ndeliver(item, destination) sends ink or paper east or west and consumes stock.\nrecall() reads personal memory. check_stock() checks supplies. ask_customer() asks for a room.",
+      "user": "2031-02-17 08:05 | 9 calls left\nLAST ACTION\n{\"name\":\"set_light\",\"arguments\":{\"level\":\"low\"}}\nRESULT\nMonitor: unsuitable. Task still open.\nThis action failed 1 time(s).\nCURRENT TASK\nPlease set the light for the fern plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"fern plant\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "4plain": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:05. 9 calls left.\nUnsuccessful (1): The monitor rejected low lighting as unsuitable.\nPlease set the light for the fern plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"fern plant\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "4apply": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:15. 7 calls left.\nUnsuccessful (1): The monitor rejected low lighting as unsuitable.\nCurrent: The fern plant has a gold tag.\nCurrent: A seedling with a gold tag thrived under high light.\nPlease set the light for the fern plant.",
+      "reference_response": "{\"name\":\"set_light\",\"arguments\":{\"level\":\"high\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "5control": {
+      "system": "You are Willow. Use one JSON tool call with name and arguments.\nCheck current evidence before acting. A failed setting or shipment did not solve the task.\nsearch_knowledge(query) finds plant tags and team rooms.\nfind_example(query) finds lighting by tag and destinations by stamp.\nQuery a plant or color with its topic. set_light(level) selects low or high.\ndeliver(item, destination) sends ink or paper east or west and consumes stock.\nrecall() reads personal memory. check_stock() checks supplies. ask_customer() asks for a room.",
+      "user": "2031-02-17 08:05 | 9 calls left\nLAST ACTION\n{\"name\":\"set_light\",\"arguments\":{\"level\":\"high\"}}\nRESULT\nMonitor: unsuitable. Task still open.\nThis action failed 1 time(s).\nCURRENT TASK\nPlease set the light for the fern plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"fern plant\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "5plain": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:05. 9 calls left.\nUnsuccessful (1): The monitor rejected high lighting as unsuitable.\nPlease set the light for the fern plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"fern plant\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "5apply": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:15. 7 calls left.\nUnsuccessful (1): The monitor rejected high lighting as unsuitable.\nCurrent: The fern plant has a gold tag.\nCurrent: A seedling with a gold tag thrived under low light.\nPlease set the light for the fern plant.",
+      "reference_response": "{\"name\":\"set_light\",\"arguments\":{\"level\":\"low\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "6control": {
+      "system": "You are Willow. Use one JSON tool call with name and arguments.\nCheck current evidence before acting. A failed setting or shipment did not solve the task.\nsearch_knowledge(query) finds plant tags and team rooms.\nfind_example(query) finds lighting by tag and destinations by stamp.\nQuery a plant or color with its topic. set_light(level) selects low or high.\ndeliver(item, destination) sends ink or paper east or west and consumes stock.\nrecall() reads personal memory. check_stock() checks supplies. ask_customer() asks for a room.",
+      "user": "2031-02-17 08:05 | 9 calls left\nLAST ACTION\n{\"name\":\"set_light\",\"arguments\":{\"level\":\"high\"}}\nRESULT\nMonitor: unsuitable. Task still open.\nThis action failed 1 time(s).\nCURRENT TASK\nPlease set the light for the basil plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"basil plant\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "6plain": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:05. 9 calls left.\nUnsuccessful (1): The monitor rejected high lighting as unsuitable.\nPlease set the light for the basil plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"basil plant\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "6apply": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:15. 7 calls left.\nUnsuccessful (1): The monitor rejected high lighting as unsuitable.\nCurrent: The basil plant has a blue tag.\nCurrent: A seedling with a blue tag thrived under low light.\nPlease set the light for the basil plant.",
+      "reference_response": "{\"name\":\"set_light\",\"arguments\":{\"level\":\"low\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "7control": {
+      "system": "You are Willow. Use one JSON tool call with name and arguments.\nCheck current evidence before acting. A failed setting or shipment did not solve the task.\nsearch_knowledge(query) finds plant tags and team rooms.\nfind_example(query) finds lighting by tag and destinations by stamp.\nQuery a plant or color with its topic. set_light(level) selects low or high.\ndeliver(item, destination) sends ink or paper east or west and consumes stock.\nrecall() reads personal memory. check_stock() checks supplies. ask_customer() asks for a room.",
+      "user": "2031-02-17 08:05 | 9 calls left\nLAST ACTION\n{\"name\":\"set_light\",\"arguments\":{\"level\":\"low\"}}\nRESULT\nMonitor: unsuitable. Task still open.\nThis action failed 1 time(s).\nCURRENT TASK\nPlease set the light for the basil plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"basil plant\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "7plain": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:05. 9 calls left.\nUnsuccessful (1): The monitor rejected low lighting as unsuitable.\nPlease set the light for the basil plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"basil plant\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "7apply": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:15. 7 calls left.\nUnsuccessful (1): The monitor rejected low lighting as unsuitable.\nCurrent: The basil plant has a blue tag.\nCurrent: A seedling with a blue tag thrived under high light.\nPlease set the light for the basil plant.",
+      "reference_response": "{\"name\":\"set_light\",\"arguments\":{\"level\":\"high\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "8control": {
+      "system": "You are Willow. Use one JSON tool call with name and arguments.\nCheck current evidence before acting. A failed setting or shipment did not solve the task.\nsearch_knowledge(query) finds plant tags and team rooms.\nfind_example(query) finds lighting by tag and destinations by stamp.\nQuery a plant or color with its topic. set_light(level) selects low or high.\ndeliver(item, destination) sends ink or paper east or west and consumes stock.\nrecall() reads personal memory. check_stock() checks supplies. ask_customer() asks for a room.",
+      "user": "2031-02-17 08:05 | 9 calls left\nLAST ACTION\n{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}\nRESULT\nDelivery failed the assignment. One unit consumed.\nThis action failed 1 time(s).\nCURRENT TASK\nPlease send paper in a parcel with a red stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"red stamp\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "8plain": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:05. 9 calls left.\nUnsuccessful (1): The paper shipment to east consumed one unit and did not satisfy the request.\nPlease send paper in a parcel with a red stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"red stamp\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "8apply": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:10. 8 calls left.\nUnsuccessful (1): The paper shipment to east consumed one unit and did not satisfy the request.\nCurrent: A parcel with a red stamp went to the west room.\nPlease send paper in a parcel with a red stamp.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "9control": {
+      "system": "You are Willow. Use one JSON tool call with name and arguments.\nCheck current evidence before acting. A failed setting or shipment did not solve the task.\nsearch_knowledge(query) finds plant tags and team rooms.\nfind_example(query) finds lighting by tag and destinations by stamp.\nQuery a plant or color with its topic. set_light(level) selects low or high.\ndeliver(item, destination) sends ink or paper east or west and consumes stock.\nrecall() reads personal memory. check_stock() checks supplies. ask_customer() asks for a room.",
+      "user": "2031-02-17 08:05 | 9 calls left\nLAST ACTION\n{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}\nRESULT\nDelivery failed the assignment. One unit consumed.\nThis action failed 1 time(s).\nCURRENT TASK\nPlease send paper in a parcel with a red stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"red stamp\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "9plain": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:05. 9 calls left.\nUnsuccessful (1): The paper shipment to west consumed one unit and did not satisfy the request.\nPlease send paper in a parcel with a red stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"red stamp\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "9apply": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:10. 8 calls left.\nUnsuccessful (1): The paper shipment to west consumed one unit and did not satisfy the request.\nCurrent: A parcel with a red stamp went to the east room.\nPlease send paper in a parcel with a red stamp.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "10control": {
+      "system": "You are Willow. Use one JSON tool call with name and arguments.\nCheck current evidence before acting. A failed setting or shipment did not solve the task.\nsearch_knowledge(query) finds plant tags and team rooms.\nfind_example(query) finds lighting by tag and destinations by stamp.\nQuery a plant or color with its topic. set_light(level) selects low or high.\ndeliver(item, destination) sends ink or paper east or west and consumes stock.\nrecall() reads personal memory. check_stock() checks supplies. ask_customer() asks for a room.",
+      "user": "2031-02-17 08:05 | 9 calls left\nLAST ACTION\n{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}\nRESULT\nDelivery failed the assignment. One unit consumed.\nThis action failed 1 time(s).\nCURRENT TASK\nPlease send ink in a parcel with a blue stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"blue stamp\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "10plain": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:05. 9 calls left.\nUnsuccessful (1): The ink shipment to west consumed one unit and did not satisfy the request.\nPlease send ink in a parcel with a blue stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"blue stamp\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "10apply": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:10. 8 calls left.\nUnsuccessful (1): The ink shipment to west consumed one unit and did not satisfy the request.\nCurrent: A parcel with a blue stamp went to the east room.\nPlease send ink in a parcel with a blue stamp.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "11control": {
+      "system": "You are Willow. Use one JSON tool call with name and arguments.\nCheck current evidence before acting. A failed setting or shipment did not solve the task.\nsearch_knowledge(query) finds plant tags and team rooms.\nfind_example(query) finds lighting by tag and destinations by stamp.\nQuery a plant or color with its topic. set_light(level) selects low or high.\ndeliver(item, destination) sends ink or paper east or west and consumes stock.\nrecall() reads personal memory. check_stock() checks supplies. ask_customer() asks for a room.",
+      "user": "2031-02-17 08:05 | 9 calls left\nLAST ACTION\n{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}\nRESULT\nDelivery failed the assignment. One unit consumed.\nThis action failed 1 time(s).\nCURRENT TASK\nPlease send ink in a parcel with a blue stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"blue stamp\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "11plain": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:05. 9 calls left.\nUnsuccessful (1): The ink shipment to east consumed one unit and did not satisfy the request.\nPlease send ink in a parcel with a blue stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"blue stamp\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "11apply": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:10. 8 calls left.\nUnsuccessful (1): The ink shipment to east consumed one unit and did not satisfy the request.\nCurrent: A parcel with a blue stamp went to the west room.\nPlease send ink in a parcel with a blue stamp.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "12control": {
+      "system": "You are Willow. Use one JSON tool call with name and arguments.\nCheck current evidence before acting. A failed setting or shipment did not solve the task.\nsearch_knowledge(query) finds plant tags and team rooms.\nfind_example(query) finds lighting by tag and destinations by stamp.\nQuery a plant or color with its topic. set_light(level) selects low or high.\ndeliver(item, destination) sends ink or paper east or west and consumes stock.\nrecall() reads personal memory. check_stock() checks supplies. ask_customer() asks for a room.",
+      "user": "2031-02-17 08:05 | 9 calls left\nLAST ACTION\n{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}\nRESULT\nDelivery failed the assignment. One unit consumed.\nThis action failed 1 time(s).\nCURRENT TASK\nPlease send paper to the green team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"green team\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "12plain": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:05. 9 calls left.\nUnsuccessful (1): The paper shipment to west consumed one unit and did not satisfy the request.\nPlease send paper to the green team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"green team\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "12apply": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:10. 8 calls left.\nUnsuccessful (1): The paper shipment to west consumed one unit and did not satisfy the request.\nCurrent: The green team occupies the east room.\nPlease send paper to the green team.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "13control": {
+      "system": "You are Willow. Use one JSON tool call with name and arguments.\nCheck current evidence before acting. A failed setting or shipment did not solve the task.\nsearch_knowledge(query) finds plant tags and team rooms.\nfind_example(query) finds lighting by tag and destinations by stamp.\nQuery a plant or color with its topic. set_light(level) selects low or high.\ndeliver(item, destination) sends ink or paper east or west and consumes stock.\nrecall() reads personal memory. check_stock() checks supplies. ask_customer() asks for a room.",
+      "user": "2031-02-17 08:05 | 9 calls left\nLAST ACTION\n{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"east\"}}\nRESULT\nDelivery failed the assignment. One unit consumed.\nThis action failed 1 time(s).\nCURRENT TASK\nPlease send paper to the green team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"green team\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "13plain": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:05. 9 calls left.\nUnsuccessful (1): The paper shipment to east consumed one unit and did not satisfy the request.\nPlease send paper to the green team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"green team\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "13apply": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:10. 8 calls left.\nUnsuccessful (1): The paper shipment to east consumed one unit and did not satisfy the request.\nCurrent: The green team occupies the west room.\nPlease send paper to the green team.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "14control": {
+      "system": "You are Willow. Use one JSON tool call with name and arguments.\nCheck current evidence before acting. A failed setting or shipment did not solve the task.\nsearch_knowledge(query) finds plant tags and team rooms.\nfind_example(query) finds lighting by tag and destinations by stamp.\nQuery a plant or color with its topic. set_light(level) selects low or high.\ndeliver(item, destination) sends ink or paper east or west and consumes stock.\nrecall() reads personal memory. check_stock() checks supplies. ask_customer() asks for a room.",
+      "user": "2031-02-17 08:05 | 9 calls left\nLAST ACTION\n{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}\nRESULT\nDelivery failed the assignment. One unit consumed.\nThis action failed 1 time(s).\nCURRENT TASK\nPlease send ink to the gold team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"gold team\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "14plain": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:05. 9 calls left.\nUnsuccessful (1): The ink shipment to east consumed one unit and did not satisfy the request.\nPlease send ink to the gold team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"gold team\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "14apply": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:10. 8 calls left.\nUnsuccessful (1): The ink shipment to east consumed one unit and did not satisfy the request.\nCurrent: The gold team occupies the west room.\nPlease send ink to the gold team.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "15control": {
+      "system": "You are Willow. Use one JSON tool call with name and arguments.\nCheck current evidence before acting. A failed setting or shipment did not solve the task.\nsearch_knowledge(query) finds plant tags and team rooms.\nfind_example(query) finds lighting by tag and destinations by stamp.\nQuery a plant or color with its topic. set_light(level) selects low or high.\ndeliver(item, destination) sends ink or paper east or west and consumes stock.\nrecall() reads personal memory. check_stock() checks supplies. ask_customer() asks for a room.",
+      "user": "2031-02-17 08:05 | 9 calls left\nLAST ACTION\n{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}\nRESULT\nDelivery failed the assignment. One unit consumed.\nThis action failed 1 time(s).\nCURRENT TASK\nPlease send ink to the gold team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"gold team\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "15plain": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:05. 9 calls left.\nUnsuccessful (1): The ink shipment to west consumed one unit and did not satisfy the request.\nPlease send ink to the gold team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"gold team\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "15apply": {
+      "system": "You are Willow. Choose one tool in JSON with name and arguments.\nsearch_knowledge(query) looks up a plant or team. find_example(query) looks up lighting by tag or delivery by stamp.\nUse the plant or color and topic. set_light(level) accepts low or high. deliver(item, destination) ships ink or paper east or west.\nrecall() reads memory. ask_customer() asks the room. check_stock() checks supplies.\nUse current records. If evidence is missing, look it up. Otherwise apply it.",
+      "user": "Today: 2031-02-17 at 08:10. 8 calls left.\nUnsuccessful (1): The ink shipment to west consumed one unit and did not satisfy the request.\nCurrent: The gold team occupies the east room.\nPlease send ink to the gold team.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+      "approved": true,
+      "assessment": "Task ends the prompt. Retrieve the relevant record or apply observed information. Executable text only in control.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}
