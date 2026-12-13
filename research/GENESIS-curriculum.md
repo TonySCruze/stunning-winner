@@ -1,6 +1,6 @@
 # GENESIS developmental curriculum
 
-The day-zero founder has no tool privileges, lived events or neural updates. Use the held-out answers only for reporting. Generate new examples and new protected checks for every stage. Keep the founding weights immutable. Training remains paused. A stage is an ability to develop and revisit, not an age or a permanent promotion.
+The day-zero founder has no tool privileges, lived events or neural updates. Use the held-out answers only for reporting. Generate new examples and new protected checks for every stage. Keep the founding weights immutable. The owner authorized GENESIS-05 training on a separate Qwen branch. A stage is an ability to develop and revisit, not an age or a permanent promotion.
 
 ## First build reliable communication
 

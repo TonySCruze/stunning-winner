@@ -1,3 +1,4 @@
+from unittest.mock import patch
 import unittest
 from pa04.prepare import *
 from campus.learning import prepare_rows,training_loss
@@ -20,6 +21,11 @@ class Checks(unittest.TestCase):
         self.t=Tokenizer()
         self.cards,self.o=next(curriculum())
 
+    def test_training_enabled(self):
+        from campus.hold import allow_training
+        allow_training()
+
+    @patch('campus.hold.HOLD',True)
     def test_hold(self):
         with self.assertRaises(RuntimeError):
             next(training_loss(None,[]))

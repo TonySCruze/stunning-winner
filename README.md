@@ -1,6 +1,6 @@
 # EvoMind
 
-**[Current Qwen candidate](research/GENESIS-04-report.md)** — Qwen3.5-0.8B in direct mode. Frozen at day zero. Training remains paused. The two historical SmolLM2 base comparisons require re-downloading their pinned files.
+**[Current Qwen candidate](research/GENESIS-04-report.md)** — Qwen3.5-0.8B in direct mode. The founder stays frozen. Isolated GENESIS-05 training is authorized. The two historical SmolLM2 base comparisons require re-downloading their pinned files.
 
 **[Evo-002 developmental milestone](research/Evo-002.md)** — Willow and Alder at `rc01-recovery` are the current references for goal-directed behavior. Select that snapshot explicitly. Both retain Evo-001 ancestry. Rowan is an unused starter.
 
@@ -172,7 +172,7 @@ See [LIFE-02 recovery results](research/LIFE-02-report.md) and the [side-by-side
 See [LIFE-17](research/LIFE-17-report.md) for the controlled Alder replay and transfer results.
 See [LIFE-18](research/LIFE-18-report.md) for days 65–68 and graduated feedback.
 See [LIFE-19](research/LIFE-19-report.md) for progress credit and recovery tests.
-Developmental training is paused at day 72. See [pipeline validation](research/PA-04-report.md) and [paired observation comparison](research/PA-05-report.md).
+The owner lifted the training hold. LIFE-19 remains archived at day 72. See [pipeline validation](research/PA-04-report.md) and [paired observation comparison](research/PA-05-report.md).
 See [GENESIS-01](research/GENESIS-01-report.md) for the clean day-zero research founder and [curriculum](research/GENESIS-curriculum.md).
 See [GENESIS-02](research/GENESIS-02-report.md) for the first instruction-training branch.
 See [GENESIS-03](research/GENESIS-03-report.md) for the matched underperformance diagnosis.
