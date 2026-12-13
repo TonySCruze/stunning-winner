@@ -1,0 +1,13 @@
+# GENESIS-04 | Qwen3.5-0.8B
+
+Use direct mode for the next isolated Qwen study. The frozen text candidate met the [prediction](GENESIS-04-protocol.md) with 6/8 complete pairs, 14/16 correct by meaning, 11/16 exact and 16/16 finished. Three capitalized answers explain the difference. It tracked both ownership swaps and both scanner swaps. It answered unknown despite Rita's loan being recorded and picked the bell after its failure. Both missing records were correctly marked unknown. No examples, memory, actual tool calls, learning or corrections between questions. This measures interpretation of supplied results. Test independent retrieval and recovery after teaching them with distinct training material. Keep LIFE paused.
+
+Thinking returned one correct final answer (drum), zero complete pairs and 15 unfinished responses at 256 tokens. The cap prevents inferring how many it could solve given longer. Different sampling penalties, budgets and prompts make this a practical settings comparison. One seed and two entity groups per family only. No matched SmolLM2 arm, so no cross-model superiority claim. See [Qwen guidance](https://huggingface.co/Qwen/Qwen3.5-0.8B) and [evidence](GENESIS-04.json).
+
+## Reproduction and cost
+
+[Stock hashes](GENESIS-04-candidate.json) and [settings](GENESIS-04-choices.json). Restore the listed files from the pinned Hugging Face revision under models/Qwen3.5-0.8B. Use Python 3.13.2 with torch 2.10.0+cu126 and huggingface_hub 1.8.0. Install isolated dependencies with `python -m pip install --no-deps --target runs/qwen-deps transformers==5.4.0 safetensors==0.7.0 tokenizers==0.22.2`. Native BF16 load followed by CPU float32 conversion, 752,393,024 text parameters, zero trainable. End on either chat end or end of text. Seed 3404. Model directory 1,769,980,187 bytes, runtime 95,255,402 bytes at measurement. Two initial load failures before generation. Development took 21.23 and 151.68 seconds for 46 and 2,043 generated tokens. Evaluation took 11.45 and 304.96 seconds for 38 and 4,054 tokens respectively, direct then thinking, excluding load time. No training storage.
+
+207 tests passed. AutoResearch development 20261213-071712-312709, evaluation 20261213-072125-498857, verification 20261213-072732-957020. Run `python -m autoresearch verify GENESIS-04 --replay` for logged rescoring and file checks. Replay uses local records without regenerating answers.
+
+Removed the obsolete 135M and 360M SmolLM2 base copies (999,504,149 bytes). Historical comparisons requiring them need downloads from [pinned revisions](../genesis01/prepare.py). Both Instruct models remain for restoration. No existing checkpoints or identities changed.
