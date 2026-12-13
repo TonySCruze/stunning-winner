@@ -1,0 +1,218 @@
+{
+  "willow": {
+    "endpoints": {
+      "parent": "948818191eb2c55390e79ee412a4ff618b9d028e693f9b4482977c76b5a37da0",
+      "final": "90feb77729b39edb9c900449138b3cb853f4dd37edd0b54770bbbfc091f14ce1",
+      "explore": "90feb77729b39edb9c900449138b3cb853f4dd37edd0b54770bbbfc091f14ce1"
+    },
+    "journals": [
+      [
+        "2981f74d222a282344ac4345eb05f0444eb9286a9cb24f63b63865bb80d50fcf",
+        "e0de94dca8135981b75522ddc253ea041e7a62979cfd854602cf6a42476a0fcf",
+        "7b2c742c2da22529465531973d4bd52394684f1e0ab2bd7c2e16a05f56806f04"
+      ],
+      [
+        "d1c47d7eb1d8430a37f1e680b9d3b5ef18479c4cc1231b0ae2c66d64a3fd7720",
+        "014b58bd8688fe046f76292659c0105d414407dfe7d447603ebf5ecffd0d77d3",
+        "53e5c87b5ecb3e350374c9dc2b04f24a2edb98f127d7e5c70ffcc20457fbbc0f"
+      ],
+      [
+        "15d831f6ba7702f47edc5a356f22790f98312d4665c425b29ee85ca1c8a61f7f",
+        "25ffdca0ddbb21c0a9bb8ba4e42b181d0452f7fdb69eab2a5c42f4df44721742",
+        "329d767acd2697f5abb53a8f6ef21738e40e8e32819f29dfddd200b78ad67e71"
+      ],
+      [
+        "af5bc8e669bcaa1e98ee65f283041d9789b969702a3bd38d3c4e793fa444ee79",
+        "c55db689ef74b371899836ce4650cbf99398f41e4547b925afdd03c320e1b05b",
+        "90feb77729b39edb9c900449138b3cb853f4dd37edd0b54770bbbfc091f14ce1"
+      ]
+    ],
+    "levels": {
+      "plant": 2,
+      "team": 0,
+      "stamp": 2
+    },
+    "waking": [
+      {
+        "done": true,
+        "evidence": false,
+        "clean": false,
+        "first": true,
+        "recovery": false,
+        "assisted": false,
+        "actions": 1
+      },
+      {
+        "done": false,
+        "evidence": false,
+        "clean": false,
+        "first": false,
+        "recovery": false,
+        "assisted": false,
+        "actions": 10
+      },
+      {
+        "done": true,
+        "evidence": false,
+        "clean": false,
+        "first": true,
+        "recovery": false,
+        "assisted": false,
+        "actions": 1
+      },
+      {
+        "done": true,
+        "evidence": true,
+        "clean": true,
+        "first": true,
+        "recovery": false,
+        "assisted": false,
+        "actions": 2
+      },
+      {
+        "done": true,
+        "evidence": false,
+        "clean": false,
+        "first": true,
+        "recovery": false,
+        "assisted": false,
+        "actions": 1
+      },
+      {
+        "done": true,
+        "evidence": false,
+        "clean": false,
+        "first": false,
+        "recovery": true,
+        "assisted": true,
+        "actions": 2
+      },
+      {
+        "done": true,
+        "evidence": false,
+        "clean": false,
+        "first": true,
+        "recovery": false,
+        "assisted": false,
+        "actions": 1
+      },
+      {
+        "done": true,
+        "evidence": true,
+        "clean": true,
+        "first": true,
+        "recovery": false,
+        "assisted": false,
+        "actions": 2
+      }
+    ]
+  },
+  "alder": {
+    "endpoints": {
+      "parent": "15768c3cd1dc38d8d22a2eeef5854ab26298a3cc68eca9ed073bab08f75ef828",
+      "final": "09293c6e1d3c6552d5fb856d0c44901b4947f52776167660bc30781c3169bbc9",
+      "explore": "09293c6e1d3c6552d5fb856d0c44901b4947f52776167660bc30781c3169bbc9"
+    },
+    "journals": [
+      [
+        "761e705c667ec8dec75ae848985af4c1123a1264563503a86965fea89dc61b58",
+        "50bf36294ec1cac2bd10f53a60d5a6238a00fc6e7dd60ae8d899f01c0ae15ace",
+        "c68ddf8e416139b252f3b8badd3dc7fb9df63f2a46035cebec53bb2098ecde50"
+      ],
+      [
+        "7cb1701d0e34f80057a06f356d62e8f92ab82aad2dc5ad385678c52d051c591f",
+        "3fbc4538ec4a720a0c18c560edd625ad776ef3fdfc71fcf64bd18e47d465d586",
+        "7af2b5177b29e6053885d89aae06114dc1a69c875965402bf77a6ec37ab14d41"
+      ],
+      [
+        "5466c2e571e509743c8182f3741cab9ebace34d44e7fe592d563e65cf7249184",
+        "c4829ab791246d240b427b9ac3200d25c404f051dad165f5be4e96daf30b64b1",
+        "5f19b8facaead3bc7ea76992550fdb42def0aa997397cf24791ef913f5f35889"
+      ],
+      [
+        "26da91532b5ae70fe9c73ade07a7002b2ee78cfe23a3b7fbd0363e130ed0d2c2",
+        "d6fef200e27f30d336a7bd180b6a732cbf3263c338218414828aded675a4da68",
+        "09293c6e1d3c6552d5fb856d0c44901b4947f52776167660bc30781c3169bbc9"
+      ]
+    ],
+    "levels": {
+      "plant": 2,
+      "team": 0,
+      "stamp": 1
+    },
+    "waking": [
+      {
+        "done": false,
+        "evidence": false,
+        "clean": false,
+        "first": false,
+        "recovery": false,
+        "assisted": false,
+        "actions": 10
+      },
+      {
+        "done": false,
+        "evidence": false,
+        "clean": false,
+        "first": false,
+        "recovery": false,
+        "assisted": false,
+        "actions": 10
+      },
+      {
+        "done": false,
+        "evidence": false,
+        "clean": false,
+        "first": false,
+        "recovery": false,
+        "assisted": false,
+        "actions": 10
+      },
+      {
+        "done": true,
+        "evidence": true,
+        "clean": true,
+        "first": true,
+        "recovery": false,
+        "assisted": false,
+        "actions": 2
+      },
+      {
+        "done": true,
+        "evidence": false,
+        "clean": false,
+        "first": true,
+        "recovery": false,
+        "assisted": false,
+        "actions": 1
+      },
+      {
+        "done": true,
+        "evidence": true,
+        "clean": true,
+        "first": true,
+        "recovery": false,
+        "assisted": false,
+        "actions": 2
+      },
+      {
+        "done": true,
+        "evidence": false,
+        "clean": false,
+        "first": true,
+        "recovery": false,
+        "assisted": false,
+        "actions": 1
+      },
+      {
+        "done": true,
+        "evidence": true,
+        "clean": true,
+        "first": true,
+        "recovery": false,
+        "assisted": false,
+        "actions": 2
+      }
+    ]
+  }
+}
