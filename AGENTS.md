@@ -56,3 +56,4 @@ Read [LIFE-15](research/LIFE-15-report.md). LIFE-15 supplied the day 60 states f
 Read [LIFE-16](research/LIFE-16-report.md). Continue from runs/LIFE-16 per-individual active.json and verified day 64 quarter-weight checkpoints. Next day is 65, March 6, 2031. Keep simulation provenance separate. Preserve the original verdict and use the tested prospective rule in life16/retry_credit.py when a new trial sees valid tag evidence from a prior simulation.
 Read [LIFE-17](research/LIFE-17-report.md) for the isolated penalty replay. No promotion. Continue from LIFE-16 day 64.
 Read [LIFE-18](research/LIFE-18-report.md). Continue day 69 March 10 from runs/LIFE-18 per-individual active.json including levels. Keep the day 64 references and the failed recovery verdict.
+Read [LIFE-19](research/LIFE-19-report.md). Continue from runs/LIFE-19 day 72 with per-skill levels and stock. Day 73 is March 14, 2031. Preserve the failed verdict.
