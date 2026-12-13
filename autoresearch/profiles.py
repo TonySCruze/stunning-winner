@@ -147,3 +147,5 @@ from life14.score import summary as campus_summary
 STUDIES["LIFE-14"] = Study("LIFE-14","life14",Path("runs/LIFE-14"),campus_summary,True)
 from life15.score import summary as rehearsal_summary
 STUDIES["LIFE-15"] = Study("LIFE-15","life15",Path("runs/LIFE-15"),rehearsal_summary,True)
+from life16.score import summary as practice_summary
+STUDIES["LIFE-16"] = Study("LIFE-16","life16",Path("runs/LIFE-16"),practice_summary)

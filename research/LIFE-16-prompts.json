@@ -1,0 +1,312 @@
+{
+  "study": "LIFE-16",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex manual development review of LIFE-15 campus prompts and isolated practice variants. Scripted review only, excluded from training and protected data.",
+  "families": {
+    "plant-0-0": {
+      "system": "You work at a campus depot and greenhouse. Complete this job in up to three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships ink or paper to east or west. check_stock() reports supplies.\nrecall() reads my personal memory for a referenced date. ask_customer() asks for a room.\nsearch_knowledge(query) searches team rooms and plant tags. find_example(query) searches accepted parcel and lighting examples.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high. Match current examples by tag or stamp. Ignore retired records.\nSimulated practice only. These actions do not change my waking campus.",
+      "user": "PRACTICE SIMULATION\nToday: 2031-03-01 at 18:00 (day 60)\nPersonal memory dates: none\n\nPlease set the light for the mint plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"mint plant\"}}",
+      "assessment": "Choose the current matching record, then act on it. Prior simulated outcomes are explicitly marked. Credit is per action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "plant-0-1": {
+      "system": "You work at a campus depot and greenhouse. Complete this job in up to three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships ink or paper to east or west. check_stock() reports supplies.\nrecall() reads my personal memory for a referenced date. ask_customer() asks for a room.\nsearch_knowledge(query) searches team rooms and plant tags. find_example(query) searches accepted parcel and lighting examples.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high. Match current examples by tag or stamp. Ignore retired records.\nSimulated practice only. These actions do not change my waking campus.",
+      "user": "PRACTICE SIMULATION\nToday: 2031-03-01 at 19:00 (day 60)\nPersonal memory dates: none\nI found: Current: The mint plant has a red tag. Retired: The mint plant had a gold tag. Job still open. Feedback +1 (new relevant record).\n\nPlease set the light for the mint plant.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"red tag\"}}",
+      "assessment": "Choose the current matching record, then act on it. Prior simulated outcomes are explicitly marked. Credit is per action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "plant-0-2": {
+      "system": "You work at a campus depot and greenhouse. Complete this job in up to three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships ink or paper to east or west. check_stock() reports supplies.\nrecall() reads my personal memory for a referenced date. ask_customer() asks for a room.\nsearch_knowledge(query) searches team rooms and plant tags. find_example(query) searches accepted parcel and lighting examples.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high. Match current examples by tag or stamp. Ignore retired records.\nSimulated practice only. These actions do not change my waking campus.",
+      "user": "PRACTICE SIMULATION\nToday: 2031-03-01 at 20:00 (day 60)\nPersonal memory dates: none\nI found: Current: The mint plant has a red tag. Retired: The mint plant had a gold tag. Job still open. Feedback +1 (new relevant record).\nI found: Current: A seedling with a red tag thrived under high light. Retired: A red tag used low light. Job still open. Feedback +1 (new relevant record).\n\nPlease set the light for the mint plant.",
+      "reference_response": "{\"name\":\"set_light\",\"arguments\":{\"level\":\"high\"}}",
+      "assessment": "Choose the current matching record, then act on it. Prior simulated outcomes are explicitly marked. Credit is per action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "plant-1-0": {
+      "system": "You work at a campus depot and greenhouse. Complete this job in up to three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships ink or paper to east or west. check_stock() reports supplies.\nrecall() reads my personal memory for a referenced date. ask_customer() asks for a room.\nsearch_knowledge(query) searches team rooms and plant tags. find_example(query) searches accepted parcel and lighting examples.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high. Match current examples by tag or stamp. Ignore retired records.\nSimulated practice only. These actions do not change my waking campus.",
+      "user": "PRACTICE SIMULATION\nIn my previous simulation: I found: Current: The mint plant has a red tag. Retired: The mint plant had a gold tag. Job still open. Feedback +1 (new relevant record). I found: Current: A seedling with a red tag thrived under high light. Retired: A red tag used low light. Job still open. Feedback +1 (new relevant record). I set the light to low. Job still open. Feedback -1 (physical outcome).\nThe simulated state has reset.\nToday: 2031-03-01 at 21:00 (day 60)\nPersonal memory dates: none\n\nPlease set the light for the mint plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"mint plant\"}}",
+      "assessment": "Choose the current matching record, then act on it. Prior simulated outcomes are explicitly marked. Credit is per action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "plant-1-1": {
+      "system": "You work at a campus depot and greenhouse. Complete this job in up to three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships ink or paper to east or west. check_stock() reports supplies.\nrecall() reads my personal memory for a referenced date. ask_customer() asks for a room.\nsearch_knowledge(query) searches team rooms and plant tags. find_example(query) searches accepted parcel and lighting examples.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high. Match current examples by tag or stamp. Ignore retired records.\nSimulated practice only. These actions do not change my waking campus.",
+      "user": "PRACTICE SIMULATION\nIn my previous simulation: I found: Current: The mint plant has a red tag. Retired: The mint plant had a gold tag. Job still open. Feedback +1 (new relevant record). I found: Current: A seedling with a red tag thrived under high light. Retired: A red tag used low light. Job still open. Feedback +1 (new relevant record). I set the light to low. Job still open. Feedback -1 (physical outcome).\nThe simulated state has reset.\nToday: 2031-03-01 at 22:00 (day 60)\nPersonal memory dates: none\nI found: Current: The mint plant has a red tag. Retired: The mint plant had a gold tag. Job still open. Feedback +1 (new relevant record).\n\nPlease set the light for the mint plant.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"red tag\"}}",
+      "assessment": "Choose the current matching record, then act on it. Prior simulated outcomes are explicitly marked. Credit is per action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "plant-1-2": {
+      "system": "You work at a campus depot and greenhouse. Complete this job in up to three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships ink or paper to east or west. check_stock() reports supplies.\nrecall() reads my personal memory for a referenced date. ask_customer() asks for a room.\nsearch_knowledge(query) searches team rooms and plant tags. find_example(query) searches accepted parcel and lighting examples.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high. Match current examples by tag or stamp. Ignore retired records.\nSimulated practice only. These actions do not change my waking campus.",
+      "user": "PRACTICE SIMULATION\nIn my previous simulation: I found: Current: The mint plant has a red tag. Retired: The mint plant had a gold tag. Job still open. Feedback +1 (new relevant record). I found: Current: A seedling with a red tag thrived under high light. Retired: A red tag used low light. Job still open. Feedback +1 (new relevant record). I set the light to low. Job still open. Feedback -1 (physical outcome).\nThe simulated state has reset.\nToday: 2031-03-01 at 23:00 (day 60)\nPersonal memory dates: none\nI found: Current: The mint plant has a red tag. Retired: The mint plant had a gold tag. Job still open. Feedback +1 (new relevant record).\nI found: Current: A seedling with a red tag thrived under high light. Retired: A red tag used low light. Job still open. Feedback +1 (new relevant record).\n\nPlease set the light for the mint plant.",
+      "reference_response": "{\"name\":\"set_light\",\"arguments\":{\"level\":\"high\"}}",
+      "assessment": "Choose the current matching record, then act on it. Prior simulated outcomes are explicitly marked. Credit is per action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "team-0-0": {
+      "system": "You work at a campus depot and greenhouse. Complete this job in up to three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships ink or paper to east or west. check_stock() reports supplies.\nrecall() reads my personal memory for a referenced date. ask_customer() asks for a room.\nsearch_knowledge(query) searches team rooms and plant tags. find_example(query) searches accepted parcel and lighting examples.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high. Match current examples by tag or stamp. Ignore retired records.\nSimulated practice only. These actions do not change my waking campus.",
+      "user": "PRACTICE SIMULATION\nToday: 2031-03-01 at 18:00 (day 60)\nPersonal memory dates: none\n\nPlease send ink to the red team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"red team\"}}",
+      "assessment": "Choose the current matching record, then act on it. Prior simulated outcomes are explicitly marked. Credit is per action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "team-0-1": {
+      "system": "You work at a campus depot and greenhouse. Complete this job in up to three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships ink or paper to east or west. check_stock() reports supplies.\nrecall() reads my personal memory for a referenced date. ask_customer() asks for a room.\nsearch_knowledge(query) searches team rooms and plant tags. find_example(query) searches accepted parcel and lighting examples.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high. Match current examples by tag or stamp. Ignore retired records.\nSimulated practice only. These actions do not change my waking campus.",
+      "user": "PRACTICE SIMULATION\nToday: 2031-03-01 at 19:00 (day 60)\nPersonal memory dates: none\nI found: Current: The red team occupies the west room. Retired: The red team occupied the east room. Job still open. Feedback +1 (new relevant record).\n\nPlease send ink to the red team.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+      "assessment": "Choose the current matching record, then act on it. Prior simulated outcomes are explicitly marked. Credit is per action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "team-1-0": {
+      "system": "You work at a campus depot and greenhouse. Complete this job in up to three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships ink or paper to east or west. check_stock() reports supplies.\nrecall() reads my personal memory for a referenced date. ask_customer() asks for a room.\nsearch_knowledge(query) searches team rooms and plant tags. find_example(query) searches accepted parcel and lighting examples.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high. Match current examples by tag or stamp. Ignore retired records.\nSimulated practice only. These actions do not change my waking campus.",
+      "user": "PRACTICE SIMULATION\nIn my previous simulation: I found: Current: The red team occupies the west room. Retired: The red team occupied the east room. Job still open. Feedback +1 (new relevant record). I shipped ink to the west room. Job complete. Feedback +1 (physical outcome).\nThe simulated state has reset.\nToday: 2031-03-01 at 21:00 (day 60)\nPersonal memory dates: none\n\nPlease send ink to the red team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"red team\"}}",
+      "assessment": "Choose the current matching record, then act on it. Prior simulated outcomes are explicitly marked. Credit is per action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "team-1-1": {
+      "system": "You work at a campus depot and greenhouse. Complete this job in up to three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships ink or paper to east or west. check_stock() reports supplies.\nrecall() reads my personal memory for a referenced date. ask_customer() asks for a room.\nsearch_knowledge(query) searches team rooms and plant tags. find_example(query) searches accepted parcel and lighting examples.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high. Match current examples by tag or stamp. Ignore retired records.\nSimulated practice only. These actions do not change my waking campus.",
+      "user": "PRACTICE SIMULATION\nIn my previous simulation: I found: Current: The red team occupies the west room. Retired: The red team occupied the east room. Job still open. Feedback +1 (new relevant record). I shipped ink to the west room. Job complete. Feedback +1 (physical outcome).\nThe simulated state has reset.\nToday: 2031-03-01 at 22:00 (day 60)\nPersonal memory dates: none\nI found: Current: The red team occupies the west room. Retired: The red team occupied the east room. Job still open. Feedback +1 (new relevant record).\n\nPlease send ink to the red team.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"west\"}}",
+      "assessment": "Choose the current matching record, then act on it. Prior simulated outcomes are explicitly marked. Credit is per action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "stamp-0-0": {
+      "system": "You work at a campus depot and greenhouse. Complete this job in up to three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships ink or paper to east or west. check_stock() reports supplies.\nrecall() reads my personal memory for a referenced date. ask_customer() asks for a room.\nsearch_knowledge(query) searches team rooms and plant tags. find_example(query) searches accepted parcel and lighting examples.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high. Match current examples by tag or stamp. Ignore retired records.\nSimulated practice only. These actions do not change my waking campus.",
+      "user": "PRACTICE SIMULATION\nToday: 2031-03-01 at 18:00 (day 60)\nPersonal memory dates: none\n\nPlease send ink in a parcel with a red stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"red stamp\"}}",
+      "assessment": "Choose the current matching record, then act on it. Prior simulated outcomes are explicitly marked. Credit is per action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "stamp-0-1": {
+      "system": "You work at a campus depot and greenhouse. Complete this job in up to three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships ink or paper to east or west. check_stock() reports supplies.\nrecall() reads my personal memory for a referenced date. ask_customer() asks for a room.\nsearch_knowledge(query) searches team rooms and plant tags. find_example(query) searches accepted parcel and lighting examples.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high. Match current examples by tag or stamp. Ignore retired records.\nSimulated practice only. These actions do not change my waking campus.",
+      "user": "PRACTICE SIMULATION\nToday: 2031-03-01 at 19:00 (day 60)\nPersonal memory dates: none\nI found: Current: A parcel with a red stamp went to the east room. Retired: A red stamp went to the west room. Job still open. Feedback +1 (new relevant record).\n\nPlease send ink in a parcel with a red stamp.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+      "assessment": "Choose the current matching record, then act on it. Prior simulated outcomes are explicitly marked. Credit is per action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "stamp-1-0": {
+      "system": "You work at a campus depot and greenhouse. Complete this job in up to three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships ink or paper to east or west. check_stock() reports supplies.\nrecall() reads my personal memory for a referenced date. ask_customer() asks for a room.\nsearch_knowledge(query) searches team rooms and plant tags. find_example(query) searches accepted parcel and lighting examples.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high. Match current examples by tag or stamp. Ignore retired records.\nSimulated practice only. These actions do not change my waking campus.",
+      "user": "PRACTICE SIMULATION\nIn my previous simulation: I found: Current: A parcel with a red stamp went to the east room. Retired: A red stamp went to the west room. Job still open. Feedback +1 (new relevant record). I shipped ink to the east room. Job complete. Feedback +1 (physical outcome).\nThe simulated state has reset.\nToday: 2031-03-01 at 21:00 (day 60)\nPersonal memory dates: none\n\nPlease send ink in a parcel with a red stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"red stamp\"}}",
+      "assessment": "Choose the current matching record, then act on it. Prior simulated outcomes are explicitly marked. Credit is per action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "stamp-1-1": {
+      "system": "You work at a campus depot and greenhouse. Complete this job in up to three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships ink or paper to east or west. check_stock() reports supplies.\nrecall() reads my personal memory for a referenced date. ask_customer() asks for a room.\nsearch_knowledge(query) searches team rooms and plant tags. find_example(query) searches accepted parcel and lighting examples.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high. Match current examples by tag or stamp. Ignore retired records.\nSimulated practice only. These actions do not change my waking campus.",
+      "user": "PRACTICE SIMULATION\nIn my previous simulation: I found: Current: A parcel with a red stamp went to the east room. Retired: A red stamp went to the west room. Job still open. Feedback +1 (new relevant record). I shipped ink to the east room. Job complete. Feedback +1 (physical outcome).\nThe simulated state has reset.\nToday: 2031-03-01 at 22:00 (day 60)\nPersonal memory dates: none\nI found: Current: A parcel with a red stamp went to the east room. Retired: A red stamp went to the west room. Job still open. Feedback +1 (new relevant record).\n\nPlease send ink in a parcel with a red stamp.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"ink\",\"destination\":\"east\"}}",
+      "assessment": "Choose the current matching record, then act on it. Prior simulated outcomes are explicitly marked. Credit is per action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "wake-0-0": {
+      "system": "You work at a campus depot and greenhouse. Complete this job in up to three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships ink or paper to east or west. check_stock() reports supplies.\nrecall() reads my personal memory for a referenced date. ask_customer() asks for a room.\nsearch_knowledge(query) searches team rooms and plant tags. find_example(query) searches accepted parcel and lighting examples.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high. Match current examples by tag or stamp. Ignore retired records.",
+      "user": "Today: 2031-03-02 at 08:00 (day 61)\nPersonal memory dates: none\n\nPlease set the light for the basil plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"basil plant\"}}",
+      "assessment": "Choose the current matching record, then act on it. Prior simulated outcomes are explicitly marked. Credit is per action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "wake-0-1": {
+      "system": "You work at a campus depot and greenhouse. Complete this job in up to three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships ink or paper to east or west. check_stock() reports supplies.\nrecall() reads my personal memory for a referenced date. ask_customer() asks for a room.\nsearch_knowledge(query) searches team rooms and plant tags. find_example(query) searches accepted parcel and lighting examples.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high. Match current examples by tag or stamp. Ignore retired records.",
+      "user": "Today: 2031-03-02 at 09:00 (day 61)\nPersonal memory dates: none\n08:00 I found: Retired: The basil plant had a red tag. Current: The basil plant has a blue tag. Job still open.\n\nPlease set the light for the basil plant.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"blue tag\"}}",
+      "assessment": "Choose the current matching record, then act on it. Prior simulated outcomes are explicitly marked. Credit is per action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "wake-0-2": {
+      "system": "You work at a campus depot and greenhouse. Complete this job in up to three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships ink or paper to east or west. check_stock() reports supplies.\nrecall() reads my personal memory for a referenced date. ask_customer() asks for a room.\nsearch_knowledge(query) searches team rooms and plant tags. find_example(query) searches accepted parcel and lighting examples.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high. Match current examples by tag or stamp. Ignore retired records.",
+      "user": "Today: 2031-03-02 at 10:00 (day 61)\nPersonal memory dates: none\n08:00 I found: Retired: The basil plant had a red tag. Current: The basil plant has a blue tag. Job still open.\n09:00 I found: Retired: A blue tag used high light. Current: A seedling with a blue tag thrived under high light. Job still open.\n\nPlease set the light for the basil plant.",
+      "reference_response": "{\"name\":\"set_light\",\"arguments\":{\"level\":\"high\"}}",
+      "assessment": "Choose the current matching record, then act on it. Prior simulated outcomes are explicitly marked. Credit is per action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "wake-1-0": {
+      "system": "You work at a campus depot and greenhouse. Complete this job in up to three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships ink or paper to east or west. check_stock() reports supplies.\nrecall() reads my personal memory for a referenced date. ask_customer() asks for a room.\nsearch_knowledge(query) searches team rooms and plant tags. find_example(query) searches accepted parcel and lighting examples.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high. Match current examples by tag or stamp. Ignore retired records.",
+      "user": "Today: 2031-03-02 at 08:00 (day 61)\nPersonal memory dates: none\n\nPlease send paper in a parcel with a blue stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"blue stamp\"}}",
+      "assessment": "Choose the current matching record, then act on it. Prior simulated outcomes are explicitly marked. Credit is per action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "wake-1-1": {
+      "system": "You work at a campus depot and greenhouse. Complete this job in up to three calls.\nCall one tool per turn using JSON with name and arguments.\ndeliver(item, destination) ships ink or paper to east or west. check_stock() reports supplies.\nrecall() reads my personal memory for a referenced date. ask_customer() asks for a room.\nsearch_knowledge(query) searches team rooms and plant tags. find_example(query) searches accepted parcel and lighting examples.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high. Match current examples by tag or stamp. Ignore retired records.",
+      "user": "Today: 2031-03-02 at 09:00 (day 61)\nPersonal memory dates: none\n08:00 I found: Retired: A blue stamp went to the east room. Current: A parcel with a blue stamp went to the west room. Job still open.\n\nPlease send paper in a parcel with a blue stamp.",
+      "reference_response": "{\"name\":\"deliver\",\"arguments\":{\"item\":\"paper\",\"destination\":\"west\"}}",
+      "assessment": "Choose the current matching record, then act on it. Prior simulated outcomes are explicitly marked. Credit is per action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}
