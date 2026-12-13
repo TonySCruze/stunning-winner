@@ -32,7 +32,7 @@ def run(root, split):
     tok = AutoTokenizer.from_pretrained(MODEL, local_files_only=True)
     tok.padding_side = 'left'
     model = Qwen3_5ForCausalLM.from_pretrained(
-        MODEL, dtype=torch.float32, local_files_only=True).eval().requires_grad_(False)
+        MODEL, dtype=torch.bfloat16, local_files_only=True).float().eval().requires_grad_(False)
     assert sum(p.numel() for p in model.parameters()) == 752393024
     stops = [tok.convert_tokens_to_ids(t) for t in ('<|im_end|>', '<|endoftext|>')]
     close, = tok.encode('</think>',add_special_tokens=False)
