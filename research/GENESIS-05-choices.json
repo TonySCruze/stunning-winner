@@ -1,0 +1,161 @@
+{
+  "candidate": "cc214545b6ee63c6681ed6e140344a78eff47310cac695a0abf83ca1347d4f1a",
+  "seed": 3505,
+  "review": "05213dbe5a7688e2fcdfd51120da020162cb1aaf1d675fdfe83d35046232bf96",
+  "fit": {
+    "history": [
+      {
+        "losses": [
+          0.05395747721195221,
+          0.09447652846574783,
+          0.03007400594651699,
+          0.04143351688981056,
+          0.059076085686683655,
+          0.05656738206744194,
+          0.04404513165354729,
+          0.03994520753622055,
+          0.045096226036548615,
+          0.030905917286872864
+        ],
+        "sha": "ca3fde8c8b7e466f2ce83368c18d64bbcd34274c1f6e143e60435e8676dd3ff7"
+      },
+      {
+        "losses": [
+          0.023611588403582573,
+          0.022280262783169746,
+          0.021281812340021133,
+          0.0720379650592804,
+          0.03163493424654007,
+          0.0028438237495720387,
+          0.037850067019462585,
+          0.00263705151155591,
+          0.0133084487169981,
+          0.060372743755578995
+        ],
+        "sha": "02294c544a50d1a1b4decccf16e1c86caed88def1813065eab141eacd83b8653"
+      },
+      {
+        "losses": [
+          0.023821214213967323,
+          0.008144469000399113,
+          0.006092214025557041,
+          0.18076445162296295,
+          0.038994040340185165,
+          0.029619840905070305,
+          0.10284651070833206,
+          0.012688025832176208,
+          0.018421942368149757,
+          0.004069682210683823
+        ],
+        "sha": "834fb9ecb44e1546b399b35821d07e9052b9b2d9d936dd81fe483d4bd24e70fc"
+      }
+    ],
+    "seconds": 207.65635340000154,
+    "trainable": 11010048,
+    "tokens": 1050
+  },
+  "lessons": "abc20a694968421db833d804e8cc5f128eabf9d09c63a555b3bf60e88ffa3903",
+  "development": "9f92f7142c1839971b80fd213183f08bb67d0910cf7ea1255dec4bdfd958c6f1",
+  "results": {
+    "plain": {
+      "pairs": 0,
+      "sides": {
+        "wax-missing": [
+          false,
+          false
+        ],
+        "wax-visible": [
+          false,
+          false
+        ],
+        "wax-rejected": [
+          false,
+          false
+        ]
+      },
+      "events": [
+        [
+          "lookup",
+          "invalid",
+          "placed"
+        ],
+        [
+          "lookup",
+          "invalid",
+          "placed"
+        ],
+        [
+          "lookup",
+          "invalid",
+          "placed"
+        ],
+        [
+          "lookup",
+          "invalid",
+          "placed"
+        ],
+        [
+          "lookup",
+          "invalid",
+          "placed"
+        ],
+        [
+          "lookup",
+          "wrong",
+          "placed"
+        ]
+      ],
+      "placed": 6,
+      "attempts": 18,
+      "truncated": 0,
+      "tokens": 399,
+      "inputs": 8009,
+      "seconds": 109.95224379999854
+    },
+    "trained": {
+      "pairs": 1,
+      "sides": {
+        "wax-missing": [
+          false,
+          false
+        ],
+        "wax-visible": [
+          true,
+          true
+        ],
+        "wax-rejected": [
+          true,
+          false
+        ]
+      },
+      "events": [
+        [
+          "placed"
+        ],
+        [
+          "wrong",
+          "placed"
+        ],
+        [
+          "placed"
+        ],
+        [
+          "placed"
+        ],
+        [
+          "placed"
+        ],
+        [
+          "wrong",
+          "placed"
+        ]
+      ],
+      "placed": 6,
+      "attempts": 8,
+      "truncated": 0,
+      "tokens": 208,
+      "inputs": 3311,
+      "seconds": 49.305540300003486
+    }
+  }
+}
