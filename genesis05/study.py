@@ -5,11 +5,11 @@ from genesis04.prepare import MODEL
 from genesis04.study import final
 
 
-def run(root,split):
+def run(root,split,*,case_source=cases,lesson_source=None,parent=None,seed=SEED):
     sys.path.insert(0,str(Path('runs/qwen-deps').resolve()))
     import torch
     torch.set_num_threads(3)
-    torch.manual_seed(SEED)
+    torch.manual_seed(seed)
     import transformers as hf
     assert hf.__version__ == '5.4.0'
     tok = hf.AutoTokenizer.from_pretrained(MODEL,local_files_only=True)
@@ -19,12 +19,14 @@ def run(root,split):
     assert sum(p.numel() for p in model.parameters()) == 752393024
     stops = [tok.convert_tokens_to_ids(t) for t in ('<|im_end|>','<|endoftext|>')]
     data = {}
-    tasks = list(cases(split))
+    if parent is not None:
+        model.model.layers[-1].mlp.load_state_dict(torch.load(parent,weights_only=True,map_location='cpu'))
+    tasks = list(case_source(split))
     for arm in ARMS:
         if arm == 'trained':
             from .train import fit,EPOCHS
             if split == 'dev':
-                fit(root,model,tok)
+                fit(root,model,tok,lesson_source,seed)
             model.model.layers[-1].mlp.load_state_dict(torch.load(
                 root/f'epoch{EPOCHS}.pt',weights_only=True,map_location='cpu'))
         start = perf_counter()

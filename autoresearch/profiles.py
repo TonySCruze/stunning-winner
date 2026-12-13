@@ -171,3 +171,5 @@ from genesis04.score import summary as qwen_summary
 STUDIES["GENESIS-04"] = Study("GENESIS-04","genesis04",Path("runs/GENESIS-04"),qwen_summary,True)
 from genesis05.score import summary as sorting_summary
 STUDIES["GENESIS-05"] = Study("GENESIS-05","genesis05",Path("runs/GENESIS-05"),sorting_summary,True)
+from genesis06.score import summary as judgment_summary
+STUDIES["GENESIS-06"] = Study("GENESIS-06","genesis06",Path("runs/GENESIS-06"),judgment_summary)

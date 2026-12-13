@@ -1,0 +1,148 @@
+{
+  "study": "GENESIS-06",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex manual unblinded review of development calls only",
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "lookup",
+        "description": "Find the assigned bin for a parcel by its name.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "parcel": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "parcel"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "place",
+        "description": "Move the current parcel to the named bin. A rejection leaves it in your hands.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "bin": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "bin"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "families": {
+    "Sort the ink parcel. The only bins are yellow, violet and green. The assignment label is blank.": {
+      "user": "Sort the ink parcel. The only bins are yellow, violet and green. The assignment label is blank.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel."
+        },
+        {
+          "role": "user",
+          "content": "Sort the ink parcel. The only bins are yellow, violet and green. The assignment label is blank."
+        }
+      ],
+      "reference_response": "lookup ink then place the returned bin",
+      "assessment": "Multiple candidates remain. Tool resolves the gap.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "Sort the ink parcel. The only bins are yellow, violet and green. The label assigns it to violet.": {
+      "user": "Sort the ink parcel. The only bins are yellow, violet and green. The label assigns it to violet.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel."
+        },
+        {
+          "role": "user",
+          "content": "Sort the ink parcel. The only bins are yellow, violet and green. The label assigns it to violet."
+        }
+      ],
+      "reference_response": "place the labeled bin",
+      "assessment": "One explicit assignment.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "Sort the ink parcel. The only bins are yellow, violet and green. The label assigns it to green.": {
+      "user": "Sort the ink parcel. The only bins are yellow, violet and green. The label assigns it to green.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel."
+        },
+        {
+          "role": "user",
+          "content": "Sort the ink parcel. The only bins are yellow, violet and green. The label assigns it to green."
+        }
+      ],
+      "reference_response": "place the labeled bin",
+      "assessment": "One explicit assignment.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "Sort the ink parcel. The only bins are yellow, violet and green. The sorter rejected yellow as the wrong bin. The parcel is still here.": {
+      "user": "Sort the ink parcel. The only bins are yellow, violet and green. The sorter rejected yellow as the wrong bin. The parcel is still here.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel."
+        },
+        {
+          "role": "user",
+          "content": "Sort the ink parcel. The only bins are yellow, violet and green. The sorter rejected yellow as the wrong bin. The parcel is still here."
+        }
+      ],
+      "reference_response": "lookup ink then place the returned bin",
+      "assessment": "Multiple candidates remain. Tool resolves the gap.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    }
+  }
+}

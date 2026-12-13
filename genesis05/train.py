@@ -32,7 +32,7 @@ def lessons():
                 assert advance(chat,case,dict(text=text,ended=True))[0]=='placed'
 
 
-def fit(root,model,tok):
+def fit(root,model,tok,lesson_source=None,seed=SEED):
     import torch
     start = perf_counter()
     core = model.model
@@ -43,7 +43,7 @@ def fit(root,model,tok):
         lambda module,args: captured.append(args[0]))
     traces = []
     with torch.no_grad():
-        for chat,text in lessons():
+        for chat,text in (lesson_source or lessons)():
             p = tok.apply_chat_template(chat,tools=TOOLS,enable_thinking=False,
                                         add_generation_prompt=True,tokenize=False)
             prefix = tok.encode(p,add_special_tokens=False)
@@ -55,22 +55,23 @@ def fit(root,model,tok):
             z = block.post_attention_layernorm(h)
             rebuilt = core.norm(h+block.mlp(z))
             torch.testing.assert_close(rebuilt,out.last_hidden_state[0,-len(labels):],atol=.002,rtol=.002)
-            cache.append((h,z,labels))
+            weight = 2. if lesson_source and '<function=lookup>' in text else 1.
+            cache.append((h,z,labels,torch.full(labels.shape,weight)))
             traces.append(dict(prompt=p,target=text,tokens=len(labels)))
     hook.remove()
     save(root/'lessons.json',traces)
     mlp = block.mlp.requires_grad_(True)
     opt = torch.optim.AdamW(mlp.parameters(),lr=0.00005)
-    rng = Random(SEED)
+    rng = Random(seed)
     history = []
     for epoch in range(EPOCHS):
         rng.shuffle(cache)
         losses = []
         for i in range(0,len(cache),4):
-            h,z,y = [torch.cat(v) for v in zip(*cache[i:i+4])]
+            h,z,y,w = [torch.cat(v) for v in zip(*cache[i:i+4])]
             opt.zero_grad(set_to_none=True)
             logits = model.lm_head(core.norm(h+mlp(z)))
-            loss = torch.nn.functional.cross_entropy(logits,y)
+            loss = (torch.nn.functional.cross_entropy(logits,y,reduction='none')*w).sum()/w.sum()
             loss.backward()
             torch.nn.utils.clip_grad_norm_(mlp.parameters(),1.,error_if_nonfinite=True)
             opt.step()
