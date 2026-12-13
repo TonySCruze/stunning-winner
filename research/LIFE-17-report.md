@@ -1,0 +1,11 @@
+# LIFE-17 | One mistaken penalty changed the next morning
+
+Alder's original night 62 replay matched the saved checkpoint SHA, three losses and next waking rose actions. All copies read green. The original requested blue and set low. Flipping only the sign on the valid retry yielded green and high, completing the job. The archived feedback text stayed fixed. This isolates a training effect on this decision in one deterministic replay. It does not establish that earlier mistakes had the same cause.
+
+On the same waking second prompt, original, corrected and split copies selected find_example with 99.27%, 99.42% and 99.69% probability respectively. Conditional on that tool, exact green tag rose from 24.08% to 34.66% to 35.67%. Blue tag fell from 33.16% to 28.51% to 25.76%. These are grammar-constrained probabilities. Greedy decoding selects each branch separately.
+
+Splitting the two wrong practice lookups rewarded the tool and topic and penalized the color, using the current plant record in the prompt. Scope is explicit plant tag queries only. All three scored 3/4 exact plant routes and 8/8 other routes on campus 2371, day 97. All read red for basil, queried blue and set high incorrectly. The correction prediction passed. The split prediction failed. Four plants offer limited sensitivity. Keep the visible evidence fix. Train across varied mappings before inferring a general ability to use retrieved values.
+
+No living updates or promotion. Continue at day 65 from LIFE-16. Parent and endpoint hashes are in LIFE-17-choices.json. LIFE-16 Alder seed 2131 plus 62 gives 2193 for replay sampling and shuffle. Fixed recorded practice, no resampling. Each CPU fit used 5 waking actions, 4 older actions, 8 foundational examples and 5 quarter-weight simulation actions across 3 passes, 19,842 tokens per fit. SmolLM2-135M-Instruct has 134,515,008 parameters with 3,540,096 trainable. Fits took 5.19, 5.01 and 5.15 seconds excluding shared feature extraction. Protected inference processed 6,781 tokens per copy. Local runs/LIFE-17 files occupy 85,446,992 bytes excluding source archive and runner logs.
+
+181 tests passed. Development, evaluation and archive replay evidence under runs/autoresearch in 20261212-231616-059838, 20261212-231810-482403 and 20261212-231945-915962. Recorded action replay and archive equality passed.

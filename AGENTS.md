@@ -54,3 +54,4 @@ Read [LIFE-14](research/LIFE-14-report.md). LIFE-14 supplied verified day 56 che
 Read [LIFE-15](research/LIFE-15-report.md). LIFE-15 supplied the day 60 states for LIFE-16. Preserve all checkpoints and the negative rehearsal verdict.
 
 Read [LIFE-16](research/LIFE-16-report.md). Continue from runs/LIFE-16 per-individual active.json and verified day 64 quarter-weight checkpoints. Next day is 65, March 6, 2031. Keep simulation provenance separate. Preserve the original verdict and use the tested prospective rule in life16/retry_credit.py when a new trial sees valid tag evidence from a prior simulation.
+Read [LIFE-17](research/LIFE-17-report.md) for the isolated penalty replay. No promotion. Continue from LIFE-16 day 64.
