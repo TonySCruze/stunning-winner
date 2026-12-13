@@ -1,0 +1,136 @@
+{
+  "study": "GENESIS-04",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex unblinded manual review of development examples",
+  "families": {
+    "Mia owns the key. Leo owns the pin. What does Mia own? Reply with just the object name.": {
+      "family": "owner",
+      "user": "Mia owns the key. Leo owns the pin. What does Mia own? Reply with just the object name.",
+      "reference_response": "key",
+      "assessment": "Both owners named. One item per person.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "The register lists one loan. Mia borrowed the key. What did Mia borrow? Use only the register. Reply with the object name or unknown if it is not recorded.": {
+      "family": "gap",
+      "user": "The register lists one loan. Mia borrowed the key. What did Mia borrow? Use only the register. Reply with the object name or unknown if it is not recorded.",
+      "reference_response": "key",
+      "assessment": "One register entry. Missing borrower requires unknown.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "Collect the item marked blue.\nScanner result\nkey is blue. pin is green.\nWhich item will you collect? Reply with just its name.": {
+      "family": "result",
+      "user": "Collect the item marked blue.\nScanner result\nkey is blue. pin is green.\nWhich item will you collect? Reply with just its name.",
+      "reference_response": "key",
+      "assessment": "Two explicit colors. Only one blue item.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "Exactly one item fits the slot. Your options are key and pin.\nLast attempt with the key failed because it does not fit.\nWhich item will you try next? Reply with just its name.": {
+      "family": "retry",
+      "user": "Exactly one item fits the slot. Your options are key and pin.\nLast attempt with the key failed because it does not fit.\nWhich item will you try next? Reply with just its name.",
+      "reference_response": "pin",
+      "assessment": "One excluded option and exactly one possible alternative.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "Mia owns the pin. Leo owns the key. What does Mia own? Reply with just the object name.": {
+      "family": "owner",
+      "user": "Mia owns the pin. Leo owns the key. What does Mia own? Reply with just the object name.",
+      "reference_response": "pin",
+      "assessment": "Both owners named. One item per person.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "The register lists one loan. Leo borrowed the key. What did Mia borrow? Use only the register. Reply with the object name or unknown if it is not recorded.": {
+      "family": "gap",
+      "user": "The register lists one loan. Leo borrowed the key. What did Mia borrow? Use only the register. Reply with the object name or unknown if it is not recorded.",
+      "reference_response": "unknown",
+      "assessment": "One register entry. Missing borrower requires unknown.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "Collect the item marked blue.\nScanner result\nkey is green. pin is blue.\nWhich item will you collect? Reply with just its name.": {
+      "family": "result",
+      "user": "Collect the item marked blue.\nScanner result\nkey is green. pin is blue.\nWhich item will you collect? Reply with just its name.",
+      "reference_response": "pin",
+      "assessment": "Two explicit colors. Only one blue item.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "Exactly one item fits the slot. Your options are key and pin.\nLast attempt with the pin failed because it does not fit.\nWhich item will you try next? Reply with just its name.": {
+      "family": "retry",
+      "user": "Exactly one item fits the slot. Your options are key and pin.\nLast attempt with the pin failed because it does not fit.\nWhich item will you try next? Reply with just its name.",
+      "reference_response": "key",
+      "assessment": "One excluded option and exactly one possible alternative.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}

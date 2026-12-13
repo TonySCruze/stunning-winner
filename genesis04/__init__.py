@@ -1,0 +1,1 @@
+"""Frozen Qwen text candidate."""
