@@ -166,4 +166,4 @@ STUDIES["GENESIS-01"] = Study("GENESIS-01","genesis01",Path("runs/GENESIS-01"),g
 from genesis02.score import summary as foundation2_summary
 STUDIES["GENESIS-02"] = Study("GENESIS-02","genesis02",Path("runs/GENESIS-02"),foundation2_summary,True)
 from genesis03.score import summary as diagnosis_summary
-STUDIES["GENESIS-03"] = Study("GENESIS-03","genesis03",Path("runs/GENESIS-03"),diagnosis_summary)
+STUDIES["GENESIS-03"] = Study("GENESIS-03","genesis03",Path("runs/GENESIS-03"),diagnosis_summary,True)
