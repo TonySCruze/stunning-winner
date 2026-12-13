@@ -164,3 +164,4 @@ See [LIFE-02 recovery results](research/LIFE-02-report.md) and the [side-by-side
 [LIFE-11 feedback formats](research/LIFE-11-report.md) and [LIFE-11B worked examples](research/LIFE-11B-report.md)
 [LIFE-12 foundational training](research/LIFE-12-report.md) · [Decision journal](research/LIFE-12-journal.md)
 [LIFE-13 independent library retrieval](research/LIFE-13-report.md) · [Decision journal](research/LIFE-13-journal.md)
+[LIFE-14 campus learning](research/LIFE-14-report.md) · [Daily and overnight journal](research/LIFE-14-journal.md)

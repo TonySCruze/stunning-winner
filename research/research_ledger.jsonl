@@ -51,3 +51,4 @@
 {"id": "LIFE-11B", "status": "archived", "passed": false, "report": "LIFE-11B-report.md", "evidence": "LIFE-11B.json", "decision": "Worked examples increased tool probabilities but neither copy selected information tools."}
 {"id":"LIFE-12","status":"archived","passed":false,"report":"LIFE-12-report.md","evidence":"LIFE-12.json","decision":"Both descendants achieved 4/4 dated recall sequences and 0/4 undated clarification. Preserve descendants and parents."}
 {"id":"LIFE-13","status":"archived","passed":true,"report":"LIFE-13-report.md","evidence":"LIFE-13.json","decision":"Each trained descendant filled 36/36 including 16/16 independently queried library orders. Keep day 52 branches and active states separate."}
+{"id":"LIFE-14","status":"archived","passed":false,"report":"LIFE-14-report.md","evidence":"LIFE-14.json","decision":"Both filled 3/8 and showed two linked next-day successes. Separate transfer declined. Continue from day 56."}
