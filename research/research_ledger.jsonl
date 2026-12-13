@@ -66,3 +66,4 @@
 {"id":"GENESIS-04","status":"archived","passed":true,"report":"GENESIS-04-report.md","evidence":"GENESIS-04.json","decision":"Use frozen Qwen3.5-0.8B direct mode for new candidate work. No promotion or training."}
 {"id":"GENESIS-05","status":"archived","passed":false,"report":"GENESIS-05-report.md","evidence":"GENESIS-05.json","decision":"Retain isolated branch. More completions, no independent retrieval."}
 {"id":"GENESIS-06","status":"archived","passed":true,"report":"GENESIS-06-report.md","evidence":"GENESIS-06.json","decision":"Conditional lookup improved, one failed recovery. Preserve branch."}
+{"id":"GENESIS-07","status":"archived","passed":false,"report":"GENESIS-07-report.md","evidence":"GENESIS-07.json","decision":"Increased lookup, weaker completion. Preserve GENESIS-06 reference."}

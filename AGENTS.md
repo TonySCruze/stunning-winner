@@ -65,3 +65,4 @@ Read [GENESIS-03](research/GENESIS-03-report.md) for isolated diagnostic compari
 Read [GENESIS-04](research/GENESIS-04-report.md). Use Qwen3.5-0.8B direct mode for new candidate work. Keep earlier identities. The owner lifted the project-wide training hold for GENESIS-05. This supersedes earlier pause instructions. Historical base-model comparisons require restoring pinned copies.
 Read research/GENESIS-05-report.md. Training enabled. Preserve all three checkpoints. Completion improved but lookup regressed. No promotion.
 Read research/GENESIS-06-report.md. Keep GENESIS-06 epoch three as a research branch. Blank-label improvement, unresolved conflicting feedback. No promotion.
+Read research/GENESIS-07-report.md. Preserve all epochs. GENESIS-06 epoch three remains the stronger reference after excess retrieval in GENESIS-07.
