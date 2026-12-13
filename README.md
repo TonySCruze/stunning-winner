@@ -168,3 +168,4 @@ See [LIFE-02 recovery results](research/LIFE-02-report.md) and the [side-by-side
 [LIFE-15 rehearsal and greenhouse transfer](research/LIFE-15-report.md) · [Action and credit journal](research/LIFE-15-journal.md)
 [LIFE-16 simulated practice](research/LIFE-16-report.md) · [Feedback journal](research/LIFE-16-journal.md)
 See [LIFE-17](research/LIFE-17-report.md) for the controlled Alder replay and transfer results.
+See [LIFE-18](research/LIFE-18-report.md) for days 65–68 and graduated feedback.
