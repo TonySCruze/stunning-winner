@@ -1,0 +1,10 @@
+{
+  "candidate": "cc214545b6ee63c6681ed6e140344a78eff47310cac695a0abf83ca1347d4f1a",
+  "review": "8d6d5c09914c856fcd7386a5c57368e4196248c7385b82922bfe27c6bdac704b",
+  "limits": {
+    "direct": 32,
+    "thinking": 256
+  },
+  "seed": 3404,
+  "development": "e715d9cf72486ff5834866c4d38ae5877517a85894e793e5d189ad3a5088df18"
+}

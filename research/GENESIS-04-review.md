@@ -1,0 +1,3 @@
+# Development review
+
+Reviewed the native user message and assistant prefixes. Both modes have the same facts. Direct produced six correct answers, one wrong scanner item and one truncated invented loan restriction. Thinking completed only the first scanner question correctly, seven reached the cap without a final answer. These outcomes warrant keeping completion separate. Retain both prespecified modes, prompts and caps. No development output enters evaluation. Two initial loads exited during float32 conversion before generation. Mapping native weights then converting to float32 succeeded. Preserve failed runner logs.
