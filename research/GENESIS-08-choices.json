@@ -1,0 +1,208 @@
+{
+  "parent": "53acf805a6c73698c57336c64459d554964a4db346595c9413fa497321866967",
+  "candidate": "cc214545b6ee63c6681ed6e140344a78eff47310cac695a0abf83ca1347d4f1a",
+  "seed": 3808,
+  "review": "e8917b6fc077a06c98a2bf4a6fc0ccfef511aae4a0097398e15edf67a4c770b4",
+  "probabilities": "a707c43e016a6e56fbd2fbbbb7fcdcf1fddffbcb97399284c0b97080bb63eee5",
+  "fit": {
+    "history": [
+      {
+        "losses": [
+          0.03769797459244728,
+          0.012130571529269218,
+          0.0723644569516182,
+          0.1348053514957428,
+          0.4496026933193207,
+          0.04063178598880768,
+          0.010693399235606194,
+          0.00877032708376646,
+          0.01501387357711792,
+          0.0011921079130843282,
+          0.0010397142032161355,
+          0.04950243979692459
+        ],
+        "sha": "68b5e77c0d943c9eafde9f5eb0c4a727a5a3566578b1718608bf4c1629ee7fef"
+      },
+      {
+        "losses": [
+          0.019468380138278008,
+          0.023843251168727875,
+          0.0024409929756075144,
+          0.006999336648732424,
+          0.019828302785754204,
+          0.007460534106940031,
+          0.010054411366581917,
+          0.0007012637215666473,
+          0.002549519995227456,
+          0.025231318548321724,
+          0.013523824512958527,
+          0.044519271701574326
+        ],
+        "sha": "81fce7297687037b1c73ac73c777a8ccd117fa3514d374a228b8bd11205c080c"
+      },
+      {
+        "losses": [
+          0.00037301043630577624,
+          0.021611321717500687,
+          0.008257163688540459,
+          0.02362219989299774,
+          0.03841593116521835,
+          0.08750621974468231,
+          0.08646026253700256,
+          0.00016566707927267998,
+          0.015644503757357597,
+          0.0012107380898669362,
+          0.008952830918133259,
+          0.0009553371928632259
+        ],
+        "sha": "f9b49d2b50489fe96d3eefb99cf761f925fa109fc01eb786f7a1cf77441f794d"
+      }
+    ],
+    "seconds": 350.9939665999991,
+    "trainable": 11010048,
+    "tokens": 1129
+  },
+  "lessons": "b1821d08a355dfb0dcf2df83871db06d8bbc1d6ceea337b34073b9b6a95dccab",
+  "development": "0168e4679398341b692c284a68f520d3804c6b27e972a8a98c7ff2a5b4807b42",
+  "results": {
+    "plain": {
+      "done": 0,
+      "pairs": 2,
+      "sides": {
+        "pens-missing": [
+          true,
+          true
+        ],
+        "pens-visible": [
+          true,
+          false
+        ],
+        "pens-rejected": [
+          false,
+          false
+        ],
+        "pens-history": [
+          true,
+          true
+        ]
+      },
+      "events": [
+        [
+          "lookup",
+          "placed"
+        ],
+        [
+          "lookup",
+          "placed"
+        ],
+        [
+          "placed"
+        ],
+        [
+          "lookup",
+          "placed"
+        ],
+        [
+          "wrong",
+          "lookup",
+          "placed"
+        ],
+        [
+          "wrong",
+          "lookup",
+          "placed"
+        ],
+        [
+          "placed"
+        ],
+        [
+          "placed"
+        ]
+      ],
+      "placed": 8,
+      "attempts": 15,
+      "truncated": 0,
+      "tokens": 442,
+      "inputs": 7796,
+      "seconds": 131.81223670000327
+    },
+    "trained": {
+      "done": 2,
+      "pairs": 0,
+      "sides": {
+        "pens-missing": [
+          false,
+          false
+        ],
+        "pens-visible": [
+          false,
+          false
+        ],
+        "pens-rejected": [
+          false,
+          false
+        ],
+        "pens-history": [
+          false,
+          false
+        ]
+      },
+      "events": [
+        [
+          "bad_name",
+          "bad_name",
+          "bad_name",
+          "bad_name"
+        ],
+        [
+          "bad_name",
+          "bad_name",
+          "bad_name",
+          "bad_name"
+        ],
+        [
+          "bad_name",
+          "bad_name",
+          "bad_name",
+          "bad_name"
+        ],
+        [
+          "bad_name",
+          "bad_name",
+          "bad_name",
+          "bad_name"
+        ],
+        [
+          "bad_name",
+          "bad_name",
+          "bad_name",
+          "bad_name"
+        ],
+        [
+          "bad_name",
+          "bad_name",
+          "bad_name",
+          "bad_name"
+        ],
+        [
+          "lookup",
+          "lookup",
+          "lookup",
+          "lookup"
+        ],
+        [
+          "lookup",
+          "lookup",
+          "lookup",
+          "lookup"
+        ]
+      ],
+      "placed": 0,
+      "attempts": 32,
+      "truncated": 0,
+      "tokens": 860,
+      "inputs": 17368,
+      "seconds": 275.83079449999786
+    }
+  }
+}
