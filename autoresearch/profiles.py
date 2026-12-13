@@ -155,3 +155,5 @@ from life18.score import summary as recovery18_summary
 STUDIES["LIFE-18"] = Study("LIFE-18","life18",Path("runs/LIFE-18"),recovery18_summary,True)
 from life19.score import summary as reconsider_summary
 STUDIES["LIFE-19"] = Study("LIFE-19","life19",Path("runs/LIFE-19"),reconsider_summary,True)
+from pa03.score import summary as prompt3_summary
+STUDIES["PA-03"] = Study("PA-03","pa03",Path("runs/PA-03"),prompt3_summary)

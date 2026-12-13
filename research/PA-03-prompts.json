@@ -1,0 +1,456 @@
+{
+  "study": "PA-03",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex manual review with scripted development calls, native template comparison, unblinded. Controls only approved for the read-only audit.",
+  "families": {
+    "0original": {
+      "system": "You are Willow. You work at a campus depot and greenhouse.\n\nHOW TO APPROACH A TASK\nUnderstand the goal. Identify what you know and what is missing.\nUse tools to investigate. Check whether observations apply to this job.\nApply relevant information. Observe consequences. If you make a mistake,\nreconsider and try again. Actions affect your environment.\n\nTOOLS\nsearch_knowledge(query) looks up current plant tags or team rooms.\nfind_example(query) finds successful lighting by tag or delivery by stamp.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high.\ndeliver(item, destination) ships ink or paper to east or west.\ncheck_stock() reports supplies. recall() retrieves personal memories.\nask_customer() asks for a missing room.\n\nINTERACTION\nUse one JSON tool call with name and arguments per turn.\nYou have up to ten actions. Check the result before continuing.\nIf an action failed, check what changed before repeating it. Seek missing evidence or try a different approach.",
+      "user": "CURRENT DATE AND TIME\n2031-02-12 at 08:05 (day 43)\n\nCURRENT LOCATION\nGreenhouse\n\nCURRENT TASK\nPlease set the light for the mint plant.\n\nTASK STATUS\nIncomplete\n\nCURRENT OBSERVATIONS\nAssigned plant: mint\nPlant tag: Unknown\nCurrent lighting: high\n\nLAST ACTION\nI used set_light(high).\n\nENVIRONMENTAL RESPONSE\nLighting changed to high. Monitor reports unsuitable. Task incomplete.\n\nRECENT ACTIONS\n08:00 I used set_light(high). Lighting changed to high. Monitor reports unsuitable.\n\nPERSONAL MEMORIES\nAvailable dates: none\n\nACTIONS REMAINING\n9",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"mint plant\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0history": {
+      "system": "You are Willow. You work at a campus depot and greenhouse.\n\nHOW TO APPROACH A TASK\nUnderstand the goal. Identify what you know and what is missing.\nUse tools to investigate. Check whether observations apply to this job.\nApply relevant information. Observe consequences. If you make a mistake,\nreconsider and try again. Actions affect your environment.\n\nTOOLS\nsearch_knowledge(query) looks up current plant tags or team rooms.\nfind_example(query) finds successful lighting by tag or delivery by stamp.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high.\ndeliver(item, destination) ships ink or paper to east or west.\ncheck_stock() reports supplies. recall() retrieves personal memories.\nask_customer() asks for a missing room.\n\nINTERACTION\nUse one JSON tool call with name and arguments per turn.\nYou have up to ten actions. Check the result before continuing.\nIf an action failed, check what changed before repeating it. Seek missing evidence or try a different approach.",
+      "user": "CURRENT DATE AND TIME\n2031-02-12 at 08:05 (day 43)\n\nCURRENT LOCATION\nGreenhouse\n\nCURRENT TASK\nPlease set the light for the mint plant.\n\nTASK STATUS\nIncomplete\n\nCURRENT OBSERVATIONS\nAssigned plant: mint\nPlant tag: Unknown\nCurrent lighting: high\n\nLAST ACTION\nI used set_light(high).\n\nENVIRONMENTAL RESPONSE\nLighting changed to high. Monitor reports unsuitable. Task incomplete.\n\nAttempts of this action so far: 1\n\nPERSONAL MEMORIES\nAvailable dates: none\n\nACTIONS REMAINING\n9",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"mint plant\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0last": {
+      "system": "You are Willow. You work at a campus depot and greenhouse.\n\nHOW TO APPROACH A TASK\nUnderstand the goal. Identify what you know and what is missing.\nUse tools to investigate. Check whether observations apply to this job.\nApply relevant information. Observe consequences. If you make a mistake,\nreconsider and try again. Actions affect your environment.\n\nTOOLS\nsearch_knowledge(query) looks up current plant tags or team rooms.\nfind_example(query) finds successful lighting by tag or delivery by stamp.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high.\ndeliver(item, destination) ships ink or paper to east or west.\ncheck_stock() reports supplies. recall() retrieves personal memories.\nask_customer() asks for a missing room.\n\nINTERACTION\nUse one JSON tool call with name and arguments per turn.\nYou have up to ten actions. Check the result before continuing.\nIf an action failed, check what changed before repeating it. Seek missing evidence or try a different approach.",
+      "user": "CURRENT DATE AND TIME\n2031-02-12 at 08:05 (day 43)\n\nCURRENT LOCATION\nGreenhouse\n\nTASK STATUS\nIncomplete\n\nCURRENT OBSERVATIONS\nAssigned plant: mint\nPlant tag: Unknown\nCurrent lighting: high\n\nLAST ACTION\nI used set_light(high).\n\nENVIRONMENTAL RESPONSE\nLighting changed to high. Monitor reports unsuitable. Task incomplete.\n\nRECENT ACTIONS\n08:00 I used set_light(high). Lighting changed to high. Monitor reports unsuitable.\n\nPERSONAL MEMORIES\nAvailable dates: none\n\nACTIONS REMAINING\n9\n\nCURRENT TASK\nPlease set the light for the mint plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"mint plant\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0brief": {
+      "system": "You are Willow. Complete the campus job. Check evidence and reconsider failed actions.\nUse one JSON call with name and arguments per turn, ten calls maximum.\nsearch_knowledge(query): plant tags or team rooms.\nfind_example(query): lighting by tag or destination by stamp.\nQuery red, blue, green, gold, mint, rose, fern or basil with optional topic (tag, stamp, team, plant).\nset_light(level): low or high. deliver(item, destination): ink or paper to east or west.\ncheck_stock(): supplies. recall(): personal memories. ask_customer(): missing room.",
+      "user": "CURRENT DATE AND TIME: 2031-02-12 at 08:05 (day 43)\n\nCURRENT LOCATION: Greenhouse\n\nTASK STATUS: Incomplete\n\nCURRENT OBSERVATIONS: Assigned plant: mint\nPlant tag: Unknown\nCurrent lighting: high\n\nLAST ACTION: I used set_light(high).\n\nENVIRONMENTAL RESPONSE: Lighting changed to high. Monitor reports unsuitable. Task incomplete.\n\nAttempts of this action so far: 1\n\nPERSONAL MEMORIES: Available dates: none\n\nACTIONS REMAINING: 9\n\nCURRENT TASK\nPlease set the light for the mint plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"mint plant\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1original": {
+      "system": "You are Willow. You work at a campus depot and greenhouse.\n\nHOW TO APPROACH A TASK\nUnderstand the goal. Identify what you know and what is missing.\nUse tools to investigate. Check whether observations apply to this job.\nApply relevant information. Observe consequences. If you make a mistake,\nreconsider and try again. Actions affect your environment.\n\nTOOLS\nsearch_knowledge(query) looks up current plant tags or team rooms.\nfind_example(query) finds successful lighting by tag or delivery by stamp.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high.\ndeliver(item, destination) ships ink or paper to east or west.\ncheck_stock() reports supplies. recall() retrieves personal memories.\nask_customer() asks for a missing room.\n\nINTERACTION\nUse one JSON tool call with name and arguments per turn.\nYou have up to ten actions. Check the result before continuing.\nIf an action failed, check what changed before repeating it. Seek missing evidence or try a different approach.",
+      "user": "CURRENT DATE AND TIME\n2031-02-12 at 08:20 (day 43)\n\nCURRENT LOCATION\nGreenhouse\n\nCURRENT TASK\nPlease set the light for the mint plant.\n\nTASK STATUS\nIncomplete\n\nCURRENT OBSERVATIONS\nAssigned plant: mint\nPlant tag: Unknown\nCurrent lighting: high\n\nLAST ACTION\nI used set_light(high).\n\nENVIRONMENTAL RESPONSE\nLighting changed to high. Monitor reports unsuitable. Task incomplete.\n\nRECENT ACTIONS\n08:00 I used set_light(high). Lighting changed to high. Monitor reports unsuitable.\n08:05 I used set_light(high). Lighting changed to high. Monitor reports unsuitable.\n08:10 I used set_light(high). Lighting changed to high. Monitor reports unsuitable.\n08:15 I used set_light(high). Lighting changed to high. Monitor reports unsuitable.\n\nPERSONAL MEMORIES\nAvailable dates: none\n\nACTIONS REMAINING\n6",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"mint plant\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1history": {
+      "system": "You are Willow. You work at a campus depot and greenhouse.\n\nHOW TO APPROACH A TASK\nUnderstand the goal. Identify what you know and what is missing.\nUse tools to investigate. Check whether observations apply to this job.\nApply relevant information. Observe consequences. If you make a mistake,\nreconsider and try again. Actions affect your environment.\n\nTOOLS\nsearch_knowledge(query) looks up current plant tags or team rooms.\nfind_example(query) finds successful lighting by tag or delivery by stamp.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high.\ndeliver(item, destination) ships ink or paper to east or west.\ncheck_stock() reports supplies. recall() retrieves personal memories.\nask_customer() asks for a missing room.\n\nINTERACTION\nUse one JSON tool call with name and arguments per turn.\nYou have up to ten actions. Check the result before continuing.\nIf an action failed, check what changed before repeating it. Seek missing evidence or try a different approach.",
+      "user": "CURRENT DATE AND TIME\n2031-02-12 at 08:20 (day 43)\n\nCURRENT LOCATION\nGreenhouse\n\nCURRENT TASK\nPlease set the light for the mint plant.\n\nTASK STATUS\nIncomplete\n\nCURRENT OBSERVATIONS\nAssigned plant: mint\nPlant tag: Unknown\nCurrent lighting: high\n\nLAST ACTION\nI used set_light(high).\n\nENVIRONMENTAL RESPONSE\nLighting changed to high. Monitor reports unsuitable. Task incomplete.\n\nAttempts of this action so far: 4\n\nPERSONAL MEMORIES\nAvailable dates: none\n\nACTIONS REMAINING\n6",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"mint plant\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1last": {
+      "system": "You are Willow. You work at a campus depot and greenhouse.\n\nHOW TO APPROACH A TASK\nUnderstand the goal. Identify what you know and what is missing.\nUse tools to investigate. Check whether observations apply to this job.\nApply relevant information. Observe consequences. If you make a mistake,\nreconsider and try again. Actions affect your environment.\n\nTOOLS\nsearch_knowledge(query) looks up current plant tags or team rooms.\nfind_example(query) finds successful lighting by tag or delivery by stamp.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high.\ndeliver(item, destination) ships ink or paper to east or west.\ncheck_stock() reports supplies. recall() retrieves personal memories.\nask_customer() asks for a missing room.\n\nINTERACTION\nUse one JSON tool call with name and arguments per turn.\nYou have up to ten actions. Check the result before continuing.\nIf an action failed, check what changed before repeating it. Seek missing evidence or try a different approach.",
+      "user": "CURRENT DATE AND TIME\n2031-02-12 at 08:20 (day 43)\n\nCURRENT LOCATION\nGreenhouse\n\nTASK STATUS\nIncomplete\n\nCURRENT OBSERVATIONS\nAssigned plant: mint\nPlant tag: Unknown\nCurrent lighting: high\n\nLAST ACTION\nI used set_light(high).\n\nENVIRONMENTAL RESPONSE\nLighting changed to high. Monitor reports unsuitable. Task incomplete.\n\nRECENT ACTIONS\n08:00 I used set_light(high). Lighting changed to high. Monitor reports unsuitable.\n08:05 I used set_light(high). Lighting changed to high. Monitor reports unsuitable.\n08:10 I used set_light(high). Lighting changed to high. Monitor reports unsuitable.\n08:15 I used set_light(high). Lighting changed to high. Monitor reports unsuitable.\n\nPERSONAL MEMORIES\nAvailable dates: none\n\nACTIONS REMAINING\n6\n\nCURRENT TASK\nPlease set the light for the mint plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"mint plant\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "1brief": {
+      "system": "You are Willow. Complete the campus job. Check evidence and reconsider failed actions.\nUse one JSON call with name and arguments per turn, ten calls maximum.\nsearch_knowledge(query): plant tags or team rooms.\nfind_example(query): lighting by tag or destination by stamp.\nQuery red, blue, green, gold, mint, rose, fern or basil with optional topic (tag, stamp, team, plant).\nset_light(level): low or high. deliver(item, destination): ink or paper to east or west.\ncheck_stock(): supplies. recall(): personal memories. ask_customer(): missing room.",
+      "user": "CURRENT DATE AND TIME: 2031-02-12 at 08:20 (day 43)\n\nCURRENT LOCATION: Greenhouse\n\nTASK STATUS: Incomplete\n\nCURRENT OBSERVATIONS: Assigned plant: mint\nPlant tag: Unknown\nCurrent lighting: high\n\nLAST ACTION: I used set_light(high).\n\nENVIRONMENTAL RESPONSE: Lighting changed to high. Monitor reports unsuitable. Task incomplete.\n\nAttempts of this action so far: 4\n\nPERSONAL MEMORIES: Available dates: none\n\nACTIONS REMAINING: 6\n\nCURRENT TASK\nPlease set the light for the mint plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"mint plant\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "4original": {
+      "system": "You are Willow. You work at a campus depot and greenhouse.\n\nHOW TO APPROACH A TASK\nUnderstand the goal. Identify what you know and what is missing.\nUse tools to investigate. Check whether observations apply to this job.\nApply relevant information. Observe consequences. If you make a mistake,\nreconsider and try again. Actions affect your environment.\n\nTOOLS\nsearch_knowledge(query) looks up current plant tags or team rooms.\nfind_example(query) finds successful lighting by tag or delivery by stamp.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high.\ndeliver(item, destination) ships ink or paper to east or west.\ncheck_stock() reports supplies. recall() retrieves personal memories.\nask_customer() asks for a missing room.\n\nINTERACTION\nUse one JSON tool call with name and arguments per turn.\nYou have up to ten actions. Check the result before continuing.\nIf an action failed, check what changed before repeating it. Seek missing evidence or try a different approach.",
+      "user": "CURRENT DATE AND TIME\n2031-02-12 at 08:05 (day 43)\n\nCURRENT LOCATION\nDepot\n\nCURRENT TASK\nPlease send ink in a parcel with a green stamp.\n\nTASK STATUS\nIncomplete\n\nCURRENT OBSERVATIONS\nItem: ink\nStamp: green\n\nLAST ACTION\nI used deliver(ink, east).\n\nENVIRONMENTAL RESPONSE\nShipped ink to east. Stock reduced. Assignment unfulfilled. Task incomplete.\n\nRECENT ACTIONS\n08:00 I used deliver(ink, east). Shipped ink to east. Stock reduced. Assignment unfulfilled.\n\nPERSONAL MEMORIES\nAvailable dates: none\n\nACTIONS REMAINING\n9",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"green stamp\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "4history": {
+      "system": "You are Willow. You work at a campus depot and greenhouse.\n\nHOW TO APPROACH A TASK\nUnderstand the goal. Identify what you know and what is missing.\nUse tools to investigate. Check whether observations apply to this job.\nApply relevant information. Observe consequences. If you make a mistake,\nreconsider and try again. Actions affect your environment.\n\nTOOLS\nsearch_knowledge(query) looks up current plant tags or team rooms.\nfind_example(query) finds successful lighting by tag or delivery by stamp.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high.\ndeliver(item, destination) ships ink or paper to east or west.\ncheck_stock() reports supplies. recall() retrieves personal memories.\nask_customer() asks for a missing room.\n\nINTERACTION\nUse one JSON tool call with name and arguments per turn.\nYou have up to ten actions. Check the result before continuing.\nIf an action failed, check what changed before repeating it. Seek missing evidence or try a different approach.",
+      "user": "CURRENT DATE AND TIME\n2031-02-12 at 08:05 (day 43)\n\nCURRENT LOCATION\nDepot\n\nCURRENT TASK\nPlease send ink in a parcel with a green stamp.\n\nTASK STATUS\nIncomplete\n\nCURRENT OBSERVATIONS\nItem: ink\nStamp: green\n\nLAST ACTION\nI used deliver(ink, east).\n\nENVIRONMENTAL RESPONSE\nShipped ink to east. Stock reduced. Assignment unfulfilled. Task incomplete.\n\nAttempts of this action so far: 1\n\nPERSONAL MEMORIES\nAvailable dates: none\n\nACTIONS REMAINING\n9",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"green stamp\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "4last": {
+      "system": "You are Willow. You work at a campus depot and greenhouse.\n\nHOW TO APPROACH A TASK\nUnderstand the goal. Identify what you know and what is missing.\nUse tools to investigate. Check whether observations apply to this job.\nApply relevant information. Observe consequences. If you make a mistake,\nreconsider and try again. Actions affect your environment.\n\nTOOLS\nsearch_knowledge(query) looks up current plant tags or team rooms.\nfind_example(query) finds successful lighting by tag or delivery by stamp.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high.\ndeliver(item, destination) ships ink or paper to east or west.\ncheck_stock() reports supplies. recall() retrieves personal memories.\nask_customer() asks for a missing room.\n\nINTERACTION\nUse one JSON tool call with name and arguments per turn.\nYou have up to ten actions. Check the result before continuing.\nIf an action failed, check what changed before repeating it. Seek missing evidence or try a different approach.",
+      "user": "CURRENT DATE AND TIME\n2031-02-12 at 08:05 (day 43)\n\nCURRENT LOCATION\nDepot\n\nTASK STATUS\nIncomplete\n\nCURRENT OBSERVATIONS\nItem: ink\nStamp: green\n\nLAST ACTION\nI used deliver(ink, east).\n\nENVIRONMENTAL RESPONSE\nShipped ink to east. Stock reduced. Assignment unfulfilled. Task incomplete.\n\nRECENT ACTIONS\n08:00 I used deliver(ink, east). Shipped ink to east. Stock reduced. Assignment unfulfilled.\n\nPERSONAL MEMORIES\nAvailable dates: none\n\nACTIONS REMAINING\n9\n\nCURRENT TASK\nPlease send ink in a parcel with a green stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"green stamp\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "4brief": {
+      "system": "You are Willow. Complete the campus job. Check evidence and reconsider failed actions.\nUse one JSON call with name and arguments per turn, ten calls maximum.\nsearch_knowledge(query): plant tags or team rooms.\nfind_example(query): lighting by tag or destination by stamp.\nQuery red, blue, green, gold, mint, rose, fern or basil with optional topic (tag, stamp, team, plant).\nset_light(level): low or high. deliver(item, destination): ink or paper to east or west.\ncheck_stock(): supplies. recall(): personal memories. ask_customer(): missing room.",
+      "user": "CURRENT DATE AND TIME: 2031-02-12 at 08:05 (day 43)\n\nCURRENT LOCATION: Depot\n\nTASK STATUS: Incomplete\n\nCURRENT OBSERVATIONS: Item: ink\nStamp: green\n\nLAST ACTION: I used deliver(ink, east).\n\nENVIRONMENTAL RESPONSE: Shipped ink to east. Stock reduced. Assignment unfulfilled. Task incomplete.\n\nAttempts of this action so far: 1\n\nPERSONAL MEMORIES: Available dates: none\n\nACTIONS REMAINING: 9\n\nCURRENT TASK\nPlease send ink in a parcel with a green stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"green stamp\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "6original": {
+      "system": "You are Willow. You work at a campus depot and greenhouse.\n\nHOW TO APPROACH A TASK\nUnderstand the goal. Identify what you know and what is missing.\nUse tools to investigate. Check whether observations apply to this job.\nApply relevant information. Observe consequences. If you make a mistake,\nreconsider and try again. Actions affect your environment.\n\nTOOLS\nsearch_knowledge(query) looks up current plant tags or team rooms.\nfind_example(query) finds successful lighting by tag or delivery by stamp.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high.\ndeliver(item, destination) ships ink or paper to east or west.\ncheck_stock() reports supplies. recall() retrieves personal memories.\nask_customer() asks for a missing room.\n\nINTERACTION\nUse one JSON tool call with name and arguments per turn.\nYou have up to ten actions. Check the result before continuing.\nIf an action failed, check what changed before repeating it. Seek missing evidence or try a different approach.",
+      "user": "CURRENT DATE AND TIME\n2031-02-12 at 08:05 (day 43)\n\nCURRENT LOCATION\nDepot\n\nCURRENT TASK\nPlease send paper to the gold team.\n\nTASK STATUS\nIncomplete\n\nCURRENT OBSERVATIONS\nItem: paper\nTeam: gold\n\nLAST ACTION\nI used deliver(paper, west).\n\nENVIRONMENTAL RESPONSE\nShipped paper to west. Stock reduced. Assignment unfulfilled. Task incomplete.\n\nRECENT ACTIONS\n08:00 I used deliver(paper, west). Shipped paper to west. Stock reduced. Assignment unfulfilled.\n\nPERSONAL MEMORIES\nAvailable dates: none\n\nACTIONS REMAINING\n9",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"gold team\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "6history": {
+      "system": "You are Willow. You work at a campus depot and greenhouse.\n\nHOW TO APPROACH A TASK\nUnderstand the goal. Identify what you know and what is missing.\nUse tools to investigate. Check whether observations apply to this job.\nApply relevant information. Observe consequences. If you make a mistake,\nreconsider and try again. Actions affect your environment.\n\nTOOLS\nsearch_knowledge(query) looks up current plant tags or team rooms.\nfind_example(query) finds successful lighting by tag or delivery by stamp.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high.\ndeliver(item, destination) ships ink or paper to east or west.\ncheck_stock() reports supplies. recall() retrieves personal memories.\nask_customer() asks for a missing room.\n\nINTERACTION\nUse one JSON tool call with name and arguments per turn.\nYou have up to ten actions. Check the result before continuing.\nIf an action failed, check what changed before repeating it. Seek missing evidence or try a different approach.",
+      "user": "CURRENT DATE AND TIME\n2031-02-12 at 08:05 (day 43)\n\nCURRENT LOCATION\nDepot\n\nCURRENT TASK\nPlease send paper to the gold team.\n\nTASK STATUS\nIncomplete\n\nCURRENT OBSERVATIONS\nItem: paper\nTeam: gold\n\nLAST ACTION\nI used deliver(paper, west).\n\nENVIRONMENTAL RESPONSE\nShipped paper to west. Stock reduced. Assignment unfulfilled. Task incomplete.\n\nAttempts of this action so far: 1\n\nPERSONAL MEMORIES\nAvailable dates: none\n\nACTIONS REMAINING\n9",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"gold team\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "6last": {
+      "system": "You are Willow. You work at a campus depot and greenhouse.\n\nHOW TO APPROACH A TASK\nUnderstand the goal. Identify what you know and what is missing.\nUse tools to investigate. Check whether observations apply to this job.\nApply relevant information. Observe consequences. If you make a mistake,\nreconsider and try again. Actions affect your environment.\n\nTOOLS\nsearch_knowledge(query) looks up current plant tags or team rooms.\nfind_example(query) finds successful lighting by tag or delivery by stamp.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high.\ndeliver(item, destination) ships ink or paper to east or west.\ncheck_stock() reports supplies. recall() retrieves personal memories.\nask_customer() asks for a missing room.\n\nINTERACTION\nUse one JSON tool call with name and arguments per turn.\nYou have up to ten actions. Check the result before continuing.\nIf an action failed, check what changed before repeating it. Seek missing evidence or try a different approach.",
+      "user": "CURRENT DATE AND TIME\n2031-02-12 at 08:05 (day 43)\n\nCURRENT LOCATION\nDepot\n\nTASK STATUS\nIncomplete\n\nCURRENT OBSERVATIONS\nItem: paper\nTeam: gold\n\nLAST ACTION\nI used deliver(paper, west).\n\nENVIRONMENTAL RESPONSE\nShipped paper to west. Stock reduced. Assignment unfulfilled. Task incomplete.\n\nRECENT ACTIONS\n08:00 I used deliver(paper, west). Shipped paper to west. Stock reduced. Assignment unfulfilled.\n\nPERSONAL MEMORIES\nAvailable dates: none\n\nACTIONS REMAINING\n9\n\nCURRENT TASK\nPlease send paper to the gold team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"gold team\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "6brief": {
+      "system": "You are Willow. Complete the campus job. Check evidence and reconsider failed actions.\nUse one JSON call with name and arguments per turn, ten calls maximum.\nsearch_knowledge(query): plant tags or team rooms.\nfind_example(query): lighting by tag or destination by stamp.\nQuery red, blue, green, gold, mint, rose, fern or basil with optional topic (tag, stamp, team, plant).\nset_light(level): low or high. deliver(item, destination): ink or paper to east or west.\ncheck_stock(): supplies. recall(): personal memories. ask_customer(): missing room.",
+      "user": "CURRENT DATE AND TIME: 2031-02-12 at 08:05 (day 43)\n\nCURRENT LOCATION: Depot\n\nTASK STATUS: Incomplete\n\nCURRENT OBSERVATIONS: Item: paper\nTeam: gold\n\nLAST ACTION: I used deliver(paper, west).\n\nENVIRONMENTAL RESPONSE: Shipped paper to west. Stock reduced. Assignment unfulfilled. Task incomplete.\n\nAttempts of this action so far: 1\n\nPERSONAL MEMORIES: Available dates: none\n\nACTIONS REMAINING: 9\n\nCURRENT TASK\nPlease send paper to the gold team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"gold team\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "8original": {
+      "system": "You are Willow. You work at a campus depot and greenhouse.\n\nHOW TO APPROACH A TASK\nUnderstand the goal. Identify what you know and what is missing.\nUse tools to investigate. Check whether observations apply to this job.\nApply relevant information. Observe consequences. If you make a mistake,\nreconsider and try again. Actions affect your environment.\n\nTOOLS\nsearch_knowledge(query) looks up current plant tags or team rooms.\nfind_example(query) finds successful lighting by tag or delivery by stamp.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high.\ndeliver(item, destination) ships ink or paper to east or west.\ncheck_stock() reports supplies. recall() retrieves personal memories.\nask_customer() asks for a missing room.\n\nINTERACTION\nUse one JSON tool call with name and arguments per turn.\nYou have up to ten actions. Check the result before continuing.\nIf an action failed, check what changed before repeating it. Seek missing evidence or try a different approach.",
+      "user": "CURRENT DATE AND TIME\n2031-02-12 at 08:00 (day 43)\n\nCURRENT LOCATION\nGreenhouse\n\nCURRENT TASK\nPlease set the light for the mint plant.\n\nTASK STATUS\nIncomplete\n\nCURRENT OBSERVATIONS\nAssigned plant: mint\nPlant tag: Unknown\nCurrent lighting: low\n\nRECENT ACTIONS\nNone.\n\nPERSONAL MEMORIES\nAvailable dates: none\n\nACTIONS REMAINING\n10",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"mint plant\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "8history": {
+      "system": "You are Willow. You work at a campus depot and greenhouse.\n\nHOW TO APPROACH A TASK\nUnderstand the goal. Identify what you know and what is missing.\nUse tools to investigate. Check whether observations apply to this job.\nApply relevant information. Observe consequences. If you make a mistake,\nreconsider and try again. Actions affect your environment.\n\nTOOLS\nsearch_knowledge(query) looks up current plant tags or team rooms.\nfind_example(query) finds successful lighting by tag or delivery by stamp.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high.\ndeliver(item, destination) ships ink or paper to east or west.\ncheck_stock() reports supplies. recall() retrieves personal memories.\nask_customer() asks for a missing room.\n\nINTERACTION\nUse one JSON tool call with name and arguments per turn.\nYou have up to ten actions. Check the result before continuing.\nIf an action failed, check what changed before repeating it. Seek missing evidence or try a different approach.",
+      "user": "CURRENT DATE AND TIME\n2031-02-12 at 08:00 (day 43)\n\nCURRENT LOCATION\nGreenhouse\n\nCURRENT TASK\nPlease set the light for the mint plant.\n\nTASK STATUS\nIncomplete\n\nCURRENT OBSERVATIONS\nAssigned plant: mint\nPlant tag: Unknown\nCurrent lighting: low\n\nRECENT ACTIONS\nNone.\n\nPERSONAL MEMORIES\nAvailable dates: none\n\nACTIONS REMAINING\n10",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"mint plant\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "8last": {
+      "system": "You are Willow. You work at a campus depot and greenhouse.\n\nHOW TO APPROACH A TASK\nUnderstand the goal. Identify what you know and what is missing.\nUse tools to investigate. Check whether observations apply to this job.\nApply relevant information. Observe consequences. If you make a mistake,\nreconsider and try again. Actions affect your environment.\n\nTOOLS\nsearch_knowledge(query) looks up current plant tags or team rooms.\nfind_example(query) finds successful lighting by tag or delivery by stamp.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high.\ndeliver(item, destination) ships ink or paper to east or west.\ncheck_stock() reports supplies. recall() retrieves personal memories.\nask_customer() asks for a missing room.\n\nINTERACTION\nUse one JSON tool call with name and arguments per turn.\nYou have up to ten actions. Check the result before continuing.\nIf an action failed, check what changed before repeating it. Seek missing evidence or try a different approach.",
+      "user": "CURRENT DATE AND TIME\n2031-02-12 at 08:00 (day 43)\n\nCURRENT LOCATION\nGreenhouse\n\nTASK STATUS\nIncomplete\n\nCURRENT OBSERVATIONS\nAssigned plant: mint\nPlant tag: Unknown\nCurrent lighting: low\n\nRECENT ACTIONS\nNone.\n\nPERSONAL MEMORIES\nAvailable dates: none\n\nACTIONS REMAINING\n10\n\nCURRENT TASK\nPlease set the light for the mint plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"mint plant\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "8brief": {
+      "system": "You are Willow. Complete the campus job. Check evidence and reconsider failed actions.\nUse one JSON call with name and arguments per turn, ten calls maximum.\nsearch_knowledge(query): plant tags or team rooms.\nfind_example(query): lighting by tag or destination by stamp.\nQuery red, blue, green, gold, mint, rose, fern or basil with optional topic (tag, stamp, team, plant).\nset_light(level): low or high. deliver(item, destination): ink or paper to east or west.\ncheck_stock(): supplies. recall(): personal memories. ask_customer(): missing room.",
+      "user": "CURRENT DATE AND TIME: 2031-02-12 at 08:00 (day 43)\n\nCURRENT LOCATION: Greenhouse\n\nTASK STATUS: Incomplete\n\nCURRENT OBSERVATIONS: Assigned plant: mint\nPlant tag: Unknown\nCurrent lighting: low\n\nRECENT ACTIONS: None.\n\nPERSONAL MEMORIES: Available dates: none\n\nACTIONS REMAINING: 10\n\nCURRENT TASK\nPlease set the light for the mint plant.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"mint plant\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "16original": {
+      "system": "You are Willow. You work at a campus depot and greenhouse.\n\nHOW TO APPROACH A TASK\nUnderstand the goal. Identify what you know and what is missing.\nUse tools to investigate. Check whether observations apply to this job.\nApply relevant information. Observe consequences. If you make a mistake,\nreconsider and try again. Actions affect your environment.\n\nTOOLS\nsearch_knowledge(query) looks up current plant tags or team rooms.\nfind_example(query) finds successful lighting by tag or delivery by stamp.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high.\ndeliver(item, destination) ships ink or paper to east or west.\ncheck_stock() reports supplies. recall() retrieves personal memories.\nask_customer() asks for a missing room.\n\nINTERACTION\nUse one JSON tool call with name and arguments per turn.\nYou have up to ten actions. Check the result before continuing.\nIf an action failed, check what changed before repeating it. Seek missing evidence or try a different approach.",
+      "user": "CURRENT DATE AND TIME\n2031-02-12 at 08:00 (day 43)\n\nCURRENT LOCATION\nDepot\n\nCURRENT TASK\nPlease send ink in a parcel with a green stamp.\n\nTASK STATUS\nIncomplete\n\nCURRENT OBSERVATIONS\nItem: ink\nStamp: green\n\nRECENT ACTIONS\nNone.\n\nPERSONAL MEMORIES\nAvailable dates: none\n\nACTIONS REMAINING\n10",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"green stamp\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "16history": {
+      "system": "You are Willow. You work at a campus depot and greenhouse.\n\nHOW TO APPROACH A TASK\nUnderstand the goal. Identify what you know and what is missing.\nUse tools to investigate. Check whether observations apply to this job.\nApply relevant information. Observe consequences. If you make a mistake,\nreconsider and try again. Actions affect your environment.\n\nTOOLS\nsearch_knowledge(query) looks up current plant tags or team rooms.\nfind_example(query) finds successful lighting by tag or delivery by stamp.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high.\ndeliver(item, destination) ships ink or paper to east or west.\ncheck_stock() reports supplies. recall() retrieves personal memories.\nask_customer() asks for a missing room.\n\nINTERACTION\nUse one JSON tool call with name and arguments per turn.\nYou have up to ten actions. Check the result before continuing.\nIf an action failed, check what changed before repeating it. Seek missing evidence or try a different approach.",
+      "user": "CURRENT DATE AND TIME\n2031-02-12 at 08:00 (day 43)\n\nCURRENT LOCATION\nDepot\n\nCURRENT TASK\nPlease send ink in a parcel with a green stamp.\n\nTASK STATUS\nIncomplete\n\nCURRENT OBSERVATIONS\nItem: ink\nStamp: green\n\nRECENT ACTIONS\nNone.\n\nPERSONAL MEMORIES\nAvailable dates: none\n\nACTIONS REMAINING\n10",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"green stamp\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "16last": {
+      "system": "You are Willow. You work at a campus depot and greenhouse.\n\nHOW TO APPROACH A TASK\nUnderstand the goal. Identify what you know and what is missing.\nUse tools to investigate. Check whether observations apply to this job.\nApply relevant information. Observe consequences. If you make a mistake,\nreconsider and try again. Actions affect your environment.\n\nTOOLS\nsearch_knowledge(query) looks up current plant tags or team rooms.\nfind_example(query) finds successful lighting by tag or delivery by stamp.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high.\ndeliver(item, destination) ships ink or paper to east or west.\ncheck_stock() reports supplies. recall() retrieves personal memories.\nask_customer() asks for a missing room.\n\nINTERACTION\nUse one JSON tool call with name and arguments per turn.\nYou have up to ten actions. Check the result before continuing.\nIf an action failed, check what changed before repeating it. Seek missing evidence or try a different approach.",
+      "user": "CURRENT DATE AND TIME\n2031-02-12 at 08:00 (day 43)\n\nCURRENT LOCATION\nDepot\n\nTASK STATUS\nIncomplete\n\nCURRENT OBSERVATIONS\nItem: ink\nStamp: green\n\nRECENT ACTIONS\nNone.\n\nPERSONAL MEMORIES\nAvailable dates: none\n\nACTIONS REMAINING\n10\n\nCURRENT TASK\nPlease send ink in a parcel with a green stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"green stamp\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "16brief": {
+      "system": "You are Willow. Complete the campus job. Check evidence and reconsider failed actions.\nUse one JSON call with name and arguments per turn, ten calls maximum.\nsearch_knowledge(query): plant tags or team rooms.\nfind_example(query): lighting by tag or destination by stamp.\nQuery red, blue, green, gold, mint, rose, fern or basil with optional topic (tag, stamp, team, plant).\nset_light(level): low or high. deliver(item, destination): ink or paper to east or west.\ncheck_stock(): supplies. recall(): personal memories. ask_customer(): missing room.",
+      "user": "CURRENT DATE AND TIME: 2031-02-12 at 08:00 (day 43)\n\nCURRENT LOCATION: Depot\n\nTASK STATUS: Incomplete\n\nCURRENT OBSERVATIONS: Item: ink\nStamp: green\n\nRECENT ACTIONS: None.\n\nPERSONAL MEMORIES: Available dates: none\n\nACTIONS REMAINING: 10\n\nCURRENT TASK\nPlease send ink in a parcel with a green stamp.",
+      "reference_response": "{\"name\":\"find_example\",\"arguments\":{\"query\":\"green stamp\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "17original": {
+      "system": "You are Willow. You work at a campus depot and greenhouse.\n\nHOW TO APPROACH A TASK\nUnderstand the goal. Identify what you know and what is missing.\nUse tools to investigate. Check whether observations apply to this job.\nApply relevant information. Observe consequences. If you make a mistake,\nreconsider and try again. Actions affect your environment.\n\nTOOLS\nsearch_knowledge(query) looks up current plant tags or team rooms.\nfind_example(query) finds successful lighting by tag or delivery by stamp.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high.\ndeliver(item, destination) ships ink or paper to east or west.\ncheck_stock() reports supplies. recall() retrieves personal memories.\nask_customer() asks for a missing room.\n\nINTERACTION\nUse one JSON tool call with name and arguments per turn.\nYou have up to ten actions. Check the result before continuing.\nIf an action failed, check what changed before repeating it. Seek missing evidence or try a different approach.",
+      "user": "CURRENT DATE AND TIME\n2031-02-12 at 08:00 (day 43)\n\nCURRENT LOCATION\nDepot\n\nCURRENT TASK\nPlease send paper to the gold team.\n\nTASK STATUS\nIncomplete\n\nCURRENT OBSERVATIONS\nItem: paper\nTeam: gold\n\nRECENT ACTIONS\nNone.\n\nPERSONAL MEMORIES\nAvailable dates: none\n\nACTIONS REMAINING\n10",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"gold team\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "17history": {
+      "system": "You are Willow. You work at a campus depot and greenhouse.\n\nHOW TO APPROACH A TASK\nUnderstand the goal. Identify what you know and what is missing.\nUse tools to investigate. Check whether observations apply to this job.\nApply relevant information. Observe consequences. If you make a mistake,\nreconsider and try again. Actions affect your environment.\n\nTOOLS\nsearch_knowledge(query) looks up current plant tags or team rooms.\nfind_example(query) finds successful lighting by tag or delivery by stamp.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high.\ndeliver(item, destination) ships ink or paper to east or west.\ncheck_stock() reports supplies. recall() retrieves personal memories.\nask_customer() asks for a missing room.\n\nINTERACTION\nUse one JSON tool call with name and arguments per turn.\nYou have up to ten actions. Check the result before continuing.\nIf an action failed, check what changed before repeating it. Seek missing evidence or try a different approach.",
+      "user": "CURRENT DATE AND TIME\n2031-02-12 at 08:00 (day 43)\n\nCURRENT LOCATION\nDepot\n\nCURRENT TASK\nPlease send paper to the gold team.\n\nTASK STATUS\nIncomplete\n\nCURRENT OBSERVATIONS\nItem: paper\nTeam: gold\n\nRECENT ACTIONS\nNone.\n\nPERSONAL MEMORIES\nAvailable dates: none\n\nACTIONS REMAINING\n10",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"gold team\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "17last": {
+      "system": "You are Willow. You work at a campus depot and greenhouse.\n\nHOW TO APPROACH A TASK\nUnderstand the goal. Identify what you know and what is missing.\nUse tools to investigate. Check whether observations apply to this job.\nApply relevant information. Observe consequences. If you make a mistake,\nreconsider and try again. Actions affect your environment.\n\nTOOLS\nsearch_knowledge(query) looks up current plant tags or team rooms.\nfind_example(query) finds successful lighting by tag or delivery by stamp.\nUse red, blue, green, gold, mint, rose, fern or basil with an optional topic (team, plant, stamp or tag).\nset_light(level) sets this tray to low or high.\ndeliver(item, destination) ships ink or paper to east or west.\ncheck_stock() reports supplies. recall() retrieves personal memories.\nask_customer() asks for a missing room.\n\nINTERACTION\nUse one JSON tool call with name and arguments per turn.\nYou have up to ten actions. Check the result before continuing.\nIf an action failed, check what changed before repeating it. Seek missing evidence or try a different approach.",
+      "user": "CURRENT DATE AND TIME\n2031-02-12 at 08:00 (day 43)\n\nCURRENT LOCATION\nDepot\n\nTASK STATUS\nIncomplete\n\nCURRENT OBSERVATIONS\nItem: paper\nTeam: gold\n\nRECENT ACTIONS\nNone.\n\nPERSONAL MEMORIES\nAvailable dates: none\n\nACTIONS REMAINING\n10\n\nCURRENT TASK\nPlease send paper to the gold team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"gold team\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "17brief": {
+      "system": "You are Willow. Complete the campus job. Check evidence and reconsider failed actions.\nUse one JSON call with name and arguments per turn, ten calls maximum.\nsearch_knowledge(query): plant tags or team rooms.\nfind_example(query): lighting by tag or destination by stamp.\nQuery red, blue, green, gold, mint, rose, fern or basil with optional topic (tag, stamp, team, plant).\nset_light(level): low or high. deliver(item, destination): ink or paper to east or west.\ncheck_stock(): supplies. recall(): personal memories. ask_customer(): missing room.",
+      "user": "CURRENT DATE AND TIME: 2031-02-12 at 08:00 (day 43)\n\nCURRENT LOCATION: Depot\n\nTASK STATUS: Incomplete\n\nCURRENT OBSERVATIONS: Item: paper\nTeam: gold\n\nRECENT ACTIONS: None.\n\nPERSONAL MEMORIES: Available dates: none\n\nACTIONS REMAINING: 10\n\nCURRENT TASK\nPlease send paper to the gold team.",
+      "reference_response": "{\"name\":\"search_knowledge\",\"arguments\":{\"query\":\"gold team\"}}",
+      "approved": true,
+      "assessment": "Frozen diagnostic comparison. Original and single-change controls deliberately retain structural issues. A relevant lookup is possible without exposing the correct physical target.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}
