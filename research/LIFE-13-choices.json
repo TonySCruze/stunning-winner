@@ -1,0 +1,176 @@
+{
+  "willow": {
+    "parent": "027ad3578b9819d9a93d7a4c7c25b38b794e2e6e3506e479b7e5dd92eda38999",
+    "sha": "f04352f464a1652f0d665e87159df00e950e1a41c55c14d17763463182a6699d",
+    "fit": "faefae3799141cf5cb537e91949528d843eca7def1979a942b92abc093a6e9f0",
+    "dev": {
+      "parent": {
+        "scores": {
+          "direct": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          },
+          "dated": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          },
+          "missing": {
+            "clean": 0,
+            "filled": 0,
+            "first": 0
+          },
+          "faded": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          },
+          "retry": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          },
+          "team": {
+            "clean": 0,
+            "filled": 0,
+            "first": 0
+          },
+          "stamp": {
+            "clean": 0,
+            "filled": 0,
+            "first": 0
+          }
+        },
+        "digest": "0ffbf2ba7645fa4aceccfdc4a1743c4da2f1a927386ed299695ed38a169c30e3"
+      },
+      "trained": {
+        "scores": {
+          "direct": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          },
+          "dated": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          },
+          "missing": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          },
+          "faded": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          },
+          "retry": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          },
+          "team": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          },
+          "stamp": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          }
+        },
+        "digest": "f0ee63f42348850f692e062ff21bc6bb21dbdbf92fb019a45f569702d9a0638e"
+      }
+    }
+  },
+  "alder": {
+    "parent": "020d2ceefbf22ab5042b3a7aa526892873c98fb4206d1fdae26474056df582e8",
+    "sha": "98401eabe8fed69aa62e0e381bb63392cefc7a51e18e0bf0cec73a30d77828e8",
+    "fit": "78be86bbd31df1edae5388ec08a4d12260d27e0a6938be088fa38d2a533e40b0",
+    "dev": {
+      "parent": {
+        "scores": {
+          "direct": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          },
+          "dated": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          },
+          "missing": {
+            "clean": 0,
+            "filled": 0,
+            "first": 0
+          },
+          "faded": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          },
+          "retry": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          },
+          "team": {
+            "clean": 0,
+            "filled": 0,
+            "first": 0
+          },
+          "stamp": {
+            "clean": 0,
+            "filled": 0,
+            "first": 0
+          }
+        },
+        "digest": "9f4c7e6ede4284479943b2901e498bade2a06bc89e8120fbe01d543079041ed4"
+      },
+      "trained": {
+        "scores": {
+          "direct": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          },
+          "dated": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          },
+          "missing": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          },
+          "faded": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          },
+          "retry": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          },
+          "team": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          },
+          "stamp": {
+            "clean": 1,
+            "filled": 1,
+            "first": 1
+          }
+        },
+        "digest": "621770e483a95a81b3d999cbad2cc7ec64295e67a1f98b7edb879ae2d3dc2cb5"
+      }
+    }
+  }
+}
