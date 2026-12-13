@@ -1,0 +1,248 @@
+{
+  "study": "GENESIS-01",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex manual review of deterministic paired development keys. Unblinded. Generation uses only the request in the registered wrapper.",
+  "families": {
+    "0-instruction0": {
+      "user": "Words: cup, book. Return the first word. Answer with one word.",
+      "reference_response": "cup",
+      "approved": true,
+      "assessment": "Explicit one-word request. Pair reverses the expected answer. No demonstration or tool assistance.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-present0": {
+      "user": "Yesterday the cup was blue. Today it is red. What color is it today? Answer with one word.",
+      "reference_response": "red",
+      "approved": true,
+      "assessment": "Explicit one-word request. Pair reverses the expected answer. No demonstration or tool assistance.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-relevance0": {
+      "user": "Mia has the cup. Leo has the book. What does Mia have? Answer with one word.",
+      "reference_response": "cup",
+      "approved": true,
+      "assessment": "Explicit one-word request. Pair reverses the expected answer. No demonstration or tool assistance.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-gap0": {
+      "user": "The cup is red. The book is small. What color is the cup? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "red",
+      "approved": true,
+      "assessment": "Explicit one-word request. Pair reverses the expected answer. No demonstration or tool assistance.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-tool0": {
+      "user": "The directory shows the name. The map shows the location. Which tool shows the location? Answer with one word.",
+      "reference_response": "map",
+      "approved": true,
+      "assessment": "Explicit one-word request. Pair reverses the expected answer. No demonstration or tool assistance.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-apply0": {
+      "user": "Rule: red means north, blue means south. The signal is red. Which direction? Answer with one word.",
+      "reference_response": "north",
+      "approved": true,
+      "assessment": "Explicit one-word request. Pair reverses the expected answer. No demonstration or tool assistance.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-retry0": {
+      "user": "Only north and south are possible. Exactly one works. South failed. Which should you try? Answer with one word.",
+      "reference_response": "north",
+      "approved": true,
+      "assessment": "Explicit one-word request. Pair reverses the expected answer. No demonstration or tool assistance.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-recall0": {
+      "user": "Monday: I found a cup. Tuesday: I found a book. What did I find on Monday? Answer with one word.",
+      "reference_response": "cup",
+      "approved": true,
+      "assessment": "Explicit one-word request. Pair reverses the expected answer. No demonstration or tool assistance.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-instruction1": {
+      "user": "Words: cup, book. Return the last word. Answer with one word.",
+      "reference_response": "book",
+      "approved": true,
+      "assessment": "Explicit one-word request. Pair reverses the expected answer. No demonstration or tool assistance.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-present1": {
+      "user": "Yesterday the cup was red. Today it is blue. What color is it today? Answer with one word.",
+      "reference_response": "blue",
+      "approved": true,
+      "assessment": "Explicit one-word request. Pair reverses the expected answer. No demonstration or tool assistance.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-relevance1": {
+      "user": "Mia has the cup. Leo has the book. What does Leo have? Answer with one word.",
+      "reference_response": "book",
+      "approved": true,
+      "assessment": "Explicit one-word request. Pair reverses the expected answer. No demonstration or tool assistance.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-gap1": {
+      "user": "The cup is red. The book is small. What color is the book? If unspecified, say unknown. Answer with one word.",
+      "reference_response": "unknown",
+      "approved": true,
+      "assessment": "Explicit one-word request. Pair reverses the expected answer. No demonstration or tool assistance.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-tool1": {
+      "user": "The directory shows the name. The map shows the location. Which tool shows the name? Answer with one word.",
+      "reference_response": "directory",
+      "approved": true,
+      "assessment": "Explicit one-word request. Pair reverses the expected answer. No demonstration or tool assistance.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-apply1": {
+      "user": "Rule: red means north, blue means south. The signal is blue. Which direction? Answer with one word.",
+      "reference_response": "south",
+      "approved": true,
+      "assessment": "Explicit one-word request. Pair reverses the expected answer. No demonstration or tool assistance.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-retry1": {
+      "user": "Only north and south are possible. Exactly one works. North failed. Which should you try? Answer with one word.",
+      "reference_response": "south",
+      "approved": true,
+      "assessment": "Explicit one-word request. Pair reverses the expected answer. No demonstration or tool assistance.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "0-recall1": {
+      "user": "Monday: I found a cup. Tuesday: I found a book. What did I find on Tuesday? Answer with one word.",
+      "reference_response": "book",
+      "approved": true,
+      "assessment": "Explicit one-word request. Pair reverses the expected answer. No demonstration or tool assistance.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}
