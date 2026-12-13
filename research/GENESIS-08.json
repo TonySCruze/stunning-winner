@@ -1,0 +1,228 @@
+{
+  "plain": {
+    "done": 0,
+    "pairs": 6,
+    "sides": {
+      "cork-missing": [
+        true,
+        true
+      ],
+      "cork-visible": [
+        true,
+        true
+      ],
+      "cork-rejected": [
+        false,
+        false
+      ],
+      "cork-history": [
+        true,
+        true
+      ],
+      "syrup-missing": [
+        true,
+        true
+      ],
+      "syrup-visible": [
+        true,
+        true
+      ],
+      "syrup-rejected": [
+        true,
+        false
+      ],
+      "syrup-history": [
+        true,
+        true
+      ]
+    },
+    "events": [
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "wrong",
+        "lookup",
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "wrong",
+        "lookup",
+        "lookup"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ]
+    ],
+    "placed": 15,
+    "attempts": 26,
+    "truncated": 0,
+    "tokens": 813,
+    "inputs": 13739,
+    "seconds": 230.83684519999952
+  },
+  "trained": {
+    "done": 4,
+    "pairs": 2,
+    "sides": {
+      "cork-missing": [
+        true,
+        true
+      ],
+      "cork-visible": [
+        false,
+        false
+      ],
+      "cork-rejected": [
+        false,
+        true
+      ],
+      "cork-history": [
+        false,
+        false
+      ],
+      "syrup-missing": [
+        true,
+        true
+      ],
+      "syrup-visible": [
+        false,
+        false
+      ],
+      "syrup-rejected": [
+        true,
+        false
+      ],
+      "syrup-history": [
+        false,
+        false
+      ]
+    },
+    "events": [
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "wrong",
+        "lookup",
+        "lookup"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "lookup",
+        "lookup",
+        "lookup"
+      ],
+      [
+        "lookup",
+        "lookup",
+        "lookup",
+        "lookup"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "wrong",
+        "lookup",
+        "lookup"
+      ],
+      [
+        "lookup",
+        "lookup",
+        "lookup",
+        "lookup"
+      ],
+      [
+        "lookup",
+        "lookup",
+        "lookup",
+        "lookup"
+      ]
+    ],
+    "placed": 10,
+    "attempts": 44,
+    "truncated": 0,
+    "tokens": 1211,
+    "inputs": 24121,
+    "seconds": 381.9286735999922
+  }
+}
