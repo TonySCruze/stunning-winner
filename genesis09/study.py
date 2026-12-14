@@ -11,4 +11,4 @@ if __name__=='__main__':
         assert score(root)==read(Path('research/GENESIS-09.json'))
     else:
         assert meta()==read(root/'meta.json')
-        run(root,split,case_source=cases,lesson_source=lessons,parent=PARENT,seed=SEED,start_chat=initial,batch=5,transition=transition,trainer=fit,schemas=tools,probe=snapshot)
+        run(root,split,case_source=cases,lesson_source=lessons,parent=PARENT,seed=SEED,start_chat=initial,batch=2,transition=transition,trainer=fit,schemas=tools,probe=snapshot)
