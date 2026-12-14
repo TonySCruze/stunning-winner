@@ -1,0 +1,245 @@
+{
+  "plain": {
+    "terminal": [
+      "extra",
+      "extra",
+      "extra",
+      "extra"
+    ],
+    "done": 0,
+    "pairs": 4,
+    "sides": {
+      "linenroll-visible": [
+        true,
+        false
+      ],
+      "linenroll-missing": [
+        true,
+        true
+      ],
+      "linenroll-history": [
+        true,
+        true
+      ],
+      "linenroll-rejected": [
+        false,
+        false
+      ],
+      "harbor-visible": [
+        true,
+        true
+      ],
+      "harbor-missing": [
+        false,
+        false
+      ],
+      "harbor-history": [
+        true,
+        true
+      ],
+      "harbor-rejected": [
+        false,
+        false
+      ]
+    },
+    "events": [
+      [
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "lookup",
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "wrong",
+        "lookup",
+        "placed"
+      ],
+      [
+        "wrong",
+        "lookup",
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "wrong",
+        "lookup",
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "wrong",
+        "wrong",
+        "lookup",
+        "placed"
+      ],
+      [
+        "wrong",
+        "placed"
+      ]
+    ],
+    "placed": 16,
+    "attempts": 29,
+    "truncated": 0,
+    "tokens": 874,
+    "inputs": 15019,
+    "seconds": 282.172122900025
+  },
+  "trained": {
+    "terminal": [
+      "done",
+      "done",
+      "done",
+      "done"
+    ],
+    "done": 4,
+    "pairs": 2,
+    "sides": {
+      "linenroll-visible": [
+        false,
+        false
+      ],
+      "linenroll-missing": [
+        false,
+        false
+      ],
+      "linenroll-history": [
+        true,
+        true
+      ],
+      "linenroll-rejected": [
+        false,
+        false
+      ],
+      "harbor-visible": [
+        true,
+        true
+      ],
+      "harbor-missing": [
+        false,
+        false
+      ],
+      "harbor-history": [
+        false,
+        false
+      ],
+      "harbor-rejected": [
+        false,
+        false
+      ]
+    },
+    "events": [
+      [
+        "lookup",
+        "invalid",
+        "placed"
+      ],
+      [
+        "lookup",
+        "invalid",
+        "placed"
+      ],
+      [
+        "lookup",
+        "invalid",
+        "wrong",
+        "lookup"
+      ],
+      [
+        "lookup",
+        "invalid",
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "lookup",
+        "wrong",
+        "lookup",
+        "lookup"
+      ],
+      [
+        "lookup",
+        "wrong",
+        "lookup",
+        "lookup"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "wrong",
+        "invalid",
+        "invalid",
+        "invalid"
+      ],
+      [
+        "placed"
+      ],
+      [
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid"
+      ],
+      [
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid"
+      ],
+      [
+        "wrong",
+        "invalid",
+        "invalid",
+        "invalid"
+      ],
+      [
+        "wrong",
+        "invalid",
+        "invalid",
+        "invalid"
+      ]
+    ],
+    "placed": 8,
+    "attempts": 46,
+    "truncated": 0,
+    "tokens": 724,
+    "inputs": 23592,
+    "seconds": 324.2999420000124
+  }
+}
