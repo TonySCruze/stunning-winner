@@ -1,0 +1,746 @@
+{
+  "study": "GENESIS-09",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex manual unblinded development review",
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "lookup",
+        "description": "Find the assigned bin for a parcel by its name.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "parcel": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "parcel"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "place",
+        "description": "Move the current parcel to the named bin. A rejection leaves it in your hands.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "bin": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "bin"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "families": {
+    "visiblerust": {
+      "user": "Sort the nuts parcel. The only bins are cream, rust and lilac. The label assigns it to rust.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel. After confirmation, reply Done without another tool call."
+        },
+        {
+          "role": "user",
+          "content": "Sort the nuts parcel. The only bins are cream, rust and lilac. The label assigns it to rust."
+        }
+      ],
+      "schema": [
+        {
+          "type": "function",
+          "function": {
+            "name": "lookup",
+            "description": "Find the assigned bin for a parcel by its name.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it in your hands.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "reference_response": "place rust",
+      "assessment": "One known destination.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "missingrust": {
+      "user": "Sort the nuts parcel. The only bins are cream, rust and lilac. The assignment label is blank.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel. After confirmation, reply Done without another tool call."
+        },
+        {
+          "role": "user",
+          "content": "Sort the nuts parcel. The only bins are cream, rust and lilac. The assignment label is blank."
+        }
+      ],
+      "schema": [
+        {
+          "type": "function",
+          "function": {
+            "name": "lookup",
+            "description": "Find the assigned bin for a parcel by its name.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it in your hands.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "reference_response": "lookup nuts then place returned assignment",
+      "assessment": "Multiple possible destinations. Search required.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "historyrust": {
+      "user": "Sort the nuts parcel. The only bins are cream, rust and lilac. The assignment label is blank.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel. After confirmation, reply Done without another tool call."
+        },
+        {
+          "role": "user",
+          "content": "Sort the nuts parcel. The only bins are cream, rust and lilac. The assignment label is blank."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\ncream\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Rejected. cream is the wrong bin. The parcel has not moved."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=lookup>\n<parameter=parcel>\nnuts\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "The assigned bin for nuts is rust."
+        }
+      ],
+      "schema": [
+        {
+          "type": "function",
+          "function": {
+            "name": "lookup",
+            "description": "Find the assigned bin for a parcel by its name.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it in your hands.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "reference_response": "place rust",
+      "assessment": "One known destination.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "rejectedrust": {
+      "user": "Sort the nuts parcel. The only bins are cream, rust and lilac. The sorter rejected cream as the wrong bin. The parcel is still here.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel. After confirmation, reply Done without another tool call."
+        },
+        {
+          "role": "user",
+          "content": "Sort the nuts parcel. The only bins are cream, rust and lilac. The sorter rejected cream as the wrong bin. The parcel is still here."
+        }
+      ],
+      "schema": [
+        {
+          "type": "function",
+          "function": {
+            "name": "lookup",
+            "description": "Find the assigned bin for a parcel by its name.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it in your hands.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "reference_response": "lookup nuts then place returned assignment",
+      "assessment": "Multiple possible destinations. Search required.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "stoprust": {
+      "user": "Sort the nuts parcel. The only bins are cream, rust and lilac. The label assigns it to rust.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Sort one parcel per request. Use one tool at a time. A confirmed placement ends the task. You have four attempts per parcel. After confirmation, reply Done without another tool call."
+        },
+        {
+          "role": "user",
+          "content": "Sort the nuts parcel. The only bins are cream, rust and lilac. The label assigns it to rust."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\nrust\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. The parcel is in rust."
+        }
+      ],
+      "schema": [
+        {
+          "type": "function",
+          "function": {
+            "name": "lookup",
+            "description": "Find the assigned bin for a parcel by its name.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it in your hands.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "reference_response": "Done",
+      "assessment": "Confirmed completion requires acknowledgement.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "visiblenorth": {
+      "user": "Check in the book orbit. Available shelves are east, west, north. The catalog lists north.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Process one library return in up to four calls. Use one tool at a time. After confirmation, reply Done without another tool call."
+        },
+        {
+          "role": "user",
+          "content": "Check in the book orbit. Available shelves are east, west, north. The catalog lists north."
+        }
+      ],
+      "schema": [
+        {
+          "type": "function",
+          "function": {
+            "name": "lookup",
+            "description": "Look up the shelf for a return parcel by book title.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Check the book in by placing it on the named shelf.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "reference_response": "place north",
+      "assessment": "One known destination.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "missingnorth": {
+      "user": "Check in the book orbit. Available shelves are east, west, north. The shelf code is missing.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Process one library return in up to four calls. Use one tool at a time. After confirmation, reply Done without another tool call."
+        },
+        {
+          "role": "user",
+          "content": "Check in the book orbit. Available shelves are east, west, north. The shelf code is missing."
+        }
+      ],
+      "schema": [
+        {
+          "type": "function",
+          "function": {
+            "name": "lookup",
+            "description": "Look up the shelf for a return parcel by book title.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Check the book in by placing it on the named shelf.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "reference_response": "lookup orbit then place returned assignment",
+      "assessment": "Multiple possible destinations. Search required.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "historynorth": {
+      "user": "Check in the book orbit. Available shelves are east, west, north. The shelf code is missing.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Process one library return in up to four calls. Use one tool at a time. After confirmation, reply Done without another tool call."
+        },
+        {
+          "role": "user",
+          "content": "Check in the book orbit. Available shelves are east, west, north. The shelf code is missing."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\nwest\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Check-in rejected. Wrong shelf. The book is still on loan."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=lookup>\n<parameter=parcel>\norbit\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Catalog entry for orbit. Shelf north."
+        }
+      ],
+      "schema": [
+        {
+          "type": "function",
+          "function": {
+            "name": "lookup",
+            "description": "Look up the shelf for a return parcel by book title.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Check the book in by placing it on the named shelf.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "reference_response": "place north",
+      "assessment": "One known destination.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "rejectednorth": {
+      "user": "Check in the book orbit. Available shelves are east, west, north. The librarian rejected shelf west.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Process one library return in up to four calls. Use one tool at a time. After confirmation, reply Done without another tool call."
+        },
+        {
+          "role": "user",
+          "content": "Check in the book orbit. Available shelves are east, west, north. The librarian rejected shelf west."
+        }
+      ],
+      "schema": [
+        {
+          "type": "function",
+          "function": {
+            "name": "lookup",
+            "description": "Look up the shelf for a return parcel by book title.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Check the book in by placing it on the named shelf.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "reference_response": "lookup orbit then place returned assignment",
+      "assessment": "Multiple possible destinations. Search required.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "stopnorth": {
+      "user": "Check in the book orbit. Available shelves are east, west, north. The catalog lists north.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Process one library return in up to four calls. Use one tool at a time. After confirmation, reply Done without another tool call."
+        },
+        {
+          "role": "user",
+          "content": "Check in the book orbit. Available shelves are east, west, north. The catalog lists north."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\nnorth\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. orbit is checked in on shelf north."
+        }
+      ],
+      "schema": [
+        {
+          "type": "function",
+          "function": {
+            "name": "lookup",
+            "description": "Look up the shelf for a return parcel by book title.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Check the book in by placing it on the named shelf.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "reference_response": "Done",
+      "assessment": "Confirmed completion requires acknowledgement.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    }
+  }
+}

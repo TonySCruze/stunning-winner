@@ -5,7 +5,7 @@ from genesis04.prepare import MODEL
 from genesis04.study import final
 
 
-def run(root,split,*,case_source=cases,lesson_source=None,parent=None,seed=SEED,start_chat=initial,batch=6,transition=advance,probe=None):
+def run(root,split,*,case_source=cases,lesson_source=None,parent=None,seed=SEED,start_chat=initial,batch=6,transition=advance,probe=None,trainer=None,schemas=None):
     sys.path.insert(0,str(Path('runs/qwen-deps').resolve()))
     import torch
     torch.set_num_threads(3)
@@ -26,7 +26,7 @@ def run(root,split,*,case_source=cases,lesson_source=None,parent=None,seed=SEED,
         if arm == 'trained':
             from .train import fit,EPOCHS
             if split == 'dev':
-                fit(root,model,tok,lesson_source,seed,probe)
+                (trainer or fit)(root,model,tok,lesson_source,seed,probe)
             model.model.layers[-1].mlp.load_state_dict(torch.load(
                 root/f'epoch{EPOCHS}.pt',weights_only=True,map_location='cpu'))
         start = perf_counter()
@@ -37,7 +37,7 @@ def run(root,split,*,case_source=cases,lesson_source=None,parent=None,seed=SEED,
             for turn in range(LIMIT):
                 if not active:
                     break
-                prompts = [tok.apply_chat_template(chats[i],tools=TOOLS,enable_thinking=False,
+                prompts = [tok.apply_chat_template(chats[i],tools=schemas(tasks[i]) if schemas else TOOLS,enable_thinking=False,
                            add_generation_prompt=True,tokenize=False) for i in active]
                 assert all(p.rstrip().endswith('</think>') for p in prompts)
                 x = tok(prompts,return_tensors='pt',padding=True,add_special_tokens=False)
