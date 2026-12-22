@@ -29,3 +29,7 @@ The day-zero founder has no tool privileges, lived events or neural updates. Use
 ## Each stage
 
 Freeze a skill-specific prediction, costs and failure criterion. Preflight the rendered development prompts. Teach with balanced examples, then allow independent attempts and retries. Retain ordinary failures, corrections and rehearsal with provenance. Audit the distribution of actual draws. Measure novel pairs and retention against the immutable founder and prior accepted state. Keep protected traces out of training, memory and selection. Record regression, recovery and compute before increasing responsibility. No permanent instructor or automatic advancement on a single score.
+
+## Training direction for GENESIS-11
+
+Use the [GENESIS-11 plan](GENESIS-11-plan.md) to test multi-layer LoRA with language loss and an additional LLM-JEPA objective over successive experience blocks. Pair independent views of the same verified situation. Include changed conditions and unfamiliar combinations. The curriculum supplies initial opportunities and feedback while the organism chooses actions. Selective forgetting is acceptable when useful development continues. This is a proposed direction and does not change earlier study results.

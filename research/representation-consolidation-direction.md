@@ -1,5 +1,9 @@
 # Candidate direction: shared meaning and protected learning
 
+## Subsequent owner direction
+
+The [GENESIS-11 plan](GENESIS-11-plan.md) proposes LLM-JEPA alongside language training with multi-layer LoRA. This supersedes the earlier deferral for this specific study. The first comparison focuses on useful learning and transfer over successive cycles, with selective forgetting permitted. It excludes pruning, a separate world model and full fine-tuning. Earlier hypotheses and results remain historical records. The plan has not been executed.
+
 Current-priority note: follow [the immediate longitudinal testing goal](immediate-testing-goal.md). Follow-up suggestions below describe historical recommendations, not the active work queue. Original findings and frozen study decisions remain unchanged.
 
 Status: owner proposal and source-reviewed hypothesis, 2026-12-11. This is a research note, not an implemented feature, registered experiment or empirical result. Preserve LM-N03 through LM-N05 unchanged. No new training, architecture replacement or pruning is authorized by this note alone.

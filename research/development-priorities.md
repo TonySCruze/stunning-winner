@@ -103,3 +103,9 @@ Evo-001 designates the species; Calendar Learner is the founding individual. Sta
 ## Interface design principle
 
 Delegate deterministic responsibilities such as serialization, type checking, permission enforcement and arithmetic to software. Reserve neural decisions for choosing resources, supplying arguments, asking meaningful questions, interpreting evidence and communicating. Attribute any syntax guaranteed by a grammar to that grammar. Compare the same weights with and without assistance, count inference cost and test practical completion independently of protocol compliance. Never infer that a structurally valid call expresses a correct plan.
+
+## Direction for GENESIS-11
+
+The owner prioritizes sustained useful learning within finite capacity and the ability to adapt beyond the developer's simulated world. Selective loss of old information and behavior is acceptable. Start with multi-layer LoRA and add the LLM-JEPA training objective to one matched arm. Use the same continuing adapter over successive cycles. Direct full fine-tuning is outside the available development resources. See the [proposed GENESIS-11 plan](GENESIS-11-plan.md) for the comparison, experience pairing, costs and stopping rules. No GENESIS-11 training has started. Keep historical results and GENESIS-10 work intact.
+
+The immediate evidence sought is whether the added representation objective improves later acquisition or transfer at acceptable cost. The harness can supply observations, feedback and selective rehearsal. Distinguish supplied information from independent decisions and report meaningful losses alongside gains. Broader world adaptation remains an open question.

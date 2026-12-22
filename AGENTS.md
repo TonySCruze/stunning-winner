@@ -68,3 +68,7 @@ Read research/GENESIS-06-report.md. Keep GENESIS-06 epoch three as a research br
 Read research/GENESIS-07-report.md. Preserve all epochs. GENESIS-06 epoch three remains the stronger reference after excess retrieval in GENESIS-07.
 Read research/GENESIS-08-report.md. Terminal response improved but sorting regressed. Preserve GENESIS-06 as reference and all descendant checkpoints.
 Read research/GENESIS-09-report.md. Keep GENESIS-06 epoch three as reference. Preserve GENESIS-09 and its premature completion failures.
+
+## Current direction for GENESIS-11
+
+Follow the proposed [GENESIS-11 plan](research/GENESIS-11-plan.md). The owner selected multi-layer LoRA and LLM-JEPA as the next training direction. Begin with a single continuing adapter per arm across cycles and compare against matched language-only LoRA and the unchanged GENESIS-06 reference. Keep GENESIS-10 work and its verdict separate. The plan does not start training or authorize automatic promotion. Measure useful development and transfer to changed conditions, allowing incidental forgetting. Full fine-tuning is outside the current resource budget. Keep protected experience out of training and selection.
