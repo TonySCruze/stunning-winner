@@ -214,4 +214,7 @@ from genesis19r1.score import summary as genesis19r1_summary
 STUDIES["GENESIS-19R1"] = Study("GENESIS-19R1","genesis19r1",Path("runs/GENESIS-19R1"),genesis19r1_summary,True)
 
 from genesis19r2.score import summary as genesis19r2_summary
-STUDIES["GENESIS-19R2"] = Study("GENESIS-19R2","genesis19r2",Path("runs/GENESIS-19R2"),genesis19r2_summary,False)
+STUDIES["GENESIS-19R2"] = Study("GENESIS-19R2","genesis19r2",Path("runs/GENESIS-19R2"),genesis19r2_summary,True)
+
+from genesis19r3.score import summary as genesis19r3_summary
+STUDIES["GENESIS-19R3"] = Study("GENESIS-19R3","genesis19r3",Path("runs/GENESIS-19R3"),genesis19r3_summary,False)

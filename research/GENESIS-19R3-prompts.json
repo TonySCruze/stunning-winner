@@ -1,0 +1,5 @@
+{
+  "study": "GENESIS-19R3",
+  "scope": "no-language-prompts",
+  "reason": "No new development prompts are introduced. The fixed native adapter diagnostic reuses the exact GENESIS-19R2 evaluation prompts and scoring, with no training or prompt selection."
+}

@@ -1,0 +1,135 @@
+{
+  "cumulative_ledger": {
+    "seconds": 4411.633299599991,
+    "bytes": 5936782,
+    "runs": [
+      "20261223-103827-009937",
+      "20261223-104423-096676"
+    ]
+  },
+  "training": {
+    "2b-trained": {
+      "seconds": 129.92399360000127,
+      "peak_bytes": 9434292224,
+      "size": {
+        "backbone": 1881825088,
+        "trainable": 196608,
+        "packed_linears": 183,
+        "precision": "dynamic int8 linears, float32 final MLP and adapters",
+        "projections": 3,
+        "dtype": "CPU"
+      }
+    },
+    "08-trained": {
+      "seconds": 54.64275280000584,
+      "peak_bytes": 9434292224,
+      "size": {
+        "backbone": 752393024,
+        "trainable": 110592,
+        "packed_linears": 183,
+        "precision": "dynamic int8 linears, float32 final MLP and adapters",
+        "projections": 3,
+        "dtype": "CPU"
+      }
+    },
+    "08-lineage-trained": {
+      "seconds": 53.824986600004195,
+      "peak_bytes": 9434292224,
+      "size": {
+        "backbone": 752393024,
+        "trainable": 110592,
+        "packed_linears": 183,
+        "precision": "dynamic int8 linears, float32 final MLP and adapters",
+        "projections": 3,
+        "dtype": "CPU"
+      }
+    }
+  },
+  "evaluation": {
+    "2b-stock": {
+      "seconds": 437.45693089999986,
+      "peak_bytes": 9433255936,
+      "size": {
+        "backbone": 1881825088,
+        "trainable": 196608,
+        "packed_linears": 183,
+        "precision": "dynamic int8 linears, float32 final MLP and adapters",
+        "projections": 3,
+        "dtype": "CPU"
+      }
+    },
+    "2b-trained": {
+      "seconds": 331.9830149000045,
+      "peak_bytes": 9475760128,
+      "size": {
+        "backbone": 1881825088,
+        "trainable": 196608,
+        "packed_linears": 183,
+        "precision": "dynamic int8 linears, float32 final MLP and adapters",
+        "projections": 3,
+        "dtype": "CPU"
+      }
+    },
+    "08-stock": {
+      "seconds": 169.11525640000036,
+      "peak_bytes": 9475760128,
+      "size": {
+        "backbone": 752393024,
+        "trainable": 110592,
+        "packed_linears": 183,
+        "precision": "dynamic int8 linears, float32 final MLP and adapters",
+        "projections": 3,
+        "dtype": "CPU"
+      }
+    },
+    "08-trained": {
+      "seconds": 171.0747080000001,
+      "peak_bytes": 9475760128,
+      "size": {
+        "backbone": 752393024,
+        "trainable": 110592,
+        "packed_linears": 183,
+        "precision": "dynamic int8 linears, float32 final MLP and adapters",
+        "projections": 3,
+        "dtype": "CPU"
+      }
+    },
+    "08-lineage": {
+      "seconds": 206.16436489999614,
+      "peak_bytes": 9475760128,
+      "size": {
+        "backbone": 752393024,
+        "trainable": 110592,
+        "packed_linears": 183,
+        "precision": "dynamic int8 linears, float32 final MLP and adapters",
+        "projections": 3,
+        "dtype": "CPU"
+      }
+    },
+    "08-lineage-trained": {
+      "seconds": 171.60204749999684,
+      "peak_bytes": 9475760128,
+      "size": {
+        "backbone": 752393024,
+        "trainable": 110592,
+        "packed_linears": 183,
+        "precision": "dynamic int8 linears, float32 final MLP and adapters",
+        "projections": 3,
+        "dtype": "CPU"
+      }
+    },
+    "2b-native": {
+      "seconds": 1634.7961804000006,
+      "peak_bytes": 9475760128,
+      "size": {
+        "backbone": 1881825088,
+        "trainable": 0,
+        "packed_linears": 0,
+        "precision": "native bfloat16",
+        "projections": 0,
+        "dtype": "CPU"
+      }
+    }
+  },
+  "note": "Cumulative ledger includes both earlier stopped attempts and setup allowances. Model download is separate."
+}

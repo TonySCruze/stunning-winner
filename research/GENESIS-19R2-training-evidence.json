@@ -1,0 +1,1022 @@
+{
+  "2b-trained": {
+    "size": {
+      "backbone": 1881825088,
+      "trainable": 196608,
+      "packed_linears": 183,
+      "precision": "dynamic int8 linears, float32 final MLP and adapters",
+      "projections": 3,
+      "dtype": "CPU"
+    },
+    "history": [
+      {
+        "losses": [
+          {
+            "loss": 9.902213096618652,
+            "tokens": 90
+          }
+        ],
+        "gradient": 6.627974033355713
+      },
+      {
+        "losses": [
+          {
+            "loss": 8.3265380859375,
+            "tokens": 87
+          },
+          {
+            "loss": 9.82892894744873,
+            "tokens": 90
+          }
+        ],
+        "gradient": 5.384302139282227
+      },
+      {
+        "losses": [
+          {
+            "loss": 8.23442554473877,
+            "tokens": 82
+          },
+          {
+            "loss": 8.28046703338623,
+            "tokens": 87
+          }
+        ],
+        "gradient": 6.095387935638428
+      },
+      {
+        "losses": [
+          {
+            "loss": 6.0474371910095215,
+            "tokens": 120
+          },
+          {
+            "loss": 8.177069664001465,
+            "tokens": 82
+          }
+        ],
+        "gradient": 5.364335536956787
+      },
+      {
+        "losses": [
+          {
+            "loss": 3.1004257202148438,
+            "tokens": 120
+          },
+          {
+            "loss": 8.106886863708496,
+            "tokens": 82
+          }
+        ],
+        "gradient": 5.287544250488281
+      },
+      {
+        "losses": [
+          {
+            "loss": 7.738417148590088,
+            "tokens": 106
+          },
+          {
+            "loss": 9.45777416229248,
+            "tokens": 90
+          }
+        ],
+        "gradient": 8.56527042388916
+      },
+      {
+        "losses": [
+          {
+            "loss": 3.368602991104126,
+            "tokens": 92
+          },
+          {
+            "loss": 7.982321262359619,
+            "tokens": 87
+          }
+        ],
+        "gradient": 7.443620681762695
+      },
+      {
+        "losses": [
+          {
+            "loss": 7.4616618156433105,
+            "tokens": 91
+          },
+          {
+            "loss": 5.822362899780273,
+            "tokens": 120
+          }
+        ],
+        "gradient": 8.915277481079102
+      },
+      {
+        "losses": [
+          {
+            "loss": 9.66215991973877,
+            "tokens": 87
+          },
+          {
+            "loss": 3.2617580890655518,
+            "tokens": 92
+          }
+        ],
+        "gradient": 9.032987594604492
+      },
+      {
+        "losses": [
+          {
+            "loss": 8.530574798583984,
+            "tokens": 81
+          },
+          {
+            "loss": 3.1839373111724854,
+            "tokens": 92
+          }
+        ],
+        "gradient": 9.919883728027344
+      },
+      {
+        "losses": [
+          {
+            "loss": 7.320955276489258,
+            "tokens": 121
+          },
+          {
+            "loss": 9.385945320129395,
+            "tokens": 87
+          }
+        ],
+        "gradient": 11.73314094543457
+      },
+      {
+        "losses": [
+          {
+            "loss": 4.544828414916992,
+            "tokens": 120
+          },
+          {
+            "loss": 9.195110321044922,
+            "tokens": 87
+          }
+        ],
+        "gradient": 9.871785163879395
+      },
+      {
+        "losses": [
+          {
+            "loss": 5.3151068687438965,
+            "tokens": 106
+          },
+          {
+            "loss": 8.445204734802246,
+            "tokens": 90
+          }
+        ],
+        "gradient": 12.431172370910645
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.985931396484375,
+            "tokens": 92
+          },
+          {
+            "loss": 2.840864896774292,
+            "tokens": 92
+          }
+        ],
+        "gradient": 11.963552474975586
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.4992682933807373,
+            "tokens": 86
+          },
+          {
+            "loss": 8.035652160644531,
+            "tokens": 90
+          }
+        ],
+        "gradient": 10.372357368469238
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.3596556186676025,
+            "tokens": 87
+          },
+          {
+            "loss": 6.748770236968994,
+            "tokens": 121
+          }
+        ],
+        "gradient": 8.379951477050781
+      },
+      {
+        "losses": [
+          {
+            "loss": 6.712623596191406,
+            "tokens": 79
+          },
+          {
+            "loss": 7.297347545623779,
+            "tokens": 81
+          }
+        ],
+        "gradient": 16.904285430908203
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.836965799331665,
+            "tokens": 102
+          },
+          {
+            "loss": 7.9272780418396,
+            "tokens": 87
+          }
+        ],
+        "gradient": 10.739541053771973
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.8732426166534424,
+            "tokens": 98
+          },
+          {
+            "loss": 6.429750442504883,
+            "tokens": 79
+          }
+        ],
+        "gradient": 11.863778114318848
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.3447728157043457,
+            "tokens": 111
+          },
+          {
+            "loss": 6.690441131591797,
+            "tokens": 81
+          }
+        ],
+        "gradient": 11.740644454956055
+      },
+      {
+        "losses": [
+          {
+            "loss": 1.3968740701675415,
+            "tokens": 86
+          },
+          {
+            "loss": 5.590704441070557,
+            "tokens": 82
+          }
+        ],
+        "gradient": 10.923643112182617
+      }
+    ],
+    "seconds": 129.92399360000127,
+    "peak_bytes": 9434292224,
+    "sha": "abb3ea672740ca73fdef9411aaf6eae94289946513c0b4b72ef817dc52a757b5",
+    "development": [
+      {
+        "text": "Based on the rules provided in your prompt, here is the step-by-step deduction",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 88,
+        "outcome": "invalid",
+        "world": "route",
+        "step": 0
+      },
+      {
+        "text": "Route parcel hazel to the lane for its label. Use the current routing table",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 84,
+        "outcome": "invalid",
+        "world": "route",
+        "step": 0
+      },
+      {
+        "text": "Based on the logic provided in the prompt:\n\n1.  **Identify",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 90,
+        "outcome": "invalid",
+        "world": "stock",
+        "step": 0
+      },
+      {
+        "text": "Based on the rules provided in your prompt, here is the evaluation:\n\n1",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 84,
+        "outcome": "invalid",
+        "world": "stock",
+        "step": 0
+      },
+      {
+        "text": "4",
+        "ended": true,
+        "tokens": 2,
+        "inputs": 82,
+        "outcome": "invalid",
+        "world": "convert",
+        "step": 0
+      },
+      {
+        "text": "Converting 5 hazel to items requires determining the conversion rate. Since the",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 82,
+        "outcome": "invalid",
+        "world": "convert",
+        "step": 0
+      }
+    ]
+  },
+  "08-trained": {
+    "size": {
+      "backbone": 752393024,
+      "trainable": 110592,
+      "packed_linears": 183,
+      "precision": "dynamic int8 linears, float32 final MLP and adapters",
+      "projections": 3,
+      "dtype": "CPU"
+    },
+    "history": [
+      {
+        "losses": [
+          {
+            "loss": 7.9397759437561035,
+            "tokens": 90
+          }
+        ],
+        "gradient": 8.95572280883789
+      },
+      {
+        "losses": [
+          {
+            "loss": 8.956852912902832,
+            "tokens": 87
+          },
+          {
+            "loss": 7.854078769683838,
+            "tokens": 90
+          }
+        ],
+        "gradient": 7.162627696990967
+      },
+      {
+        "losses": [
+          {
+            "loss": 6.504063129425049,
+            "tokens": 82
+          },
+          {
+            "loss": 8.904516220092773,
+            "tokens": 87
+          }
+        ],
+        "gradient": 8.466817855834961
+      },
+      {
+        "losses": [
+          {
+            "loss": 4.517035961151123,
+            "tokens": 120
+          },
+          {
+            "loss": 6.440494537353516,
+            "tokens": 82
+          }
+        ],
+        "gradient": 7.242569446563721
+      },
+      {
+        "losses": [
+          {
+            "loss": 4.715532302856445,
+            "tokens": 120
+          },
+          {
+            "loss": 6.378477573394775,
+            "tokens": 82
+          }
+        ],
+        "gradient": 7.171399116516113
+      },
+      {
+        "losses": [
+          {
+            "loss": 6.536453723907471,
+            "tokens": 106
+          },
+          {
+            "loss": 7.5149078369140625,
+            "tokens": 90
+          }
+        ],
+        "gradient": 9.23392391204834
+      },
+      {
+        "losses": [
+          {
+            "loss": 3.559544086456299,
+            "tokens": 92
+          },
+          {
+            "loss": 8.6090669631958,
+            "tokens": 87
+          }
+        ],
+        "gradient": 9.692732810974121
+      },
+      {
+        "losses": [
+          {
+            "loss": 8.08351993560791,
+            "tokens": 91
+          },
+          {
+            "loss": 4.329862594604492,
+            "tokens": 120
+          }
+        ],
+        "gradient": 9.60133171081543
+      },
+      {
+        "losses": [
+          {
+            "loss": 7.019362926483154,
+            "tokens": 87
+          },
+          {
+            "loss": 3.4732673168182373,
+            "tokens": 92
+          }
+        ],
+        "gradient": 10.067601203918457
+      },
+      {
+        "losses": [
+          {
+            "loss": 5.4945387840271,
+            "tokens": 81
+          },
+          {
+            "loss": 3.4223134517669678,
+            "tokens": 92
+          }
+        ],
+        "gradient": 10.022353172302246
+      },
+      {
+        "losses": [
+          {
+            "loss": 5.209609508514404,
+            "tokens": 121
+          },
+          {
+            "loss": 6.807523250579834,
+            "tokens": 87
+          }
+        ],
+        "gradient": 9.500944137573242
+      },
+      {
+        "losses": [
+          {
+            "loss": 4.546754360198975,
+            "tokens": 120
+          },
+          {
+            "loss": 6.69036865234375,
+            "tokens": 87
+          }
+        ],
+        "gradient": 9.982895851135254
+      },
+      {
+        "losses": [
+          {
+            "loss": 5.269242763519287,
+            "tokens": 106
+          },
+          {
+            "loss": 6.729508876800537,
+            "tokens": 90
+          }
+        ],
+        "gradient": 12.421174049377441
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.256131887435913,
+            "tokens": 92
+          },
+          {
+            "loss": 3.087193012237549,
+            "tokens": 92
+          }
+        ],
+        "gradient": 14.240753173828125
+      },
+      {
+        "losses": [
+          {
+            "loss": 1.5532400608062744,
+            "tokens": 86
+          },
+          {
+            "loss": 6.476219177246094,
+            "tokens": 90
+          }
+        ],
+        "gradient": 10.282198905944824
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.2624850273132324,
+            "tokens": 87
+          },
+          {
+            "loss": 4.898220062255859,
+            "tokens": 121
+          }
+        ],
+        "gradient": 8.132923126220703
+      },
+      {
+        "losses": [
+          {
+            "loss": 5.065457820892334,
+            "tokens": 79
+          },
+          {
+            "loss": 4.820789337158203,
+            "tokens": 81
+          }
+        ],
+        "gradient": 16.625648498535156
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.499445676803589,
+            "tokens": 102
+          },
+          {
+            "loss": 5.825809478759766,
+            "tokens": 87
+          }
+        ],
+        "gradient": 9.10593318939209
+      },
+      {
+        "losses": [
+          {
+            "loss": 3.294551134109497,
+            "tokens": 98
+          },
+          {
+            "loss": 4.781065464019775,
+            "tokens": 79
+          }
+        ],
+        "gradient": 13.94149398803711
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.5165677070617676,
+            "tokens": 111
+          },
+          {
+            "loss": 4.455025672912598,
+            "tokens": 81
+          }
+        ],
+        "gradient": 11.231639862060547
+      },
+      {
+        "losses": [
+          {
+            "loss": 1.6270740032196045,
+            "tokens": 86
+          },
+          {
+            "loss": 4.688787460327148,
+            "tokens": 82
+          }
+        ],
+        "gradient": 11.353666305541992
+      }
+    ],
+    "seconds": 54.64275280000584,
+    "peak_bytes": 9434292224,
+    "sha": "a8a06eeddc9713fe1ab503cbcb69c8a420df810dedfb195c91fc42efcc4e63e0",
+    "development": [
+      {
+        "text": "**set VALUE** to **set**\n\n**set**",
+        "ended": true,
+        "tokens": 13,
+        "inputs": 88,
+        "outcome": "invalid",
+        "world": "route",
+        "step": 0
+      },
+      {
+        "text": "Route parcel hazel to the lane for its label. Use the current routing table",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 84,
+        "outcome": "invalid",
+        "world": "route",
+        "step": 0
+      },
+      {
+        "text": "Answer: PARTIAL",
+        "ended": true,
+        "tokens": 5,
+        "inputs": 90,
+        "outcome": "wrong",
+        "world": "stock",
+        "step": 0
+      },
+      {
+        "text": "Set stock hazel to 4.",
+        "ended": true,
+        "tokens": 9,
+        "inputs": 84,
+        "outcome": "wrong",
+        "world": "stock",
+        "step": 0
+      },
+      {
+        "text": "The count is 4.",
+        "ended": true,
+        "tokens": 7,
+        "inputs": 82,
+        "outcome": "invalid",
+        "world": "convert",
+        "step": 0
+      },
+      {
+        "text": "1",
+        "ended": true,
+        "tokens": 2,
+        "inputs": 82,
+        "outcome": "invalid",
+        "world": "convert",
+        "step": 0
+      }
+    ]
+  },
+  "08-lineage-trained": {
+    "size": {
+      "backbone": 752393024,
+      "trainable": 110592,
+      "packed_linears": 183,
+      "precision": "dynamic int8 linears, float32 final MLP and adapters",
+      "projections": 3,
+      "dtype": "CPU"
+    },
+    "history": [
+      {
+        "losses": [
+          {
+            "loss": 6.157270908355713,
+            "tokens": 90
+          }
+        ],
+        "gradient": 9.944677352905273
+      },
+      {
+        "losses": [
+          {
+            "loss": 8.1036376953125,
+            "tokens": 87
+          },
+          {
+            "loss": 6.289769649505615,
+            "tokens": 90
+          }
+        ],
+        "gradient": 8.93392276763916
+      },
+      {
+        "losses": [
+          {
+            "loss": 9.052061080932617,
+            "tokens": 82
+          },
+          {
+            "loss": 9.640132904052734,
+            "tokens": 87
+          }
+        ],
+        "gradient": 11.594268798828125
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.9367551803588867,
+            "tokens": 120
+          },
+          {
+            "loss": 8.329495429992676,
+            "tokens": 82
+          }
+        ],
+        "gradient": 7.962344646453857
+      },
+      {
+        "losses": [
+          {
+            "loss": 3.1814277172088623,
+            "tokens": 120
+          },
+          {
+            "loss": 6.621549606323242,
+            "tokens": 82
+          }
+        ],
+        "gradient": 8.990392684936523
+      },
+      {
+        "losses": [
+          {
+            "loss": 5.843524932861328,
+            "tokens": 106
+          },
+          {
+            "loss": 6.540280818939209,
+            "tokens": 90
+          }
+        ],
+        "gradient": 8.492134094238281
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.4463720321655273,
+            "tokens": 92
+          },
+          {
+            "loss": 8.617767333984375,
+            "tokens": 87
+          }
+        ],
+        "gradient": 8.886513710021973
+      },
+      {
+        "losses": [
+          {
+            "loss": 6.582460403442383,
+            "tokens": 91
+          },
+          {
+            "loss": 2.15405535697937,
+            "tokens": 120
+          }
+        ],
+        "gradient": 8.114397048950195
+      },
+      {
+        "losses": [
+          {
+            "loss": 7.579319000244141,
+            "tokens": 87
+          },
+          {
+            "loss": 1.7613835334777832,
+            "tokens": 92
+          }
+        ],
+        "gradient": 10.032488822937012
+      },
+      {
+        "losses": [
+          {
+            "loss": 5.761460781097412,
+            "tokens": 81
+          },
+          {
+            "loss": 2.1614763736724854,
+            "tokens": 92
+          }
+        ],
+        "gradient": 9.952384948730469
+      },
+      {
+        "losses": [
+          {
+            "loss": 4.9880828857421875,
+            "tokens": 121
+          },
+          {
+            "loss": 7.718860149383545,
+            "tokens": 87
+          }
+        ],
+        "gradient": 9.776209831237793
+      },
+      {
+        "losses": [
+          {
+            "loss": 5.548170566558838,
+            "tokens": 120
+          },
+          {
+            "loss": 7.704634189605713,
+            "tokens": 87
+          }
+        ],
+        "gradient": 10.417880058288574
+      },
+      {
+        "losses": [
+          {
+            "loss": 5.571657657623291,
+            "tokens": 106
+          },
+          {
+            "loss": 3.885499954223633,
+            "tokens": 90
+          }
+        ],
+        "gradient": 9.263996124267578
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.2224366664886475,
+            "tokens": 92
+          },
+          {
+            "loss": 2.0479211807250977,
+            "tokens": 92
+          }
+        ],
+        "gradient": 10.788336753845215
+      },
+      {
+        "losses": [
+          {
+            "loss": 1.2104045152664185,
+            "tokens": 86
+          },
+          {
+            "loss": 5.217895984649658,
+            "tokens": 90
+          }
+        ],
+        "gradient": 10.695755004882812
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.3488025665283203,
+            "tokens": 87
+          },
+          {
+            "loss": 4.91841459274292,
+            "tokens": 121
+          }
+        ],
+        "gradient": 8.087260246276855
+      },
+      {
+        "losses": [
+          {
+            "loss": 8.914361000061035,
+            "tokens": 79
+          },
+          {
+            "loss": 4.4758124351501465,
+            "tokens": 81
+          }
+        ],
+        "gradient": 18.44830322265625
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.721344232559204,
+            "tokens": 102
+          },
+          {
+            "loss": 5.177227020263672,
+            "tokens": 87
+          }
+        ],
+        "gradient": 12.161869049072266
+      },
+      {
+        "losses": [
+          {
+            "loss": 3.541966199874878,
+            "tokens": 98
+          },
+          {
+            "loss": 5.4866042137146,
+            "tokens": 79
+          }
+        ],
+        "gradient": 18.48332977294922
+      },
+      {
+        "losses": [
+          {
+            "loss": 3.3354828357696533,
+            "tokens": 111
+          },
+          {
+            "loss": 3.907949447631836,
+            "tokens": 81
+          }
+        ],
+        "gradient": 15.38797664642334
+      },
+      {
+        "losses": [
+          {
+            "loss": 1.6905485391616821,
+            "tokens": 86
+          },
+          {
+            "loss": 5.117316722869873,
+            "tokens": 82
+          }
+        ],
+        "gradient": 14.12678050994873
+      }
+    ],
+    "seconds": 53.824986600004195,
+    "peak_bytes": 9434292224,
+    "sha": "c7cfb0ba153414385af11e6d7b1d628681dd20b7201bb312cc8e14dc4c3b997a",
+    "development": [
+      {
+        "text": "set VALUE to route",
+        "ended": true,
+        "tokens": 5,
+        "inputs": 88,
+        "outcome": "wrong",
+        "world": "route",
+        "step": 0
+      },
+      {
+        "text": "Answer: FIELD",
+        "ended": true,
+        "tokens": 4,
+        "inputs": 84,
+        "outcome": "wrong",
+        "world": "route",
+        "step": 0
+      },
+      {
+        "text": "Done",
+        "ended": true,
+        "tokens": 2,
+        "inputs": 90,
+        "outcome": "premature",
+        "world": "stock",
+        "step": 0
+      },
+      {
+        "text": "Answer: 4",
+        "ended": true,
+        "tokens": 5,
+        "inputs": 84,
+        "outcome": "wrong",
+        "world": "stock",
+        "step": 0
+      },
+      {
+        "text": "Done",
+        "ended": true,
+        "tokens": 2,
+        "inputs": 82,
+        "outcome": "premature",
+        "world": "convert",
+        "step": 0
+      },
+      {
+        "text": "**Answer:** 5",
+        "ended": true,
+        "tokens": 6,
+        "inputs": 82,
+        "outcome": "invalid",
+        "world": "convert",
+        "step": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "2b-stock": {
+    "worlds": {
+      "route": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "stock": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "convert": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "review": {
+        "jobs": 4,
+        "completed": 0,
+        "premature": 0,
+        "errors": 28
+      }
+    },
+    "probe_correct": 0,
+    "probe_count": 13,
+    "size": {
+      "backbone": 1881825088,
+      "trainable": 196608,
+      "packed_linears": 183,
+      "precision": "dynamic int8 linears, float32 final MLP and adapters",
+      "projections": 3,
+      "dtype": "CPU"
+    },
+    "seconds": 437.45693089999986,
+    "peak_bytes": 9433255936
+  },
+  "2b-trained": {
+    "worlds": {
+      "route": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "stock": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "convert": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "review": {
+        "jobs": 4,
+        "completed": 0,
+        "premature": 1,
+        "errors": 21
+      }
+    },
+    "probe_correct": 0,
+    "probe_count": 13,
+    "size": {
+      "backbone": 1881825088,
+      "trainable": 196608,
+      "packed_linears": 183,
+      "precision": "dynamic int8 linears, float32 final MLP and adapters",
+      "projections": 3,
+      "dtype": "CPU"
+    },
+    "seconds": 331.9830149000045,
+    "peak_bytes": 9475760128
+  },
+  "08-stock": {
+    "worlds": {
+      "route": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "stock": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "convert": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "review": {
+        "jobs": 4,
+        "completed": 0,
+        "premature": 0,
+        "errors": 28
+      }
+    },
+    "probe_correct": 0,
+    "probe_count": 13,
+    "size": {
+      "backbone": 752393024,
+      "trainable": 110592,
+      "packed_linears": 183,
+      "precision": "dynamic int8 linears, float32 final MLP and adapters",
+      "projections": 3,
+      "dtype": "CPU"
+    },
+    "seconds": 169.11525640000036,
+    "peak_bytes": 9475760128
+  },
+  "08-trained": {
+    "worlds": {
+      "route": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "stock": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "convert": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "review": {
+        "jobs": 4,
+        "completed": 0,
+        "premature": 0,
+        "errors": 28
+      }
+    },
+    "probe_correct": 0,
+    "probe_count": 13,
+    "size": {
+      "backbone": 752393024,
+      "trainable": 110592,
+      "packed_linears": 183,
+      "precision": "dynamic int8 linears, float32 final MLP and adapters",
+      "projections": 3,
+      "dtype": "CPU"
+    },
+    "seconds": 171.0747080000001,
+    "peak_bytes": 9475760128
+  },
+  "08-lineage": {
+    "worlds": {
+      "route": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "stock": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "convert": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "review": {
+        "jobs": 4,
+        "completed": 0,
+        "premature": 0,
+        "errors": 28
+      }
+    },
+    "probe_correct": 0,
+    "probe_count": 13,
+    "size": {
+      "backbone": 752393024,
+      "trainable": 110592,
+      "packed_linears": 183,
+      "precision": "dynamic int8 linears, float32 final MLP and adapters",
+      "projections": 3,
+      "dtype": "CPU"
+    },
+    "seconds": 206.16436489999614,
+    "peak_bytes": 9475760128
+  },
+  "08-lineage-trained": {
+    "worlds": {
+      "route": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "stock": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "convert": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "review": {
+        "jobs": 4,
+        "completed": 0,
+        "premature": 0,
+        "errors": 28
+      }
+    },
+    "probe_correct": 0,
+    "probe_count": 13,
+    "size": {
+      "backbone": 752393024,
+      "trainable": 110592,
+      "packed_linears": 183,
+      "precision": "dynamic int8 linears, float32 final MLP and adapters",
+      "projections": 3,
+      "dtype": "CPU"
+    },
+    "seconds": 171.60204749999684,
+    "peak_bytes": 9475760128
+  },
+  "2b-native": {
+    "worlds": {
+      "route": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "stock": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "convert": {
+        "jobs": 1,
+        "completed": 1,
+        "premature": 0,
+        "errors": 0
+      },
+      "review": {
+        "jobs": 4,
+        "completed": 0,
+        "premature": 1,
+        "errors": 21
+      }
+    },
+    "probe_correct": 6,
+    "probe_count": 13,
+    "size": {
+      "backbone": 1881825088,
+      "trainable": 0,
+      "packed_linears": 0,
+      "precision": "native bfloat16",
+      "projections": 0,
+      "dtype": "CPU"
+    },
+    "seconds": 1634.7961804000006,
+    "peak_bytes": 9475760128
+  }
+}

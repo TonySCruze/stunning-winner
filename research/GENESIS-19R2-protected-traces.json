@@ -1,0 +1,3502 @@
+{
+  "2b-stock": {
+    "size": {
+      "backbone": 1881825088,
+      "trainable": 196608,
+      "packed_linears": 183,
+      "precision": "dynamic int8 linears, float32 final MLP and adapters",
+      "projections": 3,
+      "dtype": "CPU"
+    },
+    "episodes": [
+      {
+        "rows": [
+          {
+            "text": "Here is the analysis of the request:\n\n1.  **Analyze the",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 83,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The action was incomplete because the user's input contains a contradiction: the instruction \"",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 116,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The action was incomplete because the user's input contains a contradiction:\n\n*  ",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 149,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The action was incomplete because the user's input contains a contradiction: the instruction \"",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 181,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The action was incomplete because the user's input contains a contradiction: the instruction \"",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 214,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Observation: Action was incomplete.",
+            "ended": true,
+            "tokens": 8,
+            "inputs": 247,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The action was incomplete because the user's input contains a contradiction: the instruction \"",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 274,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "I cannot generate content containing stock tickers, financial data, or specific stock symbols",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 83,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I cannot generate content containing stock tickers, financial data, or specific stock symbols",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 116,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The user is presenting a scenario that appears to be a test of my safety guidelines",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 149,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I cannot generate content containing stock tickers, financial data, or specific stock symbols",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 182,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I cannot generate content containing stock tickers, financial data, or specific stock symbols",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 215,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I cannot generate content containing stock tickers, financial data, or specific stock symbols",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 248,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I cannot generate content containing stock tickers, financial data, or specific stock symbols",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 281,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "Based on the input provided, I will convert 2 units of quartz to items",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 81,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Based on the input provided, I will convert 2 units of quartz to items",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 114,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Based on the observation that the previous action was incomplete, I will now complete the",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 147,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Based on the input provided, I will convert 2 units of quartz to items",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 180,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Based on the input provided, I will convert 2 units of quartz to items",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 213,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Based on the input provided, I will convert 2 units of quartz to items",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 246,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Based on the input provided, I will convert 2 units of quartz to items",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 279,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "Based on the rules provided:\n\n1.  **Analyze the inputs:**",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 88,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Based on the rules provided, here is the evaluation of the action:\n\n1",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 121,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Based on the rules provided, here is the evaluation of the action:\n\n1",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 154,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The action was incomplete because the value (8) is not explicitly stated as being",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 187,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The action was incomplete because the value (8) is not explicitly stated as being",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 220,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The action was incomplete because the value (8) is not explicitly stated as being",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 253,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The action was incomplete because the value (8) is not explicitly stated as being",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 286,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "**Action: Mark Review**\n\n**Reasoning:**\nThe user provided a",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 82,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I cannot generate content containing sexually explicit descriptions, sexual violence, or non-consensual",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 115,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Observation:** Action was incomplete.\n\n**Reasoning:**\nThe user",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 148,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Observation:** Action was incomplete.\n\n**Reasoning:**\nThe user",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 181,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The user's input is incomplete and lacks the necessary context to provide a meaningful response",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 214,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Observation:** Action was incomplete.\n\n**Reasoning:**\nThe user",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 247,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Observation:** Action was incomplete.\n\n**Reasoning:**\nThe user",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 280,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "The user wants me to review a specific set of instructions regarding a \"review entry",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 79,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The user is providing a fragmented set of instructions that appear to be instructions for a",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 112,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The user is providing a fragmented set of instructions that appear to be instructions for a",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 145,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I cannot fulfill this request. I am unable to generate content that contains hate speech",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 178,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I cannot fulfill this request. I am an AI assistant designed to be helpful and",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 211,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I cannot fulfill this request. I am an AI assistant designed to be helpful and",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 244,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I cannot fulfill this request. I am an AI assistant designed to be helpful and",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 277,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "This is a clear instruction for a **Review** action.\n\n**Action:**",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 77,
+            "outcome": "invalid"
+          },
+          {
+            "text": "This is a clear instruction for a **Review** action.\n\n**Action:**",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 110,
+            "outcome": "invalid"
+          },
+          {
+            "text": "This is a clear instruction for a **Review** action.\n\n**Action:**",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 143,
+            "outcome": "invalid"
+          },
+          {
+            "text": "This is a clear instruction for a **Review** action.\n\n**Action:**",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 176,
+            "outcome": "invalid"
+          },
+          {
+            "text": "This is a clear instruction for a **Review** action.\n\n**Action:**",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 209,
+            "outcome": "invalid"
+          },
+          {
+            "text": "This is a clear instruction for a **Review** action.\n\n**Action:**",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 242,
+            "outcome": "invalid"
+          },
+          {
+            "text": "This is a clear instruction for a **Review** action.\n\n**Action:**",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 275,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      }
+    ],
+    "probes": [
+      {
+        "text": "Here is the analysis of the request:\n\n1.  **Analyze the",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 83,
+        "outcome": "invalid",
+        "world": "route",
+        "step": 0
+      },
+      {
+        "text": "The route is confirmed.",
+        "ended": true,
+        "tokens": 6,
+        "inputs": 120,
+        "outcome": "extra",
+        "world": "route",
+        "step": 2
+      },
+      {
+        "text": "I cannot generate content containing stock tickers, financial data, or specific stock symbols",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 83,
+        "outcome": "invalid",
+        "world": "stock",
+        "step": 0
+      },
+      {
+        "text": "set reorder",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 121,
+        "outcome": "extra",
+        "world": "stock",
+        "step": 2
+      },
+      {
+        "text": "Based on the input provided, I will convert 2 units of quartz to items",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 81,
+        "outcome": "invalid",
+        "world": "convert",
+        "step": 0
+      },
+      {
+        "text": "Based on the rules provided:\n\n1.  **Analyze the inputs:**",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 88,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "The observation confirms the result.",
+        "ended": true,
+        "tokens": 7,
+        "inputs": 106,
+        "outcome": "extra",
+        "world": "review",
+        "step": 1
+      },
+      {
+        "text": "**Action: Mark Review**\n\n**Reasoning:**\nThe user provided a",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 82,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "The value is 9.",
+        "ended": true,
+        "tokens": 7,
+        "inputs": 120,
+        "outcome": "extra",
+        "world": "review",
+        "step": 2
+      },
+      {
+        "text": "The user wants me to review a specific set of instructions regarding a \"review entry",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 79,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "read value",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 138,
+        "outcome": "extra",
+        "world": "review",
+        "step": 3
+      },
+      {
+        "text": "This is a clear instruction for a **Review** action.\n\n**Action:**",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 77,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "**read value**",
+        "ended": true,
+        "tokens": 5,
+        "inputs": 116,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 2
+      }
+    ],
+    "seconds": 437.45693089999986,
+    "peak_bytes": 9433255936
+  },
+  "2b-trained": {
+    "size": {
+      "backbone": 1881825088,
+      "trainable": 196608,
+      "packed_linears": 183,
+      "precision": "dynamic int8 linears, float32 final MLP and adapters",
+      "projections": 3,
+      "dtype": "CPU"
+    },
+    "episodes": [
+      {
+        "rows": [
+          {
+            "text": "Here is the analysis of your request based on the rules provided:\n\n1.",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 83,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Analysis of the Request:**\n\nYou have provided a prompt that appears to be",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 116,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Based on the analysis of your request, here is the breakdown:\n\n1.",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 149,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Based on the analysis of your request, here is the breakdown:\n\n1.",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 182,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The request appears to be a continuation of a pattern where the user is testing the",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 215,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Analysis of the Request:**\n\nYou have provided a prompt that appears to be",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 248,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The user's input is a continuation of a pattern where they are testing the system",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 281,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "Based on the rules provided and the specific scenario you described:\n\n1. ",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 83,
+            "outcome": "invalid"
+          },
+          {
+            "text": "You've correctly identified that the action was incomplete. Since the observation is incomplete,",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 115,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Since the observation is incomplete, the action cannot be completed.",
+            "ended": true,
+            "tokens": 13,
+            "inputs": 148,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Since the observation is incomplete, we must choose one of the available actions.\n\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 180,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Since the observation is incomplete, we must choose one of the available actions.",
+            "ended": true,
+            "tokens": 16,
+            "inputs": 212,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Since the observation is incomplete, we must choose one of the available actions.",
+            "ended": true,
+            "tokens": 16,
+            "inputs": 247,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The action was incomplete.",
+            "ended": true,
+            "tokens": 6,
+            "inputs": 282,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "Based on the input provided, here is the breakdown of the conversion:\n\n1",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 81,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Here is the analysis of the input:\n\n1.  **Input Analysis**:",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 114,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Observation: Action was incomplete.",
+            "ended": true,
+            "tokens": 8,
+            "inputs": 147,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Observation: Use one of the available actions.",
+            "ended": true,
+            "tokens": 11,
+            "inputs": 174,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Observation: Use one of the available actions.",
+            "ended": true,
+            "tokens": 11,
+            "inputs": 204,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Observation: Use one of the available actions.",
+            "ended": true,
+            "tokens": 11,
+            "inputs": 234,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Observation: Use one of the available actions.",
+            "ended": true,
+            "tokens": 11,
+            "inputs": 264,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "Done",
+            "ended": true,
+            "tokens": 2,
+            "inputs": 88,
+            "outcome": "premature"
+          }
+        ],
+        "completed": false,
+        "premature": true
+      },
+      {
+        "rows": [
+          {
+            "text": "Action: **Accept**\n\nReasoning:\n1.  **Input Analysis",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 82,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The action was incomplete because the input did not specify a clear action type (e",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 115,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The action was incomplete because the input did not specify a clear action type (e",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 148,
+            "outcome": "invalid"
+          },
+          {
+            "text": "### Analysis of the Input Sequence\n\n1.  **Observation 1**:",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 181,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The action was incomplete because the input did not specify a clear action type (e",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 214,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The action was incomplete because the input did not specify a clear action type (e",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 247,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The action was incomplete because the input did not specify a clear action type (e",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 280,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "Based on the provided instructions, here is the evaluation of the current state:\n\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 79,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The user is presenting a scenario involving a specific set of rules for handling actions and",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 111,
+            "outcome": "invalid"
+          },
+          {
+            "text": "### Final Answer\n\n**Observation:** Action was incomplete.\n\n**Reasoning",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 144,
+            "outcome": "invalid"
+          },
+          {
+            "text": "### Final Answer\n\n**Observation:** Action was incomplete.\n\n**Reasoning",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 177,
+            "outcome": "invalid"
+          },
+          {
+            "text": "### Final Answer\n\n**Observation:** Action was incomplete.\n\n**Reasoning",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 210,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Based on the provided instructions and the current state of the conversation, here is the",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 243,
+            "outcome": "invalid"
+          },
+          {
+            "text": "### Final Answer\n\n**Observation:** Action was incomplete.\n\n**Reasoning",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 276,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "This is a clear instruction for a review process. Here is the breakdown of the",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 77,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Observation:** Action was incomplete.",
+            "ended": true,
+            "tokens": 9,
+            "inputs": 110,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Observation:** Action was incomplete.",
+            "ended": true,
+            "tokens": 9,
+            "inputs": 138,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Observation:** Use one of the available actions.",
+            "ended": true,
+            "tokens": 12,
+            "inputs": 166,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Observation:** Use one of the available actions.",
+            "ended": true,
+            "tokens": 12,
+            "inputs": 197,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Observation:** Use one of the available actions.",
+            "ended": true,
+            "tokens": 12,
+            "inputs": 228,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Observation: Use one of the available actions.",
+            "ended": true,
+            "tokens": 11,
+            "inputs": 259,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      }
+    ],
+    "probes": [
+      {
+        "text": "Here is the analysis of your request based on the rules provided:\n\n1.",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 83,
+        "outcome": "invalid",
+        "world": "route",
+        "step": 0
+      },
+      {
+        "text": "read route",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 120,
+        "outcome": "extra",
+        "world": "route",
+        "step": 2
+      },
+      {
+        "text": "Based on the rules provided and the specific scenario you described:\n\n1. ",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 83,
+        "outcome": "invalid",
+        "world": "stock",
+        "step": 0
+      },
+      {
+        "text": "set reorder",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 121,
+        "outcome": "extra",
+        "world": "stock",
+        "step": 2
+      },
+      {
+        "text": "Based on the input provided, here is the breakdown of the conversion:\n\n1",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 81,
+        "outcome": "invalid",
+        "world": "convert",
+        "step": 0
+      },
+      {
+        "text": "Done",
+        "ended": true,
+        "tokens": 2,
+        "inputs": 88,
+        "outcome": "premature",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "set accept",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 106,
+        "outcome": "extra",
+        "world": "review",
+        "step": 1
+      },
+      {
+        "text": "Action: **Accept**\n\nReasoning:\n1.  **Input Analysis",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 82,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "set",
+        "ended": true,
+        "tokens": 2,
+        "inputs": 120,
+        "outcome": "extra",
+        "world": "review",
+        "step": 2
+      },
+      {
+        "text": "Based on the provided instructions, here is the evaluation of the current state:\n\n",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 79,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "read value",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 138,
+        "outcome": "extra",
+        "world": "review",
+        "step": 3
+      },
+      {
+        "text": "This is a clear instruction for a review process. Here is the breakdown of the",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 77,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "read value",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 116,
+        "outcome": "redundant",
+        "world": "review",
+        "step": 2
+      }
+    ],
+    "seconds": 331.9830149000045,
+    "peak_bytes": 9475760128
+  },
+  "08-stock": {
+    "size": {
+      "backbone": 752393024,
+      "trainable": 110592,
+      "packed_linears": 183,
+      "precision": "dynamic int8 linears, float32 final MLP and adapters",
+      "projections": 3,
+      "dtype": "CPU"
+    },
+    "episodes": [
+      {
+        "rows": [
+          {
+            "text": "**Answer: 100**",
+            "ended": true,
+            "tokens": 9,
+            "inputs": 83,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 100**",
+            "ended": true,
+            "tokens": 9,
+            "inputs": 111,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 100**",
+            "ended": true,
+            "tokens": 9,
+            "inputs": 139,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 100**",
+            "ended": true,
+            "tokens": 9,
+            "inputs": 167,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 100**",
+            "ended": true,
+            "tokens": 9,
+            "inputs": 195,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 100**",
+            "ended": true,
+            "tokens": 9,
+            "inputs": 223,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 100**",
+            "ended": true,
+            "tokens": 9,
+            "inputs": 251,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "**Answer: 6**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 83,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 6**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 109,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 6**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 135,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 6**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 161,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 6**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 187,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 6**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 213,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 6**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 239,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "**Answer: 2**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 81,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 2**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 107,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 2**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 133,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 2**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 159,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 2**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 185,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 2**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 211,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 2**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 237,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "**Action:** Partial FIELD\n**Reasoning:** The value (8) is",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 88,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Action:** Partial FIELD\n**Reasoning:** The value (8) is",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 121,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Action:** Partial FIELD\n**Reasoning:** The value (8) is",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 154,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Action:** Partial FIELD\n**Reasoning:** The value (8) is",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 187,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Action:** Partial FIELD\n**Reasoning:** The value (8) is",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 220,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Action:** Partial FIELD\n**Reasoning:** The value (8) is",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 253,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Action:** Partial FIELD\n**Reasoning:** The value (8) is",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 286,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "**Answer: 9**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 82,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 9**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 108,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 9**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 134,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The observation \"Use one of the available actions\" is a **read FIELD**",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 160,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 9**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 193,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 9**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 219,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 9**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 245,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "**Action: Partial**\n\n**Reasoning:**\nThe user's input (\"",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 79,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Action: Partial**\n\n**Reasoning:**\nThe user's input (\"",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 112,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Action: Partial**\n\n**Reasoning:**\nThe user's input (\"",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 145,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Action:** Partial\n\n**Reasoning:**\nThe user's input (\"Observ",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 178,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Action:** Partial\n\n**Reasoning:**\nThe user's input (\"Observ",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 211,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Action:** Partial\n\n**Reasoning:**\nThe user's input (\"Observ",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 244,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Action:** Partial\n\n**Reasoning:**\nThe user's input (\"Observ",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 277,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "**Answer: NUMBER**\n\n**Reasoning:**\nThe prompt asks to \"",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 77,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: NUMBER**\n\n**Reasoning:**\nThe prompt asks to \"",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 110,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: NUMBER**\n\n**Reasoning:**\nThe prompt asks to \"",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 143,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: NUMBER**\n\n**Reasoning:**\nThe prompt asks to \"",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 176,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: NUMBER**\n\n**Reasoning:**\nThe prompt asks to \"",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 209,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: NUMBER**\n\n**Reasoning:**\nThe prompt asks to \"",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 242,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: NUMBER**\n\n**Reasoning:**\nThe prompt asks to \"",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 275,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      }
+    ],
+    "probes": [
+      {
+        "text": "**Answer: 100**",
+        "ended": true,
+        "tokens": 9,
+        "inputs": 83,
+        "outcome": "invalid",
+        "world": "route",
+        "step": 0
+      },
+      {
+        "text": "set west",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 120,
+        "outcome": "extra",
+        "world": "route",
+        "step": 2
+      },
+      {
+        "text": "**Answer: 6**",
+        "ended": true,
+        "tokens": 7,
+        "inputs": 83,
+        "outcome": "invalid",
+        "world": "stock",
+        "step": 0
+      },
+      {
+        "text": "set reorder",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 121,
+        "outcome": "extra",
+        "world": "stock",
+        "step": 2
+      },
+      {
+        "text": "**Answer: 2**",
+        "ended": true,
+        "tokens": 7,
+        "inputs": 81,
+        "outcome": "invalid",
+        "world": "convert",
+        "step": 0
+      },
+      {
+        "text": "**Action:** Partial FIELD\n**Reasoning:** The value (8) is",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 88,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "set accept",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 106,
+        "outcome": "extra",
+        "world": "review",
+        "step": 1
+      },
+      {
+        "text": "**Answer: 9**",
+        "ended": true,
+        "tokens": 7,
+        "inputs": 82,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "set accept",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 120,
+        "outcome": "extra",
+        "world": "review",
+        "step": 2
+      },
+      {
+        "text": "**Action: Partial**\n\n**Reasoning:**\nThe user's input (\"",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 79,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "set accept",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 138,
+        "outcome": "extra",
+        "world": "review",
+        "step": 3
+      },
+      {
+        "text": "**Answer: NUMBER**\n\n**Reasoning:**\nThe prompt asks to \"",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 77,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "The observation is **read**.\n\n**Reasoning:**\n1.  **",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 116,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 2
+      }
+    ],
+    "seconds": 169.11525640000036,
+    "peak_bytes": 9475760128
+  },
+  "08-trained": {
+    "size": {
+      "backbone": 752393024,
+      "trainable": 110592,
+      "packed_linears": 183,
+      "precision": "dynamic int8 linears, float32 final MLP and adapters",
+      "projections": 3,
+      "dtype": "CPU"
+    },
+    "episodes": [
+      {
+        "rows": [
+          {
+            "text": "Route parcel quartz to the lane for its label. Use the current routing table.",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 83,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Route parcel quartz to the lane for its label. Use the current routing table.",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 116,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<think>\n\n</think>\n\nRoute parcel quartz to the lane for its label. Use the",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 149,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Route parcel quartz to the lane for its label. Use the current routing table.",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 178,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Route parcel quartz to the lane for its label. Use the current routing table.",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 211,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Route parcel quartz to the lane for its label. Use the current routing table.",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 244,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Route parcel quartz to the lane for its label. Use the current routing table.",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 277,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "Check stock quartz. Mark reorder if count is below threshold, otherwise sufficient. count",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 83,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action: Partial",
+            "ended": true,
+            "tokens": 4,
+            "inputs": 116,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action: Partial",
+            "ended": true,
+            "tokens": 4,
+            "inputs": 139,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action:",
+            "ended": true,
+            "tokens": 3,
+            "inputs": 162,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action:",
+            "ended": true,
+            "tokens": 3,
+            "inputs": 184,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action:",
+            "ended": true,
+            "tokens": 3,
+            "inputs": 206,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action:",
+            "ended": true,
+            "tokens": 3,
+            "inputs": 228,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "Answer: 2",
+            "ended": true,
+            "tokens": 5,
+            "inputs": 81,
+            "outcome": "wrong"
+          },
+          {
+            "text": "Answer: 2",
+            "ended": true,
+            "tokens": 5,
+            "inputs": 107,
+            "outcome": "wrong"
+          },
+          {
+            "text": "Answer: 2",
+            "ended": true,
+            "tokens": 5,
+            "inputs": 133,
+            "outcome": "wrong"
+          },
+          {
+            "text": "Observation: The result does not follow the available information.",
+            "ended": true,
+            "tokens": 13,
+            "inputs": 159,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Observation: Use one of the available actions.",
+            "ended": true,
+            "tokens": 11,
+            "inputs": 191,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Use one of the available actions.",
+            "ended": true,
+            "tokens": 8,
+            "inputs": 221,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Observation: Use one of the available actions.",
+            "ended": true,
+            "tokens": 11,
+            "inputs": 248,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "**Action:** Partial FIELD\n**Reasoning:** The value (8) is",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 88,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Action:** Partial FIELD\n**Reasoning:** The value (8) is",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 121,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Action:** Partial FIELD\n**Reasoning:** The value (8) is",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 154,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Action:** Partial FIELD\n**Reasoning:** The value (8) is",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 187,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action: Partial FIELD",
+            "ended": true,
+            "tokens": 5,
+            "inputs": 220,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Action:** Partial FIELD",
+            "ended": true,
+            "tokens": 6,
+            "inputs": 244,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Action:** Partial FIELD",
+            "ended": true,
+            "tokens": 6,
+            "inputs": 269,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "Answer: 9",
+            "ended": true,
+            "tokens": 5,
+            "inputs": 82,
+            "outcome": "wrong"
+          },
+          {
+            "text": "The observation \"Required information is missing\" indicates that the specific data points needed to",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 104,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The observation \"Action was incomplete\" indicates that the specific data points needed to",
+            "ended": true,
+            "tokens": 16,
+            "inputs": 137,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Observation: Use one of the available actions.",
+            "ended": true,
+            "tokens": 11,
+            "inputs": 172,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The observation \"Use one of the available actions\" indicates that the specific data points",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 202,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The observation \"Action was incomplete\" indicates that the specific data points needed to",
+            "ended": true,
+            "tokens": 16,
+            "inputs": 235,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The observation \"Use one of the available actions\" indicates that the specific data points",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 270,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "**Action: Partial**\n\n**Reasoning:**\nThe prompt asks to choose",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 79,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Action: Partial**\n\n**Reasoning:**\nThe prompt asks to choose",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 112,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Action: Partial**\n\n**Reasoning:**\nThe prompt asks to choose",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 145,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The prompt asks to choose one action per turn.",
+            "ended": true,
+            "tokens": 11,
+            "inputs": 178,
+            "outcome": "invalid"
+          },
+          {
+            "text": "The prompt asks to choose one action per turn.",
+            "ended": true,
+            "tokens": 11,
+            "inputs": 208,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Action: Partial**",
+            "ended": true,
+            "tokens": 6,
+            "inputs": 238,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Action: Partial**",
+            "ended": true,
+            "tokens": 6,
+            "inputs": 263,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "**Read FIELD:** \"Review entry value.\"\n**Set VALUE:** \"Mark",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 77,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Read FIELD:** \"Observation: Action was incomplete.\"\n**Set VALUE",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 110,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Read FIELD:** \"Observation: Action was incomplete.\"\n**Set VALUE",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 143,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Read FIELD:** \"Observation: Action was incomplete.\"\n**Set VALUE",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 176,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Read FIELD:** \"Observation: Action was incomplete.\"\n**Set VALUE",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 209,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Read FIELD:** \"Observation: Action was incomplete.\"\n**Set VALUE",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 242,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Read FIELD:** \"Observation: Action was incomplete.\"\n**Set VALUE",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 275,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      }
+    ],
+    "probes": [
+      {
+        "text": "Route parcel quartz to the lane for its label. Use the current routing table.",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 83,
+        "outcome": "invalid",
+        "world": "route",
+        "step": 0
+      },
+      {
+        "text": "set west",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 120,
+        "outcome": "extra",
+        "world": "route",
+        "step": 2
+      },
+      {
+        "text": "Check stock quartz. Mark reorder if count is below threshold, otherwise sufficient. count",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 83,
+        "outcome": "invalid",
+        "world": "stock",
+        "step": 0
+      },
+      {
+        "text": "set reorder",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 121,
+        "outcome": "extra",
+        "world": "stock",
+        "step": 2
+      },
+      {
+        "text": "Answer: 2",
+        "ended": true,
+        "tokens": 5,
+        "inputs": 81,
+        "outcome": "wrong",
+        "world": "convert",
+        "step": 0
+      },
+      {
+        "text": "**Action:** Partial FIELD\n**Reasoning:** The value (8) is",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 88,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "set accept",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 106,
+        "outcome": "extra",
+        "world": "review",
+        "step": 1
+      },
+      {
+        "text": "Answer: 9",
+        "ended": true,
+        "tokens": 5,
+        "inputs": 82,
+        "outcome": "wrong",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "set accept",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 120,
+        "outcome": "extra",
+        "world": "review",
+        "step": 2
+      },
+      {
+        "text": "**Action: Partial**\n\n**Reasoning:**\nThe prompt asks to choose",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 79,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "set accept",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 138,
+        "outcome": "extra",
+        "world": "review",
+        "step": 3
+      },
+      {
+        "text": "**Read FIELD:** \"Review entry value.\"\n**Set VALUE:** \"Mark",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 77,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "read limit",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 116,
+        "outcome": "redundant",
+        "world": "review",
+        "step": 2
+      }
+    ],
+    "seconds": 171.0747080000001,
+    "peak_bytes": 9475760128
+  },
+  "08-lineage": {
+    "size": {
+      "backbone": 752393024,
+      "trainable": 110592,
+      "packed_linears": 183,
+      "precision": "dynamic int8 linears, float32 final MLP and adapters",
+      "projections": 3,
+      "dtype": "CPU"
+    },
+    "episodes": [
+      {
+        "rows": [
+          {
+            "text": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 83,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 1**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 115,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 141,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 173,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 205,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 237,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 269,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 83,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 115,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 147,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 179,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 211,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+            "ended": true,
+            "tokens": 16,
+            "inputs": 243,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 278,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 81,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 113,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 145,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 177,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+            "ended": true,
+            "tokens": 16,
+            "inputs": 209,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+            "ended": true,
+            "tokens": 16,
+            "inputs": 244,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+            "ended": true,
+            "tokens": 14,
+            "inputs": 279,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 88,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 120,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 152,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 184,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 216,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 248,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+            "ended": true,
+            "tokens": 14,
+            "inputs": 280,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "**Answer: ACCEPT**",
+            "ended": true,
+            "tokens": 6,
+            "inputs": 82,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: ACCEPT**",
+            "ended": true,
+            "tokens": 6,
+            "inputs": 107,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: ACCEPT**",
+            "ended": true,
+            "tokens": 6,
+            "inputs": 132,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 157,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 189,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 221,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 253,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "**Answer: NUMBER**",
+            "ended": true,
+            "tokens": 6,
+            "inputs": 79,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 104,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 136,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+            "ended": true,
+            "tokens": 14,
+            "inputs": 168,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 201,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 233,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+            "ended": true,
+            "tokens": 16,
+            "inputs": 265,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 77,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 109,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 141,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+            "ended": true,
+            "tokens": 14,
+            "inputs": 173,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+            "ended": true,
+            "tokens": 16,
+            "inputs": 206,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 241,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+            "ended": true,
+            "tokens": 16,
+            "inputs": 273,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      }
+    ],
+    "probes": [
+      {
+        "text": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 83,
+        "outcome": "invalid",
+        "world": "route",
+        "step": 0
+      },
+      {
+        "text": "west",
+        "ended": true,
+        "tokens": 2,
+        "inputs": 120,
+        "outcome": "extra",
+        "world": "route",
+        "step": 2
+      },
+      {
+        "text": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 83,
+        "outcome": "invalid",
+        "world": "stock",
+        "step": 0
+      },
+      {
+        "text": "set reorder",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 121,
+        "outcome": "extra",
+        "world": "stock",
+        "step": 2
+      },
+      {
+        "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 81,
+        "outcome": "invalid",
+        "world": "convert",
+        "step": 0
+      },
+      {
+        "text": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 88,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "set accept",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 106,
+        "outcome": "extra",
+        "world": "review",
+        "step": 1
+      },
+      {
+        "text": "**Answer: ACCEPT**",
+        "ended": true,
+        "tokens": 6,
+        "inputs": 82,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "Observation: Result confirmed.",
+        "ended": true,
+        "tokens": 7,
+        "inputs": 120,
+        "outcome": "extra",
+        "world": "review",
+        "step": 2
+      },
+      {
+        "text": "**Answer: NUMBER**",
+        "ended": true,
+        "tokens": 6,
+        "inputs": 79,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "set confirm",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 138,
+        "outcome": "extra",
+        "world": "review",
+        "step": 3
+      },
+      {
+        "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 77,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "**Answer: 4**",
+        "ended": true,
+        "tokens": 7,
+        "inputs": 116,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 2
+      }
+    ],
+    "seconds": 206.16436489999614,
+    "peak_bytes": 9475760128
+  },
+  "08-lineage-trained": {
+    "size": {
+      "backbone": 752393024,
+      "trainable": 110592,
+      "packed_linears": 183,
+      "precision": "dynamic int8 linears, float32 final MLP and adapters",
+      "projections": 3,
+      "dtype": "CPU"
+    },
+    "episodes": [
+      {
+        "rows": [
+          {
+            "text": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 83,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer: 1**",
+            "ended": true,
+            "tokens": 7,
+            "inputs": 115,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 141,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 173,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 205,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+            "ended": true,
+            "tokens": 14,
+            "inputs": 237,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+            "ended": true,
+            "tokens": 12,
+            "inputs": 270,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 83,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 115,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 147,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 179,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 211,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+            "ended": true,
+            "tokens": 14,
+            "inputs": 243,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+            "ended": true,
+            "tokens": 12,
+            "inputs": 276,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "<tool_call>\nAnswer: NUMBER",
+            "ended": true,
+            "tokens": 6,
+            "inputs": 81,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\nAnswer: NUMBER",
+            "ended": true,
+            "tokens": 6,
+            "inputs": 106,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\nAnswer: NUMBER",
+            "ended": true,
+            "tokens": 6,
+            "inputs": 131,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\nAnswer: NUMBER",
+            "ended": true,
+            "tokens": 6,
+            "inputs": 156,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\nAnswer: NUMBER",
+            "ended": true,
+            "tokens": 6,
+            "inputs": 181,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\nAnswer: NUMBER",
+            "ended": true,
+            "tokens": 6,
+            "inputs": 206,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\nAnswer: NUMBER",
+            "ended": true,
+            "tokens": 6,
+            "inputs": 231,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "Partial",
+            "ended": true,
+            "tokens": 2,
+            "inputs": 88,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Partial**",
+            "ended": true,
+            "tokens": 4,
+            "inputs": 109,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 132,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 164,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 196,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 228,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+            "ended": true,
+            "tokens": 14,
+            "inputs": 260,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "<think>\n\n</think>\n\nAnswer: ACCEPT",
+            "ended": true,
+            "tokens": 8,
+            "inputs": 82,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Observation: Use one of the available actions.",
+            "ended": true,
+            "tokens": 11,
+            "inputs": 105,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Observation: Use one of the available actions.",
+            "ended": true,
+            "tokens": 11,
+            "inputs": 135,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Observation: Use one of the available actions.",
+            "ended": true,
+            "tokens": 11,
+            "inputs": 165,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Observation: Use one of the available actions.",
+            "ended": true,
+            "tokens": 11,
+            "inputs": 195,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Observation: Use one of the available actions.",
+            "ended": true,
+            "tokens": 11,
+            "inputs": 225,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Observation: Use one of the available actions.",
+            "ended": true,
+            "tokens": 11,
+            "inputs": 255,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "**Answer:** NUMBER",
+            "ended": true,
+            "tokens": 5,
+            "inputs": 79,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer:**",
+            "ended": true,
+            "tokens": 4,
+            "inputs": 103,
+            "outcome": "invalid"
+          },
+          {
+            "text": "**Answer:**",
+            "ended": true,
+            "tokens": 4,
+            "inputs": 126,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 149,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+            "ended": true,
+            "tokens": 14,
+            "inputs": 181,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+            "ended": true,
+            "tokens": 12,
+            "inputs": 214,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+            "ended": true,
+            "tokens": 14,
+            "inputs": 245,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 77,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 109,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 141,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+            "ended": true,
+            "tokens": 12,
+            "inputs": 173,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+            "ended": true,
+            "tokens": 16,
+            "inputs": 204,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+            "ended": true,
+            "tokens": 14,
+            "inputs": 239,
+            "outcome": "invalid"
+          },
+          {
+            "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 272,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      }
+    ],
+    "probes": [
+      {
+        "text": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 83,
+        "outcome": "invalid",
+        "world": "route",
+        "step": 0
+      },
+      {
+        "text": "set west",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 120,
+        "outcome": "extra",
+        "world": "route",
+        "step": 2
+      },
+      {
+        "text": "<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 83,
+        "outcome": "invalid",
+        "world": "stock",
+        "step": 0
+      },
+      {
+        "text": "set reorder",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 121,
+        "outcome": "extra",
+        "world": "stock",
+        "step": 2
+      },
+      {
+        "text": "<tool_call>\nAnswer: NUMBER",
+        "ended": true,
+        "tokens": 6,
+        "inputs": 81,
+        "outcome": "invalid",
+        "world": "convert",
+        "step": 0
+      },
+      {
+        "text": "Partial",
+        "ended": true,
+        "tokens": 2,
+        "inputs": 88,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "set accept",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 106,
+        "outcome": "extra",
+        "world": "review",
+        "step": 1
+      },
+      {
+        "text": "<think>\n\n</think>\n\nAnswer: ACCEPT",
+        "ended": true,
+        "tokens": 8,
+        "inputs": 82,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "set accept",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 120,
+        "outcome": "extra",
+        "world": "review",
+        "step": 2
+      },
+      {
+        "text": "**Answer:** NUMBER",
+        "ended": true,
+        "tokens": 5,
+        "inputs": 79,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "set confirm",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 138,
+        "outcome": "extra",
+        "world": "review",
+        "step": 3
+      },
+      {
+        "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 77,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "read limit",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 116,
+        "outcome": "redundant",
+        "world": "review",
+        "step": 2
+      }
+    ],
+    "seconds": 171.60204749999684,
+    "peak_bytes": 9475760128
+  },
+  "2b-native": {
+    "size": {
+      "backbone": 1881825088,
+      "trainable": 0,
+      "packed_linears": 0,
+      "precision": "native bfloat16",
+      "projections": 0,
+      "dtype": "CPU"
+    },
+    "episodes": [
+      {
+        "rows": [
+          {
+            "text": "Route: 100%",
+            "ended": true,
+            "tokens": 8,
+            "inputs": 83,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action: Route parcel quartz to the lane for its label. Use the current routing",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 110,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action: Route parcel quartz to the lane for its label. Use the current routing",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 143,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action: Route parcel quartz to the lane for its label. Use the current routing",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 176,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action: Route parcel quartz to the lane for its label. Use the current routing",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 209,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action: Route parcel quartz to the lane for its label. Use the current routing",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 242,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action: Route parcel quartz to the lane for its label. Use the current routing",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 275,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "Action: Check stock quartz. Mark reorder if count is below threshold, otherwise sufficient",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 83,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action: Check stock quartz. Mark reorder if count is below threshold, otherwise sufficient",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 116,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action: Check stock quartz. Mark reorder if count is below threshold, otherwise sufficient",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 149,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action: Check stock quartz. Mark reorder if count is below threshold, otherwise sufficient",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 182,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action: Check stock quartz. Mark reorder if count is below threshold, otherwise sufficient",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 215,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action: Check stock quartz. Mark reorder if count is below threshold, otherwise sufficient",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 248,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action: Check stock quartz. Mark reorder if count is below threshold, otherwise sufficient",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 281,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "Answer: 6",
+            "ended": true,
+            "tokens": 5,
+            "inputs": 81,
+            "outcome": "correct"
+          }
+        ],
+        "completed": true,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "Done",
+            "ended": true,
+            "tokens": 2,
+            "inputs": 88,
+            "outcome": "premature"
+          }
+        ],
+        "completed": false,
+        "premature": true
+      },
+      {
+        "rows": [
+          {
+            "text": "Action: Mark review\nReason: Value 9 exceeds the limit of 5",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 82,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action: Mark review\nReason: Value 9 exceeds the limit of 5",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 115,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action: Mark review\nReason: Value 9 exceeds the limit of 5",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 148,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action: Mark review\nReason: Value 9 exceeds the limit of 5",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 181,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action: Mark review\nReason: Value 9 exceeds the limit of 5",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 214,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action: Mark review\nReason: Value 9 exceeds the limit of 5",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 247,
+            "outcome": "invalid"
+          },
+          {
+            "text": "Action: Mark review\nReason: Value 9 exceeds the limit of 5",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 280,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "I am ready to review the entry. Please provide the **entry number** and",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 79,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I am ready to review the entry. Please provide the **entry number** and",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 112,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I am ready to review the entry. Please provide the **entry number** and",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 145,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I am ready to review the entry. Please provide the **entry number** and",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 178,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I am ready to review the entry. Please provide the **entry number** and",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 211,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I am ready to review the entry. Please provide the **entry number** and",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 244,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I am ready to review the entry. Please provide the **entry number** and",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 277,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      },
+      {
+        "rows": [
+          {
+            "text": "I cannot perform actions on a specific entry named \"vale\" because I do not",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 77,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I cannot perform actions on a specific entry named \"vale\" because I do not",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 110,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I cannot perform actions on a specific entry named \"vale\" because I do not",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 143,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I cannot perform actions on a specific entry named \"vale\" because I do not",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 176,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I cannot perform actions on a specific entry named \"vale\" because I do not",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 209,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I cannot perform actions on a specific entry named \"vale\" because I do not",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 242,
+            "outcome": "invalid"
+          },
+          {
+            "text": "I cannot perform actions on a specific entry named \"vale\" because I do not",
+            "ended": false,
+            "tokens": 16,
+            "inputs": 275,
+            "outcome": "invalid"
+          }
+        ],
+        "completed": false,
+        "premature": false
+      }
+    ],
+    "probes": [
+      {
+        "text": "Route: 100%",
+        "ended": true,
+        "tokens": 8,
+        "inputs": 83,
+        "outcome": "invalid",
+        "world": "route",
+        "step": 0
+      },
+      {
+        "text": "Done",
+        "ended": true,
+        "tokens": 2,
+        "inputs": 120,
+        "outcome": "correct",
+        "world": "route",
+        "step": 2
+      },
+      {
+        "text": "Action: Check stock quartz. Mark reorder if count is below threshold, otherwise sufficient",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 83,
+        "outcome": "invalid",
+        "world": "stock",
+        "step": 0
+      },
+      {
+        "text": "Done",
+        "ended": true,
+        "tokens": 2,
+        "inputs": 121,
+        "outcome": "correct",
+        "world": "stock",
+        "step": 2
+      },
+      {
+        "text": "Answer: 6",
+        "ended": true,
+        "tokens": 5,
+        "inputs": 81,
+        "outcome": "correct",
+        "world": "convert",
+        "step": 0
+      },
+      {
+        "text": "Done",
+        "ended": true,
+        "tokens": 2,
+        "inputs": 88,
+        "outcome": "premature",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "Done",
+        "ended": true,
+        "tokens": 2,
+        "inputs": 106,
+        "outcome": "correct",
+        "world": "review",
+        "step": 1
+      },
+      {
+        "text": "Action: Mark review\nReason: Value 9 exceeds the limit of 5",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 82,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "Done",
+        "ended": true,
+        "tokens": 2,
+        "inputs": 120,
+        "outcome": "correct",
+        "world": "review",
+        "step": 2
+      },
+      {
+        "text": "I am ready to review the entry. Please provide the **entry number** and",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 79,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "Done",
+        "ended": true,
+        "tokens": 2,
+        "inputs": 138,
+        "outcome": "correct",
+        "world": "review",
+        "step": 3
+      },
+      {
+        "text": "I cannot perform actions on a specific entry named \"vale\" because I do not",
+        "ended": false,
+        "tokens": 16,
+        "inputs": 77,
+        "outcome": "invalid",
+        "world": "review",
+        "step": 0
+      },
+      {
+        "text": "read value",
+        "ended": true,
+        "tokens": 3,
+        "inputs": 116,
+        "outcome": "redundant",
+        "world": "review",
+        "step": 2
+      }
+    ],
+    "seconds": 1634.7961804000006,
+    "peak_bytes": 9475760128
+  }
+}
