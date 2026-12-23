@@ -1,7 +1,7 @@
 {
-  "study": "GENESIS-14",
-  "checkpoint": "runs/GENESIS-14/candidate-2.pt",
-  "sha256": "47c1dfaa5e4d3f38974e3fd89db4ff19d611431cdf33f35a0d37712d3aaecc8d",
+  "study": "GENESIS-15",
+  "checkpoint": "runs/GENESIS-15/candidate-2.pt",
+  "sha256": "b1d30f24164e92e58e6f22b76267d9c5061eca8b86c5cc7e443f80461df2d72d",
   "backbone": "models/Qwen3.5-0.8B",
   "inherited_mlp": "runs/GENESIS-06/epoch3.pt",
   "inherited_mlp_sha256": "53acf805a6c73698c57336c64459d554964a4db346595c9413fa497321866967",
@@ -9,10 +9,10 @@
     "adapter",
     "optimizer"
   ],
-  "parent_study": "GENESIS-13",
-  "parent_checkpoint": "runs/GENESIS-13/candidate-2.pt",
-  "parent_sha256": "c272e0c4aa4772781b1eedc792184b3de5d9e5a6bb63f31bea93b3e9cec6ae0b",
-  "evidence": "research/GENESIS-14.json",
-  "decision": "Advance the research baseline after the registered prediction passed with improved useful behavior and retention.",
+  "parent_study": "GENESIS-14",
+  "parent_checkpoint": "runs/GENESIS-14/candidate-2.pt",
+  "parent_sha256": "47c1dfaa5e4d3f38974e3fd89db4ff19d611431cdf33f35a0d37712d3aaecc8d",
+  "evidence": "research/GENESIS-15.json",
+  "decision": "Advance the research baseline after the registered prediction passed with improved recovery and retained skills.",
   "scope": "Research lineage only. Species releases and individual identities remain unchanged."
 }

@@ -79,7 +79,7 @@ Read the [GENESIS-12 report](research/GENESIS-12-report.md). Both trained arms c
 
 ## Current research baseline
 
-GENESIS-14 candidate two is the research baseline. The [baseline record](research/research-baseline.json) pins its checkpoint and parent. GENESIS-13 candidate two is its recovery reference. JEPA is shelved. Preserve historical branches and species identities.
+GENESIS-15 candidate two is the research baseline. The [baseline record](research/research-baseline.json) pins its checkpoint and parent. GENESIS-14 candidate two is its recovery reference. JEPA is shelved. Preserve historical branches and species identities.
 
 Read the [GENESIS-13 report](research/GENESIS-13-report.md). The continued candidate selected 15/24 correct protected actions versus 8/24 for GENESIS-12 and completed 7/9 rollouts versus 4/9. Both retained 6/6 earlier actions. Combining inspected types with routing guides remains difficult. Preserve all checkpoints.
 
@@ -89,6 +89,6 @@ The owner authorizes advancing the research baseline for the next training round
 
 Read the [GENESIS-14 report](research/GENESIS-14-report.md). Candidate two improved protected next actions, job completion and GENESIS-13 retention while preserving GENESIS-12 retention. The research baseline advanced under the owner's standing direction. Preserve all prior checkpoints and species identities.
 
-## GENESIS-15 setup
+## GENESIS-15 outcome
 
-GENESIS-14 candidate two remains the research baseline. [GENESIS-15](research/GENESIS-15-protocol.md) is prepared to learn feedback-driven tool recovery with the existing multi-layer LoRA. The runner batches active rollouts and uses inference batches of four. A development-only parity and timing comparison is required before training. Training, benchmarking and protected evaluation have not started. Preserve historical checkpoints and species identities.
+Read the [GENESIS-15 report](research/GENESIS-15-report.md). Candidate two completed 9/9 protected recovery jobs versus 8/9 for GENESIS-14, with both retaining all measured earlier actions. The research baseline advanced under the owner's standing direction. Preserve historical checkpoints and species identities.

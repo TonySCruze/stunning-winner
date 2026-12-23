@@ -2,7 +2,7 @@
 
 ## Current research lineage
 
-GENESIS-14 candidate two is the current research baseline after its successful protected comparison. Use [the baseline record](research-baseline.json) to restore the inherited model, adapter and optimizer. GENESIS-13 candidate two is its parent and recovery reference. GENESIS-12 language-only remains in the lineage. JEPA remains shelved.
+GENESIS-15 candidate two is the current research baseline after its successful protected comparison. Use [the baseline record](research-baseline.json) to restore the inherited model, adapter and optimizer. GENESIS-14 candidate two is its parent and recovery reference. GENESIS-12 language-only remains in the lineage. JEPA remains shelved.
 
 Advance the research baseline for the next round when a candidate demonstrates stronger alignment with useful behavior goals under the study's prospective criteria, with acceptable losses and costs. Review and record the evidence, checkpoint hash and ancestry without waiting for another owner decision. Preserve earlier checkpoints and scientific verdicts. Species releases and individual identities remain separate decisions.
 

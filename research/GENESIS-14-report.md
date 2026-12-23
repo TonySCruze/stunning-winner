@@ -38,7 +38,7 @@ The rank-eight multi-layer LoRA and AdamW state continued for 24 updates with se
 
 The trained model combined supplied evidence more reliably and retained the measured earlier skills. The harness supplied tool feedback and guided corrections. The model selected the actions. This is a useful gain in the receiving world. The small related task sets and single seed leave broad transfer and autonomous curriculum selection open.
 
-Candidate two is the new research baseline under the owner's standing direction. Its parent is GENESIS-13 candidate two. Species releases and individual identities remain unchanged. Preserve all checkpoints and the original verdict.
+Candidate two became the research baseline for GENESIS-15. GENESIS-15 candidate two is now the research baseline. Its parent is GENESIS-13 candidate two. Species releases and individual identities remain unchanged. Preserve all checkpoints and the original verdict.
 
 ## Evidence
 

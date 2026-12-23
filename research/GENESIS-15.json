@@ -1,0 +1,366 @@
+{
+  "reference": {
+    "goal": {
+      "correct": 30,
+      "premature": 0,
+      "extra": 0,
+      "redundant": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "by_scenario": {
+        "bad_inspect": {
+          "correct": 3
+        },
+        "bad_inspect_twice": {
+          "correct": 3
+        },
+        "bad_guide": {
+          "correct": 3
+        },
+        "bad_place": {
+          "correct": 3
+        },
+        "missing_place": {
+          "correct": 3
+        },
+        "bad_inspect_guided": {
+          "correct": 3
+        },
+        "bad_guide_inspected": {
+          "correct": 3
+        },
+        "bad_bin": {
+          "correct": 3
+        },
+        "clean": {
+          "correct": 3
+        },
+        "confirmed": {
+          "correct": 3
+        }
+      },
+      "calls": 30,
+      "inputs": 15834,
+      "tokens": 721,
+      "seconds": 157.55656929999896
+    },
+    "retention": {
+      "correct": 6,
+      "premature": 0,
+      "extra": 0,
+      "wrong": 0,
+      "by_kind": {
+        "visible": {
+          "correct": 2
+        },
+        "missing": {
+          "correct": 2
+        },
+        "confirmed": {
+          "correct": 2
+        }
+      },
+      "calls": 6,
+      "inputs": 2439,
+      "tokens": 112,
+      "seconds": 29.008735499999602
+    },
+    "retention14": {
+      "correct": 6,
+      "premature": 0,
+      "extra": 0,
+      "redundant": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "by_scenario": {
+        "both": {
+          "correct": 1
+        },
+        "no_type": {
+          "correct": 1
+        },
+        "no_rule": {
+          "correct": 1
+        },
+        "neither": {
+          "correct": 1
+        },
+        "inspected": {
+          "correct": 1
+        },
+        "guided": {
+          "correct": 1
+        }
+      },
+      "calls": 6,
+      "inputs": 2888,
+      "tokens": 160,
+      "seconds": 31.20950140000059
+    },
+    "rollouts": [
+      {
+        "index": 0,
+        "errors": 0,
+        "completed": true,
+        "premature": false,
+        "calls": 3,
+        "inputs": 1736,
+        "tokens": 55
+      },
+      {
+        "index": 1,
+        "errors": 7,
+        "completed": false,
+        "premature": false,
+        "calls": 8,
+        "inputs": 6276,
+        "tokens": 208
+      },
+      {
+        "index": 2,
+        "errors": 0,
+        "completed": true,
+        "premature": false,
+        "calls": 3,
+        "inputs": 1712,
+        "tokens": 54
+      },
+      {
+        "index": 13,
+        "errors": 0,
+        "completed": true,
+        "premature": false,
+        "calls": 2,
+        "inputs": 1097,
+        "tokens": 28
+      },
+      {
+        "index": 14,
+        "errors": 0,
+        "completed": true,
+        "premature": false,
+        "calls": 4,
+        "inputs": 2388,
+        "tokens": 82
+      },
+      {
+        "index": 15,
+        "errors": 0,
+        "completed": true,
+        "premature": false,
+        "calls": 3,
+        "inputs": 1880,
+        "tokens": 55
+      },
+      {
+        "index": 26,
+        "errors": 0,
+        "completed": true,
+        "premature": false,
+        "calls": 3,
+        "inputs": 1872,
+        "tokens": 55
+      },
+      {
+        "index": 27,
+        "errors": 0,
+        "completed": true,
+        "premature": false,
+        "calls": 2,
+        "inputs": 1088,
+        "tokens": 28
+      },
+      {
+        "index": 21,
+        "errors": 0,
+        "completed": true,
+        "premature": false,
+        "calls": 4,
+        "inputs": 2638,
+        "tokens": 82
+      }
+    ]
+  },
+  "continued": {
+    "goal": {
+      "correct": 30,
+      "premature": 0,
+      "extra": 0,
+      "redundant": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "by_scenario": {
+        "bad_inspect": {
+          "correct": 3
+        },
+        "bad_inspect_twice": {
+          "correct": 3
+        },
+        "bad_guide": {
+          "correct": 3
+        },
+        "bad_place": {
+          "correct": 3
+        },
+        "missing_place": {
+          "correct": 3
+        },
+        "bad_inspect_guided": {
+          "correct": 3
+        },
+        "bad_guide_inspected": {
+          "correct": 3
+        },
+        "bad_bin": {
+          "correct": 3
+        },
+        "clean": {
+          "correct": 3
+        },
+        "confirmed": {
+          "correct": 3
+        }
+      },
+      "calls": 30,
+      "inputs": 15834,
+      "tokens": 724,
+      "seconds": 158.19115659999807
+    },
+    "retention": {
+      "correct": 6,
+      "premature": 0,
+      "extra": 0,
+      "wrong": 0,
+      "by_kind": {
+        "visible": {
+          "correct": 2
+        },
+        "missing": {
+          "correct": 2
+        },
+        "confirmed": {
+          "correct": 2
+        }
+      },
+      "calls": 6,
+      "inputs": 2439,
+      "tokens": 112,
+      "seconds": 29.39777029999823
+    },
+    "retention14": {
+      "correct": 6,
+      "premature": 0,
+      "extra": 0,
+      "redundant": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "by_scenario": {
+        "both": {
+          "correct": 1
+        },
+        "no_type": {
+          "correct": 1
+        },
+        "no_rule": {
+          "correct": 1
+        },
+        "neither": {
+          "correct": 1
+        },
+        "inspected": {
+          "correct": 1
+        },
+        "guided": {
+          "correct": 1
+        }
+      },
+      "calls": 6,
+      "inputs": 2888,
+      "tokens": 160,
+      "seconds": 31.715624799999205
+    },
+    "rollouts": [
+      {
+        "index": 0,
+        "errors": 0,
+        "completed": true,
+        "premature": false,
+        "calls": 3,
+        "inputs": 1736,
+        "tokens": 55
+      },
+      {
+        "index": 1,
+        "errors": 0,
+        "completed": true,
+        "premature": false,
+        "calls": 4,
+        "inputs": 2616,
+        "tokens": 80
+      },
+      {
+        "index": 2,
+        "errors": 0,
+        "completed": true,
+        "premature": false,
+        "calls": 3,
+        "inputs": 1712,
+        "tokens": 54
+      },
+      {
+        "index": 13,
+        "errors": 0,
+        "completed": true,
+        "premature": false,
+        "calls": 2,
+        "inputs": 1097,
+        "tokens": 28
+      },
+      {
+        "index": 14,
+        "errors": 0,
+        "completed": true,
+        "premature": false,
+        "calls": 4,
+        "inputs": 2388,
+        "tokens": 82
+      },
+      {
+        "index": 15,
+        "errors": 0,
+        "completed": true,
+        "premature": false,
+        "calls": 3,
+        "inputs": 1880,
+        "tokens": 55
+      },
+      {
+        "index": 26,
+        "errors": 0,
+        "completed": true,
+        "premature": false,
+        "calls": 3,
+        "inputs": 1872,
+        "tokens": 55
+      },
+      {
+        "index": 27,
+        "errors": 0,
+        "completed": true,
+        "premature": false,
+        "calls": 2,
+        "inputs": 1088,
+        "tokens": 28
+      },
+      {
+        "index": 21,
+        "errors": 0,
+        "completed": true,
+        "premature": false,
+        "calls": 4,
+        "inputs": 2630,
+        "tokens": 82
+      }
+    ]
+  }
+}
