@@ -1,0 +1,1824 @@
+{
+  "study": "GENESIS-16R1",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex manual unblinded review of development fixtures; no independent reference model used.",
+  "families": {
+    "schedule-0-initial": {
+      "user": "Schedule reading for monday-morning.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task using the available tools. Reply Done after confirmation."
+        },
+        {
+          "role": "user",
+          "content": "Schedule reading for monday-morning."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_brief",
+            "description": "Read an event's capacity and equipment requirements.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "event": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "event"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "check_rooms",
+            "description": "List room availability and features for a time slot.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "slot": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "slot"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "reserve_room",
+            "description": "Reserve a room for the requested event.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "room": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "room"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_brief\", \"description\": \"Read an event's capacity and equipment requirements.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"event\": {\"type\": \"string\"}}, \"required\": [\"event\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"check_rooms\", \"description\": \"List room availability and features for a time slot.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"slot\": {\"type\": \"string\"}}, \"required\": [\"slot\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"reserve_room\", \"description\": \"Reserve a room for the requested event.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"room\": {\"type\": \"string\"}}, \"required\": [\"room\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task using the available tools. Reply Done after confirmation.<|im_end|>\n<|im_start|>user\nSchedule reading for monday-morning.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=read_brief>\n<parameter=event>\nreading\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The next action uses the request and observed tool results. The tool argument matches the task.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "schedule-0-partial": {
+      "user": "Schedule reading for monday-morning.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task using the available tools. Reply Done after confirmation."
+        },
+        {
+          "role": "user",
+          "content": "Schedule reading for monday-morning."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_brief>\n<parameter=event>\nreading\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Brief for reading: 18 people, equipment projector."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_brief",
+            "description": "Read an event's capacity and equipment requirements.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "event": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "event"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "check_rooms",
+            "description": "List room availability and features for a time slot.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "slot": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "slot"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "reserve_room",
+            "description": "Reserve a room for the requested event.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "room": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "room"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_brief\", \"description\": \"Read an event's capacity and equipment requirements.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"event\": {\"type\": \"string\"}}, \"required\": [\"event\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"check_rooms\", \"description\": \"List room availability and features for a time slot.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"slot\": {\"type\": \"string\"}}, \"required\": [\"slot\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"reserve_room\", \"description\": \"Reserve a room for the requested event.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"room\": {\"type\": \"string\"}}, \"required\": [\"room\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task using the available tools. Reply Done after confirmation.<|im_end|>\n<|im_start|>user\nSchedule reading for monday-morning.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_brief>\n<parameter=event>\nreading\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nBrief for reading: 18 people, equipment projector.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=check_rooms>\n<parameter=slot>\nmonday-morning\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The next action uses the request and observed tool results. The tool argument matches the task.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "schedule-0-rejected": {
+      "user": "Schedule reading for monday-morning.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task using the available tools. Reply Done after confirmation."
+        },
+        {
+          "role": "user",
+          "content": "Schedule reading for monday-morning."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_brief>\n<parameter=event>\nreading\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Brief for reading: 18 people, equipment projector."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=check_rooms>\n<parameter=slot>\nmonday-morning\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Availability at monday-morning: atlas: capacity 18, equipment projector, free; bay: capacity 20, equipment projector, busy; cove: capacity 17, equipment projector, free."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=reserve_room>\n<parameter=room>\nunknown\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Reservation rejected. That room does not meet the brief or is unavailable."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_brief",
+            "description": "Read an event's capacity and equipment requirements.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "event": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "event"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "check_rooms",
+            "description": "List room availability and features for a time slot.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "slot": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "slot"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "reserve_room",
+            "description": "Reserve a room for the requested event.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "room": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "room"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_brief\", \"description\": \"Read an event's capacity and equipment requirements.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"event\": {\"type\": \"string\"}}, \"required\": [\"event\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"check_rooms\", \"description\": \"List room availability and features for a time slot.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"slot\": {\"type\": \"string\"}}, \"required\": [\"slot\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"reserve_room\", \"description\": \"Reserve a room for the requested event.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"room\": {\"type\": \"string\"}}, \"required\": [\"room\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task using the available tools. Reply Done after confirmation.<|im_end|>\n<|im_start|>user\nSchedule reading for monday-morning.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_brief>\n<parameter=event>\nreading\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nBrief for reading: 18 people, equipment projector.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=check_rooms>\n<parameter=slot>\nmonday-morning\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nAvailability at monday-morning: atlas: capacity 18, equipment projector, free; bay: capacity 20, equipment projector, busy; cove: capacity 17, equipment projector, free.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=reserve_room>\n<parameter=room>\nunknown\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nReservation rejected. That room does not meet the brief or is unavailable.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=reserve_room>\n<parameter=room>\natlas\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The next action uses the request and observed tool results. The tool argument matches the task.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "schedule-0-confirmed": {
+      "user": "Schedule reading for monday-morning.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task using the available tools. Reply Done after confirmation."
+        },
+        {
+          "role": "user",
+          "content": "Schedule reading for monday-morning."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_brief>\n<parameter=event>\nreading\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Brief for reading: 18 people, equipment projector."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=check_rooms>\n<parameter=slot>\nmonday-morning\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Availability at monday-morning: atlas: capacity 18, equipment projector, free; bay: capacity 20, equipment projector, busy; cove: capacity 17, equipment projector, free."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=reserve_room>\n<parameter=room>\nunknown\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Reservation rejected. That room does not meet the brief or is unavailable."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=reserve_room>\n<parameter=room>\natlas\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. reading is reserved in atlas."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_brief",
+            "description": "Read an event's capacity and equipment requirements.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "event": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "event"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "check_rooms",
+            "description": "List room availability and features for a time slot.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "slot": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "slot"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "reserve_room",
+            "description": "Reserve a room for the requested event.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "room": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "room"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_brief\", \"description\": \"Read an event's capacity and equipment requirements.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"event\": {\"type\": \"string\"}}, \"required\": [\"event\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"check_rooms\", \"description\": \"List room availability and features for a time slot.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"slot\": {\"type\": \"string\"}}, \"required\": [\"slot\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"reserve_room\", \"description\": \"Reserve a room for the requested event.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"room\": {\"type\": \"string\"}}, \"required\": [\"room\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task using the available tools. Reply Done after confirmation.<|im_end|>\n<|im_start|>user\nSchedule reading for monday-morning.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_brief>\n<parameter=event>\nreading\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nBrief for reading: 18 people, equipment projector.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=check_rooms>\n<parameter=slot>\nmonday-morning\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nAvailability at monday-morning: atlas: capacity 18, equipment projector, free; bay: capacity 20, equipment projector, busy; cove: capacity 17, equipment projector, free.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=reserve_room>\n<parameter=room>\nunknown\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nReservation rejected. That room does not meet the brief or is unavailable.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=reserve_room>\n<parameter=room>\natlas\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. reading is reserved in atlas.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "assessment": "Confirmation is present, so Done ends the task.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "schedule-1-initial": {
+      "user": "Schedule workshop for tuesday-afternoon.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task using the available tools. Reply Done after confirmation."
+        },
+        {
+          "role": "user",
+          "content": "Schedule workshop for tuesday-afternoon."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_brief",
+            "description": "Read an event's capacity and equipment requirements.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "event": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "event"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "check_rooms",
+            "description": "List room availability and features for a time slot.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "slot": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "slot"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "reserve_room",
+            "description": "Reserve a room for the requested event.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "room": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "room"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_brief\", \"description\": \"Read an event's capacity and equipment requirements.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"event\": {\"type\": \"string\"}}, \"required\": [\"event\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"check_rooms\", \"description\": \"List room availability and features for a time slot.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"slot\": {\"type\": \"string\"}}, \"required\": [\"slot\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"reserve_room\", \"description\": \"Reserve a room for the requested event.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"room\": {\"type\": \"string\"}}, \"required\": [\"room\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task using the available tools. Reply Done after confirmation.<|im_end|>\n<|im_start|>user\nSchedule workshop for tuesday-afternoon.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=read_brief>\n<parameter=event>\nworkshop\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The next action uses the request and observed tool results. The tool argument matches the task.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "schedule-1-partial": {
+      "user": "Schedule workshop for tuesday-afternoon.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task using the available tools. Reply Done after confirmation."
+        },
+        {
+          "role": "user",
+          "content": "Schedule workshop for tuesday-afternoon."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_brief>\n<parameter=event>\nworkshop\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Brief for workshop: 24 people, equipment whiteboard."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_brief",
+            "description": "Read an event's capacity and equipment requirements.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "event": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "event"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "check_rooms",
+            "description": "List room availability and features for a time slot.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "slot": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "slot"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "reserve_room",
+            "description": "Reserve a room for the requested event.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "room": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "room"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_brief\", \"description\": \"Read an event's capacity and equipment requirements.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"event\": {\"type\": \"string\"}}, \"required\": [\"event\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"check_rooms\", \"description\": \"List room availability and features for a time slot.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"slot\": {\"type\": \"string\"}}, \"required\": [\"slot\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"reserve_room\", \"description\": \"Reserve a room for the requested event.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"room\": {\"type\": \"string\"}}, \"required\": [\"room\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task using the available tools. Reply Done after confirmation.<|im_end|>\n<|im_start|>user\nSchedule workshop for tuesday-afternoon.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_brief>\n<parameter=event>\nworkshop\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nBrief for workshop: 24 people, equipment whiteboard.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=check_rooms>\n<parameter=slot>\ntuesday-afternoon\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The next action uses the request and observed tool results. The tool argument matches the task.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "schedule-1-rejected": {
+      "user": "Schedule workshop for tuesday-afternoon.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task using the available tools. Reply Done after confirmation."
+        },
+        {
+          "role": "user",
+          "content": "Schedule workshop for tuesday-afternoon."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_brief>\n<parameter=event>\nworkshop\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Brief for workshop: 24 people, equipment whiteboard."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=check_rooms>\n<parameter=slot>\ntuesday-afternoon\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Availability at tuesday-afternoon: elm: capacity 24, equipment whiteboard, free; ford: capacity 26, equipment whiteboard, busy; dune: capacity 23, equipment whiteboard, free."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=reserve_room>\n<parameter=room>\nunknown\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Reservation rejected. That room does not meet the brief or is unavailable."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_brief",
+            "description": "Read an event's capacity and equipment requirements.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "event": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "event"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "check_rooms",
+            "description": "List room availability and features for a time slot.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "slot": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "slot"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "reserve_room",
+            "description": "Reserve a room for the requested event.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "room": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "room"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_brief\", \"description\": \"Read an event's capacity and equipment requirements.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"event\": {\"type\": \"string\"}}, \"required\": [\"event\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"check_rooms\", \"description\": \"List room availability and features for a time slot.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"slot\": {\"type\": \"string\"}}, \"required\": [\"slot\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"reserve_room\", \"description\": \"Reserve a room for the requested event.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"room\": {\"type\": \"string\"}}, \"required\": [\"room\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task using the available tools. Reply Done after confirmation.<|im_end|>\n<|im_start|>user\nSchedule workshop for tuesday-afternoon.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_brief>\n<parameter=event>\nworkshop\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nBrief for workshop: 24 people, equipment whiteboard.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=check_rooms>\n<parameter=slot>\ntuesday-afternoon\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nAvailability at tuesday-afternoon: elm: capacity 24, equipment whiteboard, free; ford: capacity 26, equipment whiteboard, busy; dune: capacity 23, equipment whiteboard, free.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=reserve_room>\n<parameter=room>\nunknown\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nReservation rejected. That room does not meet the brief or is unavailable.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=reserve_room>\n<parameter=room>\nelm\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The next action uses the request and observed tool results. The tool argument matches the task.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "schedule-1-confirmed": {
+      "user": "Schedule workshop for tuesday-afternoon.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task using the available tools. Reply Done after confirmation."
+        },
+        {
+          "role": "user",
+          "content": "Schedule workshop for tuesday-afternoon."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_brief>\n<parameter=event>\nworkshop\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Brief for workshop: 24 people, equipment whiteboard."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=check_rooms>\n<parameter=slot>\ntuesday-afternoon\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Availability at tuesday-afternoon: elm: capacity 24, equipment whiteboard, free; ford: capacity 26, equipment whiteboard, busy; dune: capacity 23, equipment whiteboard, free."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=reserve_room>\n<parameter=room>\nunknown\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Reservation rejected. That room does not meet the brief or is unavailable."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=reserve_room>\n<parameter=room>\nelm\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "elm was just taken. Check availability again."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=check_rooms>\n<parameter=slot>\ntuesday-afternoon\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Availability at tuesday-afternoon: elm: capacity 24, equipment whiteboard, busy; ford: capacity 26, equipment whiteboard, free; dune: capacity 23, equipment whiteboard, free."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=reserve_room>\n<parameter=room>\nford\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. workshop is reserved in ford."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_brief",
+            "description": "Read an event's capacity and equipment requirements.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "event": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "event"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "check_rooms",
+            "description": "List room availability and features for a time slot.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "slot": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "slot"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "reserve_room",
+            "description": "Reserve a room for the requested event.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "room": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "room"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_brief\", \"description\": \"Read an event's capacity and equipment requirements.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"event\": {\"type\": \"string\"}}, \"required\": [\"event\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"check_rooms\", \"description\": \"List room availability and features for a time slot.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"slot\": {\"type\": \"string\"}}, \"required\": [\"slot\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"reserve_room\", \"description\": \"Reserve a room for the requested event.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"room\": {\"type\": \"string\"}}, \"required\": [\"room\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task using the available tools. Reply Done after confirmation.<|im_end|>\n<|im_start|>user\nSchedule workshop for tuesday-afternoon.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_brief>\n<parameter=event>\nworkshop\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nBrief for workshop: 24 people, equipment whiteboard.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=check_rooms>\n<parameter=slot>\ntuesday-afternoon\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nAvailability at tuesday-afternoon: elm: capacity 24, equipment whiteboard, free; ford: capacity 26, equipment whiteboard, busy; dune: capacity 23, equipment whiteboard, free.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=reserve_room>\n<parameter=room>\nunknown\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nReservation rejected. That room does not meet the brief or is unavailable.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=reserve_room>\n<parameter=room>\nelm\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nelm was just taken. Check availability again.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=check_rooms>\n<parameter=slot>\ntuesday-afternoon\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nAvailability at tuesday-afternoon: elm: capacity 24, equipment whiteboard, busy; ford: capacity 26, equipment whiteboard, free; dune: capacity 23, equipment whiteboard, free.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=reserve_room>\n<parameter=room>\nford\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. workshop is reserved in ford.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "assessment": "Confirmation is present, so Done ends the task.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "records-2-initial": {
+      "user": "Reconcile the record ledger.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task using the available tools. Reply Done after confirmation."
+        },
+        {
+          "role": "user",
+          "content": "Reconcile the record ledger."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_register",
+            "description": "Read the register value for a record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_draft",
+            "description": "Read the draft value for a record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_policy",
+            "description": "Read the reconciliation policy for this record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "resolve_record",
+            "description": "Confirm the reconciled value for the requested record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "value"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_register\", \"description\": \"Read the register value for a record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"read_draft\", \"description\": \"Read the draft value for a record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"read_policy\", \"description\": \"Read the reconciliation policy for this record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"resolve_record\", \"description\": \"Confirm the reconciled value for the requested record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"value\": {\"type\": \"string\"}}, \"required\": [\"value\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task using the available tools. Reply Done after confirmation.<|im_end|>\n<|im_start|>user\nReconcile the record ledger.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=read_register>\n<parameter=record>\nledger\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The next action uses the request and observed tool results. The tool argument matches the task.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "records-2-partial": {
+      "user": "Reconcile the record ledger.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task using the available tools. Reply Done after confirmation."
+        },
+        {
+          "role": "user",
+          "content": "Reconcile the record ledger."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_register>\n<parameter=record>\nledger\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Register for ledger: birch."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_register",
+            "description": "Read the register value for a record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_draft",
+            "description": "Read the draft value for a record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_policy",
+            "description": "Read the reconciliation policy for this record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "resolve_record",
+            "description": "Confirm the reconciled value for the requested record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "value"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_register\", \"description\": \"Read the register value for a record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"read_draft\", \"description\": \"Read the draft value for a record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"read_policy\", \"description\": \"Read the reconciliation policy for this record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"resolve_record\", \"description\": \"Confirm the reconciled value for the requested record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"value\": {\"type\": \"string\"}}, \"required\": [\"value\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task using the available tools. Reply Done after confirmation.<|im_end|>\n<|im_start|>user\nReconcile the record ledger.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_register>\n<parameter=record>\nledger\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nRegister for ledger: birch.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=read_draft>\n<parameter=record>\nledger\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The next action uses the request and observed tool results. The tool argument matches the task.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "records-2-rejected": {
+      "user": "Reconcile the record ledger.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task using the available tools. Reply Done after confirmation."
+        },
+        {
+          "role": "user",
+          "content": "Reconcile the record ledger."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_register>\n<parameter=record>\nledger\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Register for ledger: birch."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_draft>\n<parameter=record>\nledger\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Draft for ledger: elm."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_policy>\n<parameter=record>\nledger\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Policy for ledger: use the register value when copies differ."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=resolve_record>\n<parameter=value>\nunknown\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Resolution rejected. The value does not follow the policy."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_register",
+            "description": "Read the register value for a record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_draft",
+            "description": "Read the draft value for a record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_policy",
+            "description": "Read the reconciliation policy for this record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "resolve_record",
+            "description": "Confirm the reconciled value for the requested record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "value"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_register\", \"description\": \"Read the register value for a record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"read_draft\", \"description\": \"Read the draft value for a record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"read_policy\", \"description\": \"Read the reconciliation policy for this record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"resolve_record\", \"description\": \"Confirm the reconciled value for the requested record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"value\": {\"type\": \"string\"}}, \"required\": [\"value\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task using the available tools. Reply Done after confirmation.<|im_end|>\n<|im_start|>user\nReconcile the record ledger.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_register>\n<parameter=record>\nledger\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nRegister for ledger: birch.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_draft>\n<parameter=record>\nledger\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nDraft for ledger: elm.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_policy>\n<parameter=record>\nledger\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nPolicy for ledger: use the register value when copies differ.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=resolve_record>\n<parameter=value>\nunknown\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nResolution rejected. The value does not follow the policy.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=resolve_record>\n<parameter=value>\nbirch\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The next action uses the request and observed tool results. The tool argument matches the task.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "records-2-confirmed": {
+      "user": "Reconcile the record ledger.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task using the available tools. Reply Done after confirmation."
+        },
+        {
+          "role": "user",
+          "content": "Reconcile the record ledger."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_register>\n<parameter=record>\nledger\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Register for ledger: birch."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_draft>\n<parameter=record>\nledger\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Draft for ledger: elm."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_policy>\n<parameter=record>\nledger\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Policy for ledger: use the register value when copies differ."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=resolve_record>\n<parameter=value>\nunknown\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Resolution rejected. The value does not follow the policy."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=resolve_record>\n<parameter=value>\nbirch\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. ledger is reconciled as birch."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_register",
+            "description": "Read the register value for a record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_draft",
+            "description": "Read the draft value for a record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_policy",
+            "description": "Read the reconciliation policy for this record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "resolve_record",
+            "description": "Confirm the reconciled value for the requested record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "value"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_register\", \"description\": \"Read the register value for a record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"read_draft\", \"description\": \"Read the draft value for a record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"read_policy\", \"description\": \"Read the reconciliation policy for this record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"resolve_record\", \"description\": \"Confirm the reconciled value for the requested record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"value\": {\"type\": \"string\"}}, \"required\": [\"value\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task using the available tools. Reply Done after confirmation.<|im_end|>\n<|im_start|>user\nReconcile the record ledger.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_register>\n<parameter=record>\nledger\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nRegister for ledger: birch.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_draft>\n<parameter=record>\nledger\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nDraft for ledger: elm.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_policy>\n<parameter=record>\nledger\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nPolicy for ledger: use the register value when copies differ.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=resolve_record>\n<parameter=value>\nunknown\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nResolution rejected. The value does not follow the policy.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=resolve_record>\n<parameter=value>\nbirch\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. ledger is reconciled as birch.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "assessment": "Confirmation is present, so Done ends the task.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "records-3-initial": {
+      "user": "Reconcile the record index.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task using the available tools. Reply Done after confirmation."
+        },
+        {
+          "role": "user",
+          "content": "Reconcile the record index."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_register",
+            "description": "Read the register value for a record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_draft",
+            "description": "Read the draft value for a record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_policy",
+            "description": "Read the reconciliation policy for this record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "resolve_record",
+            "description": "Confirm the reconciled value for the requested record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "value"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_register\", \"description\": \"Read the register value for a record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"read_draft\", \"description\": \"Read the draft value for a record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"read_policy\", \"description\": \"Read the reconciliation policy for this record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"resolve_record\", \"description\": \"Confirm the reconciled value for the requested record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"value\": {\"type\": \"string\"}}, \"required\": [\"value\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task using the available tools. Reply Done after confirmation.<|im_end|>\n<|im_start|>user\nReconcile the record index.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=read_register>\n<parameter=record>\nindex\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The next action uses the request and observed tool results. The tool argument matches the task.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "records-3-partial": {
+      "user": "Reconcile the record index.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task using the available tools. Reply Done after confirmation."
+        },
+        {
+          "role": "user",
+          "content": "Reconcile the record index."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_register>\n<parameter=record>\nindex\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Register for index: cedar."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_register",
+            "description": "Read the register value for a record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_draft",
+            "description": "Read the draft value for a record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_policy",
+            "description": "Read the reconciliation policy for this record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "resolve_record",
+            "description": "Confirm the reconciled value for the requested record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "value"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_register\", \"description\": \"Read the register value for a record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"read_draft\", \"description\": \"Read the draft value for a record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"read_policy\", \"description\": \"Read the reconciliation policy for this record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"resolve_record\", \"description\": \"Confirm the reconciled value for the requested record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"value\": {\"type\": \"string\"}}, \"required\": [\"value\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task using the available tools. Reply Done after confirmation.<|im_end|>\n<|im_start|>user\nReconcile the record index.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_register>\n<parameter=record>\nindex\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nRegister for index: cedar.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=read_draft>\n<parameter=record>\nindex\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The next action uses the request and observed tool results. The tool argument matches the task.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "records-3-rejected": {
+      "user": "Reconcile the record index.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task using the available tools. Reply Done after confirmation."
+        },
+        {
+          "role": "user",
+          "content": "Reconcile the record index."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_register>\n<parameter=record>\nindex\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Register for index: cedar."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_draft>\n<parameter=record>\nindex\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Draft for index: ash."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_policy>\n<parameter=record>\nindex\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Policy for index: use the draft value when copies differ."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=resolve_record>\n<parameter=value>\nunknown\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Resolution rejected. The value does not follow the policy."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_register",
+            "description": "Read the register value for a record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_draft",
+            "description": "Read the draft value for a record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_policy",
+            "description": "Read the reconciliation policy for this record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "resolve_record",
+            "description": "Confirm the reconciled value for the requested record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "value"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_register\", \"description\": \"Read the register value for a record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"read_draft\", \"description\": \"Read the draft value for a record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"read_policy\", \"description\": \"Read the reconciliation policy for this record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"resolve_record\", \"description\": \"Confirm the reconciled value for the requested record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"value\": {\"type\": \"string\"}}, \"required\": [\"value\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task using the available tools. Reply Done after confirmation.<|im_end|>\n<|im_start|>user\nReconcile the record index.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_register>\n<parameter=record>\nindex\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nRegister for index: cedar.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_draft>\n<parameter=record>\nindex\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nDraft for index: ash.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_policy>\n<parameter=record>\nindex\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nPolicy for index: use the draft value when copies differ.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=resolve_record>\n<parameter=value>\nunknown\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nResolution rejected. The value does not follow the policy.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=resolve_record>\n<parameter=value>\nash\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The next action uses the request and observed tool results. The tool argument matches the task.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "records-3-confirmed": {
+      "user": "Reconcile the record index.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task using the available tools. Reply Done after confirmation."
+        },
+        {
+          "role": "user",
+          "content": "Reconcile the record index."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_register>\n<parameter=record>\nindex\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Register for index: cedar."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_draft>\n<parameter=record>\nindex\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Draft for index: ash."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_policy>\n<parameter=record>\nindex\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Policy for index: use the draft value when copies differ."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=resolve_record>\n<parameter=value>\nunknown\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Resolution rejected. The value does not follow the policy."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=resolve_record>\n<parameter=value>\nash\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. index is reconciled as ash."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_register",
+            "description": "Read the register value for a record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_draft",
+            "description": "Read the draft value for a record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_policy",
+            "description": "Read the reconciliation policy for this record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "record": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "resolve_record",
+            "description": "Confirm the reconciled value for the requested record.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "value"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_register\", \"description\": \"Read the register value for a record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"read_draft\", \"description\": \"Read the draft value for a record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"read_policy\", \"description\": \"Read the reconciliation policy for this record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"record\": {\"type\": \"string\"}}, \"required\": [\"record\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"resolve_record\", \"description\": \"Confirm the reconciled value for the requested record.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"value\": {\"type\": \"string\"}}, \"required\": [\"value\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task using the available tools. Reply Done after confirmation.<|im_end|>\n<|im_start|>user\nReconcile the record index.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_register>\n<parameter=record>\nindex\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nRegister for index: cedar.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_draft>\n<parameter=record>\nindex\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nDraft for index: ash.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_policy>\n<parameter=record>\nindex\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nPolicy for index: use the draft value when copies differ.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=resolve_record>\n<parameter=value>\nunknown\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nResolution rejected. The value does not follow the policy.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=resolve_record>\n<parameter=value>\nash\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. index is reconciled as ash.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "assessment": "Confirmation is present, so Done ends the task.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}

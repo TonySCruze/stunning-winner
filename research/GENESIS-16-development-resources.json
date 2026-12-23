@@ -1,0 +1,61 @@
+{
+  "budget": {
+    "seconds": 422.89097920000495,
+    "bytes": 510315,
+    "runs": [
+      "20261223-025237-155616"
+    ]
+  },
+  "peak_bytes": 5239713792,
+  "stages": [
+    {
+      "name": "tests",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "status": "ok",
+      "seconds": 17.743780199998582
+    },
+    {
+      "name": "parents",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis16.prepare",
+        "runs\\GENESIS-16"
+      ],
+      "status": "ok",
+      "seconds": 12.056134899998142
+    },
+    {
+      "name": "development",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis16.study",
+        "runs\\GENESIS-16",
+        "dev"
+      ],
+      "status": "ok",
+      "seconds": 380.225185700001
+    },
+    {
+      "name": "choose",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis16.choose",
+        "runs\\GENESIS-16",
+        "runs\\autoresearch\\20261223-025237-155616\\choices.json"
+      ],
+      "status": "ok",
+      "seconds": 11.825634600005287
+    }
+  ]
+}
