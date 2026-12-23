@@ -104,6 +104,6 @@ The initial GENESIS-16 development assessment was retired after a slot-format sc
 
 Read [the transfer report](research/GENESIS-16R1-report.md). GENESIS-15 remains the research baseline. Scheduling supplied-state probes succeeded, but neither world had a completed protected rollout. Preserve the retired GENESIS-16 assessment and all protected evidence. Use the findings to plan fresh multi-world training and a separate held-out world for GENESIS-17.
 
-## GENESIS-17 study
+## GENESIS-17 outcome
 
-Continue from GENESIS-15 candidate two under the [GENESIS-17 protocol](research/GENESIS-17-protocol.md). Practice reusable task-solving heuristics across lending, assembly and conversion. Keep the audit world and protected traces out of training and selection. Review development results before locked evaluation.
+Read [the GENESIS-17 report](research/GENESIS-17-report.md). The continued candidate improved practice completions but failed held-out audit completion. GENESIS-15 remains the research baseline. Preserve all candidates and protected evidence. The candidate often repeated a marking action after confirmation.

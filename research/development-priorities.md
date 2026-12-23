@@ -9,6 +9,9 @@ Advance the research baseline for the next round when a candidate demonstrates s
 
 [GENESIS-16R1](GENESIS-16R1-report.md) assessed the unchanged baseline in scheduling and record reconciliation. It completed 0/6 jobs in each world. Keep GENESIS-15 as baseline. Use the findings to design GENESIS-17 training across fresh worlds, with protected transfer tasks kept separate.
 
+
+[GENESIS-17](GENESIS-17-report.md) improved practice completion from 10/18 to 13/18 but completed 0/6 held-out audit jobs versus 5/6 for GENESIS-15. Retain GENESIS-15 as the baseline. The candidate reached five confirmed audit outcomes and repeated the marking action instead of acknowledging completion. Future practice should vary successful terminal states and verify actual completion across fresh worlds.
+
 ## Self-directed learning
 
 Developers may provide foundational examples and training. The long-term goal is for each organism to identify gaps, decide when to recall experiences or seek examples, acquire knowledge from available sources, apply it and retry after feedback. Preserve the ability to act without an instructor. Verify tool choice, use of returned information and retention separately. Attribute every demonstration and distinguish guided practice from self-initiated behavior.

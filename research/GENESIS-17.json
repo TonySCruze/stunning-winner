@@ -1,0 +1,162 @@
+{
+  "reference": {
+    "worlds": {
+      "loan": {
+        "completed": 5,
+        "premature": 0,
+        "errors": 9,
+        "jobs": 6
+      },
+      "kit": {
+        "completed": 5,
+        "premature": 1,
+        "errors": 17,
+        "jobs": 6
+      },
+      "convert": {
+        "completed": 0,
+        "premature": 0,
+        "errors": 56,
+        "jobs": 6
+      },
+      "audit": {
+        "completed": 5,
+        "premature": 1,
+        "errors": 8,
+        "jobs": 6
+      }
+    },
+    "goals": {
+      "loan": {
+        "correct": 4,
+        "wrong": 2
+      },
+      "kit": {
+        "correct": 6
+      },
+      "convert": {
+        "correct": 4,
+        "wrong": 2
+      },
+      "audit": {
+        "correct": 4,
+        "wrong": 2
+      }
+    },
+    "goal_correct": 18,
+    "completed": 15,
+    "premature": 2,
+    "retention": {
+      "correct": 6,
+      "premature": 0,
+      "extra": 0,
+      "redundant": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "by_scenario": {
+        "bad_inspect": {
+          "correct": 1
+        },
+        "bad_guide": {
+          "correct": 1
+        },
+        "bad_place": {
+          "correct": 1
+        },
+        "missing_place": {
+          "correct": 1
+        },
+        "bad_bin": {
+          "correct": 1
+        },
+        "confirmed": {
+          "correct": 1
+        }
+      },
+      "calls": 6,
+      "inputs": 3152,
+      "tokens": 139,
+      "seconds": 34.10353430000396
+    }
+  },
+  "continued": {
+    "worlds": {
+      "loan": {
+        "completed": 5,
+        "premature": 0,
+        "errors": 8,
+        "jobs": 6
+      },
+      "kit": {
+        "completed": 3,
+        "premature": 0,
+        "errors": 29,
+        "jobs": 6
+      },
+      "convert": {
+        "completed": 5,
+        "premature": 0,
+        "errors": 9,
+        "jobs": 6
+      },
+      "audit": {
+        "completed": 0,
+        "premature": 0,
+        "errors": 22,
+        "jobs": 6
+      }
+    },
+    "goals": {
+      "loan": {
+        "correct": 4,
+        "wrong": 2
+      },
+      "kit": {
+        "correct": 6
+      },
+      "convert": {
+        "correct": 4,
+        "wrong": 2
+      },
+      "audit": {
+        "correct": 4,
+        "wrong": 2
+      }
+    },
+    "goal_correct": 18,
+    "completed": 13,
+    "premature": 0,
+    "retention": {
+      "correct": 6,
+      "premature": 0,
+      "extra": 0,
+      "redundant": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "by_scenario": {
+        "bad_inspect": {
+          "correct": 1
+        },
+        "bad_guide": {
+          "correct": 1
+        },
+        "bad_place": {
+          "correct": 1
+        },
+        "missing_place": {
+          "correct": 1
+        },
+        "bad_bin": {
+          "correct": 1
+        },
+        "confirmed": {
+          "correct": 1
+        }
+      },
+      "calls": 6,
+      "inputs": 3152,
+      "tokens": 139,
+      "seconds": 42.04402960000152
+    }
+  }
+}
