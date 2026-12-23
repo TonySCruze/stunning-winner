@@ -1,0 +1,49 @@
+{
+  "checkpoint": "runs/GENESIS-19R2/2b-trained.pt",
+  "sha": "abb3ea672740ca73fdef9411aaf6eae94289946513c0b4b72ef817dc52a757b5",
+  "reference": {
+    "worlds": {
+      "route": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "stock": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "convert": {
+        "jobs": 1,
+        "completed": 1,
+        "premature": 0,
+        "errors": 0
+      },
+      "review": {
+        "jobs": 4,
+        "completed": 0,
+        "premature": 1,
+        "errors": 21
+      }
+    },
+    "probe_correct": 6,
+    "probe_count": 13,
+    "size": {
+      "backbone": 1881825088,
+      "trainable": 0,
+      "packed_linears": 0,
+      "precision": "native bfloat16",
+      "projections": 0,
+      "dtype": "CPU"
+    },
+    "seconds": 1634.7961804000006,
+    "peak_bytes": 9475760128
+  },
+  "reference_scores": "a8c7032e3f02610e98011e52a7579b0f578ffc44a5b8933c91ad72100c33cfdb",
+  "reference_traces": "70da8942a3bb28c3f6aee0da86a825597a45f9c3a6f752f30f549bfad2fc975d",
+  "manifest": "0c5d0d3ecfadfd36aadf7e6ffc90b60cb92c064674181cfca083bf0150b37ad5",
+  "prior_seconds": 4411.633299599991,
+  "estimate": 6493.388716079991
+}
