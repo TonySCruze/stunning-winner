@@ -1,0 +1,5 @@
+{
+  "study": "GENESIS-19R4",
+  "scope": "no-language-prompts",
+  "reason": "No new development prompts. Reuse all eight previously locked review probes unchanged for this exploratory fixed-adapter inference."
+}
