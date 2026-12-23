@@ -75,3 +75,7 @@ The evidence comes from one seed, related simulated tasks and supplied histories
 [Protocol](GENESIS-12-protocol.md), [choices](GENESIS-12-choices.json), [development evidence](GENESIS-12-development-evidence.json), [protected traces](GENESIS-12-protected-traces.json), [scored results](GENESIS-12.json), [resources](GENESIS-12-resources.json), [pilot](GENESIS-12-pilot.json).
 
 AutoResearch development 20261222-202352-465504 passed 228 tests. Evaluation 20261222-205122-690383 scored and audited the locked results.
+
+## Workstation sleep
+
+The temporary Windows helper requested system-idle sleep inhibition. Windows recorded entry into sleep at 21:07:43 local time and resume at 21:07:46. The evaluation manifest records completion at 21:07:34, and the helper was released at 21:07:43. The available system events show sleep at the end of the run, immediately after release. Continuous inhibition was not independently verified, and the helper did not request display wakefulness. Archive verification subsequently passed.
