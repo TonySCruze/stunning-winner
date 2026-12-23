@@ -114,6 +114,9 @@ class Run:
         if study and study.name == 'GENESIS-17':
             from .genesis17_budget import Genesis17Budget
             self.budget = Genesis17Budget(study.folder, self.folder)
+        if study and study.name == 'GENESIS-18':
+            from .genesis18_budget import Genesis18Budget
+            self.budget = Genesis18Budget(study.folder, self.folder)
         self.record = dict(version=__version__, phase=phase, study=study.name if study else None,
                            started=datetime.now(timezone.utc).isoformat(), stages=[], status="running")
         self.flush()

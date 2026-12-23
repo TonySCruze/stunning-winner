@@ -200,3 +200,6 @@ STUDIES["GENESIS-16R1"] = Study("GENESIS-16R1","genesis16r1",Path("runs/GENESIS-
 
 from genesis17.score import summary as genesis17_summary
 STUDIES["GENESIS-17"] = Study("GENESIS-17","genesis17",Path("runs/GENESIS-17"),genesis17_summary,True)
+
+from genesis18.score import summary as genesis18_summary
+STUDIES["GENESIS-18"] = Study("GENESIS-18","genesis18",Path("runs/GENESIS-18"),genesis18_summary,False)
