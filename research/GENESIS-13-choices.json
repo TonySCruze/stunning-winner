@@ -1,0 +1,23 @@
+{
+  "base": "316b6cc19739edd5cd76889750ab0571d2e516b8ebc5f7879c9569c18a00627d",
+  "parent": "53acf805a6c73698c57336c64459d554964a4db346595c9413fa497321866967",
+  "candidate": "cc214545b6ee63c6681ed6e140344a78eff47310cac695a0abf83ca1347d4f1a",
+  "seed": 4013,
+  "review": "9d58961a6a1686f615866cb5e2ac498b42ddc4289a3ecad4ea483db7c2f0b9de",
+  "pilot": "050c6321bc856714402ca21f717e4d3d95d6c6956bf7354074c349760bd0a737",
+  "estimate": {
+    "training_seconds": 866.9521300002452,
+    "inference_seconds": 3108.358057999867,
+    "other_seconds": 600,
+    "pilot_seconds": 90,
+    "total_seconds": 4665.310188000112,
+    "checkpoint_bytes": 96000000
+  },
+  "selected": 2,
+  "hashes": {
+    "candidate-0.pt": "217a3358ece2848713710553da3b83ac7c3bd6e44194a53652dc47766f3d37f0",
+    "candidate-1.pt": "42dbdbf92daf9cdf4ce83bb16ba080400ff09612b4de3ab9f16101cc209ecb66",
+    "candidate-2.pt": "c272e0c4aa4772781b1eedc792184b3de5d9e5a6bb63f31bea93b3e9cec6ae0b"
+  },
+  "evidence": "816d58a0f262389a42f2f7e13ee314e495d6010220749553dccc8defcb88691b"
+}

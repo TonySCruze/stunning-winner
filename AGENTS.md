@@ -76,3 +76,7 @@ Follow the proposed [GENESIS-11 plan](research/GENESIS-11-plan.md). The owner se
 Read the [GENESIS-11 report](research/GENESIS-11-report.md). Both trained arms completed 18/18 protected jobs, with identical action traces. JEPA added training cost without a measured behavioral gain and showed low representation spread on the small diagnostic sample. Preserve both research branches and the GENESIS-06 reference. No checkpoint was promoted.
 
 Read the [GENESIS-12 report](research/GENESIS-12-report.md). Both trained arms correctly stopped on all supplied confirmations and avoided premature Done on the protected probes. Language-only selected 33/36 next actions and JEPA 28/36. Lookup overuse remains. Preserve all branches and the GENESIS-06 reference. No checkpoint was promoted. GENESIS-10 was configured and never run.
+
+## Current research baseline
+
+The owner selected GENESIS-12 language-only as the research baseline and shelved JEPA. See [GENESIS-13 direction](research/GENESIS-13-direction.md) for the checkpoint hash and current brainstorming direction. Preserve historical branches and species identities. GENESIS-13 has no frozen protocol or training run yet.
