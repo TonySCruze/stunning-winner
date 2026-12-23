@@ -1,6 +1,6 @@
 # GENESIS-13 direction
 
-The owner selected GENESIS-12 language-only as the research baseline going forward and shelved JEPA. The inherited model is Qwen3.5-0.8B with GENESIS-06 epoch three's final MLP and the GENESIS-12 language adapter at `runs/GENESIS-12/language-2.pt`. Its SHA-256 is `316b6cc19739edd5cd76889750ab0571d2e516b8ebc5f7879c9569c18a00627d`. The file also contains the optimizer state. Preserve all prior branches and checkpoints. This decision leaves species releases and individual identities unchanged.
+GENESIS-13 started from GENESIS-12 language-only, with JEPA shelved. The inherited model was Qwen3.5-0.8B with GENESIS-06 epoch three's final MLP and the GENESIS-12 language adapter at `runs/GENESIS-12/language-2.pt`. Its SHA-256 is `316b6cc19739edd5cd76889750ab0571d2e516b8ebc5f7879c9569c18a00627d`. The file also contains the optimizer state. GENESIS-13 candidate two is now the research baseline. See [the baseline record](research-baseline.json). Preserve all prior branches and checkpoints. Species releases and individual identities remain unchanged.
 
 ## Brainstorm
 

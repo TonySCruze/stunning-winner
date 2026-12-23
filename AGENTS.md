@@ -69,7 +69,7 @@ Read research/GENESIS-07-report.md. Preserve all epochs. GENESIS-06 epoch three 
 Read research/GENESIS-08-report.md. Terminal response improved but sorting regressed. Preserve GENESIS-06 as reference and all descendant checkpoints.
 Read research/GENESIS-09-report.md. Keep GENESIS-06 epoch three as reference. Preserve GENESIS-09 and its premature completion failures.
 
-## Current direction for GENESIS-11
+## Historical direction for GENESIS-11
 
 Follow the proposed [GENESIS-11 plan](research/GENESIS-11-plan.md). The owner selected multi-layer LoRA and LLM-JEPA as the next training direction. Begin with a single continuing adapter per arm across cycles and compare against matched language-only LoRA and the unchanged GENESIS-06 reference. Keep GENESIS-10 work and its verdict separate. The plan does not start training or authorize automatic promotion. Measure useful development and transfer to changed conditions, allowing incidental forgetting. Full fine-tuning is outside the current resource budget. Keep protected experience out of training and selection.
 
@@ -84,3 +84,7 @@ The owner selected GENESIS-13 candidate two as the research baseline. The [basel
 Read the [GENESIS-13 report](research/GENESIS-13-report.md). The continued candidate selected 15/24 correct protected actions versus 8/24 for GENESIS-12 and completed 7/9 rollouts versus 4/9. Both retained 6/6 earlier actions. Combining inspected types with routing guides remains difficult. Preserve all checkpoints.
 
 The owner authorizes advancing the research baseline for the next training round whenever a candidate shows stronger alignment with EvoMind's useful behavior goals under the study's prospective criteria, including acceptable losses and costs. Review the locked results, record the selected checkpoint hash and ancestry, and update the baseline record and handoff without waiting for another owner approval. Preserve the parent and original verdict when a candidate does not qualify. This authority covers research baselines. Species releases and individual identity changes remain separate decisions.
+
+## GENESIS-14 setup
+
+GENESIS-13 candidate two remains the research baseline. GENESIS-14 is prepared to continue its language-only multi-layer LoRA and optimizer state. Read [the prospective protocol](research/GENESIS-14-protocol.md). Training and testing have not started and require the owner's authorization. Preserve all historical checkpoints and species identities.

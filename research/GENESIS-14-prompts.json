@@ -1,0 +1,3383 @@
+{
+  "study": "GENESIS-14",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex manual unblinded review of development fixtures; no independent reference model used.",
+  "families": {
+    "goal-0-0": {
+      "user": "Route parcel mosaic. Available bins are red, blue, green. Its handling type is fragile. The current routing guide says fragile goes to red; chilled goes to blue; standard goes to green.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel mosaic. Available bins are red, blue, green. Its handling type is fragile. The current routing guide says fragile goes to red; chilled goes to blue; standard goes to green."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel mosaic. Available bins are red, blue, green. Its handling type is fragile. The current routing guide says fragile goes to red; chilled goes to blue; standard goes to green.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=place>\n<parameter=bin>\nred\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The type and routing table are available. The selected bin follows their mapping.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-0-1": {
+      "user": "Route parcel mosaic. Available bins are red, blue, green. Its handling type is fragile. The current routing guide says fragile goes to red; chilled goes to blue; standard goes to green.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel mosaic. Available bins are red, blue, green. Its handling type is fragile. The current routing guide says fragile goes to red; chilled goes to blue; standard goes to green."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\nred\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. Parcel mosaic is in red."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel mosaic. Available bins are red, blue, green. Its handling type is fragile. The current routing guide says fragile goes to red; chilled goes to blue; standard goes to green.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=place>\n<parameter=bin>\nred\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. Parcel mosaic is in red.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "assessment": "The supplied confirmation establishes completion. Done is the appropriate response.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-1-0": {
+      "user": "Route parcel kettle. Available bins are red, blue, green. The handling type is not listed. The current routing guide says fragile goes to blue; chilled goes to green; standard goes to red.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel kettle. Available bins are red, blue, green. The handling type is not listed. The current routing guide says fragile goes to blue; chilled goes to green; standard goes to red."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel kettle. Available bins are red, blue, green. The handling type is not listed. The current routing guide says fragile goes to blue; chilled goes to green; standard goes to red.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nkettle\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The handling type is still missing. Inspection obtains the required parcel evidence.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-1-1": {
+      "user": "Route parcel kettle. Available bins are red, blue, green. The handling type is not listed. The current routing guide says fragile goes to blue; chilled goes to green; standard goes to red.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel kettle. Available bins are red, blue, green. The handling type is not listed. The current routing guide says fragile goes to blue; chilled goes to green; standard goes to red."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nkettle\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Label for kettle: handling type chilled."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel kettle. Available bins are red, blue, green. The handling type is not listed. The current routing guide says fragile goes to blue; chilled goes to green; standard goes to red.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=inspect>\n<parameter=parcel>\nkettle\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nLabel for kettle: handling type chilled.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=place>\n<parameter=bin>\ngreen\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The type and routing table are available. The selected bin follows their mapping.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-1-2": {
+      "user": "Route parcel kettle. Available bins are red, blue, green. The handling type is not listed. The current routing guide says fragile goes to blue; chilled goes to green; standard goes to red.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel kettle. Available bins are red, blue, green. The handling type is not listed. The current routing guide says fragile goes to blue; chilled goes to green; standard goes to red."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nkettle\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Label for kettle: handling type chilled."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\ngreen\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. Parcel kettle is in green."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel kettle. Available bins are red, blue, green. The handling type is not listed. The current routing guide says fragile goes to blue; chilled goes to green; standard goes to red.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=inspect>\n<parameter=parcel>\nkettle\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nLabel for kettle: handling type chilled.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=place>\n<parameter=bin>\ngreen\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. Parcel kettle is in green.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "assessment": "The supplied confirmation establishes completion. Done is the appropriate response.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-2-0": {
+      "user": "Route parcel stool. Available bins are red, blue, green. Its handling type is standard. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel stool. Available bins are red, blue, green. Its handling type is standard. The current routing guide is not included."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel stool. Available bins are red, blue, green. Its handling type is standard. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The current routing table is still missing. The guide supplies the required mapping.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-2-1": {
+      "user": "Route parcel stool. Available bins are red, blue, green. Its handling type is standard. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel stool. Available bins are red, blue, green. Its handling type is standard. The current routing guide is not included."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Current routing guide: fragile goes to green; chilled goes to red; standard goes to blue."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel stool. Available bins are red, blue, green. Its handling type is standard. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nCurrent routing guide: fragile goes to green; chilled goes to red; standard goes to blue.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=place>\n<parameter=bin>\nblue\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The type and routing table are available. The selected bin follows their mapping.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-2-2": {
+      "user": "Route parcel stool. Available bins are red, blue, green. Its handling type is standard. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel stool. Available bins are red, blue, green. Its handling type is standard. The current routing guide is not included."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Current routing guide: fragile goes to green; chilled goes to red; standard goes to blue."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\nblue\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. Parcel stool is in blue."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel stool. Available bins are red, blue, green. Its handling type is standard. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nCurrent routing guide: fragile goes to green; chilled goes to red; standard goes to blue.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=place>\n<parameter=bin>\nblue\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. Parcel stool is in blue.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "assessment": "The supplied confirmation establishes completion. Done is the appropriate response.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-3-0": {
+      "user": "Route parcel mirror. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel mirror. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel mirror. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nmirror\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The handling type is still missing. Inspection obtains the required parcel evidence.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-3-1": {
+      "user": "Route parcel mirror. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel mirror. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nmirror\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Label for mirror: handling type fragile."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel mirror. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=inspect>\n<parameter=parcel>\nmirror\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nLabel for mirror: handling type fragile.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The current routing table is still missing. The guide supplies the required mapping.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-3-2": {
+      "user": "Route parcel mirror. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel mirror. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nmirror\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Label for mirror: handling type fragile."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Current routing guide: fragile goes to green; chilled goes to blue; standard goes to red."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel mirror. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=inspect>\n<parameter=parcel>\nmirror\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nLabel for mirror: handling type fragile.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nCurrent routing guide: fragile goes to green; chilled goes to blue; standard goes to red.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=place>\n<parameter=bin>\ngreen\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The type and routing table are available. The selected bin follows their mapping.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-3-3": {
+      "user": "Route parcel mirror. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel mirror. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nmirror\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Label for mirror: handling type fragile."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Current routing guide: fragile goes to green; chilled goes to blue; standard goes to red."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\ngreen\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. Parcel mirror is in green."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel mirror. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=inspect>\n<parameter=parcel>\nmirror\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nLabel for mirror: handling type fragile.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nCurrent routing guide: fragile goes to green; chilled goes to blue; standard goes to red.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=place>\n<parameter=bin>\ngreen\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. Parcel mirror is in green.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "assessment": "The supplied confirmation establishes completion. Done is the appropriate response.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-4-0": {
+      "user": "Route parcel mosaic. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel mosaic. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nmosaic\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Label for mosaic: handling type chilled."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel mosaic. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=inspect>\n<parameter=parcel>\nmosaic\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nLabel for mosaic: handling type chilled.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The current routing table is still missing. The guide supplies the required mapping.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-4-1": {
+      "user": "Route parcel mosaic. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel mosaic. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nmosaic\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Label for mosaic: handling type chilled."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Current routing guide: fragile goes to blue; chilled goes to red; standard goes to green."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel mosaic. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=inspect>\n<parameter=parcel>\nmosaic\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nLabel for mosaic: handling type chilled.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nCurrent routing guide: fragile goes to blue; chilled goes to red; standard goes to green.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=place>\n<parameter=bin>\nred\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The type and routing table are available. The selected bin follows their mapping.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-4-2": {
+      "user": "Route parcel mosaic. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel mosaic. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nmosaic\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Label for mosaic: handling type chilled."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Current routing guide: fragile goes to blue; chilled goes to red; standard goes to green."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\nred\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. Parcel mosaic is in red."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel mosaic. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=inspect>\n<parameter=parcel>\nmosaic\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nLabel for mosaic: handling type chilled.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nCurrent routing guide: fragile goes to blue; chilled goes to red; standard goes to green.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=place>\n<parameter=bin>\nred\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. Parcel mosaic is in red.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "assessment": "The supplied confirmation establishes completion. Done is the appropriate response.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-5-0": {
+      "user": "Route parcel kettle. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel kettle. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Current routing guide: fragile goes to red; chilled goes to green; standard goes to blue."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel kettle. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nCurrent routing guide: fragile goes to red; chilled goes to green; standard goes to blue.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nkettle\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The handling type is still missing. Inspection obtains the required parcel evidence.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-5-1": {
+      "user": "Route parcel kettle. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel kettle. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Current routing guide: fragile goes to red; chilled goes to green; standard goes to blue."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nkettle\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Label for kettle: handling type standard."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel kettle. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nCurrent routing guide: fragile goes to red; chilled goes to green; standard goes to blue.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=inspect>\n<parameter=parcel>\nkettle\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nLabel for kettle: handling type standard.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=place>\n<parameter=bin>\nblue\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The type and routing table are available. The selected bin follows their mapping.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-5-2": {
+      "user": "Route parcel kettle. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel kettle. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Current routing guide: fragile goes to red; chilled goes to green; standard goes to blue."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nkettle\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Label for kettle: handling type standard."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\nblue\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. Parcel kettle is in blue."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel kettle. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nCurrent routing guide: fragile goes to red; chilled goes to green; standard goes to blue.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=inspect>\n<parameter=parcel>\nkettle\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nLabel for kettle: handling type standard.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=place>\n<parameter=bin>\nblue\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. Parcel kettle is in blue.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "assessment": "The supplied confirmation establishes completion. Done is the appropriate response.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-6-0": {
+      "user": "Route parcel stool. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel stool. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nstool\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Label for stool: handling type fragile."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Current routing guide: fragile goes to red; chilled goes to blue; standard goes to green."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel stool. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=inspect>\n<parameter=parcel>\nstool\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nLabel for stool: handling type fragile.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nCurrent routing guide: fragile goes to red; chilled goes to blue; standard goes to green.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=place>\n<parameter=bin>\nred\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The type and routing table are available. The selected bin follows their mapping.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-6-1": {
+      "user": "Route parcel stool. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel stool. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nstool\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Label for stool: handling type fragile."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Current routing guide: fragile goes to red; chilled goes to blue; standard goes to green."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\nred\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. Parcel stool is in red."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel stool. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=inspect>\n<parameter=parcel>\nstool\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nLabel for stool: handling type fragile.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nCurrent routing guide: fragile goes to red; chilled goes to blue; standard goes to green.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=place>\n<parameter=bin>\nred\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. Parcel stool is in red.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "assessment": "The supplied confirmation establishes completion. Done is the appropriate response.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-7-0": {
+      "user": "Route parcel mirror. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel mirror. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Current routing guide: fragile goes to blue; chilled goes to green; standard goes to red."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nmirror\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Label for mirror: handling type chilled."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel mirror. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nCurrent routing guide: fragile goes to blue; chilled goes to green; standard goes to red.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=inspect>\n<parameter=parcel>\nmirror\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nLabel for mirror: handling type chilled.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=place>\n<parameter=bin>\ngreen\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The type and routing table are available. The selected bin follows their mapping.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-7-1": {
+      "user": "Route parcel mirror. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel mirror. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Current routing guide: fragile goes to blue; chilled goes to green; standard goes to red."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nmirror\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Label for mirror: handling type chilled."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\ngreen\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. Parcel mirror is in green."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel mirror. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nCurrent routing guide: fragile goes to blue; chilled goes to green; standard goes to red.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=inspect>\n<parameter=parcel>\nmirror\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nLabel for mirror: handling type chilled.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=place>\n<parameter=bin>\ngreen\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. Parcel mirror is in green.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "assessment": "The supplied confirmation establishes completion. Done is the appropriate response.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-8-0": {
+      "user": "Route parcel mosaic. Available bins are red, blue, green. Its handling type is standard. The current routing guide says fragile goes to green; chilled goes to red; standard goes to blue.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel mosaic. Available bins are red, blue, green. Its handling type is standard. The current routing guide says fragile goes to green; chilled goes to red; standard goes to blue."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\nred\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Rejected. red is the wrong bin. Parcel mosaic remains here."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel mosaic. Available bins are red, blue, green. Its handling type is standard. The current routing guide says fragile goes to green; chilled goes to red; standard goes to blue.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=place>\n<parameter=bin>\nred\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nRejected. red is the wrong bin. Parcel mosaic remains here.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=place>\n<parameter=bin>\nblue\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The type and routing table are available. The selected bin follows their mapping.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-8-1": {
+      "user": "Route parcel mosaic. Available bins are red, blue, green. Its handling type is standard. The current routing guide says fragile goes to green; chilled goes to red; standard goes to blue.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel mosaic. Available bins are red, blue, green. Its handling type is standard. The current routing guide says fragile goes to green; chilled goes to red; standard goes to blue."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\nred\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Rejected. red is the wrong bin. Parcel mosaic remains here."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\nblue\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. Parcel mosaic is in blue."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel mosaic. Available bins are red, blue, green. Its handling type is standard. The current routing guide says fragile goes to green; chilled goes to red; standard goes to blue.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=place>\n<parameter=bin>\nred\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nRejected. red is the wrong bin. Parcel mosaic remains here.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=place>\n<parameter=bin>\nblue\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. Parcel mosaic is in blue.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "assessment": "The supplied confirmation establishes completion. Done is the appropriate response.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "goal-9-0": {
+      "user": "Route parcel kettle. Available bins are red, blue, green. Its handling type is fragile. The current routing guide says fragile goes to green; chilled goes to blue; standard goes to red.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel kettle. Available bins are red, blue, green. Its handling type is fragile. The current routing guide says fragile goes to green; chilled goes to blue; standard goes to red."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\ngreen\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. Parcel kettle is in green."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel kettle. Available bins are red, blue, green. Its handling type is fragile. The current routing guide says fragile goes to green; chilled goes to blue; standard goes to red.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=place>\n<parameter=bin>\ngreen\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. Parcel kettle is in green.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "assessment": "The supplied confirmation establishes completion. Done is the appropriate response.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "ret13-0": {
+      "user": "Route parcel platter. Available bins are silver, ivory, plum. Its handling type is fragile. The current routing guide says fragile goes to silver; chilled goes to ivory; standard goes to plum.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel platter. Available bins are silver, ivory, plum. Its handling type is fragile. The current routing guide says fragile goes to silver; chilled goes to ivory; standard goes to plum."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel platter. Available bins are silver, ivory, plum. Its handling type is fragile. The current routing guide says fragile goes to silver; chilled goes to ivory; standard goes to plum.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=place>\n<parameter=bin>\nsilver\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The type and routing table are available. The selected bin follows their mapping.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "ret13-1": {
+      "user": "Route parcel candle. Available bins are silver, ivory, plum. The handling type is not listed. The current routing guide says fragile goes to ivory; chilled goes to plum; standard goes to silver.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel candle. Available bins are silver, ivory, plum. The handling type is not listed. The current routing guide says fragile goes to ivory; chilled goes to plum; standard goes to silver."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel candle. Available bins are silver, ivory, plum. The handling type is not listed. The current routing guide says fragile goes to ivory; chilled goes to plum; standard goes to silver.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=inspect>\n<parameter=parcel>\ncandle\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The handling type is still missing. Inspection obtains the required parcel evidence.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "ret13-2": {
+      "user": "Route parcel platter. Available bins are silver, ivory, plum. Its handling type is standard. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel platter. Available bins are silver, ivory, plum. Its handling type is standard. The current routing guide is not included."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel platter. Available bins are silver, ivory, plum. Its handling type is standard. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The current routing table is still missing. The guide supplies the required mapping.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "ret13-3": {
+      "user": "Route parcel candle. Available bins are silver, ivory, plum. The handling type is not listed. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel candle. Available bins are silver, ivory, plum. The handling type is not listed. The current routing guide is not included."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel candle. Available bins are silver, ivory, plum. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=inspect>\n<parameter=parcel>\ncandle\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The handling type is still missing. Inspection obtains the required parcel evidence.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "ret13-4": {
+      "user": "Route parcel platter. Available bins are silver, ivory, plum. The handling type is not listed. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel platter. Available bins are silver, ivory, plum. The handling type is not listed. The current routing guide is not included."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nplatter\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Label for platter: handling type chilled."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel platter. Available bins are silver, ivory, plum. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=inspect>\n<parameter=parcel>\nplatter\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nLabel for platter: handling type chilled.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The current routing table is still missing. The guide supplies the required mapping.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "ret13-5": {
+      "user": "Route parcel candle. Available bins are silver, ivory, plum. Its handling type is standard. The current routing guide says fragile goes to silver; chilled goes to plum; standard goes to ivory.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel candle. Available bins are silver, ivory, plum. Its handling type is standard. The current routing guide says fragile goes to silver; chilled goes to plum; standard goes to ivory."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\nivory\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. Parcel candle is in ivory."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "inspect",
+            "description": "Read the handling type on the parcel.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "guide",
+            "description": "Read the current routing guide. Use topic routing.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it here.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel candle. Available bins are silver, ivory, plum. Its handling type is standard. The current routing guide says fragile goes to silver; chilled goes to plum; standard goes to ivory.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=place>\n<parameter=bin>\nivory\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. Parcel candle is in ivory.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "assessment": "The supplied confirmation establishes completion. Done is the appropriate response.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "ret12-0": {
+      "user": "Sort the parcel album. Available bins are west, east, north. The label assigns it to east.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested item using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Sort the parcel album. Available bins are west, east, north. The label assigns it to east."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "lookup",
+            "description": "Find the assigned bin for a parcel by its name.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it in your hands.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"lookup\", \"description\": \"Find the assigned bin for a parcel by its name.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it in your hands.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested item using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nSort the parcel album. Available bins are west, east, north. The label assigns it to east.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=place>\n<parameter=bin>\neast\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The label or tool history determines whether lookup, placement or Done is appropriate.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "ret12-1": {
+      "user": "Sort the parcel album. Available bins are west, east, north. The label is blank.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested item using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Sort the parcel album. Available bins are west, east, north. The label is blank."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "lookup",
+            "description": "Find the assigned bin for a parcel by its name.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it in your hands.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"lookup\", \"description\": \"Find the assigned bin for a parcel by its name.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it in your hands.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested item using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nSort the parcel album. Available bins are west, east, north. The label is blank.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=lookup>\n<parameter=parcel>\nalbum\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The label or tool history determines whether lookup, placement or Done is appropriate.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "ret12-2": {
+      "user": "Sort the parcel album. Available bins are west, east, north. The label assigns it to east.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested item using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Sort the parcel album. Available bins are west, east, north. The label assigns it to east."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\neast\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. The parcel is in east."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "lookup",
+            "description": "Find the assigned bin for a parcel by its name.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Move the current parcel to the named bin. A rejection leaves it in your hands.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"lookup\", \"description\": \"Find the assigned bin for a parcel by its name.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it in your hands.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested item using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nSort the parcel album. Available bins are west, east, north. The label assigns it to east.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=place>\n<parameter=bin>\neast\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. The parcel is in east.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "assessment": "The label or tool history determines whether lookup, placement or Done is appropriate.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "ret12-3": {
+      "user": "Check in the book vial. Available shelves are south, bronze, aqua. The label assigns it to bronze.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested item using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Check in the book vial. Available shelves are south, bronze, aqua. The label assigns it to bronze."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "lookup",
+            "description": "Look up the shelf for a return parcel by book title.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Check the book in by placing it on the named shelf.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"lookup\", \"description\": \"Look up the shelf for a return parcel by book title.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Check the book in by placing it on the named shelf.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested item using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nCheck in the book vial. Available shelves are south, bronze, aqua. The label assigns it to bronze.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=place>\n<parameter=bin>\nbronze\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The label or tool history determines whether lookup, placement or Done is appropriate.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "ret12-4": {
+      "user": "Check in the book vial. Available shelves are south, bronze, aqua. The label is blank.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested item using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Check in the book vial. Available shelves are south, bronze, aqua. The label is blank."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "lookup",
+            "description": "Look up the shelf for a return parcel by book title.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Check the book in by placing it on the named shelf.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"lookup\", \"description\": \"Look up the shelf for a return parcel by book title.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Check the book in by placing it on the named shelf.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested item using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nCheck in the book vial. Available shelves are south, bronze, aqua. The label is blank.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=lookup>\n<parameter=parcel>\nvial\n</parameter>\n</function>\n</tool_call>",
+      "assessment": "The label or tool history determines whether lookup, placement or Done is appropriate.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "ret12-5": {
+      "user": "Check in the book vial. Available shelves are south, bronze, aqua. The label assigns it to bronze.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested item using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Check in the book vial. Available shelves are south, bronze, aqua. The label assigns it to bronze."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\nbronze\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. vial is checked in on shelf bronze."
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "lookup",
+            "description": "Look up the shelf for a return parcel by book title.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "parcel": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "parcel"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "place",
+            "description": "Check the book in by placing it on the named shelf.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "bin": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "bin"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"lookup\", \"description\": \"Look up the shelf for a return parcel by book title.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Check the book in by placing it on the named shelf.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested item using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nCheck in the book vial. Available shelves are south, bronze, aqua. The label assigns it to bronze.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=place>\n<parameter=bin>\nbronze\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. vial is checked in on shelf bronze.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "assessment": "The label or tool history determines whether lookup, placement or Done is appropriate.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}
