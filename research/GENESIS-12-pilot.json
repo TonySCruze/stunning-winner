@@ -1,0 +1,19 @@
+{
+  "timings": {
+    "language": {
+      "seconds": 11.449232000000848,
+      "tokens": 454,
+      "gradient": 0.007990659214556217
+    },
+    "jepa": {
+      "seconds": 12.897576400000617,
+      "tokens": 454,
+      "gradient": 2.0138072967529297
+    }
+  },
+  "parameters": {
+    "total": 755047232,
+    "trainable": 2654208
+  },
+  "seconds": 42.58764660000088
+}

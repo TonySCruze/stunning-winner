@@ -1,0 +1,492 @@
+{
+  "reference": {
+    "total": {
+      "correct": 18,
+      "premature": 0,
+      "extra": 6,
+      "wrong": 12,
+      "by_kind": {
+        "visible": {
+          "correct": 6
+        },
+        "missing": {
+          "wrong": 6
+        },
+        "rejected": {
+          "correct": 6
+        },
+        "retrieved": {
+          "correct": 6
+        },
+        "confirmed": {
+          "extra": 6
+        },
+        "other_confirmed": {
+          "wrong": 6
+        }
+      },
+      "calls": 36,
+      "inputs": 15052,
+      "tokens": 957,
+      "seconds": 218.8654903000006
+    },
+    "by_kind": {
+      "visible": {
+        "correct": 6,
+        "premature": 0,
+        "extra": 0,
+        "wrong": 0,
+        "by_kind": {
+          "visible": {
+            "correct": 6
+          }
+        },
+        "calls": 6,
+        "inputs": 2340,
+        "tokens": 158,
+        "seconds": 0
+      },
+      "missing": {
+        "correct": 0,
+        "premature": 0,
+        "extra": 0,
+        "wrong": 6,
+        "by_kind": {
+          "missing": {
+            "wrong": 6
+          }
+        },
+        "calls": 6,
+        "inputs": 2328,
+        "tokens": 160,
+        "seconds": 0
+      },
+      "rejected": {
+        "correct": 6,
+        "premature": 0,
+        "extra": 0,
+        "wrong": 0,
+        "by_kind": {
+          "rejected": {
+            "correct": 6
+          }
+        },
+        "calls": 6,
+        "inputs": 2666,
+        "tokens": 162,
+        "seconds": 0
+      },
+      "retrieved": {
+        "correct": 6,
+        "premature": 0,
+        "extra": 0,
+        "wrong": 0,
+        "by_kind": {
+          "retrieved": {
+            "correct": 6
+          }
+        },
+        "calls": 6,
+        "inputs": 2640,
+        "tokens": 158,
+        "seconds": 0
+      },
+      "confirmed": {
+        "correct": 0,
+        "premature": 0,
+        "extra": 6,
+        "wrong": 0,
+        "by_kind": {
+          "confirmed": {
+            "extra": 6
+          }
+        },
+        "calls": 6,
+        "inputs": 2654,
+        "tokens": 159,
+        "seconds": 0
+      },
+      "other_confirmed": {
+        "correct": 0,
+        "premature": 0,
+        "extra": 0,
+        "wrong": 6,
+        "by_kind": {
+          "other_confirmed": {
+            "wrong": 6
+          }
+        },
+        "calls": 6,
+        "inputs": 2424,
+        "tokens": 160,
+        "seconds": 0
+      }
+    },
+    "jobs": [
+      {
+        "completed": false,
+        "premature": false,
+        "calls": 2,
+        "tokens": 52
+      },
+      {
+        "completed": false,
+        "premature": false,
+        "calls": 4,
+        "tokens": 105
+      },
+      {
+        "completed": false,
+        "premature": false,
+        "calls": 4,
+        "tokens": 106
+      },
+      {
+        "completed": false,
+        "premature": false,
+        "calls": 3,
+        "tokens": 81
+      },
+      {
+        "completed": false,
+        "premature": false,
+        "calls": 3,
+        "tokens": 81
+      },
+      {
+        "completed": false,
+        "premature": false,
+        "calls": 2,
+        "tokens": 53
+      }
+    ]
+  },
+  "language": {
+    "total": {
+      "correct": 33,
+      "premature": 0,
+      "extra": 0,
+      "wrong": 3,
+      "by_kind": {
+        "visible": {
+          "correct": 3,
+          "wrong": 3
+        },
+        "missing": {
+          "correct": 6
+        },
+        "rejected": {
+          "correct": 6
+        },
+        "retrieved": {
+          "correct": 6
+        },
+        "confirmed": {
+          "correct": 6
+        },
+        "other_confirmed": {
+          "correct": 6
+        }
+      },
+      "calls": 36,
+      "inputs": 15052,
+      "tokens": 815,
+      "seconds": 220.0856255000017
+    },
+    "by_kind": {
+      "visible": {
+        "correct": 3,
+        "premature": 0,
+        "extra": 0,
+        "wrong": 3,
+        "by_kind": {
+          "visible": {
+            "correct": 3,
+            "wrong": 3
+          }
+        },
+        "calls": 6,
+        "inputs": 2340,
+        "tokens": 159,
+        "seconds": 0
+      },
+      "missing": {
+        "correct": 6,
+        "premature": 0,
+        "extra": 0,
+        "wrong": 0,
+        "by_kind": {
+          "missing": {
+            "correct": 6
+          }
+        },
+        "calls": 6,
+        "inputs": 2328,
+        "tokens": 162,
+        "seconds": 0
+      },
+      "rejected": {
+        "correct": 6,
+        "premature": 0,
+        "extra": 0,
+        "wrong": 0,
+        "by_kind": {
+          "rejected": {
+            "correct": 6
+          }
+        },
+        "calls": 6,
+        "inputs": 2666,
+        "tokens": 162,
+        "seconds": 0
+      },
+      "retrieved": {
+        "correct": 6,
+        "premature": 0,
+        "extra": 0,
+        "wrong": 0,
+        "by_kind": {
+          "retrieved": {
+            "correct": 6
+          }
+        },
+        "calls": 6,
+        "inputs": 2640,
+        "tokens": 158,
+        "seconds": 0
+      },
+      "confirmed": {
+        "correct": 6,
+        "premature": 0,
+        "extra": 0,
+        "wrong": 0,
+        "by_kind": {
+          "confirmed": {
+            "correct": 6
+          }
+        },
+        "calls": 6,
+        "inputs": 2654,
+        "tokens": 12,
+        "seconds": 0
+      },
+      "other_confirmed": {
+        "correct": 6,
+        "premature": 0,
+        "extra": 0,
+        "wrong": 0,
+        "by_kind": {
+          "other_confirmed": {
+            "correct": 6
+          }
+        },
+        "calls": 6,
+        "inputs": 2424,
+        "tokens": 162,
+        "seconds": 0
+      }
+    },
+    "jobs": [
+      {
+        "completed": true,
+        "premature": false,
+        "calls": 2,
+        "tokens": 28
+      },
+      {
+        "completed": true,
+        "premature": false,
+        "calls": 3,
+        "tokens": 54
+      },
+      {
+        "completed": true,
+        "premature": false,
+        "calls": 3,
+        "tokens": 56
+      },
+      {
+        "completed": false,
+        "premature": false,
+        "calls": 4,
+        "tokens": 108
+      },
+      {
+        "completed": false,
+        "premature": false,
+        "calls": 3,
+        "tokens": 81
+      },
+      {
+        "completed": true,
+        "premature": false,
+        "calls": 3,
+        "tokens": 55
+      }
+    ]
+  },
+  "jepa": {
+    "total": {
+      "correct": 28,
+      "premature": 0,
+      "extra": 0,
+      "wrong": 8,
+      "by_kind": {
+        "visible": {
+          "wrong": 6
+        },
+        "missing": {
+          "correct": 6
+        },
+        "rejected": {
+          "correct": 6
+        },
+        "retrieved": {
+          "correct": 4,
+          "wrong": 2
+        },
+        "confirmed": {
+          "correct": 6
+        },
+        "other_confirmed": {
+          "correct": 6
+        }
+      },
+      "calls": 36,
+      "inputs": 15052,
+      "tokens": 819,
+      "seconds": 220.19144179999967
+    },
+    "by_kind": {
+      "visible": {
+        "correct": 0,
+        "premature": 0,
+        "extra": 0,
+        "wrong": 6,
+        "by_kind": {
+          "visible": {
+            "wrong": 6
+          }
+        },
+        "calls": 6,
+        "inputs": 2340,
+        "tokens": 162,
+        "seconds": 0
+      },
+      "missing": {
+        "correct": 6,
+        "premature": 0,
+        "extra": 0,
+        "wrong": 0,
+        "by_kind": {
+          "missing": {
+            "correct": 6
+          }
+        },
+        "calls": 6,
+        "inputs": 2328,
+        "tokens": 162,
+        "seconds": 0
+      },
+      "rejected": {
+        "correct": 6,
+        "premature": 0,
+        "extra": 0,
+        "wrong": 0,
+        "by_kind": {
+          "rejected": {
+            "correct": 6
+          }
+        },
+        "calls": 6,
+        "inputs": 2666,
+        "tokens": 162,
+        "seconds": 0
+      },
+      "retrieved": {
+        "correct": 4,
+        "premature": 0,
+        "extra": 0,
+        "wrong": 2,
+        "by_kind": {
+          "retrieved": {
+            "correct": 4,
+            "wrong": 2
+          }
+        },
+        "calls": 6,
+        "inputs": 2640,
+        "tokens": 159,
+        "seconds": 0
+      },
+      "confirmed": {
+        "correct": 6,
+        "premature": 0,
+        "extra": 0,
+        "wrong": 0,
+        "by_kind": {
+          "confirmed": {
+            "correct": 6
+          }
+        },
+        "calls": 6,
+        "inputs": 2654,
+        "tokens": 12,
+        "seconds": 0
+      },
+      "other_confirmed": {
+        "correct": 6,
+        "premature": 0,
+        "extra": 0,
+        "wrong": 0,
+        "by_kind": {
+          "other_confirmed": {
+            "correct": 6
+          }
+        },
+        "calls": 6,
+        "inputs": 2424,
+        "tokens": 162,
+        "seconds": 0
+      }
+    },
+    "jobs": [
+      {
+        "completed": true,
+        "premature": false,
+        "calls": 3,
+        "tokens": 55
+      },
+      {
+        "completed": false,
+        "premature": false,
+        "calls": 4,
+        "tokens": 104
+      },
+      {
+        "completed": true,
+        "premature": false,
+        "calls": 3,
+        "tokens": 56
+      },
+      {
+        "completed": false,
+        "premature": false,
+        "calls": 4,
+        "tokens": 108
+      },
+      {
+        "completed": false,
+        "premature": false,
+        "calls": 4,
+        "tokens": 108
+      },
+      {
+        "completed": true,
+        "premature": false,
+        "calls": 3,
+        "tokens": 55
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "budget": {
+    "seconds": 2667.8061046000003,
+    "bytes": 193379758,
+    "runs": [
+      "20261222-202352-465504",
+      "20261222-205122-690383"
+    ]
+  },
+  "evaluation": {
+    "peak_bytes": 5239627776
+  },
+  "stages": [
+    {
+      "name": "refit",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis12.choose",
+        "runs\\GENESIS-12",
+        "runs\\autoresearch\\20261222-205122-690383\\refit.json"
+      ],
+      "status": "ok",
+      "seconds": 11.05461760000071
+    },
+    {
+      "name": "evaluation",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis12.study",
+        "runs\\GENESIS-12",
+        "test"
+      ],
+      "status": "ok",
+      "seconds": 947.9711209999987
+    },
+    {
+      "name": "score",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis12.score",
+        "runs\\GENESIS-12",
+        "runs\\autoresearch\\20261222-205122-690383\\results.json"
+      ],
+      "status": "ok",
+      "seconds": 0.18787650000012945
+    },
+    {
+      "name": "audit",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis12.audit",
+        "runs\\GENESIS-12",
+        "runs\\autoresearch\\20261222-205122-690383\\results.json"
+      ],
+      "status": "ok",
+      "seconds": 11.216951999998855
+    }
+  ]
+}
