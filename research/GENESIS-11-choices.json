@@ -1,0 +1,41 @@
+{
+  "parent": "53acf805a6c73698c57336c64459d554964a4db346595c9413fa497321866967",
+  "candidate": "cc214545b6ee63c6681ed6e140344a78eff47310cac695a0abf83ca1347d4f1a",
+  "review": "c7e99c99b6366b64f231095ee5967f1116497b390f83ed01bbec87272dcb5c30",
+  "pilot": "0de8c9a72a76174041a545d7246dc646e2dcdade27b45b9908f9080963f74cd1",
+  "seed": 4011,
+  "rank": 8,
+  "alpha": 16,
+  "dropout": 0.05,
+  "lr": 0.0001,
+  "estimate": {
+    "training_seconds": 1267.324163999774,
+    "other_seconds": 1800,
+    "pilot_reservation_seconds": 180,
+    "estimated_total_seconds": 3247.324163999774,
+    "inference_pilot_seconds": 34.187265199999274,
+    "estimated_checkpoint_bytes": 191102976,
+    "estimated_other_bytes": 100000000
+  },
+  "arms": {
+    "language": [
+      0,
+      1,
+      2
+    ],
+    "jepa": [
+      0,
+      1,
+      2
+    ]
+  },
+  "hashes": {
+    "language-0": "33cf01712b8d0e68180d8cd1873fe6525df2819eb42da025f63f85c4bba81c17",
+    "language-1": "fd6f5e3288e5abda88211c20a4af22ead45eef243cf9776c76f757209bb5bc78",
+    "language-2": "44771072ea0d343066448c5466b69a180aaf0d83a07ad424e3246189b6700051",
+    "jepa-0": "f7042f30d071c688dc54edbec6f389f67b1185f33864b6f4c4b25cdc38721415",
+    "jepa-1": "e524c31500e3845bf4f689ceed14918f7aa41408e03fb161b5dd94e3e8b3c2a6",
+    "jepa-2": "103378d953f2cb3ebb33acdbbf7553ec4702a9471d4b4155c4c1ff0342bb2fdc"
+  },
+  "development": "48e5026709540f7e527d0349742f18397ca46e4d48415b6efd6ab638e1dc061e"
+}
