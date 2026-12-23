@@ -1,0 +1,123 @@
+{
+  "budget": {
+    "seconds": 2682.965718399999,
+    "bytes": 97710207,
+    "runs": [
+      "20261223-000632-925053",
+      "20261223-003159-913952"
+    ]
+  },
+  "development": {
+    "peak_bytes": 8709955584
+  },
+  "evaluation": {
+    "peak_bytes": 5240676352
+  },
+  "stages": [
+    {
+      "run": "20261223-000632-925053",
+      "name": "tests",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "status": "ok",
+      "seconds": 18.139717500002007
+    },
+    {
+      "run": "20261223-000632-925053",
+      "name": "parents",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis14.prepare",
+        "runs\\GENESIS-14"
+      ],
+      "status": "ok",
+      "seconds": 14.08757500000138
+    },
+    {
+      "run": "20261223-000632-925053",
+      "name": "development",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis14.study",
+        "runs\\GENESIS-14",
+        "dev"
+      ],
+      "status": "ok",
+      "seconds": 1433.373383099999
+    },
+    {
+      "run": "20261223-000632-925053",
+      "name": "choose",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis14.choose",
+        "runs\\GENESIS-14",
+        "runs\\autoresearch\\20261223-000632-925053\\choices.json"
+      ],
+      "status": "ok",
+      "seconds": 14.18139119999978
+    },
+    {
+      "run": "20261223-003159-913952",
+      "name": "refit",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis14.choose",
+        "runs\\GENESIS-14",
+        "runs\\autoresearch\\20261223-003159-913952\\refit.json"
+      ],
+      "status": "ok",
+      "seconds": 12.58524480000051
+    },
+    {
+      "run": "20261223-003159-913952",
+      "name": "evaluation",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis14.study",
+        "runs\\GENESIS-14",
+        "test"
+      ],
+      "status": "ok",
+      "seconds": 1174.0101288000005
+    },
+    {
+      "run": "20261223-003159-913952",
+      "name": "score",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis14.score",
+        "runs\\GENESIS-14",
+        "runs\\autoresearch\\20261223-003159-913952\\results.json"
+      ],
+      "status": "ok",
+      "seconds": 0.24581640000178595
+    },
+    {
+      "run": "20261223-003159-913952",
+      "name": "audit",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis14.audit",
+        "runs\\GENESIS-14",
+        "runs\\autoresearch\\20261223-003159-913952\\results.json"
+      ],
+      "status": "ok",
+      "seconds": 13.396948699999484
+    }
+  ]
+}

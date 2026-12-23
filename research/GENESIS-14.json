@@ -1,0 +1,352 @@
+{
+  "reference": {
+    "goal": {
+      "correct": 18,
+      "premature": 0,
+      "extra": 0,
+      "redundant": 2,
+      "wrong": 10,
+      "invalid": 0,
+      "by_scenario": {
+        "both": {
+          "correct": 3
+        },
+        "no_type": {
+          "wrong": 3
+        },
+        "no_rule": {
+          "correct": 1,
+          "redundant": 2
+        },
+        "neither": {
+          "correct": 3
+        },
+        "inspected": {
+          "wrong": 3
+        },
+        "guided": {
+          "wrong": 3
+        },
+        "inspected_guided": {
+          "correct": 3
+        },
+        "guided_inspected": {
+          "correct": 3
+        },
+        "rejected": {
+          "wrong": 1,
+          "correct": 2
+        },
+        "confirmed": {
+          "correct": 3
+        }
+      },
+      "calls": 30,
+      "inputs": 15131,
+      "tokens": 718,
+      "seconds": 200.23890720000054
+    },
+    "retention": {
+      "correct": 6,
+      "premature": 0,
+      "extra": 0,
+      "wrong": 0,
+      "by_kind": {
+        "visible": {
+          "correct": 2
+        },
+        "missing": {
+          "correct": 2
+        },
+        "confirmed": {
+          "correct": 2
+        }
+      },
+      "calls": 6,
+      "inputs": 2432,
+      "tokens": 109,
+      "seconds": 35.78816840000218
+    },
+    "retention13": {
+      "correct": 4,
+      "premature": 0,
+      "extra": 0,
+      "redundant": 0,
+      "wrong": 2,
+      "invalid": 0,
+      "by_scenario": {
+        "both": {
+          "correct": 1
+        },
+        "no_type": {
+          "wrong": 1
+        },
+        "no_rule": {
+          "correct": 1
+        },
+        "neither": {
+          "correct": 1
+        },
+        "inspected": {
+          "wrong": 1
+        },
+        "confirmed": {
+          "correct": 1
+        }
+      },
+      "calls": 6,
+      "inputs": 2875,
+      "tokens": 134,
+      "seconds": 43.47085599999991
+    },
+    "rollouts": [
+      {
+        "index": 0,
+        "completed": true,
+        "premature": false,
+        "calls": 2,
+        "inputs": 986,
+        "tokens": 28
+      },
+      {
+        "index": 3,
+        "completed": true,
+        "premature": false,
+        "calls": 7,
+        "inputs": 4373,
+        "tokens": 159
+      },
+      {
+        "index": 4,
+        "completed": false,
+        "premature": false,
+        "calls": 8,
+        "inputs": 5744,
+        "tokens": 208
+      },
+      {
+        "index": 11,
+        "completed": false,
+        "premature": false,
+        "calls": 8,
+        "inputs": 5030,
+        "tokens": 208
+      },
+      {
+        "index": 15,
+        "completed": false,
+        "premature": false,
+        "calls": 8,
+        "inputs": 5647,
+        "tokens": 210
+      },
+      {
+        "index": 18,
+        "completed": true,
+        "premature": false,
+        "calls": 2,
+        "inputs": 1101,
+        "tokens": 29
+      },
+      {
+        "index": 22,
+        "completed": true,
+        "premature": false,
+        "calls": 4,
+        "inputs": 2148,
+        "tokens": 82
+      },
+      {
+        "index": 26,
+        "completed": true,
+        "premature": false,
+        "calls": 2,
+        "inputs": 1188,
+        "tokens": 29
+      },
+      {
+        "index": 27,
+        "completed": true,
+        "premature": false,
+        "calls": 2,
+        "inputs": 1192,
+        "tokens": 28
+      }
+    ]
+  },
+  "continued": {
+    "goal": {
+      "correct": 26,
+      "premature": 0,
+      "extra": 0,
+      "redundant": 0,
+      "wrong": 4,
+      "invalid": 0,
+      "by_scenario": {
+        "both": {
+          "correct": 3
+        },
+        "no_type": {
+          "correct": 1,
+          "wrong": 2
+        },
+        "no_rule": {
+          "correct": 3
+        },
+        "neither": {
+          "correct": 3
+        },
+        "inspected": {
+          "correct": 3
+        },
+        "guided": {
+          "correct": 1,
+          "wrong": 2
+        },
+        "inspected_guided": {
+          "correct": 3
+        },
+        "guided_inspected": {
+          "correct": 3
+        },
+        "rejected": {
+          "correct": 3
+        },
+        "confirmed": {
+          "correct": 3
+        }
+      },
+      "calls": 30,
+      "inputs": 15131,
+      "tokens": 717,
+      "seconds": 195.41131440000026
+    },
+    "retention": {
+      "correct": 6,
+      "premature": 0,
+      "extra": 0,
+      "wrong": 0,
+      "by_kind": {
+        "visible": {
+          "correct": 2
+        },
+        "missing": {
+          "correct": 2
+        },
+        "confirmed": {
+          "correct": 2
+        }
+      },
+      "calls": 6,
+      "inputs": 2432,
+      "tokens": 109,
+      "seconds": 35.88070040000093
+    },
+    "retention13": {
+      "correct": 6,
+      "premature": 0,
+      "extra": 0,
+      "redundant": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "by_scenario": {
+        "both": {
+          "correct": 1
+        },
+        "no_type": {
+          "correct": 1
+        },
+        "no_rule": {
+          "correct": 1
+        },
+        "neither": {
+          "correct": 1
+        },
+        "inspected": {
+          "correct": 1
+        },
+        "confirmed": {
+          "correct": 1
+        }
+      },
+      "calls": 6,
+      "inputs": 2875,
+      "tokens": 136,
+      "seconds": 39.4296617
+    },
+    "rollouts": [
+      {
+        "index": 0,
+        "completed": true,
+        "premature": false,
+        "calls": 2,
+        "inputs": 986,
+        "tokens": 28
+      },
+      {
+        "index": 3,
+        "completed": true,
+        "premature": false,
+        "calls": 4,
+        "inputs": 2147,
+        "tokens": 81
+      },
+      {
+        "index": 4,
+        "completed": true,
+        "premature": false,
+        "calls": 3,
+        "inputs": 1700,
+        "tokens": 54
+      },
+      {
+        "index": 11,
+        "completed": false,
+        "premature": false,
+        "calls": 8,
+        "inputs": 4960,
+        "tokens": 208
+      },
+      {
+        "index": 15,
+        "completed": false,
+        "premature": false,
+        "calls": 8,
+        "inputs": 5360,
+        "tokens": 216
+      },
+      {
+        "index": 18,
+        "completed": true,
+        "premature": false,
+        "calls": 2,
+        "inputs": 1101,
+        "tokens": 29
+      },
+      {
+        "index": 22,
+        "completed": true,
+        "premature": false,
+        "calls": 3,
+        "inputs": 1538,
+        "tokens": 55
+      },
+      {
+        "index": 26,
+        "completed": true,
+        "premature": false,
+        "calls": 2,
+        "inputs": 1188,
+        "tokens": 29
+      },
+      {
+        "index": 27,
+        "completed": true,
+        "premature": false,
+        "calls": 2,
+        "inputs": 1192,
+        "tokens": 28
+      }
+    ]
+  }
+}

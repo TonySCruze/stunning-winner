@@ -7,11 +7,16 @@ SHA="c272e0c4aa4772781b1eedc792184b3de5d9e5a6bb63f31bea93b3e9cec6ae0b"
 SEED=4014
 
 
+def parent_record():
+    # Resolve the frozen study parent even after the active baseline advances.
+    assert digest(BASE)==SHA==read(Path("research/GENESIS-13-choices.json"))["hashes"][BASE.name]
+    inherited=read(Path("research/GENESIS-06-choices.json"))["fit"]["history"][2]["sha"]
+    return dict(inherited_mlp_sha256=inherited)
+
+
 def setup():
     import torch
-    baseline=read(Path("research/research-baseline.json"))
-    assert baseline["study"]=="GENESIS-13" and baseline["checkpoint"]==BASE.as_posix()
-    assert digest(BASE)==SHA==baseline["sha256"]==read(Path("research/GENESIS-13-choices.json"))["hashes"][BASE.name]
+    parent_record()
     model,tok=load()
     torch.manual_seed(SEED)
     paths=attach(model)

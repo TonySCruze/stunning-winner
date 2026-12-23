@@ -1,15 +1,18 @@
 {
-  "study": "GENESIS-13",
-  "checkpoint": "runs/GENESIS-13/candidate-2.pt",
-  "sha256": "c272e0c4aa4772781b1eedc792184b3de5d9e5a6bb63f31bea93b3e9cec6ae0b",
+  "study": "GENESIS-14",
+  "checkpoint": "runs/GENESIS-14/candidate-2.pt",
+  "sha256": "47c1dfaa5e4d3f38974e3fd89db4ff19d611431cdf33f35a0d37712d3aaecc8d",
   "backbone": "models/Qwen3.5-0.8B",
   "inherited_mlp": "runs/GENESIS-06/epoch3.pt",
   "inherited_mlp_sha256": "53acf805a6c73698c57336c64459d554964a4db346595c9413fa497321866967",
-  "adapter_and_optimizer_keys": ["adapter", "optimizer"],
-  "parent_study": "GENESIS-12",
-  "parent_checkpoint": "runs/GENESIS-12/language-2.pt",
-  "parent_sha256": "316b6cc19739edd5cd76889750ab0571d2e516b8ebc5f7879c9569c18a00627d",
-  "evidence": "research/GENESIS-13.json",
-  "decision": "Advance the research baseline after the registered prediction passed and useful behavior improved with retention.",
+  "adapter_and_optimizer_keys": [
+    "adapter",
+    "optimizer"
+  ],
+  "parent_study": "GENESIS-13",
+  "parent_checkpoint": "runs/GENESIS-13/candidate-2.pt",
+  "parent_sha256": "c272e0c4aa4772781b1eedc792184b3de5d9e5a6bb63f31bea93b3e9cec6ae0b",
+  "evidence": "research/GENESIS-14.json",
+  "decision": "Advance the research baseline after the registered prediction passed with improved useful behavior and retention.",
   "scope": "Research lineage only. Species releases and individual identities remain unchanged."
 }

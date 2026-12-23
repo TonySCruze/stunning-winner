@@ -4,7 +4,7 @@ from autoresearch.runner import read,save,digest
 from genesis11.model import PARENT
 from genesis04.prepare import check
 from genesis12.prepare import tokenizer
-from .model import BASE,SHA,SEED
+from .model import BASE,SHA,SEED,parent_record
 from .world import jobs,begin,teacher,apply,TOOLS
 from .interaction import render
 from .retention import retention,old13
@@ -41,9 +41,7 @@ def review_cases(tok):
 
 
 def meta():
-    baseline=read(Path("research/research-baseline.json"))
-    assert baseline["study"]=="GENESIS-13" and baseline["checkpoint"]==BASE.as_posix()
-    assert digest(BASE)==SHA==baseline["sha256"]==read(Path("research/GENESIS-13-choices.json"))["hashes"][BASE.name]
+    baseline=parent_record()
     parent=digest(PARENT)
     assert parent==baseline["inherited_mlp_sha256"]==read(Path("research/GENESIS-06-choices.json"))["fit"]["history"][2]["sha"]
     candidate=check()["candidate"]

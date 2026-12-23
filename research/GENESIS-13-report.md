@@ -42,7 +42,7 @@ The budget ledger recorded 2,144.64 seconds including the 90-second pilot reserv
 
 The organism learned to seek missing information more effectively and completed more related receiving jobs while retaining the tested earlier skills. The harness supplied tool results and guided corrections, and the model chose its actions. This is a bounded gain in learning from experience. It does not establish autonomous curriculum selection or broad transfer. The partial-information failures suggest the next useful lesson is to combine the inspected type and routing guide before placing.
 
-GENESIS-13 candidate two is the current research baseline. GENESIS-12 language-only is its parent and recovery reference. No species release or individual identity changed. One seed and related simulated jobs limit the result.
+GENESIS-13 candidate two became the research baseline for GENESIS-14. GENESIS-12 language-only is its parent and recovery reference. GENESIS-14 candidate two is now the research baseline. No species release or individual identity changed. One seed and related simulated jobs limit the result.
 
 ## Evidence
 
