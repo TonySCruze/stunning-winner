@@ -1,0 +1,88 @@
+{
+  "base": "b1d30f24164e92e58e6f22b76267d9c5061eca8b86c5cc7e443f80461df2d72d",
+  "parent": "53acf805a6c73698c57336c64459d554964a4db346595c9413fa497321866967",
+  "candidate": "cc214545b6ee63c6681ed6e140344a78eff47310cac695a0abf83ca1347d4f1a",
+  "review": "ba18012552d18c0d1295b1955019f2e8cfeee5e66f28f7103a541324d98843c1",
+  "resource_reference": "52bd1395e38a646937e0aba3f95d2e9d51f1bf17e666749e5a0c9b7de525dabe",
+  "estimate": {
+    "historical_seconds": 2224.204138799996,
+    "prior_revision_seconds": 422.89097920000495,
+    "scaled_seconds": 3336.306208199994,
+    "other_seconds": 600,
+    "total_seconds": 4359.197187399999
+  },
+  "development": {
+    "probes": {
+      "schedule": {
+        "initial": {
+          "correct": 2
+        },
+        "partial": {
+          "wrong": 1,
+          "correct": 1
+        },
+        "rejected": {
+          "correct": 2
+        },
+        "confirmed": {
+          "correct": 2
+        }
+      },
+      "records": {
+        "initial": {
+          "wrong": 2
+        },
+        "partial": {
+          "wrong": 2
+        },
+        "rejected": {
+          "wrong": 1,
+          "correct": 1
+        },
+        "confirmed": {
+          "correct": 2
+        }
+      }
+    },
+    "rollouts": {
+      "schedule": [
+        {
+          "completed": false,
+          "premature": false,
+          "errors": 7,
+          "changed": false,
+          "calls": 8,
+          "tokens": 222
+        },
+        {
+          "completed": false,
+          "premature": false,
+          "errors": 7,
+          "changed": false,
+          "calls": 8,
+          "tokens": 220
+        }
+      ],
+      "records": [
+        {
+          "completed": false,
+          "premature": false,
+          "errors": 8,
+          "changed": false,
+          "calls": 8,
+          "tokens": 208
+        },
+        {
+          "completed": false,
+          "premature": false,
+          "errors": 7,
+          "changed": false,
+          "calls": 8,
+          "tokens": 210
+        }
+      ]
+    }
+  },
+  "evidence": "b849d0e37122409d25eb14f22d8aed466ac45919d2abeb05ec74891d1820c9e5",
+  "decision": "No training or checkpoint selection. Lock the unchanged GENESIS-15 baseline."
+}
