@@ -1,0 +1,71 @@
+{
+  "budget": {
+    "seconds": 1407.1316542000004,
+    "bytes": 192676989,
+    "runs": [
+      "20261222-191137-027876",
+      "20261222-192649-185480"
+    ]
+  },
+  "evaluation": {
+    "peak_bytes": 5216370688
+  },
+  "stages": [
+    {
+      "name": "refit",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis11.choose",
+        "runs\\GENESIS-11",
+        "runs\\autoresearch\\20261222-192649-185480\\refit.json"
+      ],
+      "status": "ok",
+      "seconds": 3.9029297999995833
+    },
+    {
+      "name": "evaluation",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis11.study",
+        "runs\\GENESIS-11",
+        "test"
+      ],
+      "status": "ok",
+      "seconds": 391.8401864999996
+    },
+    {
+      "name": "score",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis11.score",
+        "runs\\GENESIS-11",
+        "runs\\autoresearch\\20261222-192649-185480\\results.json"
+      ],
+      "status": "ok",
+      "seconds": 0.18073460000050545
+    },
+    {
+      "name": "audit",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis11.audit",
+        "runs\\GENESIS-11",
+        "runs\\autoresearch\\20261222-192649-185480\\results.json"
+      ],
+      "status": "ok",
+      "seconds": 4.050876000000244
+    }
+  ],
+  "receipt_recovery": {
+    "reason": "Receipt filename collision after completed development. Only the runner receipt path changed. No training repeated.",
+    "changed": [
+      "autoresearch/runner.py"
+    ],
+    "original_runner": "bbb2d6075f00f4793d49d10fc17337d232c920943e1d2a2d03e52e183b214eb3",
+    "corrected_runner": "d9c1beb3dc4cb64dfdba55e81b9b0a124176b1ed6b79f087b2e06e5d7899b76e"
+  }
+}

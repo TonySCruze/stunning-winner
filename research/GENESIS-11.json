@@ -1,0 +1,278 @@
+{
+  "reference": [
+    {
+      "fresh": {
+        "completed": 0,
+        "placed": 0,
+        "premature": 0,
+        "repeated": 20,
+        "help": 0,
+        "actions": 30,
+        "inputs": 1861,
+        "tokens": 360,
+        "calls": 30,
+        "truncated": 30,
+        "actions_per_completion": null,
+        "seconds": 0
+      },
+      "cumulative": {
+        "completed": 0,
+        "placed": 0,
+        "premature": 0,
+        "repeated": 20,
+        "help": 0,
+        "actions": 30,
+        "inputs": 1861,
+        "tokens": 360,
+        "calls": 30,
+        "truncated": 30,
+        "actions_per_completion": null,
+        "seconds": 42.93075940000017
+      }
+    },
+    {
+      "fresh": {
+        "completed": 0,
+        "placed": 0,
+        "premature": 0,
+        "repeated": 21,
+        "help": 0,
+        "actions": 30,
+        "inputs": 1861,
+        "tokens": 360,
+        "calls": 30,
+        "truncated": 30,
+        "actions_per_completion": null,
+        "seconds": 0
+      },
+      "cumulative": {
+        "completed": 0,
+        "placed": 0,
+        "premature": 0,
+        "repeated": 41,
+        "help": 0,
+        "actions": 60,
+        "inputs": 3722,
+        "tokens": 720,
+        "calls": 60,
+        "truncated": 60,
+        "actions_per_completion": null,
+        "seconds": 75.30229130000043
+      }
+    },
+    {
+      "fresh": {
+        "completed": 0,
+        "placed": 0,
+        "premature": 0,
+        "repeated": 21,
+        "help": 0,
+        "actions": 30,
+        "inputs": 1913,
+        "tokens": 360,
+        "calls": 30,
+        "truncated": 30,
+        "actions_per_completion": null,
+        "seconds": 0
+      },
+      "cumulative": {
+        "completed": 0,
+        "placed": 0,
+        "premature": 0,
+        "repeated": 62,
+        "help": 0,
+        "actions": 90,
+        "inputs": 5635,
+        "tokens": 1080,
+        "calls": 90,
+        "truncated": 90,
+        "actions_per_completion": null,
+        "seconds": 120.26816959999996
+      }
+    }
+  ],
+  "language": [
+    {
+      "fresh": {
+        "completed": 1,
+        "placed": 4,
+        "premature": 0,
+        "repeated": 7,
+        "help": 0,
+        "actions": 20,
+        "inputs": 1224,
+        "tokens": 59,
+        "calls": 20,
+        "truncated": 0,
+        "actions_per_completion": 20.0,
+        "seconds": 0
+      },
+      "cumulative": {
+        "completed": 1,
+        "placed": 4,
+        "premature": 0,
+        "repeated": 7,
+        "help": 0,
+        "actions": 20,
+        "inputs": 1224,
+        "tokens": 59,
+        "calls": 20,
+        "truncated": 0,
+        "actions_per_completion": 20.0,
+        "seconds": 14.58693839999978
+      }
+    },
+    {
+      "fresh": {
+        "completed": 6,
+        "placed": 6,
+        "premature": 0,
+        "repeated": 0,
+        "help": 0,
+        "actions": 16,
+        "inputs": 984,
+        "tokens": 42,
+        "calls": 16,
+        "truncated": 0,
+        "actions_per_completion": 2.6666666666666665,
+        "seconds": 0
+      },
+      "cumulative": {
+        "completed": 12,
+        "placed": 12,
+        "premature": 0,
+        "repeated": 0,
+        "help": 0,
+        "actions": 32,
+        "inputs": 1968,
+        "tokens": 84,
+        "calls": 32,
+        "truncated": 0,
+        "actions_per_completion": 2.6666666666666665,
+        "seconds": 21.11433719999968
+      }
+    },
+    {
+      "fresh": {
+        "completed": 6,
+        "placed": 6,
+        "premature": 0,
+        "repeated": 0,
+        "help": 0,
+        "actions": 16,
+        "inputs": 1021,
+        "tokens": 45,
+        "calls": 16,
+        "truncated": 0,
+        "actions_per_completion": 2.6666666666666665,
+        "seconds": 0
+      },
+      "cumulative": {
+        "completed": 18,
+        "placed": 18,
+        "premature": 0,
+        "repeated": 0,
+        "help": 0,
+        "actions": 48,
+        "inputs": 2989,
+        "tokens": 129,
+        "calls": 48,
+        "truncated": 0,
+        "actions_per_completion": 2.6666666666666665,
+        "seconds": 33.63693169999988
+      }
+    }
+  ],
+  "jepa": [
+    {
+      "fresh": {
+        "completed": 1,
+        "placed": 4,
+        "premature": 0,
+        "repeated": 7,
+        "help": 0,
+        "actions": 20,
+        "inputs": 1224,
+        "tokens": 59,
+        "calls": 20,
+        "truncated": 0,
+        "actions_per_completion": 20.0,
+        "seconds": 0
+      },
+      "cumulative": {
+        "completed": 1,
+        "placed": 4,
+        "premature": 0,
+        "repeated": 7,
+        "help": 0,
+        "actions": 20,
+        "inputs": 1224,
+        "tokens": 59,
+        "calls": 20,
+        "truncated": 0,
+        "actions_per_completion": 20.0,
+        "seconds": 14.5779749000003
+      }
+    },
+    {
+      "fresh": {
+        "completed": 6,
+        "placed": 6,
+        "premature": 0,
+        "repeated": 0,
+        "help": 0,
+        "actions": 16,
+        "inputs": 984,
+        "tokens": 42,
+        "calls": 16,
+        "truncated": 0,
+        "actions_per_completion": 2.6666666666666665,
+        "seconds": 0
+      },
+      "cumulative": {
+        "completed": 12,
+        "placed": 12,
+        "premature": 0,
+        "repeated": 0,
+        "help": 0,
+        "actions": 32,
+        "inputs": 1968,
+        "tokens": 84,
+        "calls": 32,
+        "truncated": 0,
+        "actions_per_completion": 2.6666666666666665,
+        "seconds": 21.93487989999994
+      }
+    },
+    {
+      "fresh": {
+        "completed": 6,
+        "placed": 6,
+        "premature": 0,
+        "repeated": 0,
+        "help": 0,
+        "actions": 16,
+        "inputs": 1021,
+        "tokens": 45,
+        "calls": 16,
+        "truncated": 0,
+        "actions_per_completion": 2.6666666666666665,
+        "seconds": 0
+      },
+      "cumulative": {
+        "completed": 18,
+        "placed": 18,
+        "premature": 0,
+        "repeated": 0,
+        "help": 0,
+        "actions": 48,
+        "inputs": 2989,
+        "tokens": 129,
+        "calls": 48,
+        "truncated": 0,
+        "actions_per_completion": 2.6666666666666665,
+        "seconds": 33.93903440000031
+      }
+    }
+  ]
+}

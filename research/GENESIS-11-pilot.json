@@ -1,0 +1,868 @@
+{
+  "pilot": {
+    "setup_seconds": 22.01270829999976,
+    "timings": {
+      "language": {
+        "seconds": 1.4712354999992385,
+        "loss": 11.175368309020996,
+        "gradient": 41.1298942565918
+      },
+      "jepa": {
+        "seconds": 3.222557699999925,
+        "loss": 11.175368309020996,
+        "gradient": 41.2224006652832
+      }
+    },
+    "parameters": {
+      "total": 755047232,
+      "trainable": 2654208
+    },
+    "paths": [
+      {
+        "path": "model.layers.0.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.0.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.0.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.1.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.1.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.1.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.2.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.2.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.2.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.3.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.3.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.3.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.4.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.4.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.4.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.5.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.5.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.5.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.6.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.6.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.6.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.7.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.7.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.7.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.8.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.8.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.8.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.9.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.9.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.9.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.10.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.10.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.10.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.11.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.11.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.11.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.12.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.12.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.12.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.13.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.13.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.13.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.14.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.14.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.14.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.15.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.15.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.15.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.16.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.16.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.16.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.17.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.17.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.17.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.18.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.18.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.18.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.19.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.19.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.19.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.20.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.20.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.20.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.21.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.21.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.21.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.22.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.22.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.22.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      },
+      {
+        "path": "model.layers.23.mlp.gate_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.23.mlp.up_proj",
+        "shape": [
+          3584,
+          1024
+        ]
+      },
+      {
+        "path": "model.layers.23.mlp.down_proj",
+        "shape": [
+          1024,
+          3584
+        ]
+      }
+    ],
+    "note": "Timing only, no optimizer steps or protected cases."
+  },
+  "inference": {
+    "seconds": 20.003059900000153,
+    "metrics": {
+      "completed": 0,
+      "placed": 0,
+      "premature": 0,
+      "repeated": 16,
+      "help": 0,
+      "actions": 20,
+      "inputs": 1238,
+      "tokens": 20,
+      "calls": 20,
+      "truncated": 0,
+      "actions_per_completion": null,
+      "seconds": 11.842558199999985
+    },
+    "trace": {
+      "traces": [
+        [
+          {
+            "text": "",
+            "ended": true,
+            "event": "invalid",
+            "inputs": 57,
+            "tokens": 1
+          },
+          {
+            "text": "",
+            "ended": true,
+            "event": "invalid",
+            "inputs": 61,
+            "tokens": 1
+          },
+          {
+            "text": "",
+            "ended": true,
+            "event": "invalid",
+            "inputs": 61,
+            "tokens": 1
+          },
+          {
+            "text": "",
+            "ended": true,
+            "event": "invalid",
+            "inputs": 61,
+            "tokens": 1
+          },
+          {
+            "text": "",
+            "ended": true,
+            "event": "invalid",
+            "inputs": 61,
+            "tokens": 1
+          }
+        ],
+        [
+          {
+            "text": "",
+            "ended": true,
+            "event": "invalid",
+            "inputs": 63,
+            "tokens": 1
+          },
+          {
+            "text": "",
+            "ended": true,
+            "event": "invalid",
+            "inputs": 65,
+            "tokens": 1
+          },
+          {
+            "text": "",
+            "ended": true,
+            "event": "invalid",
+            "inputs": 65,
+            "tokens": 1
+          },
+          {
+            "text": "",
+            "ended": true,
+            "event": "invalid",
+            "inputs": 65,
+            "tokens": 1
+          },
+          {
+            "text": "",
+            "ended": true,
+            "event": "invalid",
+            "inputs": 65,
+            "tokens": 1
+          }
+        ],
+        [
+          {
+            "text": "",
+            "ended": true,
+            "event": "invalid",
+            "inputs": 56,
+            "tokens": 1
+          },
+          {
+            "text": "",
+            "ended": true,
+            "event": "invalid",
+            "inputs": 60,
+            "tokens": 1
+          },
+          {
+            "text": "",
+            "ended": true,
+            "event": "invalid",
+            "inputs": 60,
+            "tokens": 1
+          },
+          {
+            "text": "",
+            "ended": true,
+            "event": "invalid",
+            "inputs": 60,
+            "tokens": 1
+          },
+          {
+            "text": "",
+            "ended": true,
+            "event": "invalid",
+            "inputs": 60,
+            "tokens": 1
+          }
+        ],
+        [
+          {
+            "text": "",
+            "ended": true,
+            "event": "invalid",
+            "inputs": 62,
+            "tokens": 1
+          },
+          {
+            "text": "",
+            "ended": true,
+            "event": "invalid",
+            "inputs": 64,
+            "tokens": 1
+          },
+          {
+            "text": "",
+            "ended": true,
+            "event": "invalid",
+            "inputs": 64,
+            "tokens": 1
+          },
+          {
+            "text": "",
+            "ended": true,
+            "event": "invalid",
+            "inputs": 64,
+            "tokens": 1
+          },
+          {
+            "text": "",
+            "ended": true,
+            "event": "invalid",
+            "inputs": 64,
+            "tokens": 1
+          }
+        ]
+      ],
+      "seconds": 11.842558199999985
+    }
+  },
+  "inference-eos": {
+    "seconds": 34.187265199999274,
+    "metrics": {
+      "completed": 0,
+      "placed": 0,
+      "premature": 0,
+      "repeated": 14,
+      "help": 0,
+      "actions": 20,
+      "inputs": 1238,
+      "tokens": 240,
+      "calls": 20,
+      "truncated": 20,
+      "actions_per_completion": null,
+      "seconds": 26.151037599999654
+    },
+    "trace": {
+      "traces": [
+        [
+          {
+            "text": "-\n-\n-\n-\n-\n-",
+            "ended": false,
+            "event": "invalid",
+            "inputs": 57,
+            "tokens": 12
+          },
+          {
+            "text": "*\n*\n*\n*\n*\n*",
+            "ended": false,
+            "event": "invalid",
+            "inputs": 61,
+            "tokens": 12
+          },
+          {
+            "text": "*\n*\n*\n*\n*\n*",
+            "ended": false,
+            "event": "invalid",
+            "inputs": 61,
+            "tokens": 12
+          },
+          {
+            "text": "*\n*\n*\n*\n*\n*",
+            "ended": false,
+            "event": "invalid",
+            "inputs": 61,
+            "tokens": 12
+          },
+          {
+            "text": "*\n*\n*\n*\n*\n*",
+            "ended": false,
+            "event": "invalid",
+            "inputs": 61,
+            "tokens": 12
+          }
+        ],
+        [
+          {
+            "text": "place\nplace\nplace\nplace\nplace\nplace",
+            "ended": false,
+            "event": "invalid",
+            "inputs": 63,
+            "tokens": 12
+          },
+          {
+            "text": "place\nplace\nplace\nplace\nplace\nplace",
+            "ended": false,
+            "event": "invalid",
+            "inputs": 65,
+            "tokens": 12
+          },
+          {
+            "text": "place\nplace\nplace\nplace\nplace\nplace",
+            "ended": false,
+            "event": "invalid",
+            "inputs": 65,
+            "tokens": 12
+          },
+          {
+            "text": "place\nplace\nplace\nplace\nplace\nplace",
+            "ended": false,
+            "event": "invalid",
+            "inputs": 65,
+            "tokens": 12
+          },
+          {
+            "text": "place\nplace\nplace\nplace\nplace\nplace",
+            "ended": false,
+            "event": "invalid",
+            "inputs": 65,
+            "tokens": 12
+          }
+        ],
+        [
+          {
+            "text": "*\n*\n*\n*\n*\n*",
+            "ended": false,
+            "event": "invalid",
+            "inputs": 56,
+            "tokens": 12
+          },
+          {
+            "text": "place\nplace\nplace\nplace\nplace\nplace",
+            "ended": false,
+            "event": "invalid",
+            "inputs": 60,
+            "tokens": 12
+          },
+          {
+            "text": "place\nplace\nplace\nplace\nplace\nplace",
+            "ended": false,
+            "event": "invalid",
+            "inputs": 60,
+            "tokens": 12
+          },
+          {
+            "text": "place\nplace\nplace\nplace\nplace\nplace",
+            "ended": false,
+            "event": "invalid",
+            "inputs": 60,
+            "tokens": 12
+          },
+          {
+            "text": "place\nplace\nplace\nplace\nplace\nplace",
+            "ended": false,
+            "event": "invalid",
+            "inputs": 60,
+            "tokens": 12
+          }
+        ],
+        [
+          {
+            "text": "place\nplace\nplace\nplace\nplace\nplace",
+            "ended": false,
+            "event": "invalid",
+            "inputs": 62,
+            "tokens": 12
+          },
+          {
+            "text": "place\nplace\nplace\nplace\nplace\nplace",
+            "ended": false,
+            "event": "invalid",
+            "inputs": 64,
+            "tokens": 12
+          },
+          {
+            "text": "place\nplace\nplace\nplace\nplace\nplace",
+            "ended": false,
+            "event": "invalid",
+            "inputs": 64,
+            "tokens": 12
+          },
+          {
+            "text": "place\nplace\nplace\nplace\nplace\nplace",
+            "ended": false,
+            "event": "invalid",
+            "inputs": 64,
+            "tokens": 12
+          },
+          {
+            "text": "place\nplace\nplace\nplace\nplace\nplace",
+            "ended": false,
+            "event": "invalid",
+            "inputs": 64,
+            "tokens": 12
+          }
+        ]
+      ],
+      "seconds": 26.151037599999654
+    }
+  }
+}

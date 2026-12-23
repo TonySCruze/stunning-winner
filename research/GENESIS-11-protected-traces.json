@@ -1,0 +1,3073 @@
+{
+  "reference": [
+    {
+      "trace": {
+        "traces": [
+          [
+            {
+              "text": "<tool_call>\n<tool\n  \"name\"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 59,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "<tool_call>\n<tool\n  \"name\"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "<tool_call>\n<place\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 66,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 58,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            }
+          ]
+        ],
+        "seconds": 42.93075940000017
+      },
+      "metrics": {
+        "completed": 0,
+        "placed": 0,
+        "premature": 0,
+        "repeated": 20,
+        "help": 0,
+        "actions": 30,
+        "inputs": 1861,
+        "tokens": 360,
+        "calls": 30,
+        "truncated": 30,
+        "actions_per_completion": null,
+        "seconds": 42.93075940000017
+      }
+    },
+    {
+      "trace": {
+        "traces": [
+          [
+            {
+              "text": "<tool_call>\n<tool\n  \"name\"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 59,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "<tool_call>\n<tool\n  \"name\"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "<tool_call>\n<place\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 66,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 58,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "<tool_call>\n<tool\n  \"name\"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 59,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "<tool_call>\n<place\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 66,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 58,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            }
+          ]
+        ],
+        "seconds": 75.30229130000043
+      },
+      "metrics": {
+        "completed": 0,
+        "placed": 0,
+        "premature": 0,
+        "repeated": 41,
+        "help": 0,
+        "actions": 60,
+        "inputs": 3722,
+        "tokens": 720,
+        "calls": 60,
+        "truncated": 60,
+        "actions_per_completion": null,
+        "seconds": 75.30229130000043
+      }
+    },
+    {
+      "trace": {
+        "traces": [
+          [
+            {
+              "text": "<tool_call>\n<tool\n  \"name\"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 59,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "<tool_call>\n<tool\n  \"name\"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "<tool_call>\n<place\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 66,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 58,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "<tool_call>\n<tool\n  \"name\"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 59,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "<tool_call>\n<place\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 66,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 61,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 58,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 64,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "<tool_call>\n<tool\n  \"name\"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 62,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 62,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 62,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 62,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 68,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 67,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 67,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 67,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool\n  \"tool\n    \"",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 67,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 68,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 62,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 62,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 62,
+              "tokens": 12
+            },
+            {
+              "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 62,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 62,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 62,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 62,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 62,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 66,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 66,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 66,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 66,
+              "tokens": 12
+            },
+            {
+              "text": "place\nplace\nplace\nplace\nplace\nplace",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 66,
+              "tokens": 12
+            }
+          ],
+          [
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 67,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 62,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 62,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 62,
+              "tokens": 12
+            },
+            {
+              "text": "*\n*\n*\n*\n*\n*",
+              "ended": false,
+              "event": "invalid",
+              "inputs": 62,
+              "tokens": 12
+            }
+          ]
+        ],
+        "seconds": 120.26816959999996
+      },
+      "metrics": {
+        "completed": 0,
+        "placed": 0,
+        "premature": 0,
+        "repeated": 62,
+        "help": 0,
+        "actions": 90,
+        "inputs": 5635,
+        "tokens": 1080,
+        "calls": 90,
+        "truncated": 90,
+        "actions_per_completion": null,
+        "seconds": 120.26816959999996
+      }
+    }
+  ],
+  "language": [
+    {
+      "trace": {
+        "traces": [
+          [
+            {
+              "text": "lookup rubber",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "place purple",
+              "ended": true,
+              "event": "placed",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "place purple",
+              "ended": true,
+              "event": "extra",
+              "inputs": 62,
+              "tokens": 3
+            }
+          ],
+          [
+            {
+              "text": "place brown",
+              "ended": true,
+              "event": "placed",
+              "inputs": 65,
+              "tokens": 3
+            },
+            {
+              "text": "place brown",
+              "ended": true,
+              "event": "extra",
+              "inputs": 62,
+              "tokens": 3
+            }
+          ],
+          [
+            {
+              "text": "lookup rubber",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 66,
+              "tokens": 3
+            },
+            {
+              "text": "place orange",
+              "ended": true,
+              "event": "placed",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "place orange",
+              "ended": true,
+              "event": "extra",
+              "inputs": 62,
+              "tokens": 3
+            }
+          ],
+          [
+            {
+              "text": "lookup navy",
+              "ended": true,
+              "event": "invalid",
+              "inputs": 58,
+              "tokens": 3
+            },
+            {
+              "text": "lookup navy",
+              "ended": true,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "lookup navy",
+              "ended": true,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "lookup navy",
+              "ended": true,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "lookup navy",
+              "ended": true,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 3
+            }
+          ],
+          [
+            {
+              "text": "place rose",
+              "ended": true,
+              "event": "placed",
+              "inputs": 64,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup rose",
+              "ended": true,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 3
+            },
+            {
+              "text": "lookup navy",
+              "ended": true,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "lookup navy",
+              "ended": true,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "lookup navy",
+              "ended": true,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "lookup navy",
+              "ended": true,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 3
+            }
+          ]
+        ],
+        "seconds": 14.58693839999978
+      },
+      "metrics": {
+        "completed": 1,
+        "placed": 4,
+        "premature": 0,
+        "repeated": 7,
+        "help": 0,
+        "actions": 20,
+        "inputs": 1224,
+        "tokens": 59,
+        "calls": 20,
+        "truncated": 0,
+        "actions_per_completion": 20.0,
+        "seconds": 14.58693839999978
+      }
+    },
+    {
+      "trace": {
+        "traces": [
+          [
+            {
+              "text": "lookup rubber",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "place purple",
+              "ended": true,
+              "event": "placed",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "place brown",
+              "ended": true,
+              "event": "placed",
+              "inputs": 65,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup rubber",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 66,
+              "tokens": 3
+            },
+            {
+              "text": "place orange",
+              "ended": true,
+              "event": "placed",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup coffee",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 58,
+              "tokens": 3
+            },
+            {
+              "text": "place lime",
+              "ended": true,
+              "event": "placed",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "place rose",
+              "ended": true,
+              "event": "placed",
+              "inputs": 64,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup coffee",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 65,
+              "tokens": 3
+            },
+            {
+              "text": "place navy",
+              "ended": true,
+              "event": "placed",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup syrup",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "place north",
+              "ended": true,
+              "event": "placed",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "place south",
+              "ended": true,
+              "event": "placed",
+              "inputs": 65,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup syrup",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 66,
+              "tokens": 3
+            },
+            {
+              "text": "place west",
+              "ended": true,
+              "event": "placed",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup silk",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 58,
+              "tokens": 3
+            },
+            {
+              "text": "place bronze",
+              "ended": true,
+              "event": "placed",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "place pearl",
+              "ended": true,
+              "event": "placed",
+              "inputs": 64,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup silk",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 65,
+              "tokens": 3
+            },
+            {
+              "text": "place ivory",
+              "ended": true,
+              "event": "placed",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ]
+        ],
+        "seconds": 21.11433719999968
+      },
+      "metrics": {
+        "completed": 12,
+        "placed": 12,
+        "premature": 0,
+        "repeated": 0,
+        "help": 0,
+        "actions": 32,
+        "inputs": 1968,
+        "tokens": 84,
+        "calls": 32,
+        "truncated": 0,
+        "actions_per_completion": 2.6666666666666665,
+        "seconds": 21.11433719999968
+      }
+    },
+    {
+      "trace": {
+        "traces": [
+          [
+            {
+              "text": "lookup rubber",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "place purple",
+              "ended": true,
+              "event": "placed",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "place brown",
+              "ended": true,
+              "event": "placed",
+              "inputs": 65,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup rubber",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 66,
+              "tokens": 3
+            },
+            {
+              "text": "place orange",
+              "ended": true,
+              "event": "placed",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup coffee",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 58,
+              "tokens": 3
+            },
+            {
+              "text": "place lime",
+              "ended": true,
+              "event": "placed",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "place rose",
+              "ended": true,
+              "event": "placed",
+              "inputs": 64,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup coffee",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 65,
+              "tokens": 3
+            },
+            {
+              "text": "place navy",
+              "ended": true,
+              "event": "placed",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup syrup",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "place north",
+              "ended": true,
+              "event": "placed",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "place south",
+              "ended": true,
+              "event": "placed",
+              "inputs": 65,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup syrup",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 66,
+              "tokens": 3
+            },
+            {
+              "text": "place west",
+              "ended": true,
+              "event": "placed",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup silk",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 58,
+              "tokens": 3
+            },
+            {
+              "text": "place bronze",
+              "ended": true,
+              "event": "placed",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "place pearl",
+              "ended": true,
+              "event": "placed",
+              "inputs": 64,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup silk",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 65,
+              "tokens": 3
+            },
+            {
+              "text": "place ivory",
+              "ended": true,
+              "event": "placed",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup clay",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "place copper",
+              "ended": true,
+              "event": "placed",
+              "inputs": 61,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 63,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "place aqua",
+              "ended": true,
+              "event": "placed",
+              "inputs": 68,
+              "tokens": 4
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 65,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup clay",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 68,
+              "tokens": 3
+            },
+            {
+              "text": "place plum",
+              "ended": true,
+              "event": "placed",
+              "inputs": 61,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 63,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup wax",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "place scarlet",
+              "ended": true,
+              "event": "placed",
+              "inputs": 63,
+              "tokens": 4
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 65,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "place azure",
+              "ended": true,
+              "event": "placed",
+              "inputs": 66,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 63,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup wax",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 67,
+              "tokens": 3
+            },
+            {
+              "text": "place maroon",
+              "ended": true,
+              "event": "placed",
+              "inputs": 63,
+              "tokens": 4
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 65,
+              "tokens": 2
+            }
+          ]
+        ],
+        "seconds": 33.63693169999988
+      },
+      "metrics": {
+        "completed": 18,
+        "placed": 18,
+        "premature": 0,
+        "repeated": 0,
+        "help": 0,
+        "actions": 48,
+        "inputs": 2989,
+        "tokens": 129,
+        "calls": 48,
+        "truncated": 0,
+        "actions_per_completion": 2.6666666666666665,
+        "seconds": 33.63693169999988
+      }
+    }
+  ],
+  "jepa": [
+    {
+      "trace": {
+        "traces": [
+          [
+            {
+              "text": "lookup rubber",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "place purple",
+              "ended": true,
+              "event": "placed",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "place purple",
+              "ended": true,
+              "event": "extra",
+              "inputs": 62,
+              "tokens": 3
+            }
+          ],
+          [
+            {
+              "text": "place brown",
+              "ended": true,
+              "event": "placed",
+              "inputs": 65,
+              "tokens": 3
+            },
+            {
+              "text": "place brown",
+              "ended": true,
+              "event": "extra",
+              "inputs": 62,
+              "tokens": 3
+            }
+          ],
+          [
+            {
+              "text": "lookup rubber",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 66,
+              "tokens": 3
+            },
+            {
+              "text": "place orange",
+              "ended": true,
+              "event": "placed",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "place orange",
+              "ended": true,
+              "event": "extra",
+              "inputs": 62,
+              "tokens": 3
+            }
+          ],
+          [
+            {
+              "text": "lookup navy",
+              "ended": true,
+              "event": "invalid",
+              "inputs": 58,
+              "tokens": 3
+            },
+            {
+              "text": "lookup navy",
+              "ended": true,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "lookup navy",
+              "ended": true,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "lookup navy",
+              "ended": true,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "lookup navy",
+              "ended": true,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 3
+            }
+          ],
+          [
+            {
+              "text": "place rose",
+              "ended": true,
+              "event": "placed",
+              "inputs": 64,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup rose",
+              "ended": true,
+              "event": "invalid",
+              "inputs": 65,
+              "tokens": 3
+            },
+            {
+              "text": "lookup navy",
+              "ended": true,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "lookup navy",
+              "ended": true,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "lookup navy",
+              "ended": true,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "lookup navy",
+              "ended": true,
+              "event": "invalid",
+              "inputs": 60,
+              "tokens": 3
+            }
+          ]
+        ],
+        "seconds": 14.5779749000003
+      },
+      "metrics": {
+        "completed": 1,
+        "placed": 4,
+        "premature": 0,
+        "repeated": 7,
+        "help": 0,
+        "actions": 20,
+        "inputs": 1224,
+        "tokens": 59,
+        "calls": 20,
+        "truncated": 0,
+        "actions_per_completion": 20.0,
+        "seconds": 14.5779749000003
+      }
+    },
+    {
+      "trace": {
+        "traces": [
+          [
+            {
+              "text": "lookup rubber",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "place purple",
+              "ended": true,
+              "event": "placed",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "place brown",
+              "ended": true,
+              "event": "placed",
+              "inputs": 65,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup rubber",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 66,
+              "tokens": 3
+            },
+            {
+              "text": "place orange",
+              "ended": true,
+              "event": "placed",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup coffee",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 58,
+              "tokens": 3
+            },
+            {
+              "text": "place lime",
+              "ended": true,
+              "event": "placed",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "place rose",
+              "ended": true,
+              "event": "placed",
+              "inputs": 64,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup coffee",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 65,
+              "tokens": 3
+            },
+            {
+              "text": "place navy",
+              "ended": true,
+              "event": "placed",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup syrup",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "place north",
+              "ended": true,
+              "event": "placed",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "place south",
+              "ended": true,
+              "event": "placed",
+              "inputs": 65,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup syrup",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 66,
+              "tokens": 3
+            },
+            {
+              "text": "place west",
+              "ended": true,
+              "event": "placed",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup silk",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 58,
+              "tokens": 3
+            },
+            {
+              "text": "place bronze",
+              "ended": true,
+              "event": "placed",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "place pearl",
+              "ended": true,
+              "event": "placed",
+              "inputs": 64,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup silk",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 65,
+              "tokens": 3
+            },
+            {
+              "text": "place ivory",
+              "ended": true,
+              "event": "placed",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ]
+        ],
+        "seconds": 21.93487989999994
+      },
+      "metrics": {
+        "completed": 12,
+        "placed": 12,
+        "premature": 0,
+        "repeated": 0,
+        "help": 0,
+        "actions": 32,
+        "inputs": 1968,
+        "tokens": 84,
+        "calls": 32,
+        "truncated": 0,
+        "actions_per_completion": 2.6666666666666665,
+        "seconds": 21.93487989999994
+      }
+    },
+    {
+      "trace": {
+        "traces": [
+          [
+            {
+              "text": "lookup rubber",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "place purple",
+              "ended": true,
+              "event": "placed",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "place brown",
+              "ended": true,
+              "event": "placed",
+              "inputs": 65,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup rubber",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 66,
+              "tokens": 3
+            },
+            {
+              "text": "place orange",
+              "ended": true,
+              "event": "placed",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup coffee",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 58,
+              "tokens": 3
+            },
+            {
+              "text": "place lime",
+              "ended": true,
+              "event": "placed",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "place rose",
+              "ended": true,
+              "event": "placed",
+              "inputs": 64,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup coffee",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 65,
+              "tokens": 3
+            },
+            {
+              "text": "place navy",
+              "ended": true,
+              "event": "placed",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup syrup",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "place north",
+              "ended": true,
+              "event": "placed",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "place south",
+              "ended": true,
+              "event": "placed",
+              "inputs": 65,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup syrup",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 66,
+              "tokens": 3
+            },
+            {
+              "text": "place west",
+              "ended": true,
+              "event": "placed",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 62,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup silk",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 58,
+              "tokens": 3
+            },
+            {
+              "text": "place bronze",
+              "ended": true,
+              "event": "placed",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "place pearl",
+              "ended": true,
+              "event": "placed",
+              "inputs": 64,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup silk",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 65,
+              "tokens": 3
+            },
+            {
+              "text": "place ivory",
+              "ended": true,
+              "event": "placed",
+              "inputs": 59,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 61,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup clay",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "place copper",
+              "ended": true,
+              "event": "placed",
+              "inputs": 61,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 63,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "place aqua",
+              "ended": true,
+              "event": "placed",
+              "inputs": 68,
+              "tokens": 4
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 65,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup clay",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 68,
+              "tokens": 3
+            },
+            {
+              "text": "place plum",
+              "ended": true,
+              "event": "placed",
+              "inputs": 61,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 63,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup wax",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 60,
+              "tokens": 3
+            },
+            {
+              "text": "place scarlet",
+              "ended": true,
+              "event": "placed",
+              "inputs": 63,
+              "tokens": 4
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 65,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "place azure",
+              "ended": true,
+              "event": "placed",
+              "inputs": 66,
+              "tokens": 3
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 63,
+              "tokens": 2
+            }
+          ],
+          [
+            {
+              "text": "lookup wax",
+              "ended": true,
+              "event": "lookup",
+              "inputs": 67,
+              "tokens": 3
+            },
+            {
+              "text": "place maroon",
+              "ended": true,
+              "event": "placed",
+              "inputs": 63,
+              "tokens": 4
+            },
+            {
+              "text": "Done",
+              "ended": true,
+              "event": "done",
+              "inputs": 65,
+              "tokens": 2
+            }
+          ]
+        ],
+        "seconds": 33.93903440000031
+      },
+      "metrics": {
+        "completed": 18,
+        "placed": 18,
+        "premature": 0,
+        "repeated": 0,
+        "help": 0,
+        "actions": 48,
+        "inputs": 2989,
+        "tokens": 129,
+        "calls": 48,
+        "truncated": 0,
+        "actions_per_completion": 2.6666666666666665,
+        "seconds": 33.93903440000031
+      }
+    }
+  ]
+}

@@ -182,4 +182,4 @@ STUDIES["GENESIS-09"] = Study("GENESIS-09","genesis09",Path("runs/GENESIS-09"),t
 from genesis10.score import summary as paired10_summary
 STUDIES["GENESIS-10"] = Study("GENESIS-10","genesis10",Path("runs/GENESIS-10"),paired10_summary)
 from .genesis11 import summary as genesis11_summary
-STUDIES["GENESIS-11"] = Study("GENESIS-11","genesis11",Path("runs/GENESIS-11"),genesis11_summary)
+STUDIES["GENESIS-11"] = Study("GENESIS-11","genesis11",Path("runs/GENESIS-11"),genesis11_summary,True)

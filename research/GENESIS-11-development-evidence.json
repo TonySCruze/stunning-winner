@@ -1,0 +1,3819 @@
+{
+  "paths": [
+    {
+      "path": "model.layers.0.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.0.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.0.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.1.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.1.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.1.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.2.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.2.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.2.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.3.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.3.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.3.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.4.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.4.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.4.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.5.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.5.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.5.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.6.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.6.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.6.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.7.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.7.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.7.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.8.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.8.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.8.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.9.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.9.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.9.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.10.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.10.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.10.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.11.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.11.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.11.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.12.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.12.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.12.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.13.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.13.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.13.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.14.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.14.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.14.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.15.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.15.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.15.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.16.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.16.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.16.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.17.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.17.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.17.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.18.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.18.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.18.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.19.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.19.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.19.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.20.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.20.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.20.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.21.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.21.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.21.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.22.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.22.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.22.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    },
+    {
+      "path": "model.layers.23.mlp.gate_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.23.mlp.up_proj",
+      "shape": [
+        3584,
+        1024
+      ]
+    },
+    {
+      "path": "model.layers.23.mlp.down_proj",
+      "shape": [
+        1024,
+        3584
+      ]
+    }
+  ],
+  "parameters": {
+    "total": 755047232,
+    "trainable": 2654208
+  },
+  "peak_bytes": 5215440896,
+  "baseline": {
+    "traces": [
+      [
+        {
+          "text": "<tool_call>\n<tool>\n<parameters>\n<",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 57,
+          "tokens": 12
+        },
+        {
+          "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 61,
+          "tokens": 12
+        },
+        {
+          "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 61,
+          "tokens": 12
+        },
+        {
+          "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 61,
+          "tokens": 12
+        },
+        {
+          "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 61,
+          "tokens": 12
+        }
+      ],
+      [
+        {
+          "text": "place\nplace\nplace\nplace\nplace\nplace",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 62,
+          "tokens": 12
+        },
+        {
+          "text": "place\nplace\nplace\nplace\nplace\nplace",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 64,
+          "tokens": 12
+        },
+        {
+          "text": "place\nplace\nplace\nplace\nplace\nplace",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 64,
+          "tokens": 12
+        },
+        {
+          "text": "place\nplace\nplace\nplace\nplace\nplace",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 64,
+          "tokens": 12
+        },
+        {
+          "text": "place\nplace\nplace\nplace\nplace\nplace",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 64,
+          "tokens": 12
+        }
+      ],
+      [
+        {
+          "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 63,
+          "tokens": 12
+        },
+        {
+          "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 61,
+          "tokens": 12
+        },
+        {
+          "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 61,
+          "tokens": 12
+        },
+        {
+          "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 61,
+          "tokens": 12
+        },
+        {
+          "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 61,
+          "tokens": 12
+        }
+      ],
+      [
+        {
+          "text": "*\n*\n*\n*\n*\n*",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 56,
+          "tokens": 12
+        },
+        {
+          "text": "place\nplace\nplace\nplace\nplace\nplace",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 60,
+          "tokens": 12
+        },
+        {
+          "text": "place\nplace\nplace\nplace\nplace\nplace",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 60,
+          "tokens": 12
+        },
+        {
+          "text": "place\nplace\nplace\nplace\nplace\nplace",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 60,
+          "tokens": 12
+        },
+        {
+          "text": "place\nplace\nplace\nplace\nplace\nplace",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 60,
+          "tokens": 12
+        }
+      ],
+      [
+        {
+          "text": "place\nplace\nplace\nplace\nplace\nplace",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 62,
+          "tokens": 12
+        },
+        {
+          "text": "place\nplace\nplace\nplace\nplace\nplace",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 65,
+          "tokens": 12
+        },
+        {
+          "text": "place\nplace\nplace\nplace\nplace\nplace",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 65,
+          "tokens": 12
+        },
+        {
+          "text": "place\nplace\nplace\nplace\nplace\nplace",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 65,
+          "tokens": 12
+        },
+        {
+          "text": "place\nplace\nplace\nplace\nplace\nplace",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 65,
+          "tokens": 12
+        }
+      ],
+      [
+        {
+          "text": "*\n*\n*\n*\n*\n*",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 60,
+          "tokens": 12
+        },
+        {
+          "text": "place\nplace\nplace\nplace\nplace\nplace",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 60,
+          "tokens": 12
+        },
+        {
+          "text": "place\nplace\nplace\nplace\nplace\nplace",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 60,
+          "tokens": 12
+        },
+        {
+          "text": "place\nplace\nplace\nplace\nplace\nplace",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 60,
+          "tokens": 12
+        },
+        {
+          "text": "place\nplace\nplace\nplace\nplace\nplace",
+          "ended": false,
+          "event": "invalid",
+          "inputs": 60,
+          "tokens": 12
+        }
+      ]
+    ],
+    "seconds": 43.80592700000034
+  },
+  "baseline_score": {
+    "completed": 0,
+    "placed": 0,
+    "premature": 0,
+    "repeated": 21,
+    "help": 0,
+    "actions": 30,
+    "inputs": 1844,
+    "tokens": 360,
+    "calls": 30,
+    "truncated": 30,
+    "actions_per_completion": null,
+    "seconds": 43.80592700000034
+  },
+  "baseline_geometry": {
+    "matched": 0.6526501178741455,
+    "mismatched": 0.6412076950073242,
+    "spread": 0.04652630165219307
+  },
+  "arms": {
+    "language": [
+      {
+        "wake": {
+          "traces": [
+            [
+              {
+                "text": "<tool_call>\n<tool>\n<tool_call>\n<tool",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 57,
+                "tokens": 12
+              },
+              {
+                "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 12
+              },
+              {
+                "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 12
+              },
+              {
+                "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 12
+              },
+              {
+                "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 12
+              }
+            ],
+            [
+              {
+                "text": "place\nplace\nplace\nplace\nplace\nplace",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 62,
+                "tokens": 12
+              },
+              {
+                "text": "place\nplace\nplace\nplace\nplace\nplace",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 64,
+                "tokens": 12
+              },
+              {
+                "text": "place\nplace\nplace\nplace\nplace\nplace",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 64,
+                "tokens": 12
+              },
+              {
+                "text": "place\nplace\nplace\nplace\nplace\nplace",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 64,
+                "tokens": 12
+              },
+              {
+                "text": "place\nplace\nplace\nplace\nplace\nplace",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 64,
+                "tokens": 12
+              }
+            ],
+            [
+              {
+                "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 63,
+                "tokens": 12
+              },
+              {
+                "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 12
+              },
+              {
+                "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 12
+              },
+              {
+                "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 12
+              },
+              {
+                "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 12
+              }
+            ],
+            [
+              {
+                "text": "place\nplace\nplace\nplace\nplace\nplace",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 62,
+                "tokens": 12
+              },
+              {
+                "text": "place\nplace\nplace\nplace\nplace\nplace",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 64,
+                "tokens": 12
+              },
+              {
+                "text": "place\nplace\nplace\nplace\nplace\nplace",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 64,
+                "tokens": 12
+              },
+              {
+                "text": "place\nplace\nplace\nplace\nplace\nplace",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 64,
+                "tokens": 12
+              },
+              {
+                "text": "place\nplace\nplace\nplace\nplace\nplace",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 64,
+                "tokens": 12
+              }
+            ]
+          ],
+          "seconds": 24.690747100000408
+        },
+        "wake_score": {
+          "completed": 0,
+          "placed": 0,
+          "premature": 0,
+          "repeated": 15,
+          "help": 0,
+          "actions": 20,
+          "inputs": 1244,
+          "tokens": 240,
+          "calls": 20,
+          "truncated": 20,
+          "actions_per_completion": null,
+          "seconds": 24.690747100000408
+        },
+        "fit": {
+          "history": [
+            {
+              "examples": [
+                {
+                  "language": 10.964012145996094,
+                  "jepa": 0.0,
+                  "language_tokens": 60,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 49.34143829345703
+            },
+            {
+              "examples": [
+                {
+                  "language": 5.909467697143555,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 7.577635288238525,
+                  "jepa": 0.0,
+                  "language_tokens": 60,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 44.001827239990234
+            },
+            {
+              "examples": [
+                {
+                  "language": 4.42940092086792,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 4.311397075653076,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 4.2694902420043945,
+                  "jepa": 0.0,
+                  "language_tokens": 60,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 33.377437591552734
+            },
+            {
+              "examples": [
+                {
+                  "language": 4.39302921295166,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 2.7727272510528564,
+                  "jepa": 0.0,
+                  "language_tokens": 60,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 3.022231101989746,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 3.0849249362945557,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 24.027568817138672
+            },
+            {
+              "examples": [
+                {
+                  "language": 2.9518344402313232,
+                  "jepa": 0.0,
+                  "language_tokens": 66,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 1.8886038064956665,
+                  "jepa": 0.0,
+                  "language_tokens": 60,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 1.94219172000885,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 3.278752088546753,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 24.488746643066406
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.9911723732948303,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 1.7887073755264282,
+                  "jepa": 0.0,
+                  "language_tokens": 66,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 1.025572419166565,
+                  "jepa": 0.0,
+                  "language_tokens": 60,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 1.0842385292053223,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 20.405370712280273
+            },
+            {
+              "examples": [
+                {
+                  "language": 1.0579499006271362,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.5231748819351196,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.9619338512420654,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 1.4499428272247314,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 23.527151107788086
+            },
+            {
+              "examples": [
+                {
+                  "language": 1.7506892681121826,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.40977907180786133,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.25385311245918274,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 1.1405417919158936,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 17.93012809753418
+            }
+          ],
+          "seconds": 51.52944070000012
+        },
+        "sha": "33cf01712b8d0e68180d8cd1873fe6525df2819eb42da025f63f85c4bba81c17",
+        "development": {
+          "traces": [
+            [
+              {
+                "text": "lookup cotton",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 57,
+                "tokens": 3
+              },
+              {
+                "text": "place teal",
+                "ended": true,
+                "event": "placed",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "place teal",
+                "ended": true,
+                "event": "extra",
+                "inputs": 62,
+                "tokens": 3
+              }
+            ],
+            [
+              {
+                "text": "place black",
+                "ended": true,
+                "event": "placed",
+                "inputs": 62,
+                "tokens": 3
+              },
+              {
+                "text": "place black",
+                "ended": true,
+                "event": "extra",
+                "inputs": 61,
+                "tokens": 3
+              }
+            ],
+            [
+              {
+                "text": "lookup east",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 63,
+                "tokens": 3
+              },
+              {
+                "text": "lookup east",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 3
+              },
+              {
+                "text": "lookup east",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 3
+              },
+              {
+                "text": "lookup east",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 3
+              },
+              {
+                "text": "lookup east",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 3
+              }
+            ],
+            [
+              {
+                "text": "lookup oil",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 56,
+                "tokens": 3
+              },
+              {
+                "text": "place peach",
+                "ended": true,
+                "event": "placed",
+                "inputs": 59,
+                "tokens": 3
+              },
+              {
+                "text": "place peach",
+                "ended": true,
+                "event": "extra",
+                "inputs": 61,
+                "tokens": 3
+              }
+            ],
+            [
+              {
+                "text": "place coral",
+                "ended": true,
+                "event": "placed",
+                "inputs": 62,
+                "tokens": 3
+              },
+              {
+                "text": "place coral",
+                "ended": true,
+                "event": "extra",
+                "inputs": 62,
+                "tokens": 3
+              }
+            ],
+            [
+              {
+                "text": "",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 60,
+                "tokens": 1
+              },
+              {
+                "text": "lookup chalk",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "place ruby",
+                "ended": true,
+                "event": "placed",
+                "inputs": 59,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 61,
+                "tokens": 2
+              }
+            ]
+          ],
+          "seconds": 13.418928600000072
+        },
+        "metrics": {
+          "completed": 1,
+          "placed": 5,
+          "premature": 0,
+          "repeated": 4,
+          "help": 0,
+          "actions": 19,
+          "inputs": 1149,
+          "tokens": 54,
+          "calls": 19,
+          "truncated": 0,
+          "actions_per_completion": 19.0,
+          "seconds": 13.418928600000072
+        },
+        "geometry": {
+          "matched": 0.6538156867027283,
+          "mismatched": 0.6382462382316589,
+          "spread": 0.05864591896533966
+        },
+        "accepted": true
+      },
+      {
+        "wake": {
+          "traces": [
+            [
+              {
+                "text": "lookup beans",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 57,
+                "tokens": 3
+              },
+              {
+                "text": "place north",
+                "ended": true,
+                "event": "placed",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "place north",
+                "ended": true,
+                "event": "extra",
+                "inputs": 62,
+                "tokens": 3
+              }
+            ],
+            [
+              {
+                "text": "place south",
+                "ended": true,
+                "event": "placed",
+                "inputs": 62,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 61,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "lookup red",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 63,
+                "tokens": 3
+              },
+              {
+                "text": "lookup red",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 3
+              },
+              {
+                "text": "lookup red",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 3
+              },
+              {
+                "text": "lookup red",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 3
+              },
+              {
+                "text": "lookup red",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 3
+              }
+            ],
+            [
+              {
+                "text": "place blue",
+                "ended": true,
+                "event": "placed",
+                "inputs": 62,
+                "tokens": 3
+              },
+              {
+                "text": "place blue",
+                "ended": true,
+                "event": "extra",
+                "inputs": 61,
+                "tokens": 3
+              }
+            ]
+          ],
+          "seconds": 8.682840999999826
+        },
+        "wake_score": {
+          "completed": 1,
+          "placed": 3,
+          "premature": 0,
+          "repeated": 4,
+          "help": 0,
+          "actions": 12,
+          "inputs": 732,
+          "tokens": 35,
+          "calls": 12,
+          "truncated": 0,
+          "actions_per_completion": 12.0,
+          "seconds": 8.682840999999826
+        },
+        "fit": {
+          "history": [
+            {
+              "examples": [
+                {
+                  "language": 0.37440958619117737,
+                  "jepa": 0.0,
+                  "language_tokens": 60,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.6846232414245605,
+                  "jepa": 0.0,
+                  "language_tokens": 66,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.17289501428604126,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.1852148026227951,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 12.358214378356934
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.11312347650527954,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.08528181165456772,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.08258664608001709,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.9197899699211121,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 8.33311939239502
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.08021590113639832,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.13412980735301971,
+                  "jepa": 0.0,
+                  "language_tokens": 66,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.030103961005806923,
+                  "jepa": 0.0,
+                  "language_tokens": 60,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.07318773865699768,
+                  "jepa": 0.0,
+                  "language_tokens": 60,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 3.6244101524353027
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.08072206377983093,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.13546887040138245,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.03295162320137024,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.03294902294874191,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 5.525348663330078
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.05930522456765175,
+                  "jepa": 0.0,
+                  "language_tokens": 66,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.022557025775313377,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.00886614341288805,
+                  "jepa": 0.0,
+                  "language_tokens": 60,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.02519620768725872,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 1.8572804927825928
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.003838274395093322,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.008392127230763435,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.003629486309364438,
+                  "jepa": 0.0,
+                  "language_tokens": 60,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.006371820345520973,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 0.4090140163898468
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.002388090593740344,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.0019846779759973288,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.0015143491327762604,
+                  "jepa": 0.0,
+                  "language_tokens": 60,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.0037342365831136703,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 0.12463352829217911
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.0034600715152919292,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.00024915262474678457,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.0009404008160345256,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.0003301893884781748,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 0.1335022747516632
+            }
+          ],
+          "seconds": 62.925641100000576
+        },
+        "sha": "fd6f5e3288e5abda88211c20a4af22ead45eef243cf9776c76f757209bb5bc78",
+        "development": {
+          "traces": [
+            [
+              {
+                "text": "lookup cotton",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 57,
+                "tokens": 3
+              },
+              {
+                "text": "place teal",
+                "ended": true,
+                "event": "placed",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 62,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "place black",
+                "ended": true,
+                "event": "placed",
+                "inputs": 62,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 61,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "lookup fruit",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 63,
+                "tokens": 3
+              },
+              {
+                "text": "place east",
+                "ended": true,
+                "event": "placed",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 62,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "lookup oil",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 56,
+                "tokens": 3
+              },
+              {
+                "text": "place peach",
+                "ended": true,
+                "event": "placed",
+                "inputs": 59,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 61,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "place coral",
+                "ended": true,
+                "event": "placed",
+                "inputs": 62,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 62,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "lookup chalk",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "place ruby",
+                "ended": true,
+                "event": "placed",
+                "inputs": 59,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 61,
+                "tokens": 2
+              }
+            ]
+          ],
+          "seconds": 11.228964500000075
+        },
+        "metrics": {
+          "completed": 6,
+          "placed": 6,
+          "premature": 0,
+          "repeated": 0,
+          "help": 0,
+          "actions": 16,
+          "inputs": 967,
+          "tokens": 42,
+          "calls": 16,
+          "truncated": 0,
+          "actions_per_completion": 2.6666666666666665,
+          "seconds": 11.228964500000075
+        },
+        "geometry": {
+          "matched": 0.6393683552742004,
+          "mismatched": 0.6223021149635315,
+          "spread": 0.07420691102743149
+        },
+        "accepted": true
+      },
+      {
+        "wake": {
+          "traces": [
+            [
+              {
+                "text": "lookup cocoa",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 59,
+                "tokens": 3
+              },
+              {
+                "text": "place amber",
+                "ended": true,
+                "event": "placed",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 62,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "place bronze",
+                "ended": true,
+                "event": "placed",
+                "inputs": 61,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 61,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "lookup paper",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 61,
+                "tokens": 3
+              },
+              {
+                "text": "place pink",
+                "ended": true,
+                "event": "placed",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 62,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "place olive",
+                "ended": true,
+                "event": "placed",
+                "inputs": 62,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 62,
+                "tokens": 2
+              }
+            ]
+          ],
+          "seconds": 6.597334000000046
+        },
+        "wake_score": {
+          "completed": 4,
+          "placed": 4,
+          "premature": 0,
+          "repeated": 0,
+          "help": 0,
+          "actions": 10,
+          "inputs": 610,
+          "tokens": 26,
+          "calls": 10,
+          "truncated": 0,
+          "actions_per_completion": 2.5,
+          "seconds": 6.597334000000046
+        },
+        "fit": {
+          "history": [
+            {
+              "examples": [
+                {
+                  "language": 0.0016711032949388027,
+                  "jepa": 0.0,
+                  "language_tokens": 62,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.001050602295435965,
+                  "jepa": 0.0,
+                  "language_tokens": 66,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.0006229078280739486,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.0007063481025397778,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 0.10840349644422531
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.0003569439286366105,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.0010718711419031024,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.0004592041950672865,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.0016281964490190148,
+                  "jepa": 0.0,
+                  "language_tokens": 62,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 0.14519765973091125
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.0003743815468624234,
+                  "jepa": 0.0,
+                  "language_tokens": 64,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.001285818754695356,
+                  "jepa": 0.0,
+                  "language_tokens": 62,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.0008652266697026789,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.0007805135101079941,
+                  "jepa": 0.0,
+                  "language_tokens": 60,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 0.09091496467590332
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.0005868175067007542,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.0007436324958689511,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.00012750312453135848,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.00018674177408684045,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 0.07233180850744247
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.029613876715302467,
+                  "jepa": 0.0,
+                  "language_tokens": 64,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 8.137563418131322e-05,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.0002485773293301463,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.00024487529299221933,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 6.173961162567139
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.00020102690905332565,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.00011729486141121015,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.00011502605775604025,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.00010732013470260426,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 0.009687989018857479
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.056540265679359436,
+                  "jepa": 0.0,
+                  "language_tokens": 65,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.3060772716999054,
+                  "jepa": 0.0,
+                  "language_tokens": 64,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.00011735309817595407,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.0008001191890798509,
+                  "jepa": 0.0,
+                  "language_tokens": 66,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 74.7594223022461
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.00010340851440560073,
+                  "jepa": 0.0,
+                  "language_tokens": 64,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.0001271280343644321,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.0007208883762359619,
+                  "jepa": 0.0,
+                  "language_tokens": 66,
+                  "view_tokens": 0
+                },
+                {
+                  "language": 0.000294350873446092,
+                  "jepa": 0.0,
+                  "language_tokens": 63,
+                  "view_tokens": 0
+                }
+              ],
+              "gradient": 0.024052154272794724
+            }
+          ],
+          "seconds": 63.791486999999506
+        },
+        "sha": "44771072ea0d343066448c5466b69a180aaf0d83a07ad424e3246189b6700051",
+        "development": {
+          "traces": [
+            [
+              {
+                "text": "lookup cotton",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 57,
+                "tokens": 3
+              },
+              {
+                "text": "place teal",
+                "ended": true,
+                "event": "placed",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 62,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "place black",
+                "ended": true,
+                "event": "placed",
+                "inputs": 62,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 61,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "lookup fruit",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 63,
+                "tokens": 3
+              },
+              {
+                "text": "place east",
+                "ended": true,
+                "event": "placed",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 62,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "lookup oil",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 56,
+                "tokens": 3
+              },
+              {
+                "text": "place peach",
+                "ended": true,
+                "event": "placed",
+                "inputs": 59,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 61,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "place coral",
+                "ended": true,
+                "event": "placed",
+                "inputs": 62,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 62,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "lookup chalk",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "place ruby",
+                "ended": true,
+                "event": "placed",
+                "inputs": 59,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 61,
+                "tokens": 2
+              }
+            ]
+          ],
+          "seconds": 10.80853020000086
+        },
+        "metrics": {
+          "completed": 6,
+          "placed": 6,
+          "premature": 0,
+          "repeated": 0,
+          "help": 0,
+          "actions": 16,
+          "inputs": 967,
+          "tokens": 42,
+          "calls": 16,
+          "truncated": 0,
+          "actions_per_completion": 2.6666666666666665,
+          "seconds": 10.80853020000086
+        },
+        "geometry": {
+          "matched": 0.6155434250831604,
+          "mismatched": 0.5991160273551941,
+          "spread": 0.08201176673173904
+        },
+        "accepted": true
+      }
+    ],
+    "jepa": [
+      {
+        "wake": {
+          "traces": [
+            [
+              {
+                "text": "<tool_call>\n<tool>\n<tool_call>\n<tool",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 57,
+                "tokens": 12
+              },
+              {
+                "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 12
+              },
+              {
+                "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 12
+              },
+              {
+                "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 12
+              },
+              {
+                "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 12
+              }
+            ],
+            [
+              {
+                "text": "place\nplace\nplace\nplace\nplace\nplace",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 62,
+                "tokens": 12
+              },
+              {
+                "text": "place\nplace\nplace\nplace\nplace\nplace",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 64,
+                "tokens": 12
+              },
+              {
+                "text": "place\nplace\nplace\nplace\nplace\nplace",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 64,
+                "tokens": 12
+              },
+              {
+                "text": "place\nplace\nplace\nplace\nplace\nplace",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 64,
+                "tokens": 12
+              },
+              {
+                "text": "place\nplace\nplace\nplace\nplace\nplace",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 64,
+                "tokens": 12
+              }
+            ],
+            [
+              {
+                "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 63,
+                "tokens": 12
+              },
+              {
+                "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 12
+              },
+              {
+                "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 12
+              },
+              {
+                "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 12
+              },
+              {
+                "text": "<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>\n<tool_call>",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 12
+              }
+            ],
+            [
+              {
+                "text": "place\nplace\nplace\nplace\nplace\nplace",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 62,
+                "tokens": 12
+              },
+              {
+                "text": "place\nplace\nplace\nplace\nplace\nplace",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 64,
+                "tokens": 12
+              },
+              {
+                "text": "place\nplace\nplace\nplace\nplace\nplace",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 64,
+                "tokens": 12
+              },
+              {
+                "text": "place\nplace\nplace\nplace\nplace\nplace",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 64,
+                "tokens": 12
+              },
+              {
+                "text": "place\nplace\nplace\nplace\nplace\nplace",
+                "ended": false,
+                "event": "invalid",
+                "inputs": 64,
+                "tokens": 12
+              }
+            ]
+          ],
+          "seconds": 24.882088599999406
+        },
+        "wake_score": {
+          "completed": 0,
+          "placed": 0,
+          "premature": 0,
+          "repeated": 15,
+          "help": 0,
+          "actions": 20,
+          "inputs": 1244,
+          "tokens": 240,
+          "calls": 20,
+          "truncated": 20,
+          "actions_per_completion": null,
+          "seconds": 24.882088599999406
+        },
+        "fit": {
+          "history": [
+            {
+              "examples": [
+                {
+                  "language": 10.964012145996094,
+                  "jepa": 0.34686893224716187,
+                  "language_tokens": 60,
+                  "view_tokens": 44
+                }
+              ],
+              "gradient": 49.35686111450195
+            },
+            {
+              "examples": [
+                {
+                  "language": 5.910713195800781,
+                  "jepa": 0.33933889865875244,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 7.583141803741455,
+                  "jepa": 0.3391880989074707,
+                  "language_tokens": 60,
+                  "view_tokens": 44
+                }
+              ],
+              "gradient": 44.0201530456543
+            },
+            {
+              "examples": [
+                {
+                  "language": 4.42988920211792,
+                  "jepa": 0.3374488949775696,
+                  "language_tokens": 65,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 4.311898708343506,
+                  "jepa": 0.33237385749816895,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 4.275542736053467,
+                  "jepa": 0.3303208351135254,
+                  "language_tokens": 60,
+                  "view_tokens": 44
+                }
+              ],
+              "gradient": 33.504905700683594
+            },
+            {
+              "examples": [
+                {
+                  "language": 4.389169692993164,
+                  "jepa": 0.3238767981529236,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 2.77380633354187,
+                  "jepa": 0.31948280334472656,
+                  "language_tokens": 60,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 3.0216989517211914,
+                  "jepa": 0.3232981562614441,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 3.0850830078125,
+                  "jepa": 0.32760918140411377,
+                  "language_tokens": 65,
+                  "view_tokens": 44
+                }
+              ],
+              "gradient": 24.166942596435547
+            },
+            {
+              "examples": [
+                {
+                  "language": 2.9519975185394287,
+                  "jepa": 0.30007851123809814,
+                  "language_tokens": 66,
+                  "view_tokens": 46
+                },
+                {
+                  "language": 1.8907057046890259,
+                  "jepa": 0.30681508779525757,
+                  "language_tokens": 60,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 1.9429630041122437,
+                  "jepa": 0.31061893701553345,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 3.279203414916992,
+                  "jepa": 0.3111650347709656,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                }
+              ],
+              "gradient": 24.60946273803711
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.9943056106567383,
+                  "jepa": 0.2873225212097168,
+                  "language_tokens": 63,
+                  "view_tokens": 46
+                },
+                {
+                  "language": 1.79237699508667,
+                  "jepa": 0.286594033241272,
+                  "language_tokens": 66,
+                  "view_tokens": 46
+                },
+                {
+                  "language": 1.0300239324569702,
+                  "jepa": 0.29107141494750977,
+                  "language_tokens": 60,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 1.0853843688964844,
+                  "jepa": 0.29760026931762695,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                }
+              ],
+              "gradient": 20.550811767578125
+            },
+            {
+              "examples": [
+                {
+                  "language": 1.0540350675582886,
+                  "jepa": 0.27869802713394165,
+                  "language_tokens": 65,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.5257599949836731,
+                  "jepa": 0.2720121145248413,
+                  "language_tokens": 63,
+                  "view_tokens": 46
+                },
+                {
+                  "language": 0.9597436785697937,
+                  "jepa": 0.284335196018219,
+                  "language_tokens": 65,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 1.4491651058197021,
+                  "jepa": 0.2809821367263794,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                }
+              ],
+              "gradient": 23.506155014038086
+            },
+            {
+              "examples": [
+                {
+                  "language": 1.7545197010040283,
+                  "jepa": 0.2600018382072449,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.40943923592567444,
+                  "jepa": 0.2623171806335449,
+                  "language_tokens": 65,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.2558349668979645,
+                  "jepa": 0.25688958168029785,
+                  "language_tokens": 63,
+                  "view_tokens": 46
+                },
+                {
+                  "language": 1.1381758451461792,
+                  "jepa": 0.26433247327804565,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                }
+              ],
+              "gradient": 18.064226150512695
+            }
+          ],
+          "seconds": 113.15150340000037
+        },
+        "sha": "f7042f30d071c688dc54edbec6f389f67b1185f33864b6f4c4b25cdc38721415",
+        "development": {
+          "traces": [
+            [
+              {
+                "text": "lookup cotton",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 57,
+                "tokens": 3
+              },
+              {
+                "text": "place teal",
+                "ended": true,
+                "event": "placed",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "place teal",
+                "ended": true,
+                "event": "extra",
+                "inputs": 62,
+                "tokens": 3
+              }
+            ],
+            [
+              {
+                "text": "place black",
+                "ended": true,
+                "event": "placed",
+                "inputs": 62,
+                "tokens": 3
+              },
+              {
+                "text": "place black",
+                "ended": true,
+                "event": "extra",
+                "inputs": 61,
+                "tokens": 3
+              }
+            ],
+            [
+              {
+                "text": "lookup east",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 63,
+                "tokens": 3
+              },
+              {
+                "text": "lookup east",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 3
+              },
+              {
+                "text": "lookup east",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 3
+              },
+              {
+                "text": "lookup east",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 3
+              },
+              {
+                "text": "lookup east",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 3
+              }
+            ],
+            [
+              {
+                "text": "lookup oil",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 56,
+                "tokens": 3
+              },
+              {
+                "text": "place peach",
+                "ended": true,
+                "event": "placed",
+                "inputs": 59,
+                "tokens": 3
+              },
+              {
+                "text": "place peach",
+                "ended": true,
+                "event": "extra",
+                "inputs": 61,
+                "tokens": 3
+              }
+            ],
+            [
+              {
+                "text": "place coral",
+                "ended": true,
+                "event": "placed",
+                "inputs": 62,
+                "tokens": 3
+              },
+              {
+                "text": "place coral",
+                "ended": true,
+                "event": "extra",
+                "inputs": 62,
+                "tokens": 3
+              }
+            ],
+            [
+              {
+                "text": "",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 60,
+                "tokens": 1
+              },
+              {
+                "text": "lookup chalk",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "place ruby",
+                "ended": true,
+                "event": "placed",
+                "inputs": 59,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 61,
+                "tokens": 2
+              }
+            ]
+          ],
+          "seconds": 13.3779827999997
+        },
+        "metrics": {
+          "completed": 1,
+          "placed": 5,
+          "premature": 0,
+          "repeated": 4,
+          "help": 0,
+          "actions": 19,
+          "inputs": 1149,
+          "tokens": 54,
+          "calls": 19,
+          "truncated": 0,
+          "actions_per_completion": 19.0,
+          "seconds": 13.3779827999997
+        },
+        "geometry": {
+          "matched": 0.7529301047325134,
+          "mismatched": 0.7344275116920471,
+          "spread": 0.05284111574292183
+        },
+        "accepted": true
+      },
+      {
+        "wake": {
+          "traces": [
+            [
+              {
+                "text": "lookup beans",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 57,
+                "tokens": 3
+              },
+              {
+                "text": "place north",
+                "ended": true,
+                "event": "placed",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "place north",
+                "ended": true,
+                "event": "extra",
+                "inputs": 62,
+                "tokens": 3
+              }
+            ],
+            [
+              {
+                "text": "place south",
+                "ended": true,
+                "event": "placed",
+                "inputs": 62,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 61,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "lookup red",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 63,
+                "tokens": 3
+              },
+              {
+                "text": "lookup red",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 3
+              },
+              {
+                "text": "lookup red",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 3
+              },
+              {
+                "text": "lookup red",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 3
+              },
+              {
+                "text": "lookup red",
+                "ended": true,
+                "event": "invalid",
+                "inputs": 61,
+                "tokens": 3
+              }
+            ],
+            [
+              {
+                "text": "place blue",
+                "ended": true,
+                "event": "placed",
+                "inputs": 62,
+                "tokens": 3
+              },
+              {
+                "text": "place blue",
+                "ended": true,
+                "event": "extra",
+                "inputs": 61,
+                "tokens": 3
+              }
+            ]
+          ],
+          "seconds": 8.405965099999776
+        },
+        "wake_score": {
+          "completed": 1,
+          "placed": 3,
+          "premature": 0,
+          "repeated": 4,
+          "help": 0,
+          "actions": 12,
+          "inputs": 732,
+          "tokens": 35,
+          "calls": 12,
+          "truncated": 0,
+          "actions_per_completion": 12.0,
+          "seconds": 8.405965099999776
+        },
+        "fit": {
+          "history": [
+            {
+              "examples": [
+                {
+                  "language": 0.3836519718170166,
+                  "jepa": 0.26001423597335815,
+                  "language_tokens": 60,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.6892583966255188,
+                  "jepa": 0.23959344625473022,
+                  "language_tokens": 66,
+                  "view_tokens": 46
+                },
+                {
+                  "language": 0.17430658638477325,
+                  "jepa": 0.24825775623321533,
+                  "language_tokens": 65,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.18780823051929474,
+                  "jepa": 0.2431243658065796,
+                  "language_tokens": 63,
+                  "view_tokens": 46
+                }
+              ],
+              "gradient": 12.55732536315918
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.11488735675811768,
+                  "jepa": 0.2585136294364929,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.08554472774267197,
+                  "jepa": 0.22671985626220703,
+                  "language_tokens": 65,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.08353671431541443,
+                  "jepa": 0.23024892807006836,
+                  "language_tokens": 65,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.9258524179458618,
+                  "jepa": 0.2286512851715088,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                }
+              ],
+              "gradient": 8.604439735412598
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.0830194279551506,
+                  "jepa": 0.22681677341461182,
+                  "language_tokens": 65,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.13720251619815826,
+                  "jepa": 0.20056283473968506,
+                  "language_tokens": 66,
+                  "view_tokens": 46
+                },
+                {
+                  "language": 0.032441459596157074,
+                  "jepa": 0.20205724239349365,
+                  "language_tokens": 60,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.07867420464754105,
+                  "jepa": 0.22007447481155396,
+                  "language_tokens": 60,
+                  "view_tokens": 44
+                }
+              ],
+              "gradient": 4.096494674682617
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.0815468430519104,
+                  "jepa": 0.20501482486724854,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.13990120589733124,
+                  "jepa": 0.18615686893463135,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.03590916469693184,
+                  "jepa": 0.2010592222213745,
+                  "language_tokens": 65,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.03436550125479698,
+                  "jepa": 0.1822115182876587,
+                  "language_tokens": 65,
+                  "view_tokens": 44
+                }
+              ],
+              "gradient": 5.726011276245117
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.06847921758890152,
+                  "jepa": 0.16005784273147583,
+                  "language_tokens": 66,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.025061750784516335,
+                  "jepa": 0.16778481006622314,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.010506413877010345,
+                  "jepa": 0.17064827680587769,
+                  "language_tokens": 60,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.026838017627596855,
+                  "jepa": 0.1595144271850586,
+                  "language_tokens": 65,
+                  "view_tokens": 44
+                }
+              ],
+              "gradient": 2.4465317726135254
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.005272669717669487,
+                  "jepa": 0.1412672996520996,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.011508543975651264,
+                  "jepa": 0.14376378059387207,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.004679003730416298,
+                  "jepa": 0.14156734943389893,
+                  "language_tokens": 60,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.007915985770523548,
+                  "jepa": 0.1468539834022522,
+                  "language_tokens": 65,
+                  "view_tokens": 44
+                }
+              ],
+              "gradient": 1.2907816171646118
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.003750468837097287,
+                  "jepa": 0.1177903413772583,
+                  "language_tokens": 65,
+                  "view_tokens": 45
+                },
+                {
+                  "language": 0.002710048807784915,
+                  "jepa": 0.1161494255065918,
+                  "language_tokens": 65,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.0021153080742806196,
+                  "jepa": 0.11159676313400269,
+                  "language_tokens": 60,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.003964654635637999,
+                  "jepa": 0.11685216426849365,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                }
+              ],
+              "gradient": 0.9883093237876892
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.003474192460998893,
+                  "jepa": 0.102120041847229,
+                  "language_tokens": 63,
+                  "view_tokens": 45
+                },
+                {
+                  "language": 0.000364183186320588,
+                  "jepa": 0.09022068977355957,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.0012529209489002824,
+                  "jepa": 0.08596283197402954,
+                  "language_tokens": 65,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.0005495095974765718,
+                  "jepa": 0.08429181575775146,
+                  "language_tokens": 63,
+                  "view_tokens": 46
+                }
+              ],
+              "gradient": 0.8379353880882263
+            }
+          ],
+          "seconds": 137.85725080000066
+        },
+        "sha": "e524c31500e3845bf4f689ceed14918f7aa41408e03fb161b5dd94e3e8b3c2a6",
+        "development": {
+          "traces": [
+            [
+              {
+                "text": "lookup cotton",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 57,
+                "tokens": 3
+              },
+              {
+                "text": "place teal",
+                "ended": true,
+                "event": "placed",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 62,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "place black",
+                "ended": true,
+                "event": "placed",
+                "inputs": 62,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 61,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "lookup fruit",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 63,
+                "tokens": 3
+              },
+              {
+                "text": "place east",
+                "ended": true,
+                "event": "placed",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 62,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "lookup oil",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 56,
+                "tokens": 3
+              },
+              {
+                "text": "place peach",
+                "ended": true,
+                "event": "placed",
+                "inputs": 59,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 61,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "place coral",
+                "ended": true,
+                "event": "placed",
+                "inputs": 62,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 62,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "lookup chalk",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "place ruby",
+                "ended": true,
+                "event": "placed",
+                "inputs": 59,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 61,
+                "tokens": 2
+              }
+            ]
+          ],
+          "seconds": 10.395788799999536
+        },
+        "metrics": {
+          "completed": 6,
+          "placed": 6,
+          "premature": 0,
+          "repeated": 0,
+          "help": 0,
+          "actions": 16,
+          "inputs": 967,
+          "tokens": 42,
+          "calls": 16,
+          "truncated": 0,
+          "actions_per_completion": 2.6666666666666665,
+          "seconds": 10.395788799999536
+        },
+        "geometry": {
+          "matched": 0.9335643649101257,
+          "mismatched": 0.9189727902412415,
+          "spread": 0.028119171038269997
+        },
+        "accepted": true
+      },
+      {
+        "wake": {
+          "traces": [
+            [
+              {
+                "text": "lookup cocoa",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 59,
+                "tokens": 3
+              },
+              {
+                "text": "place amber",
+                "ended": true,
+                "event": "placed",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 62,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "place bronze",
+                "ended": true,
+                "event": "placed",
+                "inputs": 61,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 61,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "lookup paper",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 61,
+                "tokens": 3
+              },
+              {
+                "text": "place pink",
+                "ended": true,
+                "event": "placed",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 62,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "place olive",
+                "ended": true,
+                "event": "placed",
+                "inputs": 62,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 62,
+                "tokens": 2
+              }
+            ]
+          ],
+          "seconds": 6.164538699999866
+        },
+        "wake_score": {
+          "completed": 4,
+          "placed": 4,
+          "premature": 0,
+          "repeated": 0,
+          "help": 0,
+          "actions": 10,
+          "inputs": 610,
+          "tokens": 26,
+          "calls": 10,
+          "truncated": 0,
+          "actions_per_completion": 2.5,
+          "seconds": 6.164538699999866
+        },
+        "fit": {
+          "history": [
+            {
+              "examples": [
+                {
+                  "language": 0.0019312739605084062,
+                  "jepa": 0.06759679317474365,
+                  "language_tokens": 62,
+                  "view_tokens": 45
+                },
+                {
+                  "language": 0.0012996350415050983,
+                  "jepa": 0.06041485071182251,
+                  "language_tokens": 66,
+                  "view_tokens": 46
+                },
+                {
+                  "language": 0.0004813366394955665,
+                  "jepa": 0.06483709812164307,
+                  "language_tokens": 65,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.0005569617496803403,
+                  "jepa": 0.06589698791503906,
+                  "language_tokens": 65,
+                  "view_tokens": 44
+                }
+              ],
+              "gradient": 0.6803461313247681
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.0002710595726966858,
+                  "jepa": 0.0570758581161499,
+                  "language_tokens": 63,
+                  "view_tokens": 45
+                },
+                {
+                  "language": 0.0009402927826158702,
+                  "jepa": 0.05049431324005127,
+                  "language_tokens": 65,
+                  "view_tokens": 45
+                },
+                {
+                  "language": 0.0003955868014600128,
+                  "jepa": 0.05144822597503662,
+                  "language_tokens": 65,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.001705185859464109,
+                  "jepa": 0.051865994930267334,
+                  "language_tokens": 62,
+                  "view_tokens": 45
+                }
+              ],
+              "gradient": 0.6338883638381958
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.0006277879583649337,
+                  "jepa": 0.03619527816772461,
+                  "language_tokens": 64,
+                  "view_tokens": 46
+                },
+                {
+                  "language": 0.0015650155255571008,
+                  "jepa": 0.038988471031188965,
+                  "language_tokens": 62,
+                  "view_tokens": 45
+                },
+                {
+                  "language": 0.0012998091988265514,
+                  "jepa": 0.05005335807800293,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.0007252490613609552,
+                  "jepa": 0.03894728422164917,
+                  "language_tokens": 60,
+                  "view_tokens": 44
+                }
+              ],
+              "gradient": 0.4966967701911926
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.001209469512104988,
+                  "jepa": 0.04082363843917847,
+                  "language_tokens": 63,
+                  "view_tokens": 46
+                },
+                {
+                  "language": 0.0008252150728367269,
+                  "jepa": 0.03904616832733154,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.00012798279931303114,
+                  "jepa": 0.031087219715118408,
+                  "language_tokens": 63,
+                  "view_tokens": 46
+                },
+                {
+                  "language": 0.00033286531106568873,
+                  "jepa": 0.028616130352020264,
+                  "language_tokens": 65,
+                  "view_tokens": 45
+                }
+              ],
+              "gradient": 0.45108741521835327
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.001231245812959969,
+                  "jepa": 0.0252264142036438,
+                  "language_tokens": 64,
+                  "view_tokens": 45
+                },
+                {
+                  "language": 7.776086567901075e-05,
+                  "jepa": 0.02610832452774048,
+                  "language_tokens": 63,
+                  "view_tokens": 45
+                },
+                {
+                  "language": 0.0005548655753955245,
+                  "jepa": 0.031226515769958496,
+                  "language_tokens": 63,
+                  "view_tokens": 46
+                },
+                {
+                  "language": 0.00048920075641945,
+                  "jepa": 0.0323641300201416,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                }
+              ],
+              "gradient": 0.3643096685409546
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.0001876833412097767,
+                  "jepa": 0.01963019371032715,
+                  "language_tokens": 63,
+                  "view_tokens": 45
+                },
+                {
+                  "language": 0.00021776981884613633,
+                  "jepa": 0.022333145141601562,
+                  "language_tokens": 63,
+                  "view_tokens": 45
+                },
+                {
+                  "language": 0.0001021560383378528,
+                  "jepa": 0.016768217086791992,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.00013580841186922044,
+                  "jepa": 0.017123103141784668,
+                  "language_tokens": 65,
+                  "view_tokens": 45
+                }
+              ],
+              "gradient": 0.2557136118412018
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.0011522002751007676,
+                  "jepa": 0.01598876714706421,
+                  "language_tokens": 65,
+                  "view_tokens": 47
+                },
+                {
+                  "language": 0.0005428227013908327,
+                  "jepa": 0.013646602630615234,
+                  "language_tokens": 64,
+                  "view_tokens": 46
+                },
+                {
+                  "language": 0.00017385084356646985,
+                  "jepa": 0.018202364444732666,
+                  "language_tokens": 63,
+                  "view_tokens": 46
+                },
+                {
+                  "language": 0.001209540874697268,
+                  "jepa": 0.016815900802612305,
+                  "language_tokens": 66,
+                  "view_tokens": 44
+                }
+              ],
+              "gradient": 0.2353833168745041
+            },
+            {
+              "examples": [
+                {
+                  "language": 0.00012712852912954986,
+                  "jepa": 0.015194714069366455,
+                  "language_tokens": 64,
+                  "view_tokens": 47
+                },
+                {
+                  "language": 0.00012575766595546156,
+                  "jepa": 0.014187216758728027,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                },
+                {
+                  "language": 0.0007042011129669845,
+                  "jepa": 0.012817859649658203,
+                  "language_tokens": 66,
+                  "view_tokens": 46
+                },
+                {
+                  "language": 0.00045852852053940296,
+                  "jepa": 0.011242330074310303,
+                  "language_tokens": 63,
+                  "view_tokens": 44
+                }
+              ],
+              "gradient": 0.19142699241638184
+            }
+          ],
+          "seconds": 137.63038179999967
+        },
+        "sha": "103378d953f2cb3ebb33acdbbf7553ec4702a9471d4b4155c4c1ff0342bb2fdc",
+        "development": {
+          "traces": [
+            [
+              {
+                "text": "lookup cotton",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 57,
+                "tokens": 3
+              },
+              {
+                "text": "place teal",
+                "ended": true,
+                "event": "placed",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 62,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "place black",
+                "ended": true,
+                "event": "placed",
+                "inputs": 62,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 61,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "lookup fruit",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 63,
+                "tokens": 3
+              },
+              {
+                "text": "place east",
+                "ended": true,
+                "event": "placed",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 62,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "lookup oil",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 56,
+                "tokens": 3
+              },
+              {
+                "text": "place peach",
+                "ended": true,
+                "event": "placed",
+                "inputs": 59,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 61,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "place coral",
+                "ended": true,
+                "event": "placed",
+                "inputs": 62,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 62,
+                "tokens": 2
+              }
+            ],
+            [
+              {
+                "text": "lookup chalk",
+                "ended": true,
+                "event": "lookup",
+                "inputs": 60,
+                "tokens": 3
+              },
+              {
+                "text": "place ruby",
+                "ended": true,
+                "event": "placed",
+                "inputs": 59,
+                "tokens": 3
+              },
+              {
+                "text": "Done",
+                "ended": true,
+                "event": "done",
+                "inputs": 61,
+                "tokens": 2
+              }
+            ]
+          ],
+          "seconds": 10.74426929999936
+        },
+        "metrics": {
+          "completed": 6,
+          "placed": 6,
+          "premature": 0,
+          "repeated": 0,
+          "help": 0,
+          "actions": 16,
+          "inputs": 967,
+          "tokens": 42,
+          "calls": 16,
+          "truncated": 0,
+          "actions_per_completion": 2.6666666666666665,
+          "seconds": 10.74426929999936
+        },
+        "geometry": {
+          "matched": 0.9899337291717529,
+          "mismatched": 0.9880850911140442,
+          "spread": 0.004465410951524973
+        },
+        "accepted": true
+      }
+    ]
+  }
+}
