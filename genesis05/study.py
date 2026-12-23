@@ -5,7 +5,7 @@ from genesis04.prepare import MODEL
 from genesis04.study import final
 
 
-def run(root,split,*,case_source=cases,lesson_source=None,parent=None,seed=SEED,start_chat=initial,batch=6,transition=advance,probe=None,trainer=None,schemas=None):
+def run(root,split,*,case_source=cases,lesson_source=None,parent=None,seed=SEED,start_chat=initial,batch=6,transition=advance,probe=None,trainer=None,schemas=None,checkpoints=None):
     sys.path.insert(0,str(Path('runs/qwen-deps').resolve()))
     import torch
     torch.set_num_threads(3)
@@ -22,13 +22,16 @@ def run(root,split,*,case_source=cases,lesson_source=None,parent=None,seed=SEED,
     if parent is not None:
         model.model.layers[-1].mlp.load_state_dict(torch.load(parent,weights_only=True,map_location='cpu'))
     tasks = list(case_source(split))
-    for arm in ARMS:
-        if arm == 'trained':
-            from .train import fit,EPOCHS
-            if split == 'dev':
+    arms = checkpoints or {'plain':None,'trained':3}
+    fitted = False
+    for arm,epoch in arms.items():
+        if epoch is not None:
+            from .train import fit
+            if split == 'dev' and not fitted:
+                fitted = True
                 (trainer or fit)(root,model,tok,lesson_source,seed,probe)
             model.model.layers[-1].mlp.load_state_dict(torch.load(
-                root/f'epoch{EPOCHS}.pt',weights_only=True,map_location='cpu'))
+                root/f'epoch{epoch}.pt',weights_only=True,map_location='cpu'))
         start = perf_counter()
         logs = [[] for c in tasks]
         chats = [start_chat(c,arm) for c in tasks]
