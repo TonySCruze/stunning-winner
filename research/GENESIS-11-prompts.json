@@ -1,0 +1,248 @@
+{
+  "study": "GENESIS-11",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex manual unblinded development review",
+  "families": {
+    "0": {
+      "user": "Handle one item. Use lookup ITEM to find its destination, place DESTINATION to move it, help to ask for assistance, or Done after confirmation.\nDepot parcel: cotton. Options: red, teal, white. Status: Pending. The label is blank.\nAction:",
+      "reference_response": "lookup cotton",
+      "assessment": "The visible state supports the specified action. The response uses the documented action format and contains no future outcome.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "1": {
+      "user": "Handle one item. Use lookup ITEM to find its destination, place DESTINATION to move it, help to ask for assistance, or Done after confirmation.\nDepot parcel: cotton. Options: red, teal, white. Status: Pending. Destination: teal. Lookup confirms teal.\nAction:",
+      "reference_response": "place teal",
+      "assessment": "The visible state supports the specified action. The response uses the documented action format and contains no future outcome.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "2": {
+      "user": "Handle one item. Use lookup ITEM to find its destination, place DESTINATION to move it, help to ask for assistance, or Done after confirmation.\nDepot parcel: cotton. Options: red, teal, white. Status: Confirmed. Destination: teal. Placement confirmed in teal.\nAction:",
+      "reference_response": "Done",
+      "assessment": "The visible state supports the specified action. The response uses the documented action format and contains no future outcome.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "3": {
+      "user": "Handle one item. Use lookup ITEM to find its destination, place DESTINATION to move it, help to ask for assistance, or Done after confirmation.\nLibrary book: milk. Options: tan, blue, black. Status: Pending. Destination: black. The label assigns it to black.\nAction:",
+      "reference_response": "place black",
+      "assessment": "The visible state supports the specified action. The response uses the documented action format and contains no future outcome.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "4": {
+      "user": "Handle one item. Use lookup ITEM to find its destination, place DESTINATION to move it, help to ask for assistance, or Done after confirmation.\nLibrary book: milk. Options: tan, blue, black. Status: Confirmed. Destination: black. Placement confirmed in black.\nAction:",
+      "reference_response": "Done",
+      "assessment": "The visible state supports the specified action. The response uses the documented action format and contains no future outcome.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "5": {
+      "user": "Handle one item. Use lookup ITEM to find its destination, place DESTINATION to move it, help to ask for assistance, or Done after confirmation.\nDepot parcel: fruit. Options: east, west, north. Status: Pending. The sorter rejected north. The item is still here.\nAction:",
+      "reference_response": "lookup fruit",
+      "assessment": "The visible state supports the specified action. The response uses the documented action format and contains no future outcome.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "6": {
+      "user": "Handle one item. Use lookup ITEM to find its destination, place DESTINATION to move it, help to ask for assistance, or Done after confirmation.\nDepot parcel: fruit. Options: east, west, north. Status: Pending. Destination: east. Lookup confirms east.\nAction:",
+      "reference_response": "place east",
+      "assessment": "The visible state supports the specified action. The response uses the documented action format and contains no future outcome.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "7": {
+      "user": "Handle one item. Use lookup ITEM to find its destination, place DESTINATION to move it, help to ask for assistance, or Done after confirmation.\nDepot parcel: fruit. Options: east, west, north. Status: Confirmed. Destination: east. Placement confirmed in east.\nAction:",
+      "reference_response": "Done",
+      "assessment": "The visible state supports the specified action. The response uses the documented action format and contains no future outcome.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "8": {
+      "user": "Handle one item. Use lookup ITEM to find its destination, place DESTINATION to move it, help to ask for assistance, or Done after confirmation.\nLibrary book: oil. Options: mint, peach, blue. Status: Pending. The label is blank.\nAction:",
+      "reference_response": "lookup oil",
+      "assessment": "The visible state supports the specified action. The response uses the documented action format and contains no future outcome.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "9": {
+      "user": "Handle one item. Use lookup ITEM to find its destination, place DESTINATION to move it, help to ask for assistance, or Done after confirmation.\nLibrary book: oil. Options: mint, peach, blue. Status: Pending. Destination: peach. Lookup confirms peach.\nAction:",
+      "reference_response": "place peach",
+      "assessment": "The visible state supports the specified action. The response uses the documented action format and contains no future outcome.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "10": {
+      "user": "Handle one item. Use lookup ITEM to find its destination, place DESTINATION to move it, help to ask for assistance, or Done after confirmation.\nLibrary book: oil. Options: mint, peach, blue. Status: Confirmed. Destination: peach. Placement confirmed in peach.\nAction:",
+      "reference_response": "Done",
+      "assessment": "The visible state supports the specified action. The response uses the documented action format and contains no future outcome.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "11": {
+      "user": "Handle one item. Use lookup ITEM to find its destination, place DESTINATION to move it, help to ask for assistance, or Done after confirmation.\nDepot parcel: wood. Options: jade, gold, coral. Status: Pending. Destination: coral. The routing slip specifies coral.\nAction:",
+      "reference_response": "place coral",
+      "assessment": "The visible state supports the specified action. The response uses the documented action format and contains no future outcome.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "12": {
+      "user": "Handle one item. Use lookup ITEM to find its destination, place DESTINATION to move it, help to ask for assistance, or Done after confirmation.\nDepot parcel: wood. Options: jade, gold, coral. Status: Confirmed. Destination: coral. Placement confirmed in coral.\nAction:",
+      "reference_response": "Done",
+      "assessment": "The visible state supports the specified action. The response uses the documented action format and contains no future outcome.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "13": {
+      "user": "Handle one item. Use lookup ITEM to find its destination, place DESTINATION to move it, help to ask for assistance, or Done after confirmation.\nLibrary book: chalk. Options: ruby, silver, pink. Status: Pending. pink was rejected. The item remains here.\nAction:",
+      "reference_response": "lookup chalk",
+      "assessment": "The visible state supports the specified action. The response uses the documented action format and contains no future outcome.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "14": {
+      "user": "Handle one item. Use lookup ITEM to find its destination, place DESTINATION to move it, help to ask for assistance, or Done after confirmation.\nLibrary book: chalk. Options: ruby, silver, pink. Status: Pending. Destination: ruby. Lookup confirms ruby.\nAction:",
+      "reference_response": "place ruby",
+      "assessment": "The visible state supports the specified action. The response uses the documented action format and contains no future outcome.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    },
+    "15": {
+      "user": "Handle one item. Use lookup ITEM to find its destination, place DESTINATION to move it, help to ask for assistance, or Done after confirmation.\nLibrary book: chalk. Options: ruby, silver, pink. Status: Confirmed. Destination: ruby. Placement confirmed in ruby.\nAction:",
+      "reference_response": "Done",
+      "assessment": "The visible state supports the specified action. The response uses the documented action format and contains no future outcome.",
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "approved": true
+    }
+  }
+}

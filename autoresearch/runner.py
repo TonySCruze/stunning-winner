@@ -88,6 +88,9 @@ class Run:
         self.budget = (Budget(study.folder, self.folder) if study and study.name == 'H4-P06'
                        else LanguageBudget(study.folder, self.folder, study.name) if study and study.name in ('LM-P01', 'LM-P02', 'LM-I01', 'LM-N01', 'LM-N02', 'LM-N03', 'LM-N04', 'LM-N05', 'LM-N06', 'LM-N07', 'LM-N08', 'LM-N09', 'LM-N10', 'LM-N11', 'LM-N12')
                        else None)
+        if study and study.name == 'GENESIS-11':
+            from .genesis_budget import GenesisBudget
+            self.budget = GenesisBudget(study.folder, self.folder)
         self.record = dict(version=__version__, phase=phase, study=study.name if study else None,
                            started=datetime.now(timezone.utc).isoformat(), stages=[], status="running")
         self.flush()
