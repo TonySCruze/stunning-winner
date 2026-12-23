@@ -1,0 +1,19 @@
+{
+  "model_manifest": "0c5d0d3ecfadfd36aadf7e6ffc90b60cb92c064674181cfca083bf0150b37ad5",
+  "small_manifest": "cc214545b6ee63c6681ed6e140344a78eff47310cac695a0abf83ca1347d4f1a",
+  "parent": "b1d30f24164e92e58e6f22b76267d9c5061eca8b86c5cc7e443f80461df2d72d",
+  "mlp": "53acf805a6c73698c57336c64459d554964a4db346595c9413fa497321866967",
+  "seed": 4019,
+  "training_rows": 21,
+  "test_jobs": 7,
+  "precision": "bfloat16 frozen backbone, float32 LoRA",
+  "prior_seconds": 960,
+  "review": "4623ed96a41c1805984b12ec936c347d53edb866d5cc45455440f58851b73c11",
+  "adaptation": "dynamic int8 frozen linears and final MLP LoRA with native 2B reference",
+  "hashes": {
+    "2b-trained.pt": "abb3ea672740ca73fdef9411aaf6eae94289946513c0b4b72ef817dc52a757b5",
+    "08-trained.pt": "a8a06eeddc9713fe1ab503cbcb69c8a420df810dedfb195c91fc42efcc4e63e0",
+    "08-lineage-trained.pt": "c7cfb0ba153414385af11e6d7b1d628681dd20b7201bb312cc8e14dc4c3b997a"
+  },
+  "training": "9d2d54cb83b81ea593d4f56747ba06e68273abe7457e9a1c010a074f6febc329"
+}
