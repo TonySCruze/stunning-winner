@@ -79,6 +79,8 @@ Read the [GENESIS-12 report](research/GENESIS-12-report.md). Both trained arms c
 
 ## Current research baseline
 
-The owner selected GENESIS-12 language-only as the research baseline and shelved JEPA. See [GENESIS-13 direction](research/GENESIS-13-direction.md) for the checkpoint hash and original brainstorming direction. Preserve historical branches and species identities.
+The owner selected GENESIS-13 candidate two as the research baseline. The [baseline record](research/research-baseline.json) pins its checkpoint and parent. GENESIS-12 language-only remains its recovery reference. JEPA is shelved. Preserve historical branches and species identities.
 
-Read the [GENESIS-13 report](research/GENESIS-13-report.md). The continued candidate selected 15/24 correct protected actions versus 8/24 for GENESIS-12 and completed 7/9 rollouts versus 4/9. Both retained 6/6 earlier actions. Combining inspected types with routing guides remains difficult. Preserve all checkpoints. GENESIS-12 remains the owner-selected baseline pending a further decision.
+Read the [GENESIS-13 report](research/GENESIS-13-report.md). The continued candidate selected 15/24 correct protected actions versus 8/24 for GENESIS-12 and completed 7/9 rollouts versus 4/9. Both retained 6/6 earlier actions. Combining inspected types with routing guides remains difficult. Preserve all checkpoints.
+
+The owner authorizes advancing the research baseline for the next training round whenever a candidate shows stronger alignment with EvoMind's useful behavior goals under the study's prospective criteria, including acceptable losses and costs. Review the locked results, record the selected checkpoint hash and ancestry, and update the baseline record and handoff without waiting for another owner approval. Preserve the parent and original verdict when a candidate does not qualify. This authority covers research baselines. Species releases and individual identity changes remain separate decisions.

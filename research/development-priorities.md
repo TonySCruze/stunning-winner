@@ -1,5 +1,11 @@
 # EvoMind development priorities
 
+## Current research lineage
+
+The owner selected GENESIS-13 candidate two as the research baseline after its successful continued-learning study. Use [the baseline record](research-baseline.json) to restore the inherited model, adapter and optimizer. GENESIS-12 language-only remains the parent and recovery reference. JEPA remains shelved.
+
+Advance the research baseline for the next round when a candidate demonstrates stronger alignment with useful behavior goals under the study's prospective criteria, with acceptable losses and costs. Review and record the evidence, checkpoint hash and ancestry without waiting for another owner decision. Preserve earlier checkpoints and scientific verdicts. Species releases and individual identities remain separate decisions.
+
 ## Self-directed learning
 
 Developers may provide foundational examples and training. The long-term goal is for each organism to identify gaps, decide when to recall experiences or seek examples, acquire knowledge from available sources, apply it and retry after feedback. Preserve the ability to act without an instructor. Verify tool choice, use of returned information and retention separately. Attribute every demonstration and distinguish guided practice from self-initiated behavior.
