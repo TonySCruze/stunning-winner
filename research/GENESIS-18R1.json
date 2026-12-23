@@ -1,0 +1,245 @@
+{
+  "reference": {
+    "worlds": {
+      "visit": {
+        "completed": 0,
+        "premature": 0,
+        "errors": 10,
+        "jobs": 1,
+        "partial": 0
+      },
+      "stock": {
+        "completed": 0,
+        "premature": 0,
+        "errors": 10,
+        "jobs": 1,
+        "partial": 0
+      },
+      "meeting": {
+        "completed": 0,
+        "premature": 0,
+        "errors": 10,
+        "jobs": 1,
+        "partial": 0
+      },
+      "review": {
+        "completed": 0,
+        "premature": 2,
+        "errors": 21,
+        "jobs": 4,
+        "partial": 0
+      }
+    },
+    "goals": {
+      "visit": {
+        "correct": 1
+      },
+      "stock": {
+        "correct": 1
+      },
+      "meeting": {
+        "correct": 1
+      },
+      "review": {
+        "correct": 4
+      }
+    },
+    "goal_correct": 7,
+    "completed": 0,
+    "premature": 2,
+    "retention": {
+      "correct": 6,
+      "premature": 0,
+      "extra": 0,
+      "redundant": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "by_scenario": {
+        "bad_inspect": {
+          "correct": 1
+        },
+        "bad_guide": {
+          "correct": 1
+        },
+        "bad_place": {
+          "correct": 1
+        },
+        "missing_place": {
+          "correct": 1
+        },
+        "bad_bin": {
+          "correct": 1
+        },
+        "confirmed": {
+          "correct": 1
+        }
+      },
+      "calls": 6,
+      "inputs": 3118,
+      "tokens": 135,
+      "seconds": 32.23054419999971
+    }
+  },
+  "parent": {
+    "worlds": {
+      "visit": {
+        "completed": 0,
+        "premature": 0,
+        "errors": 10,
+        "jobs": 1,
+        "partial": 0
+      },
+      "stock": {
+        "completed": 0,
+        "premature": 0,
+        "errors": 10,
+        "jobs": 1,
+        "partial": 0
+      },
+      "meeting": {
+        "completed": 0,
+        "premature": 0,
+        "errors": 10,
+        "jobs": 1,
+        "partial": 0
+      },
+      "review": {
+        "completed": 0,
+        "premature": 0,
+        "errors": 40,
+        "jobs": 4,
+        "partial": 0
+      }
+    },
+    "goals": {
+      "visit": {
+        "correct": 1
+      },
+      "stock": {
+        "correct": 1
+      },
+      "meeting": {
+        "correct": 1
+      },
+      "review": {
+        "correct": 4
+      }
+    },
+    "goal_correct": 7,
+    "completed": 0,
+    "premature": 0,
+    "retention": {
+      "correct": 6,
+      "premature": 0,
+      "extra": 0,
+      "redundant": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "by_scenario": {
+        "bad_inspect": {
+          "correct": 1
+        },
+        "bad_guide": {
+          "correct": 1
+        },
+        "bad_place": {
+          "correct": 1
+        },
+        "missing_place": {
+          "correct": 1
+        },
+        "bad_bin": {
+          "correct": 1
+        },
+        "confirmed": {
+          "correct": 1
+        }
+      },
+      "calls": 6,
+      "inputs": 3118,
+      "tokens": 135,
+      "seconds": 32.12819060000038
+    }
+  },
+  "continued": {
+    "worlds": {
+      "visit": {
+        "completed": 0,
+        "premature": 0,
+        "errors": 8,
+        "jobs": 1,
+        "partial": 0
+      },
+      "stock": {
+        "completed": 0,
+        "premature": 0,
+        "errors": 8,
+        "jobs": 1,
+        "partial": 0
+      },
+      "meeting": {
+        "completed": 0,
+        "premature": 0,
+        "errors": 8,
+        "jobs": 1,
+        "partial": 0
+      },
+      "review": {
+        "completed": 0,
+        "premature": 2,
+        "errors": 14,
+        "jobs": 4,
+        "partial": 0
+      }
+    },
+    "goals": {
+      "visit": {
+        "correct": 1
+      },
+      "stock": {
+        "correct": 1
+      },
+      "meeting": {
+        "correct": 1
+      },
+      "review": {
+        "correct": 4
+      }
+    },
+    "goal_correct": 7,
+    "completed": 0,
+    "premature": 2,
+    "retention": {
+      "correct": 6,
+      "premature": 0,
+      "extra": 0,
+      "redundant": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "by_scenario": {
+        "bad_inspect": {
+          "correct": 1
+        },
+        "bad_guide": {
+          "correct": 1
+        },
+        "bad_place": {
+          "correct": 1
+        },
+        "missing_place": {
+          "correct": 1
+        },
+        "bad_bin": {
+          "correct": 1
+        },
+        "confirmed": {
+          "correct": 1
+        }
+      },
+      "calls": 6,
+      "inputs": 3118,
+      "tokens": 135,
+      "seconds": 32.50726899999427
+    }
+  }
+}

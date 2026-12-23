@@ -205,4 +205,4 @@ from genesis18.score import summary as genesis18_summary
 STUDIES["GENESIS-18"] = Study("GENESIS-18","genesis18",Path("runs/GENESIS-18"),genesis18_summary,True)
 
 from genesis18r1.score import summary as genesis18r1_summary
-STUDIES["GENESIS-18R1"] = Study("GENESIS-18R1","genesis18r1",Path("runs/GENESIS-18R1"),genesis18r1_summary,False)
+STUDIES["GENESIS-18R1"] = Study("GENESIS-18R1","genesis18r1",Path("runs/GENESIS-18R1"),genesis18r1_summary,True)

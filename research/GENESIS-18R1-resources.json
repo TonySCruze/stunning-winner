@@ -1,0 +1,36 @@
+{
+  "cumulative_ledger": {
+    "seconds": 4568.030879500009,
+    "bytes": 100581250,
+    "runs": [
+      "20261223-063508-330031",
+      "20261223-063647-406044",
+      "20261223-063712-163040",
+      "20261223-063853-957105"
+    ]
+  },
+  "evaluation": {
+    "peak_bytes": 5246304256
+  },
+  "original_development": {
+    "budget": {
+      "seconds": 2821.066148400001,
+      "bytes": 98226757,
+      "runs": [
+        "20261223-054424-039935"
+      ]
+    },
+    "peak_bytes": 9019998208,
+    "fit_seconds": [
+      140.43016000000353,
+      157.82397949999722,
+      158.78260140000202
+    ],
+    "development_checks_seconds": [
+      334.42978199999925,
+      427.9219430000012,
+      269.8657777999906
+    ]
+  },
+  "note": "Recorded before final archives. Includes conservative failed-setup recovery allowance."
+}

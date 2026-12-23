@@ -12,6 +12,12 @@ Advance the research baseline for the next round when a candidate demonstrates s
 
 [GENESIS-17](GENESIS-17-report.md) improved practice completion from 10/18 to 13/18 but completed 0/6 held-out audit jobs versus 5/6 for GENESIS-15. Retain GENESIS-15 as the baseline. The candidate reached five confirmed audit outcomes and repeated the marking action instead of acknowledging completion. Future practice should vary successful terminal states and verify actual completion across fresh worlds.
 
+## Task judgment and sufficient progress
+
+Follow the [refined task judgment heuristics](task-judgment-heuristics.md). GENESIS-18 development and the [18R1 frozen comparison](GENESIS-18R1-report.md) completed no record jobs in the measured sets. Keep GENESIS-15 as baseline. The selected GENESIS-18 checkpoint gathered some relevant evidence but did not turn it into completed records. The study used structured terminal decisions and did not train a separate reflection stage.
+
+A future matched comparison of the original pretrained initialization and the continued lineage could measure useful acquisition and interference. Preserve the existing lineage and evaluate both on fresh tasks with comparable resources.
+
 ## Self-directed learning
 
 Developers may provide foundational examples and training. The long-term goal is for each organism to identify gaps, decide when to recall experiences or seek examples, acquire knowledge from available sources, apply it and retry after feedback. Preserve the ability to act without an instructor. Verify tool choice, use of returned information and retention separately. Attribute every demonstration and distinguish guided practice from self-initiated behavior.

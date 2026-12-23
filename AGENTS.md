@@ -107,3 +107,8 @@ Read [the transfer report](research/GENESIS-16R1-report.md). GENESIS-15 remains 
 ## GENESIS-17 outcome
 
 Read [the GENESIS-17 report](research/GENESIS-17-report.md). The continued candidate improved practice completions but failed held-out audit completion. GENESIS-15 remains the research baseline. Preserve all candidates and protected evidence. The candidate often repeated a marking action after confirmation.
+
+
+## GENESIS-18R1 outcome
+
+Read [the frozen comparison](research/GENESIS-18R1-report.md) and [task judgment heuristics](research/task-judgment-heuristics.md). GENESIS-15 remains the research baseline. GENESIS-18 development and its reduced evaluation produced no completed record jobs. Preserve the original development verdict, all candidates and protected evidence. No subsequent study has started.
