@@ -9,4 +9,4 @@ def choose(root):
     return m
 
 if __name__=="__main__":
-    save(Path(sys.argv[2]),choose(Path(sys.argv[1]))
+    save(Path(sys.argv[2]),choose(Path(sys.argv[1])))
