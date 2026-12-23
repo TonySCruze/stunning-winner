@@ -88,3 +88,7 @@ The owner authorizes advancing the research baseline for the next training round
 ## GENESIS-14 outcome
 
 Read the [GENESIS-14 report](research/GENESIS-14-report.md). Candidate two improved protected next actions, job completion and GENESIS-13 retention while preserving GENESIS-12 retention. The research baseline advanced under the owner's standing direction. Preserve all prior checkpoints and species identities.
+
+## GENESIS-15 setup
+
+GENESIS-14 candidate two remains the research baseline. [GENESIS-15](research/GENESIS-15-protocol.md) is prepared to learn feedback-driven tool recovery with the existing multi-layer LoRA. The runner batches active rollouts and uses inference batches of four. A development-only parity and timing comparison is required before training. Training, benchmarking and protected evaluation have not started. Preserve historical checkpoints and species identities.
