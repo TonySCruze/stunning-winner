@@ -1,0 +1,25 @@
+{
+  "train_seconds": 9.222895000002609,
+  "inference_seconds": 11.955223299999489,
+  "tokens": 482,
+  "gradient": 0.8621218800544739,
+  "seconds": 39.23450579999917,
+  "rows": [
+    {
+      "text": "<tool_call>\n<function=inspect>\n<parameter=parcel>\npilot\n</parameter>\n</function>\n</tool_call>",
+      "ended": true,
+      "tokens": 27,
+      "inputs": 455,
+      "prompt": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel pilot. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "outcome": "correct"
+    },
+    {
+      "text": "<tool_call>\n<function=inspect>\n<parameter=parcel>\npilot\n</parameter>\n</function>\n</tool_call>",
+      "ended": true,
+      "tokens": 27,
+      "inputs": 455,
+      "prompt": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel pilot. Available bins are red, blue, green. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "outcome": "correct"
+    }
+  ]
+}

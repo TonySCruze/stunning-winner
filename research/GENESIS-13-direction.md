@@ -11,3 +11,5 @@ Consider a receiving and dispatch environment in which a rule changes by destina
 Across successive cycles, introduce a related rule or a new combination of previously learned steps. Rehearse useful earlier experiences and assess fresh combinations, recovery and retention. Track help and lookup use, completed jobs, premature stops, actions per completion, exposure and compute. The aim is useful cumulative development at fixed capacity.
 
 This is a discussion direction. A future protocol should freeze the exact experience roster, budget, comparison and acceptance limits before training. No GENESIS-13 run or promotion has started.
+
+The direction was subsequently implemented and evaluated. See the [GENESIS-13 report](GENESIS-13-report.md) for the locked protocol, results and costs.

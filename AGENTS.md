@@ -79,4 +79,6 @@ Read the [GENESIS-12 report](research/GENESIS-12-report.md). Both trained arms c
 
 ## Current research baseline
 
-The owner selected GENESIS-12 language-only as the research baseline and shelved JEPA. See [GENESIS-13 direction](research/GENESIS-13-direction.md) for the checkpoint hash and current brainstorming direction. Preserve historical branches and species identities. GENESIS-13 has no frozen protocol or training run yet.
+The owner selected GENESIS-12 language-only as the research baseline and shelved JEPA. See [GENESIS-13 direction](research/GENESIS-13-direction.md) for the checkpoint hash and original brainstorming direction. Preserve historical branches and species identities.
+
+Read the [GENESIS-13 report](research/GENESIS-13-report.md). The continued candidate selected 15/24 correct protected actions versus 8/24 for GENESIS-12 and completed 7/9 rollouts versus 4/9. Both retained 6/6 earlier actions. Combining inspected types with routing guides remains difficult. Preserve all checkpoints. GENESIS-12 remains the owner-selected baseline pending a further decision.
