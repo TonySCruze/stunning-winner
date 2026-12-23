@@ -98,3 +98,8 @@ Read the [GENESIS-15 report](research/GENESIS-15-report.md). Candidate two compl
 [GENESIS-16](research/GENESIS-16-protocol.md) measures the unchanged GENESIS-15 candidate two in event scheduling and record reconciliation. It performs inference only. Preserve the baseline and keep protected traces out of training and memory.
 
 The initial GENESIS-16 development assessment was retired after a slot-format scoring defect was found. Preserve its [record](research/GENESIS-16-report.md). Continue with [GENESIS-16R1](research/GENESIS-16R1-protocol.md), which includes the initial runtime in its budget.
+
+
+## GENESIS-16R1 outcome
+
+Read [the transfer report](research/GENESIS-16R1-report.md). GENESIS-15 remains the research baseline. Scheduling supplied-state probes succeeded, but neither world had a completed protected rollout. Preserve the retired GENESIS-16 assessment and all protected evidence. Use the findings to plan fresh multi-world training and a separate held-out world for GENESIS-17.

@@ -1,0 +1,173 @@
+{
+  "budget": {
+    "seconds": 2195.465876900009,
+    "bytes": 1781206,
+    "runs": [
+      "20261223-025237-155616",
+      "20261223-030201-852761",
+      "20261223-031001-322436"
+    ]
+  },
+  "development_peak_bytes": 5240246272,
+  "evaluation_peak_bytes": 5239480320,
+  "stages": [
+    {
+      "run": "20261223-025237-155616",
+      "name": "tests",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "status": "ok",
+      "seconds": 17.743780199998582
+    },
+    {
+      "run": "20261223-025237-155616",
+      "name": "parents",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis16.prepare",
+        "runs\\GENESIS-16"
+      ],
+      "status": "ok",
+      "seconds": 12.056134899998142
+    },
+    {
+      "run": "20261223-025237-155616",
+      "name": "development",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis16.study",
+        "runs\\GENESIS-16",
+        "dev"
+      ],
+      "status": "ok",
+      "seconds": 380.225185700001
+    },
+    {
+      "run": "20261223-025237-155616",
+      "name": "choose",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis16.choose",
+        "runs\\GENESIS-16",
+        "runs\\autoresearch\\20261223-025237-155616\\choices.json"
+      ],
+      "status": "ok",
+      "seconds": 11.825634600005287
+    },
+    {
+      "run": "20261223-030201-852761",
+      "name": "tests",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "status": "ok",
+      "seconds": 17.025333400000818
+    },
+    {
+      "run": "20261223-030201-852761",
+      "name": "parents",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis16r1.prepare",
+        "runs\\GENESIS-16R1"
+      ],
+      "status": "ok",
+      "seconds": 12.06213459999708
+    },
+    {
+      "run": "20261223-030201-852761",
+      "name": "development",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis16r1.study",
+        "runs\\GENESIS-16R1",
+        "dev"
+      ],
+      "status": "ok",
+      "seconds": 401.9028432999985
+    },
+    {
+      "run": "20261223-030201-852761",
+      "name": "choose",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis16r1.choose",
+        "runs\\GENESIS-16R1",
+        "runs\\autoresearch\\20261223-030201-852761\\choices.json"
+      ],
+      "status": "ok",
+      "seconds": 11.818955599999754
+    },
+    {
+      "run": "20261223-031001-322436",
+      "name": "refit",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis16r1.choose",
+        "runs\\GENESIS-16R1",
+        "runs\\autoresearch\\20261223-031001-322436\\refit.json"
+      ],
+      "status": "ok",
+      "seconds": 11.754044699999213
+    },
+    {
+      "run": "20261223-031001-322436",
+      "name": "evaluation",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis16r1.study",
+        "runs\\GENESIS-16R1",
+        "test"
+      ],
+      "status": "ok",
+      "seconds": 1302.7908951999998
+    },
+    {
+      "run": "20261223-031001-322436",
+      "name": "score",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis16r1.score",
+        "runs\\GENESIS-16R1",
+        "runs\\autoresearch\\20261223-031001-322436\\results.json"
+      ],
+      "status": "ok",
+      "seconds": 0.23497610000049463
+    },
+    {
+      "run": "20261223-031001-322436",
+      "name": "audit",
+      "command": [
+        "C:\\Python313\\python.exe",
+        "-m",
+        "genesis16r1.audit",
+        "runs\\GENESIS-16R1",
+        "runs\\autoresearch\\20261223-031001-322436\\results.json"
+      ],
+      "status": "ok",
+      "seconds": 12.354463100004068
+    }
+  ]
+}

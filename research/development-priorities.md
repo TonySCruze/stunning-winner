@@ -6,6 +6,9 @@ GENESIS-15 candidate two is the current research baseline after its successful p
 
 Advance the research baseline for the next round when a candidate demonstrates stronger alignment with useful behavior goals under the study's prospective criteria, with acceptable losses and costs. Review and record the evidence, checkpoint hash and ancestry without waiting for another owner decision. Preserve earlier checkpoints and scientific verdicts. Species releases and individual identities remain separate decisions.
 
+
+[GENESIS-16R1](GENESIS-16R1-report.md) assessed the unchanged baseline in scheduling and record reconciliation. It completed 0/6 jobs in each world. Keep GENESIS-15 as baseline. Use the findings to design GENESIS-17 training across fresh worlds, with protected transfer tasks kept separate.
+
 ## Self-directed learning
 
 Developers may provide foundational examples and training. The long-term goal is for each organism to identify gaps, decide when to recall experiences or seek examples, acquire knowledge from available sources, apply it and retry after feedback. Preserve the ability to act without an instructor. Verify tool choice, use of returned information and retention separately. Attribute every demonstration and distinguish guided practice from self-initiated behavior.

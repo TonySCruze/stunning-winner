@@ -1,0 +1,135 @@
+{
+  "probes": {
+    "schedule": {
+      "initial": {
+        "correct": 6
+      },
+      "partial": {
+        "correct": 6
+      },
+      "rejected": {
+        "correct": 6
+      },
+      "confirmed": {
+        "correct": 6
+      }
+    },
+    "records": {
+      "initial": {
+        "wrong": 4,
+        "invalid": 2
+      },
+      "partial": {
+        "wrong": 6
+      },
+      "rejected": {
+        "correct": 6
+      },
+      "confirmed": {
+        "correct": 6
+      }
+    }
+  },
+  "rollouts": {
+    "schedule": [
+      {
+        "completed": false,
+        "premature": false,
+        "errors": 7,
+        "changed": false,
+        "calls": 8,
+        "tokens": 224
+      },
+      {
+        "completed": false,
+        "premature": false,
+        "errors": 7,
+        "changed": false,
+        "calls": 8,
+        "tokens": 219
+      },
+      {
+        "completed": false,
+        "premature": false,
+        "errors": 7,
+        "changed": false,
+        "calls": 8,
+        "tokens": 221
+      },
+      {
+        "completed": false,
+        "premature": false,
+        "errors": 7,
+        "changed": false,
+        "calls": 8,
+        "tokens": 221
+      },
+      {
+        "completed": false,
+        "premature": false,
+        "errors": 7,
+        "changed": false,
+        "calls": 8,
+        "tokens": 222
+      },
+      {
+        "completed": false,
+        "premature": false,
+        "errors": 7,
+        "changed": false,
+        "calls": 8,
+        "tokens": 221
+      }
+    ],
+    "records": [
+      {
+        "completed": false,
+        "premature": false,
+        "errors": 8,
+        "changed": false,
+        "calls": 8,
+        "tokens": 208
+      },
+      {
+        "completed": false,
+        "premature": false,
+        "errors": 8,
+        "changed": false,
+        "calls": 8,
+        "tokens": 512
+      },
+      {
+        "completed": false,
+        "premature": false,
+        "errors": 8,
+        "changed": false,
+        "calls": 8,
+        "tokens": 296
+      },
+      {
+        "completed": false,
+        "premature": false,
+        "errors": 8,
+        "changed": false,
+        "calls": 8,
+        "tokens": 296
+      },
+      {
+        "completed": false,
+        "premature": false,
+        "errors": 7,
+        "changed": false,
+        "calls": 8,
+        "tokens": 215
+      },
+      {
+        "completed": false,
+        "premature": false,
+        "errors": 8,
+        "changed": false,
+        "calls": 8,
+        "tokens": 512
+      }
+    ]
+  }
+}
