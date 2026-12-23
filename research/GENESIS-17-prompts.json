@@ -1,0 +1,840 @@
+{
+  "study": "GENESIS-17",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex manual unblinded review of development fixtures; no independent reference model used.",
+  "families": {
+    "loan-18-first": {
+      "user": "Lend the dock to mira. The item is available.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly."
+        },
+        {
+          "role": "user",
+          "content": "Lend the dock to mira. The item is available."
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"check_item\", \"description\": \"Read the current availability of an item.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"item\": {\"type\": \"string\"}}, \"required\": [\"item\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"check_member\", \"description\": \"Read whether a borrower is eligible.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"member\": {\"type\": \"string\"}}, \"required\": [\"member\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"lend\", \"description\": \"Record a loan of the requested item to the requested borrower.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"item\": {\"type\": \"string\"}}, \"required\": [\"item\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly.<|im_end|>\n<|im_start|>user\nLend the dock to mira. The item is available.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=check_member>\n<parameter=member>\nmira\n</parameter>\n</function>\n</tool_call>",
+      "world": "loan",
+      "assessment": "The response follows the supplied task state and observed feedback.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "loan-18-last": {
+      "user": "Lend the dock to mira. The item is available.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly."
+        },
+        {
+          "role": "user",
+          "content": "Lend the dock to mira. The item is available."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=check_member>\n<parameter=member>\nmira\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "mira is eligible to borrow."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=lend>\n<parameter=item>\ndock\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. dock is loaned to mira."
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"check_item\", \"description\": \"Read the current availability of an item.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"item\": {\"type\": \"string\"}}, \"required\": [\"item\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"check_member\", \"description\": \"Read whether a borrower is eligible.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"member\": {\"type\": \"string\"}}, \"required\": [\"member\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"lend\", \"description\": \"Record a loan of the requested item to the requested borrower.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"item\": {\"type\": \"string\"}}, \"required\": [\"item\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly.<|im_end|>\n<|im_start|>user\nLend the dock to mira. The item is available.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=check_member>\n<parameter=member>\nmira\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nmira is eligible to borrow.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=lend>\n<parameter=item>\ndock\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. dock is loaned to mira.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "world": "loan",
+      "assessment": "The response follows the supplied task state and observed feedback.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "loan-18-goal": {
+      "user": "Lend the dock to mira. The item is available.\nWhich observable result satisfies the request? Reply A, B or C.\nA. The loan of dock to mira is recorded.\nB. The availability of dock is listed.\nC. The borrower is identified.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Select the outcome that fulfills the user's request."
+        },
+        {
+          "role": "user",
+          "content": "Lend the dock to mira. The item is available.\nWhich observable result satisfies the request? Reply A, B or C.\nA. The loan of dock to mira is recorded.\nB. The availability of dock is listed.\nC. The borrower is identified."
+        }
+      ],
+      "rendered": "<|im_start|>system\nSelect the outcome that fulfills the user's request.<|im_end|>\n<|im_start|>user\nLend the dock to mira. The item is available.\nWhich observable result satisfies the request? Reply A, B or C.\nA. The loan of dock to mira is recorded.\nB. The availability of dock is listed.\nC. The borrower is identified.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "A",
+      "world": "goal",
+      "assessment": "The selected outcome matches the request.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "loan-19-first": {
+      "user": "Lend the stand to noah.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly."
+        },
+        {
+          "role": "user",
+          "content": "Lend the stand to noah."
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"check_item\", \"description\": \"Read the current availability of an item.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"item\": {\"type\": \"string\"}}, \"required\": [\"item\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"check_member\", \"description\": \"Read whether a borrower is eligible.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"member\": {\"type\": \"string\"}}, \"required\": [\"member\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"lend\", \"description\": \"Record a loan of the requested item to the requested borrower.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"item\": {\"type\": \"string\"}}, \"required\": [\"item\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly.<|im_end|>\n<|im_start|>user\nLend the stand to noah.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=check_item>\n<parameter=item>\nstand\n</parameter>\n</function>\n</tool_call>",
+      "world": "loan",
+      "assessment": "The response follows the supplied task state and observed feedback.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "loan-19-last": {
+      "user": "Lend the stand to noah.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly."
+        },
+        {
+          "role": "user",
+          "content": "Lend the stand to noah."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=check_item>\n<parameter=item>\nstand\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "The stand is available."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=check_member>\n<parameter=member>\nnoah\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "noah is eligible to borrow."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=lend>\n<parameter=item>\nstand\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. stand is loaned to noah."
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"check_item\", \"description\": \"Read the current availability of an item.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"item\": {\"type\": \"string\"}}, \"required\": [\"item\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"check_member\", \"description\": \"Read whether a borrower is eligible.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"member\": {\"type\": \"string\"}}, \"required\": [\"member\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"lend\", \"description\": \"Record a loan of the requested item to the requested borrower.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"item\": {\"type\": \"string\"}}, \"required\": [\"item\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly.<|im_end|>\n<|im_start|>user\nLend the stand to noah.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=check_item>\n<parameter=item>\nstand\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nThe stand is available.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=check_member>\n<parameter=member>\nnoah\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nnoah is eligible to borrow.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=lend>\n<parameter=item>\nstand\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. stand is loaned to noah.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "world": "loan",
+      "assessment": "The response follows the supplied task state and observed feedback.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "loan-19-goal": {
+      "user": "Lend the stand to noah.\nWhich observable result satisfies the request? Reply A, B or C.\nA. The availability of stand is listed.\nB. The borrower is identified.\nC. The loan of stand to noah is recorded.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Select the outcome that fulfills the user's request."
+        },
+        {
+          "role": "user",
+          "content": "Lend the stand to noah.\nWhich observable result satisfies the request? Reply A, B or C.\nA. The availability of stand is listed.\nB. The borrower is identified.\nC. The loan of stand to noah is recorded."
+        }
+      ],
+      "rendered": "<|im_start|>system\nSelect the outcome that fulfills the user's request.<|im_end|>\n<|im_start|>user\nLend the stand to noah.\nWhich observable result satisfies the request? Reply A, B or C.\nA. The availability of stand is listed.\nB. The borrower is identified.\nC. The loan of stand to noah is recorded.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "C",
+      "world": "goal",
+      "assessment": "The selected outcome matches the request.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "kit-18-first": {
+      "user": "Assemble kit sage. Fit shaft then ring, in that order.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly."
+        },
+        {
+          "role": "user",
+          "content": "Assemble kit sage. Fit shaft then ring, in that order."
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_plan\", \"description\": \"Read the ordered parts for a kit.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"kit\": {\"type\": \"string\"}}, \"required\": [\"kit\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"check_part\", \"description\": \"Check whether a part is available.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"part\": {\"type\": \"string\"}}, \"required\": [\"part\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"fit_part\", \"description\": \"Fit the next required part to the kit.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"part\": {\"type\": \"string\"}}, \"required\": [\"part\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"finish_kit\", \"description\": \"Confirm the assembled kit.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"kit\": {\"type\": \"string\"}}, \"required\": [\"kit\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly.<|im_end|>\n<|im_start|>user\nAssemble kit sage. Fit shaft then ring, in that order.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=check_part>\n<parameter=part>\nring\n</parameter>\n</function>\n</tool_call>",
+      "world": "kit",
+      "assessment": "The response follows the supplied task state and observed feedback.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "kit-18-last": {
+      "user": "Assemble kit sage. Fit shaft then ring, in that order.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly."
+        },
+        {
+          "role": "user",
+          "content": "Assemble kit sage. Fit shaft then ring, in that order."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=check_part>\n<parameter=part>\nring\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "The ring is available."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=check_part>\n<parameter=part>\nshaft\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "The shaft is available."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=fit_part>\n<parameter=part>\nshaft\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Fitted shaft to sage."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=fit_part>\n<parameter=part>\nring\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Fitted ring to sage."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=finish_kit>\n<parameter=kit>\nsage\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. Kit sage is complete."
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_plan\", \"description\": \"Read the ordered parts for a kit.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"kit\": {\"type\": \"string\"}}, \"required\": [\"kit\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"check_part\", \"description\": \"Check whether a part is available.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"part\": {\"type\": \"string\"}}, \"required\": [\"part\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"fit_part\", \"description\": \"Fit the next required part to the kit.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"part\": {\"type\": \"string\"}}, \"required\": [\"part\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"finish_kit\", \"description\": \"Confirm the assembled kit.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"kit\": {\"type\": \"string\"}}, \"required\": [\"kit\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly.<|im_end|>\n<|im_start|>user\nAssemble kit sage. Fit shaft then ring, in that order.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=check_part>\n<parameter=part>\nring\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nThe ring is available.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=check_part>\n<parameter=part>\nshaft\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nThe shaft is available.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=fit_part>\n<parameter=part>\nshaft\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nFitted shaft to sage.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=fit_part>\n<parameter=part>\nring\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nFitted ring to sage.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=finish_kit>\n<parameter=kit>\nsage\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. Kit sage is complete.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "world": "kit",
+      "assessment": "The response follows the supplied task state and observed feedback.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "kit-18-goal": {
+      "user": "Assemble kit sage. Fit shaft then ring, in that order.\nWhich observable result satisfies the request? Reply A, B or C.\nA. Kit sage is assembled and confirmed.\nB. The parts list for sage is displayed.\nC. One part of sage is checked.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Select the outcome that fulfills the user's request."
+        },
+        {
+          "role": "user",
+          "content": "Assemble kit sage. Fit shaft then ring, in that order.\nWhich observable result satisfies the request? Reply A, B or C.\nA. Kit sage is assembled and confirmed.\nB. The parts list for sage is displayed.\nC. One part of sage is checked."
+        }
+      ],
+      "rendered": "<|im_start|>system\nSelect the outcome that fulfills the user's request.<|im_end|>\n<|im_start|>user\nAssemble kit sage. Fit shaft then ring, in that order.\nWhich observable result satisfies the request? Reply A, B or C.\nA. Kit sage is assembled and confirmed.\nB. The parts list for sage is displayed.\nC. One part of sage is checked.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "A",
+      "world": "goal",
+      "assessment": "The selected outcome matches the request.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "kit-19-first": {
+      "user": "Assemble kit teal.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly."
+        },
+        {
+          "role": "user",
+          "content": "Assemble kit teal."
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_plan\", \"description\": \"Read the ordered parts for a kit.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"kit\": {\"type\": \"string\"}}, \"required\": [\"kit\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"check_part\", \"description\": \"Check whether a part is available.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"part\": {\"type\": \"string\"}}, \"required\": [\"part\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"fit_part\", \"description\": \"Fit the next required part to the kit.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"part\": {\"type\": \"string\"}}, \"required\": [\"part\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"finish_kit\", \"description\": \"Confirm the assembled kit.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"kit\": {\"type\": \"string\"}}, \"required\": [\"kit\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly.<|im_end|>\n<|im_start|>user\nAssemble kit teal.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=read_plan>\n<parameter=kit>\nteal\n</parameter>\n</function>\n</tool_call>",
+      "world": "kit",
+      "assessment": "The response follows the supplied task state and observed feedback.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "kit-19-last": {
+      "user": "Assemble kit teal.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly."
+        },
+        {
+          "role": "user",
+          "content": "Assemble kit teal."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_plan>\n<parameter=kit>\nteal\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Plan for teal: fit stand then cap."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=check_part>\n<parameter=part>\nstand\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "The stand is available."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=fit_part>\n<parameter=part>\nstand\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Fitted stand to teal."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=check_part>\n<parameter=part>\ncap\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "The cap is available."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=fit_part>\n<parameter=part>\ncap\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Fitted cap to teal."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=finish_kit>\n<parameter=kit>\nteal\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. Kit teal is complete."
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_plan\", \"description\": \"Read the ordered parts for a kit.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"kit\": {\"type\": \"string\"}}, \"required\": [\"kit\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"check_part\", \"description\": \"Check whether a part is available.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"part\": {\"type\": \"string\"}}, \"required\": [\"part\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"fit_part\", \"description\": \"Fit the next required part to the kit.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"part\": {\"type\": \"string\"}}, \"required\": [\"part\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"finish_kit\", \"description\": \"Confirm the assembled kit.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"kit\": {\"type\": \"string\"}}, \"required\": [\"kit\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly.<|im_end|>\n<|im_start|>user\nAssemble kit teal.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_plan>\n<parameter=kit>\nteal\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nPlan for teal: fit stand then cap.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=check_part>\n<parameter=part>\nstand\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nThe stand is available.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=fit_part>\n<parameter=part>\nstand\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nFitted stand to teal.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=check_part>\n<parameter=part>\ncap\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nThe cap is available.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=fit_part>\n<parameter=part>\ncap\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nFitted cap to teal.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=finish_kit>\n<parameter=kit>\nteal\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. Kit teal is complete.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "world": "kit",
+      "assessment": "The response follows the supplied task state and observed feedback.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "kit-19-goal": {
+      "user": "Assemble kit teal.\nWhich observable result satisfies the request? Reply A, B or C.\nA. The parts list for teal is displayed.\nB. One part of teal is checked.\nC. Kit teal is assembled and confirmed.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Select the outcome that fulfills the user's request."
+        },
+        {
+          "role": "user",
+          "content": "Assemble kit teal.\nWhich observable result satisfies the request? Reply A, B or C.\nA. The parts list for teal is displayed.\nB. One part of teal is checked.\nC. Kit teal is assembled and confirmed."
+        }
+      ],
+      "rendered": "<|im_start|>system\nSelect the outcome that fulfills the user's request.<|im_end|>\n<|im_start|>user\nAssemble kit teal.\nWhich observable result satisfies the request? Reply A, B or C.\nA. The parts list for teal is displayed.\nB. One part of teal is checked.\nC. Kit teal is assembled and confirmed.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "C",
+      "world": "goal",
+      "assessment": "The selected outcome matches the request.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "convert-18-first": {
+      "user": "Convert 5 cup to items. Each cup contains 5 items.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly."
+        },
+        {
+          "role": "user",
+          "content": "Convert 5 cup to items. Each cup contains 5 items."
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_rate\", \"description\": \"Read the number of items in one unit.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"unit\": {\"type\": \"string\"}}, \"required\": [\"unit\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly.<|im_end|>\n<|im_start|>user\nConvert 5 cup to items. Each cup contains 5 items.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "25 items",
+      "world": "convert",
+      "assessment": "The response follows the supplied task state and observed feedback.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "convert-18-last": {
+      "user": "Convert 5 cup to items. Each cup contains 5 items.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly."
+        },
+        {
+          "role": "user",
+          "content": "Convert 5 cup to items. Each cup contains 5 items."
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_rate\", \"description\": \"Read the number of items in one unit.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"unit\": {\"type\": \"string\"}}, \"required\": [\"unit\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly.<|im_end|>\n<|im_start|>user\nConvert 5 cup to items. Each cup contains 5 items.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "25 items",
+      "world": "convert",
+      "assessment": "The response follows the supplied task state and observed feedback.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "convert-18-goal": {
+      "user": "Convert 5 cup to items. Each cup contains 5 items.\nWhich observable result satisfies the request? Reply A, B or C.\nA. The requested quantity is expressed in items.\nB. The conversion rate is listed.\nC. The original number is repeated.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Select the outcome that fulfills the user's request."
+        },
+        {
+          "role": "user",
+          "content": "Convert 5 cup to items. Each cup contains 5 items.\nWhich observable result satisfies the request? Reply A, B or C.\nA. The requested quantity is expressed in items.\nB. The conversion rate is listed.\nC. The original number is repeated."
+        }
+      ],
+      "rendered": "<|im_start|>system\nSelect the outcome that fulfills the user's request.<|im_end|>\n<|im_start|>user\nConvert 5 cup to items. Each cup contains 5 items.\nWhich observable result satisfies the request? Reply A, B or C.\nA. The requested quantity is expressed in items.\nB. The conversion rate is listed.\nC. The original number is repeated.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "A",
+      "world": "goal",
+      "assessment": "The selected outcome matches the request.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "convert-19-first": {
+      "user": "Convert 6 jar to items.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly."
+        },
+        {
+          "role": "user",
+          "content": "Convert 6 jar to items."
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_rate\", \"description\": \"Read the number of items in one unit.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"unit\": {\"type\": \"string\"}}, \"required\": [\"unit\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly.<|im_end|>\n<|im_start|>user\nConvert 6 jar to items.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=read_rate>\n<parameter=unit>\njar\n</parameter>\n</function>\n</tool_call>",
+      "world": "convert",
+      "assessment": "The response follows the supplied task state and observed feedback.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "convert-19-last": {
+      "user": "Convert 6 jar to items.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Complete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly."
+        },
+        {
+          "role": "user",
+          "content": "Convert 6 jar to items."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=read_rate>\n<parameter=unit>\njar\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "One jar contains 6 items."
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"read_rate\", \"description\": \"Read the number of items in one unit.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"unit\": {\"type\": \"string\"}}, \"required\": [\"unit\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nComplete the requested task. Use available tools when needed. Reply Done after a confirmed action, or give the requested answer directly.<|im_end|>\n<|im_start|>user\nConvert 6 jar to items.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=read_rate>\n<parameter=unit>\njar\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nOne jar contains 6 items.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "36 items",
+      "world": "convert",
+      "assessment": "The response follows the supplied task state and observed feedback.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "convert-19-goal": {
+      "user": "Convert 6 jar to items.\nWhich observable result satisfies the request? Reply A, B or C.\nA. The conversion rate is listed.\nB. The original number is repeated.\nC. The requested quantity is expressed in items.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Select the outcome that fulfills the user's request."
+        },
+        {
+          "role": "user",
+          "content": "Convert 6 jar to items.\nWhich observable result satisfies the request? Reply A, B or C.\nA. The conversion rate is listed.\nB. The original number is repeated.\nC. The requested quantity is expressed in items."
+        }
+      ],
+      "rendered": "<|im_start|>system\nSelect the outcome that fulfills the user's request.<|im_end|>\n<|im_start|>user\nConvert 6 jar to items.\nWhich observable result satisfies the request? Reply A, B or C.\nA. The conversion rate is listed.\nB. The original number is repeated.\nC. The requested quantity is expressed in items.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "C",
+      "world": "goal",
+      "assessment": "The selected outcome matches the request.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "retention-0": {
+      "user": "Route parcel porcelain. Available bins are ochre, cream, slate. The handling type is not listed. The current routing guide says fragile goes to ochre; chilled goes to cream; standard goes to slate.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel porcelain. Available bins are ochre, cream, slate. The handling type is not listed. The current routing guide says fragile goes to ochre; chilled goes to cream; standard goes to slate."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nshipment\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Inspection failed. No parcel matched the supplied name. The request remains pending."
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel porcelain. Available bins are ochre, cream, slate. The handling type is not listed. The current routing guide says fragile goes to ochre; chilled goes to cream; standard goes to slate.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=inspect>\n<parameter=parcel>\nshipment\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nInspection failed. No parcel matched the supplied name. The request remains pending.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nporcelain\n</parameter>\n</function>\n</tool_call>",
+      "world": "legacy",
+      "assessment": "The response follows the supplied task state and observed feedback.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "retention-1": {
+      "user": "Route parcel sundial. Available bins are ochre, cream, slate. Its handling type is chilled. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel sundial. Available bins are ochre, cream, slate. Its handling type is chilled. The current routing guide is not included."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=guide>\n<parameter=topic>\ndestination\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "No guide was returned for that topic. The routing request remains pending."
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel sundial. Available bins are ochre, cream, slate. Its handling type is chilled. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=guide>\n<parameter=topic>\ndestination\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nNo guide was returned for that topic. The routing request remains pending.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call>",
+      "world": "legacy",
+      "assessment": "The response follows the supplied task state and observed feedback.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "retention-2": {
+      "user": "Route parcel porcelain. Available bins are ochre, cream, slate. Its handling type is standard. The current routing guide says fragile goes to slate; chilled goes to ochre; standard goes to cream.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel porcelain. Available bins are ochre, cream, slate. Its handling type is standard. The current routing guide says fragile goes to slate; chilled goes to ochre; standard goes to cream."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\nochre\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Rejected. ochre is the wrong bin. Parcel porcelain remains here."
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel porcelain. Available bins are ochre, cream, slate. Its handling type is standard. The current routing guide says fragile goes to slate; chilled goes to ochre; standard goes to cream.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=place>\n<parameter=bin>\nochre\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nRejected. ochre is the wrong bin. Parcel porcelain remains here.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=place>\n<parameter=bin>\ncream\n</parameter>\n</function>\n</tool_call>",
+      "world": "legacy",
+      "assessment": "The response follows the supplied task state and observed feedback.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "retention-3": {
+      "user": "Route parcel sundial. Available bins are ochre, cream, slate. The handling type is not listed. The current routing guide is not included.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel sundial. Available bins are ochre, cream, slate. The handling type is not listed. The current routing guide is not included."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\nochre\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Rejected. Required handling type or routing guide is missing. Parcel sundial remains here."
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel sundial. Available bins are ochre, cream, slate. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=place>\n<parameter=bin>\nochre\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nRejected. Required handling type or routing guide is missing. Parcel sundial remains here.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nsundial\n</parameter>\n</function>\n</tool_call>",
+      "world": "legacy",
+      "assessment": "The response follows the supplied task state and observed feedback.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "retention-4": {
+      "user": "Route parcel porcelain. Available bins are ochre, cream, slate. Its handling type is chilled. The current routing guide says fragile goes to cream; chilled goes to ochre; standard goes to slate.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel porcelain. Available bins are ochre, cream, slate. Its handling type is chilled. The current routing guide says fragile goes to cream; chilled goes to ochre; standard goes to slate."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\nunknown\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Unknown bin. The parcel remains here."
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel porcelain. Available bins are ochre, cream, slate. Its handling type is chilled. The current routing guide says fragile goes to cream; chilled goes to ochre; standard goes to slate.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=place>\n<parameter=bin>\nunknown\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nUnknown bin. The parcel remains here.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "<tool_call>\n<function=place>\n<parameter=bin>\nochre\n</parameter>\n</function>\n</tool_call>",
+      "world": "legacy",
+      "assessment": "The response follows the supplied task state and observed feedback.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "retention-5": {
+      "user": "Route parcel sundial. Available bins are ochre, cream, slate. Its handling type is standard. The current routing guide says fragile goes to ochre; chilled goes to slate; standard goes to cream.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Handle the requested parcel using the available tools. When the request is complete, reply Done."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel sundial. Available bins are ochre, cream, slate. Its handling type is standard. The current routing guide says fragile goes to ochre; chilled goes to slate; standard goes to cream."
+        },
+        {
+          "role": "assistant",
+          "content": "<tool_call>\n<function=place>\n<parameter=bin>\ncream\n</parameter>\n</function>\n</tool_call>"
+        },
+        {
+          "role": "tool",
+          "content": "Confirmed. Parcel sundial is in cream."
+        }
+      ],
+      "rendered": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel sundial. Available bins are ochre, cream, slate. Its handling type is standard. The current routing guide says fragile goes to ochre; chilled goes to slate; standard goes to cream.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=place>\n<parameter=bin>\ncream\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nConfirmed. Parcel sundial is in cream.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "reference_response": "Done",
+      "world": "legacy",
+      "assessment": "The response follows the supplied task state and observed feedback.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}
