@@ -1,0 +1,26 @@
+{
+  "parent": "53acf805a6c73698c57336c64459d554964a4db346595c9413fa497321866967",
+  "candidate": "cc214545b6ee63c6681ed6e140344a78eff47310cac695a0abf83ca1347d4f1a",
+  "review": "205cffa24da7766722b39d4c7c76be0078f88bae978707a5988a35b6bc21ad1b",
+  "pilot": "36ccef4dc347a479afef0f2c2e9af2ac06550017c01a1c9ed08b896461065cee",
+  "estimate": {
+    "training_seconds": 1704.2765880001025,
+    "other_seconds": 2700,
+    "pilot_seconds": 90,
+    "total_seconds": 4494.2765880001025,
+    "checkpoint_bytes": 191102976
+  },
+  "selected": {
+    "language": 2,
+    "jepa": 2
+  },
+  "hashes": {
+    "language-0.pt": "4826fd3663baa112c6381de73d7e1f25e3dd38dd167a141e225f3706989a2fc4",
+    "language-1.pt": "2d4f59d7abc8956d3de6b2ab001a349b99540311433f98040847beea6ad3fdf1",
+    "language-2.pt": "316b6cc19739edd5cd76889750ab0571d2e516b8ebc5f7879c9569c18a00627d",
+    "jepa-0.pt": "811dac5ee37633a09d6537a4b827cc743206282f13893f5a97d2e5832b3ba6ad",
+    "jepa-1.pt": "5dca0218ea8ed139bdbf439aea0e7477c3504c8c206ab332d920d297e42878a9",
+    "jepa-2.pt": "02760633d92a9febb4c261f5227b697b5621eead9d656f043a2bdbc40d5b4aaf"
+  },
+  "evidence": "7dddcc55ca6c8acd91db88ce04f40d47ccc09b3bd0934817e107936e2922f4b2"
+}
