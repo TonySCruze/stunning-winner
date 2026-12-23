@@ -1,0 +1,18 @@
+{
+  "checkpoint": "runs/GENESIS-19R2/2b-trained.pt",
+  "sha": "abb3ea672740ca73fdef9411aaf6eae94289946513c0b4b72ef817dc52a757b5",
+  "indices": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "reference_correct": 3,
+  "reference_traces": "70da8942a3bb28c3f6aee0da86a825597a45f9c3a6f752f30f549bfad2fc975d",
+  "prior_seconds": 7200,
+  "cap_seconds": 8100
+}
