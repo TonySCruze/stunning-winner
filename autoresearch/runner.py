@@ -49,6 +49,11 @@ def read(path):
     return json.loads(path.read_text(encoding="utf-8-sig"))
 
 
+def receipt_path(study):
+    name = 'autoresearch-development.json' if study.name == 'GENESIS-11' else 'development.json'
+    return study.folder / name
+
+
 def preflight(study, phase):
     if phase in ("develop","evaluate") and study.name.startswith("LIFE-") and not study.archived:
         from campus.hold import allow_training
@@ -59,7 +64,7 @@ def preflight(study, phase):
         raise ValueError("Archived studies support verification only. Live studies use develop/evaluate.")
     stamp = dict(study=study.name, protocol=committed(study.protocol), sources=sources(),
                  python=platform.python_version(), torch=version("torch"))
-    receipt = study.folder / "development.json"
+    receipt = receipt_path(study)
     if phase == "verify":
         return dict(**stamp, choices=committed(study.choices), archive=committed(study.archive))
     from .prompt_review import gate
@@ -160,7 +165,7 @@ class Run:
                 self.budget.check()
             with s.choices.open("xb") as f:
                 f.write(candidate.read_bytes())
-            save(root/"development.json", dict(**stamp, decisions=digest(s.choices)))
+            save(receipt_path(s), dict(**stamp, decisions=digest(s.choices)))
             print(f"STOP for scientific review. Commit {s.choices} before evaluation.")
             return
         if phase == "evaluate":
