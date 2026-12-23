@@ -92,3 +92,7 @@ Read the [GENESIS-14 report](research/GENESIS-14-report.md). Candidate two impro
 ## GENESIS-15 outcome
 
 Read the [GENESIS-15 report](research/GENESIS-15-report.md). Candidate two completed 9/9 protected recovery jobs versus 8/9 for GENESIS-14, with both retaining all measured earlier actions. The research baseline advanced under the owner's standing direction. Preserve historical checkpoints and species identities.
+
+## GENESIS-16 transfer study
+
+[GENESIS-16](research/GENESIS-16-protocol.md) measures the unchanged GENESIS-15 candidate two in event scheduling and record reconciliation. It performs inference only. Preserve the baseline and keep protected traces out of training and memory.
