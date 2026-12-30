@@ -1,14 +1,23 @@
 import unittest
-from genesis03.score import *
+from pathlib import Path
+
+from autoresearch.runner import read
+from genesis03.prepare import ROOT, meta, probes, training
+from genesis03.score import measure
 
 
 class Diagnosis(unittest.TestCase):
     def test_balance(self):
-        meta()
         a,b=list(training(False)),list(training(True))
         self.assertEqual([x['answer'] for x in a],[x['answer'] for x in b])
         self.assertEqual(sum(x['user']!=y['user'] for x,y in zip(a,b)),120)
         self.assertFalse({x['user'] for x in a+b} & {x['user'] for x in probes()})
+
+    def test_archived_lineage_integrity(self):
+        lock = read(Path('research/GENESIS-02-choices.json'))
+        if not (ROOT / lock['file']).is_file():
+            self.skipTest('Archived GENESIS-02 checkpoint is not present in this checkout')
+        meta()
 
     def test_matched(self):
         rows=[dict(case=c,output=c['answer'],limit=False) for c in probes()]
