@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>EvoRoom v0 — Dual-Camera 3D Observer</title>
+<style>
+  :root {
+    --bg: #0f1318;
+    --panel: #171d25;
+    --border: #27313f;
+    --text: #e8eef6;
+    --muted: #93a1b5;
+    --accent: #4c9aff;
+    --ok: #38c172;
+    --warn: #f59e0b;
+    --err: #ef4444;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+    background: var(--bg); color: var(--text); height: 100vh; display: flex; flex-direction: column;
+  }
+  header {
+    padding: 10px 16px; border-bottom: 1px solid var(--border); background: #12171e;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  }
+  header h1 { margin: 0; font-size: 16px; letter-spacing: 0.2px; }
+  .badge { font-size: 11px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted); text-transform: uppercase; }
+  .badge.practice { color: #7cc4ff; border-color: #2c4d73; }
+  .badge.dev { color: #fcd34d; border-color: #6b5320; }
+  .badge.protected { color: #f87171; border-color: #6e2b2b; }
+  .layout {
+    flex: 1; display: grid; grid-template-columns: 280px 1fr 330px; gap: 12px; padding: 12px; min-height: 0;
+  }
+  .card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+    padding: 12px; display: flex; flex-direction: column; gap: 10px; min-height: 0;
+  }
+  .card h2 { margin: 0; font-size: 12px; text-transform: uppercase; letter-spacing: 0.7px; color: var(--muted); display: flex; justify-content: space-between; }
+  #eyeCanvas {
+    width: 224px; height: 224px; border-radius: 8px; border: 1px solid var(--border);
+    align-self: center; background: #1c2430; image-rendering: pixelated;
+  }
+  #obsWrap { flex: 1; position: relative; min-height: 280px; border-radius: 8px; overflow: hidden; border: 1px solid var(--border); background: #12171e; }
+  #obsCanvas { width: 100%; height: 100%; display: block; cursor: grab; }
+  #obsCanvas:active { cursor: grabbing; }
+  .hint { font-size: 11px; color: var(--muted); }
+  .goal { background: #111824; border: 1px solid #24354d; border-radius: 8px; padding: 9px 10px; font-size: 13px; line-height: 1.4; }
+  .row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+  select, button, input[type=text] {
+    background: #1f2733; color: var(--text); border: 1px solid var(--border); border-radius: 6px;
+    padding: 6px 9px; font-size: 12px;
+  }
+  button { cursor: pointer; }
+  button:hover { border-color: var(--accent); }
+  button.primary { background: #1d4ed8; border-color: #3b82f6; font-weight: 600; }
+  button.primary:hover { background: #2563eb; }
+  button.ok { background: #166534; border-color: #22c55e; }
+  button:disabled { opacity: 0.5; cursor: not-allowed; }
+  .pad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .kv { display: grid; grid-template-columns: 92px 1fr; gap: 4px 8px; font-size: 12px; }
+  .kv div:nth-child(odd) { color: var(--muted); }
+  .log {
+    flex: 1; overflow-y: auto; background: #10141a; border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px; font-family: ui-monospace, Consolas, monospace; font-size: 11px; line-height: 1.45;
+  }
+  .log .entry { padding: 3px 0; border-bottom: 1px solid #1b222c; }
+  .log .ok { color: #86efac; }
+  .log .err { color: #fca5a5; }
+  .status-pill { font-size: 12px; font-weight: 600; }
+  .status-pill.ok { color: var(--ok); }
+  .status-pill.err { color: var(--err); }
+  .status-pill.warn { color: var(--warn); }
+  .overlay {
+    position: absolute; left: 8px; bottom: 8px; background: rgba(15,19,24,0.75);
+    padding: 4px 8px; border-radius: 6px; font-size: 11px; color: var(--muted); pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="row">
+    <h1>EvoRoom v0</h1>
+    <span id="splitBadge" class="badge practice">practice</span>
+    <span id="statusPill" class="status-pill warn">Active</span>
+  </div>
+  <div class="row">
+    <label class="hint" for="layoutSelect">Room:</label>
+    <select id="layoutSelect"></select>
+    <button id="resetBtn">Reset Room</button>
+    <button id="saveBtn">Save Replay</button>
+    <select id="replaySelect"><option value="">Load replay…</option></select>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="card">
+    <h2><span>Organism Eye (1st-Person)</span><span>224×224</span></h2>
+    <canvas id="eyeCanvas" width="224" height="224"></canvas>
+    <div class="hint">Exact RGB frame sent to Qwen3.5-0.8B vision (~49 visual tokens).</div>
+    <h2><span>Goal</span><span id="stepCounter">0 / 24</span></h2>
+    <div id="goalText" class="goal">Loading…</div>
+    <h2><span>Controls</span><span>WASD / QE</span></h2>
+    <div class="pad">
+      <button data-act="turn_left" title="Q">⟲ Left</button>
+      <button data-act="move_forward" title="W">↑ Fwd</button>
+      <button data-act="turn_right" title="E">⟳ Right</button>
+      <button data-act="look_down" title="Z">↓ Look</button>
+      <button data-act="move_back" title="S">↓ Back</button>
+      <button data-act="look_up" title="X">↑ Look</button>
+      <button data-act="pick_up" title="F">Pick Up</button>
+      <button data-act="drop" title="G">Drop</button>
+      <button data-act="press" title="P">Press</button>
+    </div>
+    <div class="row">
+      <input id="sayInput" type="text" placeholder="say message…" style="flex:1" />
+      <button id="sayBtn">Say</button>
+      <button data-act="done" class="ok">Done</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span>Observer Camera (3rd-Person)</span><span>Drag to orbit · Scroll to zoom</span></h2>
+    <div id="obsWrap">
+      <canvas id="obsCanvas" width="760" height="520"></canvas>
+      <div class="overlay" id="camOverlay">North wall = blue stripe · East = green · South = amber · West = coral</div>
+    </div>
+    <div id="replayBar" class="row" style="display:none">
+      <span class="badge dev">Replay</span>
+      <input id="replaySlider" type="range" min="0" max="0" value="0" style="flex:1" />
+      <span id="replayLabel" class="hint">0/0</span>
+      <button id="exitReplayBtn">Exit Replay</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span>Vision Agent (CPU Only)</span><span>Qwen3.5-0.8B</span></h2>
+    <div class="row">
+      <button id="visionStepBtn" class="primary" style="flex:1">Vision Step (1 frame)</button>
+      <button id="autoBtn">Auto Run</button>
+    </div>
+    <div class="kv">
+      <div>Holding</div><div id="kvHold">nothing</div>
+      <div>Goal met</div><div id="kvGoal">no</div>
+      <div>Pose</div><div id="kvPose">-</div>
+      <div>Last model</div><div id="kvModel">-</div>
+      <div>Latency</div><div id="kvLatency">-</div>
+      <div>Tokens / RAM</div><div id="kvTokens">-</div>
+    </div>
+    <h2><span>Episode Log</span><span id="feedbackSummary">Ready</span></h2>
+    <div id="log" class="log"></div>
+  </section>
+</main>
+
+<script>
+(() => {
+  // ---------- Minimal pure WebGL renderer (100% offline, zero CDN) ----------
+  const VS = `
+    attribute vec3 aPos;
+    attribute vec3 aNorm;
+    uniform mat4 uProj, uView, uModel;
+    varying vec3 vNorm;
+    varying vec3 vPos;
+    void main() {
+      vec4 w = uModel * vec4(aPos, 1.0);
+      vPos = w.xyz;
+      vNorm = mat3(uModel) * aNorm;
+      gl_Position = uProj * uView * w;
+    }
+  `;
+  const FS = `
+    precision mediump float;
+    uniform vec3 uColor;
+    uniform float uEmissive;
+    varying vec3 vNorm;
+    varying vec3 vPos;
+    void main() {
+      vec3 n = normalize(vNorm);
+      vec3 l1 = normalize(vec3(0.45, 0.9, 0.55));
+      vec3 l2 = normalize(vec3(-0.6, 0.4, -0.5));
+      float d = max(dot(n, l1), 0.0) * 0.65 + max(dot(n, l2), 0.0) * 0.22 + 0.30;
+      vec3 col = uColor * d + uColor * uEmissive;
+      gl_FragColor = vec4(clamp(col, 0.0, 1.0), 1.0);
+    }
+  `;
+
+  function mat4Identity() {
+    return new Float32Array([1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1]);
+  }
+  function mat4Mul(a, b) {
+    const o = new Float32Array(16);
+    for (let c = 0; c < 4; c++) {
+      for (let r = 0; r < 4; r++) {
+        o[c*4+r] = a[r]*b[c*4] + a[4+r]*b[c*4+1] + a[8+r]*b[c*4+2] + a[12+r]*b[c*4+3];
+      }
+    }
+    return o;
+  }
+  function mat4Perspective(fovDeg, aspect, near, far) {
+    const f = 1 / Math.tan(fovDeg * Math.PI / 360);
+    const nf = 1 / (near - far);
+    return new Float32Array([
+      f/aspect,0,0,0, 0,f,0,0, 0,0,(far+near)*nf,-1, 0,0,2*far*near*nf,0
+    ]);
+  }
+  function mat4LookAt(eye, target, up) {
+    const sub = (a,b) => [a[0]-b[0], a[1]-b[1], a[2]-b[2]];
+    const cross = (a,b) => [a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]];
+    const norm = v => { const l = Math.hypot(v[0],v[1],v[2]) || 1; return [v[0]/l,v[1]/l,v[2]/l]; };
+    const dot = (a,b) => a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+    const z = norm(sub(eye, target));
+    const x = norm(cross(up, z));
+    const y = cross(z, x);
+    return new Float32Array([
+      x[0], y[0], z[0], 0,
+      x[1], y[1], z[1], 0,
+      x[2], y[2], z[2], 0,
+      -dot(x,eye), -dot(y,eye), -dot(z,eye), 1
+    ]);
+  }
+  function mat4TRS(tx, ty, tz, sx, sy, sz, yawRad = 0) {
+    const c = Math.cos(yawRad), s = Math.sin(yawRad);
+    return new Float32Array([
+      c*sx, 0, -s*sx, 0,
+      0, sy, 0, 0,
+      s*sz, 0, c*sz, 0,
+      tx, ty, tz, 1
+    ]);
+  }
+
+  function makeBoxGeom() {
+    const p = [
+      // +Z
+      -.5,-.5,.5, .5,-.5,.5, .5,.5,.5, -.5,-.5,.5, .5,.5,.5, -.5,.5,.5,
+      // -Z
+      .5,-.5,-.5, -.5,-.5,-.5, -.5,.5,-.5, .5,-.5,-.5, -.5,.5,-.5, .5,.5,-.5,
+      // +X
+      .5,-.5,.5, .5,-.5,-.5, .5,.5,-.5, .5,-.5,.5, .5,.5,-.5, .5,.5,.5,
+      // -X
+      -.5,-.5,-.5, -.5,-.5,.5, -.5,.5,.5, -.5,-.5,-.5, -.5,.5,.5, -.5,.5,-.5,
+      // +Y
+      -.5,.5,.5, .5,.5,.5, .5,.5,-.5, -.5,.5,.5, .5,.5,-.5, -.5,.5,-.5,
+      // -Y
+      -.5,-.5,-.5, .5,-.5,-.5, .5,-.5,.5, -.5,-.5,-.5, .5,-.5,.5, -.5,-.5,.5,
+    ];
+    const n = [];
+    const faces = [[0,0,1],[0,0,-1],[1,0,0],[-1,0,0],[0,1,0],[0,-1,0]];
+    for (const f of faces) for (let i=0;i<6;i++) n.push(f[0],f[1],f[2]);
+    return { pos: new Float32Array(p), norm: new Float32Array(n), count: 36 };
+  }
+
+  function initGL(canvas) {
+    const gl = canvas.getContext("webgl", { preserveDrawingBuffer: true, antialias: true });
+    if (!gl) return null;
+    const compile = (type, src) => {
+      const sh = gl.createShader(type);
+      gl.shaderSource(sh, src); gl.compileShader(sh);
+      return sh;
+    };
+    const prog = gl.createProgram();
+    gl.attachShader(prog, compile(gl.VERTEX_SHADER, VS));
+    gl.attachShader(prog, compile(gl.FRAGMENT_SHADER, FS));
+    gl.linkProgram(prog);
+    gl.useProgram(prog);
+    const geom = makeBoxGeom();
+    const pb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, pb); gl.bufferData(gl.ARRAY_BUFFER, geom.pos, gl.STATIC_DRAW);
+    const aPos = gl.getAttribLocation(prog, "aPos"); gl.enableVertexAttribArray(aPos); gl.vertexAttribPointer(aPos, 3, gl.FLOAT, false, 0, 0);
+    const nb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, nb); gl.bufferData(gl.ARRAY_BUFFER, geom.norm, gl.STATIC_DRAW);
+    const aNorm = gl.getAttribLocation(prog, "aNorm"); gl.enableVertexAttribArray(aNorm); gl.vertexAttribPointer(aNorm, 3, gl.FLOAT, false, 0, 0);
+    gl.enable(gl.DEPTH_TEST);
+    gl.clearColor(0.11, 0.14, 0.19, 1.0);
+    return {
+      gl,
+      count: geom.count,
+      uProj: gl.getUniformLocation(prog, "uProj"),
+      uView: gl.getUniformLocation(prog, "uView"),
+      uModel: gl.getUniformLocation(prog, "uModel"),
+      uColor: gl.getUniformLocation(prog, "uColor"),
+      uEmissive: gl.getUniformLocation(prog, "uEmissive"),
+    };
+  }
+
+  const PALETTE = {
+    red: [0.92, 0.25, 0.22],
+    blue: [0.22, 0.50, 0.94],
+    yellow: [0.95, 0.78, 0.20],
+    green: [0.22, 0.76, 0.38],
+  };
+
+  function drawBox(ctx, tx, ty, tz, sx, sy, sz, color, yaw = 0, emissive = 0.0) {
+    const { gl } = ctx;
+    gl.uniformMatrix4fv(ctx.uModel, false, mat4TRS(tx, ty, tz, sx, sy, sz, yaw));
+    gl.uniform3fv(ctx.uColor, color);
+    gl.uniform1f(ctx.uEmissive, emissive);
+    gl.drawArrays(gl.TRIANGLES, 0, ctx.count);
+  }
+
+  function renderScene(ctx, state, proj, view, showAgent) {
+    const { gl } = ctx;
+    gl.viewport(0, 0, gl.canvas.width, gl.canvas.height);
+    gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+    gl.uniformMatrix4fv(ctx.uProj, false, proj);
+    gl.uniformMatrix4fv(ctx.uView, false, view);
+
+    const R = state.room_half || 4.0;
+    // Checkerboard floor tiles
+    for (let x = -4; x < 4; x++) {
+      for (let z = -4; z < 4; z++) {
+        const c = ((x + z) & 1) === 0 ? [0.78, 0.76, 0.72] : [0.64, 0.66, 0.70];
+        drawBox(ctx, x + 0.5, -0.05, z + 0.5, 1.0, 0.1, 1.0, c);
+      }
+    }
+    // Walls with distinct landmark color stripes
+    const wh = 2.6;
+    drawBox(ctx, 0, wh/2, -R, R*2, wh, 0.2, [0.85, 0.88, 0.92]); // North
+    drawBox(ctx, 0, 1.7, -R+0.11, R*1.6, 0.22, 0.04, [0.22, 0.52, 0.94], 0, 0.08);
+    drawBox(ctx, R, wh/2, 0, 0.2, wh, R*2, [0.82, 0.86, 0.84]); // East
+    drawBox(ctx, R-0.11, 1.7, 0, 0.04, 0.22, R*1.6, [0.22, 0.76, 0.38], 0, 0.08);
+    drawBox(ctx, 0, wh/2, R, R*2, wh, 0.2, [0.88, 0.86, 0.80]); // South
+    drawBox(ctx, 0, 1.7, R-0.11, R*1.6, 0.22, 0.04, [0.95, 0.72, 0.18], 0, 0.08);
+    drawBox(ctx, -R, wh/2, 0, 0.2, wh, R*2, [0.88, 0.82, 0.82]); // West
+    drawBox(ctx, -R+0.11, 1.7, 0, 0.04, 0.22, R*1.6, [0.92, 0.34, 0.30], 0, 0.08);
+
+    // Room objects
+    for (const o of state.objects) {
+      const col = PALETTE[o.color] || [0.7, 0.7, 0.7];
+      if (o.kind === "block") {
+        drawBox(ctx, o.x, o.y, o.z, o.size, o.size, o.size, col, 0, o.held ? 0.15 : 0.0);
+      } else if (o.kind === "bin") {
+        const s = o.size, t = 0.09, h = 0.42;
+        drawBox(ctx, o.x, 0.04, o.z, s, 0.08, s, col);
+        drawBox(ctx, o.x, h/2, o.z - s/2 + t/2, s, h, t, col);
+        drawBox(ctx, o.x, h/2, o.z + s/2 - t/2, s, h, t, col);
+        drawBox(ctx, o.x - s/2 + t/2, h/2, o.z, t, h, s, col);
+        drawBox(ctx, o.x + s/2 - t/2, h/2, o.z, t, h, s, col);
+      } else if (o.kind === "button") {
+        drawBox(ctx, o.x, 0.28, o.z, 0.46, 0.56, 0.46, [0.35, 0.38, 0.44]);
+        drawBox(ctx, o.x, 0.62, o.z, 0.34, 0.14, 0.34, o.pressed ? [0.22, 0.92, 0.45] : [0.92, 0.30, 0.25], 0, o.pressed ? 0.55 : 0.18);
+        // Overhead status lamp
+        drawBox(ctx, o.x, 1.55, o.z, 0.22, 0.22, 0.22, o.pressed ? [0.28, 0.98, 0.52] : [0.55, 0.58, 0.65], 0, o.pressed ? 0.7 : 0.0);
+      } else if (o.kind === "table") {
+        drawBox(ctx, o.x, 0.60, o.z, 1.5, 0.08, 0.9, [0.68, 0.48, 0.28]);
+        for (const lx of [-0.62, 0.62]) for (const lz of [-0.34, 0.34]) {
+          drawBox(ctx, o.x + lx, 0.30, o.z + lz, 0.1, 0.60, 0.1, [0.52, 0.36, 0.20]);
+        }
+      }
+    }
+
+    // Draw the toy-robot organism in the 3rd-person observer camera
+    if (showAgent) {
+      const a = state.agent;
+      const yaw = a.yaw_deg * Math.PI / 180;
+      const fx = -Math.sin(yaw), fz = -Math.cos(yaw);
+      drawBox(ctx, a.x, 0.30, a.z, 0.42, 0.44, 0.34, [0.92, 0.94, 0.98], yaw);
+      drawBox(ctx, a.x, 0.66, a.z, 0.32, 0.28, 0.28, [0.25, 0.60, 0.95], yaw, 0.08);
+      // Eyes showing forward direction
+      const rx = Math.cos(yaw), rz = -Math.sin(yaw);
+      drawBox(ctx, a.x + fx*0.15 + rx*0.07, 0.69, a.z + fz*0.15 + rz*0.07, 0.06, 0.06, 0.04, [1, 1, 1], yaw, 0.5);
+      drawBox(ctx, a.x + fx*0.15 - rx*0.07, 0.69, a.z + fz*0.15 - rz*0.07, 0.06, 0.06, 0.04, [1, 1, 1], yaw, 0.5);
+      // Forward pointer nose
+      drawBox(ctx, a.x + fx*0.30, 0.35, a.z + fz*0.30, 0.10, 0.10, 0.24, [0.98, 0.72, 0.18], yaw, 0.2);
+    }
+  }
+
+  // ---------- App state & rendering ----------
+  const eyeCanvas = document.getElementById("eyeCanvas");
+  const obsCanvas = document.getElementById("obsCanvas");
+  const eyeGL = initGL(eyeCanvas);
+  const obsGL = initGL(obsCanvas);
+
+  let state = null;
+  let replayData = null;
+  let autoRunning = false;
+  let orbit = { yaw: 0.45, pitch: 0.58, dist: 9.2 };
+
+  function renderAll() {
+    if (!state) return;
+    if (eyeGL) {
+      const a = state.agent;
+      const yaw = a.yaw_deg * Math.PI / 180;
+      const pit = a.pitch_deg * Math.PI / 180;
+      const fx = -Math.sin(yaw) * Math.cos(pit);
+      const fy = Math.sin(pit);
+      const fz = -Math.cos(yaw) * Math.cos(pit);
+      const eye = [a.x, a.y + 0.12, a.z];
+      const tgt = [eye[0] + fx, eye[1] + fy, eye[2] + fz];
+      renderScene(eyeGL, state, mat4Perspective(68, 1.0, 0.1, 40), mat4LookAt(eye, tgt, [0, 1, 0]), false);
+    }
+    if (obsGL) {
+      const d = obsCanvas.parentElement.getBoundingClientRect();
+      const w = Math.max(320, Math.floor(d.width));
+      const h = Math.max(240, Math.floor(d.height));
+      if (obsCanvas.width !== w || obsCanvas.height !== h) {
+        obsCanvas.width = w; obsCanvas.height = h;
+      }
+      const ex = Math.sin(orbit.yaw) * Math.cos(orbit.pitch) * orbit.dist;
+      const ey = Math.max(1.2, Math.sin(orbit.pitch) * orbit.dist);
+      const ez = Math.cos(orbit.yaw) * Math.cos(orbit.pitch) * orbit.dist;
+      renderScene(obsGL, state, mat4Perspective(52, w / h, 0.1, 60), mat4LookAt([ex, ey, ez], [0, 0.4, -0.3], [0, 1, 0]), true);
+    }
+  }
+
+  // Orbit controls
+  let drag = null;
+  obsCanvas.addEventListener("pointerdown", e => { drag = { x: e.clientX, y: e.clientY, yaw: orbit.yaw, pitch: orbit.pitch }; });
+  window.addEventListener("pointerup", () => { drag = null; });
+  window.addEventListener("pointermove", e => {
+    if (!drag) return;
+    orbit.yaw = drag.yaw - (e.clientX - drag.x) * 0.008;
+    orbit.pitch = Math.max(0.18, Math.min(1.38, drag.pitch + (e.clientY - drag.y) * 0.007));
+    renderAll();
+  });
+  obsCanvas.addEventListener("wheel", e => {
+    e.preventDefault();
+    orbit.dist = Math.max(4.0, Math.min(16.0, orbit.dist + e.deltaY * 0.006));
+    renderAll();
+  }, { passive: false });
+  window.addEventListener("resize", renderAll);
+
+  // HUD helpers
+  const logEl = document.getElementById("log");
+  function appendLog(txt, ok = true) {
+    const div = document.createElement("div");
+    div.className = "entry " + (ok ? "ok" : "err");
+    div.textContent = txt;
+    logEl.prepend(div);
+  }
+
+  function updateHUD(s) {
+    state = s;
+    document.getElementById("goalText").textContent = s.goal_text;
+    document.getElementById("stepCounter").textContent = `${s.steps} / ${s.max_steps}`;
+    const badge = document.getElementById("splitBadge");
+    badge.textContent = s.split;
+    badge.className = "badge " + s.split;
+    const pill = document.getElementById("statusPill");
+    if (s.done) {
+      pill.textContent = s.success ? "SUCCESS" : "ENDED";
+      pill.className = "status-pill " + (s.success ? "ok" : "err");
+    } else {
+      pill.textContent = s.goal_met ? "Goal Met (say Done)" : "Active";
+      pill.className = "status-pill " + (s.goal_met ? "ok" : "warn");
+    }
+    document.getElementById("kvHold").textContent = s.agent.holding || "nothing";
+    document.getElementById("kvGoal").textContent = s.goal_met ? "YES" : "no";
+    document.getElementById("kvPose").textContent = `(${s.agent.x.toFixed(1)}, ${s.agent.z.toFixed(1)}) yaw ${s.agent.yaw_deg.toFixed(0)}°`;
+    document.getElementById("feedbackSummary").textContent = s.last_feedback;
+    renderAll();
+  }
+
+  async function api(url, body) {
+    const r = await fetch(url, body ? {
+      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body)
+    } : undefined);
+    return r.json();
+  }
+
+  async function doAction(act) {
+    if (replayData || !state || state.done) return;
+    const res = await api("/api/step", { action: act });
+    if (res.state) {
+      updateHUD(res.state);
+      appendLog(`[${res.state.steps}] ${act} → ${res.feedback}`, res.ok);
+    }
+    if (res.saved_replay) refreshReplays();
+  }
+
+  async function doVisionStep() {
+    if (replayData || !state || state.done) return;
+    const btn = document.getElementById("visionStepBtn");
+    btn.disabled = true;
+    btn.textContent = "Thinking on CPU…";
+    try {
+      renderAll();
+      const image = eyeCanvas.toDataURL("image/png");
+      const res = await api("/api/vision_step", { image });
+      if (res.error) {
+        appendLog(`VISION ERROR: ${res.error}`, false);
+        autoRunning = false;
+      } else {
+        const v = res.vision;
+        document.getElementById("kvModel").textContent = JSON.stringify(v.text);
+        document.getElementById("kvLatency").textContent = `${v.seconds}s (load ${v.load_seconds}s)`;
+        document.getElementById("kvTokens").textContent = `${v.visual_tokens} img / ${v.input_tokens} in · ${v.peak_gib} GiB`;
+        updateHUD(res.state);
+        appendLog(`[${res.state.steps}] VLM=${JSON.stringify(v.text)} (${v.seconds}s) → ${res.feedback}`, res.ok);
+        if (res.saved_replay) refreshReplays();
+      }
+    } finally {
+      btn.disabled = false;
+      btn.textContent = "Vision Step (1 frame)";
+    }
+  }
+
+  async function refreshReplays() {
+    const d = await api("/api/replays");
+    const sel = document.getElementById("replaySelect");
+    sel.innerHTML = `<option value="">Load replay…</option>` + d.replays.map(n => `<option value="${n}">${n}</option>`).join("");
+  }
+
+  document.querySelectorAll("button[data-act]").forEach(b => b.addEventListener("click", () => doAction(b.dataset.act)));
+  document.getElementById("sayBtn").addEventListener("click", () => {
+    const inp = document.getElementById("sayInput");
+    if (inp.value.trim()) { doAction("say " + inp.value.trim()); inp.value = ""; }
+  });
+  document.getElementById("resetBtn").addEventListener("click", async () => {
+    autoRunning = false; document.getElementById("autoBtn").textContent = "Auto Run";
+    exitReplay();
+    const res = await api("/api/reset", { layout_id: document.getElementById("layoutSelect").value });
+    logEl.innerHTML = "";
+    updateHUD(res.state);
+    appendLog(`Reset → ${res.state.layout_id} (${res.state.split})`, true);
+  });
+  document.getElementById("saveBtn").addEventListener("click", async () => {
+    const res = await api("/api/save", {});
+    appendLog(`Saved replay: ${res.saved_replay}`, true);
+    refreshReplays();
+  });
+  document.getElementById("visionStepBtn").addEventListener("click", doVisionStep);
+  document.getElementById("autoBtn").addEventListener("click", async () => {
+    autoRunning = !autoRunning;
+    document.getElementById("autoBtn").textContent = autoRunning ? "Stop Auto" : "Auto Run";
+    while (autoRunning && state && !state.done && !replayData) {
+      await doVisionStep();
+    }
+    autoRunning = false;
+    document.getElementById("autoBtn").textContent = "Auto Run";
+  });
+
+  // Replay viewer
+  function showReplayFrame(idx) {
+    if (!replayData || !replayData.trace.length) return;
+    const t = replayData.trace[idx];
+    document.getElementById("replayLabel").textContent = `${idx + 1}/${replayData.trace.length}`;
+    updateHUD({
+      layout_id: replayData.layout_id,
+      split: replayData.split,
+      goal_text: replayData.goal_text,
+      room_half: 4.0,
+      agent: t.agent,
+      objects: t.objects,
+      steps: t.step,
+      max_steps: replayData.trace.length,
+      done: idx === replayData.trace.length - 1,
+      success: replayData.success,
+      goal_met: t.goal_met,
+      last_feedback: `${t.raw} → ${t.feedback}`,
+    });
+  }
+  function exitReplay() {
+    replayData = null;
+    document.getElementById("replayBar").style.display = "none";
+  }
+  document.getElementById("exitReplayBtn").addEventListener("click", async () => {
+    exitReplay();
+    const res = await api("/api/state");
+    updateHUD(res.state);
+  });
+  document.getElementById("replaySlider").addEventListener("input", e => showReplayFrame(Number(e.target.value)));
+  document.getElementById("replaySelect").addEventListener("change", async e => {
+    if (!e.target.value) return;
+    replayData = await api("/api/replay/" + encodeURIComponent(e.target.value));
+    if (!replayData.trace || !replayData.trace.length) return;
+    document.getElementById("replayBar").style.display = "flex";
+    const slider = document.getElementById("replaySlider");
+    slider.max = replayData.trace.length - 1;
+    slider.value = 0;
+    showReplayFrame(0);
+  });
+
+  // Keyboard shortcuts
+  window.addEventListener("keydown", e => {
+    if (document.activeElement.tagName === "INPUT") return;
+    const map = { w: "move_forward", s: "move_back", q: "turn_left", e: "turn_right", a: "turn_left", d: "turn_right", z: "look_down", x: "look_up", f: "pick_up", g: "drop", p: "press" };
+    const act = map[e.key.toLowerCase()];
+    if (act) { e.preventDefault(); doAction(act); }
+  });
+
+  // Boot
+  (async () => {
+    const d = await api("/api/state");
+    const sel = document.getElementById("layoutSelect");
+    sel.innerHTML = d.layouts.map(l => `<option value="${l}">${l}</option>`).join("");
+    sel.value = d.state.layout_id;
+    sel.addEventListener("change", () => document.getElementById("resetBtn").click());
+    updateHUD(d.state);
+    refreshReplays();
+  })();
+})();
+</script>
+</body>
+</html>
