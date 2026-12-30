@@ -75,8 +75,9 @@ def score_all(root: Path) -> dict:
 
 def summary(data: dict, choices: dict) -> tuple[dict, str]:
     row = data
+    study = choices["study"]
     lines = [
-        "# GENESIS-23 | 3D spatial baseline",
+        f"# {study} | 3D spatial baseline",
         "",
         "| Parent | Device / precision | Accelerator | Accelerator peak reserved (GiB) | Protected tasks completed | Probe actions | Grounded reports | Invalid responses | Repeated rejected actions | Visual frames | Input tokens | Output tokens | Peak host working set (GiB) | Inference seconds |",
         "|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
@@ -90,7 +91,7 @@ def summary(data: dict, choices: dict) -> tuple[dict, str]:
         f"{row['visual_frames']} | {row['input_tokens']} | {row['output_tokens']} | "
         f"{row['peak_bytes'] / 1024 ** 3:.2f} | {row['seconds']:.1f} |",
         "",
-        "Legend: **Parent** is the exact GENESIS-21 lineage-trained visual checkpoint with the GENESIS-22 structured response and three-frame input; no GENESIS-23 weights were trained. **Device / precision** records CPU or CUDA and the model's float32 precision. **Accelerator** is the GPU model, or none on CPU. **Accelerator peak reserved (GiB)** is the maximum CUDA allocator-reserved VRAM in gibibytes (zero on CPU). **Protected tasks completed** counts successful fresh EvoRoom block-in-bin episodes out of four (24-action cap). **Probe actions** counts teacher-matching actions on four supplied-state probes (two search and two earlier-view memory). **Grounded reports** counts correct not-yet/earlier-view classifications on those same probes. **Invalid responses** counts rollout outputs that fail the required Observation/Next/Action parser. **Repeated rejected actions** counts immediate repeats rejected by the simulator. **Visual frames** sums all current and permitted prior frames processed during protected tests. **Input tokens** and **output tokens** are the model-reported token counts for all protected probe and rollout turns. **Peak host working set (GiB)** is process peak resident working memory in gibibytes. **Inference seconds** is wall time for protected rollouts and probes.",
+        f"Legend: **Parent** is the exact GENESIS-21 lineage-trained visual checkpoint with the GENESIS-22 structured response and three-frame input; no {study} weights were trained. **Device / precision** records CPU or CUDA and the model's float32 precision. **Accelerator** is the GPU model, or none on CPU. **Accelerator peak reserved (GiB)** is the maximum CUDA allocator-reserved VRAM in gibibytes (zero on CPU). **Protected tasks completed** counts successful fresh EvoRoom block-in-bin episodes out of four (24-action cap). **Probe actions** counts teacher-matching actions on four supplied-state probes (two search and two earlier-view memory). **Grounded reports** counts correct not-yet/earlier-view classifications on those same probes. **Invalid responses** counts rollout outputs that fail the required Observation/Next/Action parser. **Repeated rejected actions** counts immediate repeats rejected by the simulator. **Visual frames** sums all current and permitted prior frames processed during protected tests. **Input tokens** and **output tokens** are the model-reported token counts for all protected probe and rollout turns. **Peak host working set (GiB)** is process peak resident working memory in gibibytes. **Inference seconds** is wall time for protected rollouts and probes.",
         "",
         "| Protected rollout seed | Completed | Steps | Invalid responses | Repeated rejected actions |",
         "|---:|---:|---:|---:|---:|",

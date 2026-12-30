@@ -7,6 +7,7 @@ from genesis11.usage import peak_bytes
 from genesis21.model import load as load_parent, runtime_info
 from genesis22.engine import probe, rollout
 from genesis22.model import release
+from . import study_id
 from .prepare import PARENT, selected_device
 from .rooms import (
     DEV_ROLLOUT_SEEDS,
@@ -18,6 +19,7 @@ from .rooms import (
 ARM = "spatial-three-frame"
 RAM_LIMIT = int(10.5 * 1024 ** 3)
 GPU_MEMORY_LIMIT = int(13 * 1024 ** 3)
+STUDY_ID = study_id()
 
 
 def memory(model=None) -> int:
@@ -52,16 +54,16 @@ def evaluate_split(model, tok, split: str) -> dict:
         probes = protected_probes()
         seeds = PROTECTED_ROLLOUT_SEEDS
     else:
-        raise ValueError(f"Unknown GENESIS-23 split: {split}")
+        raise ValueError(f"Unknown {STUDY_ID} split: {split}")
 
     def progress(event, **details):
-        report_progress(event, study="GENESIS-23", **details)
+        report_progress(event, study=STUDY_ID, **details)
 
     started = perf_counter()
     runtime = runtime_info(model)
     report_progress(
         "evaluation_started",
-        study="GENESIS-23",
+        study=STUDY_ID,
         split=split,
         arm=ARM,
         device=runtime["device"],
@@ -105,7 +107,7 @@ def develop(root: Path) -> None:
         save(root / "baseline-dev.json", {"size": size, "development": result})
         report_progress(
             "development_baseline_saved",
-            study="GENESIS-23",
+            study=STUDY_ID,
             completed=result["completed"],
             total=len(result["episodes"]),
             reports_correct=result["probe_reports_correct"],
@@ -117,9 +119,9 @@ def develop(root: Path) -> None:
 
 
 def evaluate(root: Path) -> None:
-    choices = read(Path("research/GENESIS-23-choices.json"))
+    choices = read(Path("research") / f"{STUDY_ID}-choices.json")
     if digest(PARENT) != choices["parent"]:
-        raise ValueError("GENESIS-23 parent checkpoint hash changed")
+        raise ValueError(f"{STUDY_ID} parent checkpoint hash changed")
     model, tok, size = _load()
     try:
         started = perf_counter()
@@ -131,7 +133,7 @@ def evaluate(root: Path) -> None:
         save(root / "test.json", {"spatial-parent": result})
         report_progress(
             "protected_baseline_saved",
-            study="GENESIS-23",
+            study=STUDY_ID,
             completed=result["completed"],
             total=len(result["episodes"]),
             reports_correct=result["probe_reports_correct"],

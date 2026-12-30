@@ -5,9 +5,14 @@ from unittest.mock import patch
 import torch
 
 from genesis23.prepare import selected_device
+from genesis23 import study_id
 
 
 class Genesis23DeviceTests(unittest.TestCase):
+    def test_revision_study_id_is_selected_from_run_environment(self):
+        with patch.dict(os.environ, {"EVOMIND_STUDY_ID": "GENESIS-23R1"}):
+            self.assertEqual(study_id(), "GENESIS-23R1")
+
     def test_device_defaults_to_cpu(self):
         with patch.dict(os.environ, {}, clear=True):
             self.assertEqual(str(selected_device()), "cpu")

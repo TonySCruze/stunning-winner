@@ -232,4 +232,5 @@ from genesis22.score import summary as genesis22_summary
 STUDIES["GENESIS-22"] = Study("GENESIS-22","genesis22",Path("runs/GENESIS-22"),genesis22_summary,False)
 
 from genesis23.score import summary as genesis23_summary
-STUDIES["GENESIS-23"] = Study("GENESIS-23","genesis23",Path("runs/GENESIS-23"),genesis23_summary,False)
+STUDIES["GENESIS-23"] = Study("GENESIS-23","genesis23",Path("runs/GENESIS-23"),genesis23_summary,True)
+STUDIES["GENESIS-23R1"] = Study("GENESIS-23R1","genesis23",Path("runs/GENESIS-23R1"),genesis23_summary,False)

@@ -26,6 +26,11 @@ study. Future training studies must explicitly select and pin their device.
 Do not enable CUDA for a protocol that does not allow it, or combine CPU and
 CUDA results as one condition.
 
+GENESIS-23's first development attempt stopped before a scored result because
+of a tokenizer mapping bug. GENESIS-23R1 is the fresh-ID correction with the
+same inference-only criteria; it preserves the earlier runs and shares their
+cumulative resource ledger.
+
 LoRA adapter checkpoints are saved as CPU tensors and can be restored onto
 either CPU or CUDA model weights. EvoRoom browser practice explicitly loads
 models on CPU, so a CUDA-trained adapter remains usable there without CUDA.

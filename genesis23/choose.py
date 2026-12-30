@@ -3,22 +3,23 @@ from pathlib import Path
 import sys
 
 from autoresearch.runner import digest, read, save
-from .prepare import meta
+from .prepare import STUDY_ID, meta
 from .rooms import DEV_ROLLOUT_SEEDS, PROTECTED_ROLLOUT_SEEDS
 
 
 def choose(root: Path) -> dict:
     current = meta()
     if current != read(root / "meta.json"):
-        raise ValueError("GENESIS-23 inputs changed")
+        raise ValueError(f"{STUDY_ID} inputs changed")
     development = read(root / "baseline-dev.json")
     result = development["development"]
     if result["split"] != "dev":
-        raise ValueError("GENESIS-23 development split mismatch")
+        raise ValueError(f"{STUDY_ID} development split mismatch")
     if [row["seed"] for row in result["episodes"]] != list(DEV_ROLLOUT_SEEDS):
-        raise ValueError("GENESIS-23 development rollout roster mismatch")
+        raise ValueError(f"{STUDY_ID} development rollout roster mismatch")
     return {
         **current,
+        "study": STUDY_ID,
         "development": digest(root / "baseline-dev.json"),
         "development_completed": result["completed"],
         "development_probe_actions_correct": result["probe_actions_correct"],

@@ -1,4 +1,4 @@
-"""Enforce GENESIS-23 cumulative runtime, storage and CPU limits."""
+"""Enforce the GENESIS-23 revision-family runtime, storage and CPU limits."""
 from contextlib import contextmanager
 from pathlib import Path
 import os
@@ -10,8 +10,9 @@ from .budget import Budget, disk_usage, stop_tree
 
 
 class Genesis23Budget(Budget):
-    def __init__(self, study, logs):
+    def __init__(self, study, logs, study_name="GENESIS-23"):
         super().__init__(study, logs)
+        self.study_name = study_name
         self.state = logs.parent / "GENESIS-23-budget.json"
         self.marker = logs.parent / "GENESIS-23-budget.lock"
 
@@ -25,7 +26,13 @@ class Genesis23Budget(Budget):
         try:
             previous = read(self.state) if self.state.exists() else dict(seconds=0, runs=[])
             runs = [*previous["runs"], self.logs.name]
-            self.folders = [self.study, *(self.logs.parent / name for name in runs)]
+            self.folders = list(
+                dict.fromkeys([
+                    Path("runs/GENESIS-23"),
+                    self.study,
+                    *(self.logs.parent / name for name in runs),
+                ])
+            )
             self.deadline = start + 3600 - previous["seconds"]
             save(self.state, dict(seconds=3600, runs=runs, bytes=self.bytes()))
             try:
@@ -66,6 +73,7 @@ class Genesis23Budget(Budget):
             OMP_NUM_THREADS="3",
             MKL_NUM_THREADS="3",
             EVOMIND_P06_BUDGET_LOCK=str(self.marker.resolve()),
+            EVOMIND_STUDY_ID=self.study_name,
         )
         with log.open("wb") as output:
             self.check()

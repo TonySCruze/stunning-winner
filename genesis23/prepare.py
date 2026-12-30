@@ -13,6 +13,7 @@ from genesis21.prepare import verify_models
 from genesis22.model import SYSTEM_PROMPT, parse_response
 from genesis22.prepare import _PromptTokenizer
 from genesis22.rooms import visibility_class
+from . import study_id
 from .rooms import (
     ALL_SEEDS,
     DEV_ROLLOUT_SEEDS,
@@ -29,7 +30,8 @@ GENESIS21_TRAINING = Path("runs/GENESIS-21/training.json")
 GENESIS21_REVIEW = Path("research/GENESIS-21-development-review.md")
 PARENT = Path("runs/GENESIS-21/08-lineage-trained.pt")
 BASELINE = Path("research/research-baseline.json")
-PROMPTS = Path("research/GENESIS-23-prompts.json")
+STUDY_ID = study_id()
+PROMPTS = Path("research") / f"{STUDY_ID}-prompts.json"
 
 
 def selected_device():
@@ -129,6 +131,7 @@ def meta() -> dict:
         "protected_memory": list(PROTECTED_MEMORY_SEEDS),
     }
     return {
+        "study": STUDY_ID,
         "parent": parent_hash,
         "parent_file": PARENT.as_posix(),
         "parent_study": "GENESIS-21",
