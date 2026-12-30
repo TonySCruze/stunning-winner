@@ -1,0 +1,16 @@
+{
+  "small_manifest": "cc214545b6ee63c6681ed6e140344a78eff47310cac695a0abf83ca1347d4f1a",
+  "parent": "b1d30f24164e92e58e6f22b76267d9c5061eca8b86c5cc7e443f80461df2d72d",
+  "mlp": "53acf805a6c73698c57336c64459d554964a4db346595c9413fa497321866967",
+  "seed": 4020,
+  "training_rows": 21,
+  "test_jobs": 7,
+  "review": "73097f49f63cf8167e00559018069465dc1e598e42ff6a0eb36c3c1a4e4000c3",
+  "precision": "native float32 CPU (loaded from BF16)",
+  "device": "CPU only (3 threads, no CUDA)",
+  "hashes": {
+    "08-fresh-trained.pt": "1b35488d92dd6c6d5642dd4ba0adb5bd8ccf0d57f8e5607a9bf2e1032ceed5c5",
+    "08-lineage-trained.pt": "8e30c0bd17c2e0b22508365a3e8c3fa6f43ddf81b731afddb06f28e7d3e8cfa3"
+  },
+  "training": "ffe8e18a7ebbfc672e8e6fd70836685e590fac44833acc5d31d903e9efb54786"
+}
