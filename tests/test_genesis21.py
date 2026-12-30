@@ -1,5 +1,18 @@
+import io
 import unittest
-from genesis21.model import ARMS, TRAIN, SEED, build_prompt
+import torch
+from genesis21.model import (
+    ARMS,
+    TRAIN,
+    SEED,
+    adapter,
+    build_prompt,
+    device_info,
+    resolve_device,
+    restore,
+    runtime_info,
+    state,
+)
 from genesis21.engine import RAM_LIMIT
 from genesis21.rooms import (
     PRACTICE_ROOMS, DEV_ROOMS, EVAL_ROOMS, PROTECTED_ROOMS,
@@ -8,6 +21,50 @@ from genesis21.rooms import (
 
 
 class Genesis21Tests(unittest.TestCase):
+    def test_device_selection_is_explicit_and_cpu_default(self):
+        self.assertEqual(str(resolve_device()), "cpu")
+        self.assertEqual(device_info(resolve_device())["accelerator"], None)
+        with self.assertRaisesRegex(ValueError, "Unsupported EvoMind device"):
+            resolve_device("mps")
+        if not torch.cuda.is_available():
+            with self.assertRaisesRegex(RuntimeError, "CUDA was requested"):
+                resolve_device("cuda")
+
+    def test_lora_checkpoint_state_round_trips_on_cpu(self):
+        class TinyAdapter(torch.nn.Module):
+            def __init__(self):
+                super().__init__()
+                self.projection = torch.nn.Linear(3, 2)
+
+        source = TinyAdapter()
+        saved = state(source)
+        self.assertTrue(saved)
+        self.assertTrue(all(value.device.type == "cpu" for value in saved.values()))
+
+        buffer = io.BytesIO()
+        torch.save({"adapter": saved}, buffer)
+        buffer.seek(0)
+        loaded = torch.load(buffer, map_location="cpu", weights_only=True)["adapter"]
+        target = TinyAdapter()
+        restore(target, loaded)
+        for name, parameter in adapter(source).items():
+            self.assertTrue(torch.equal(parameter, adapter(target)[name]))
+        self.assertEqual(runtime_info(target)["device"], "cpu")
+
+    @unittest.skipUnless(torch.cuda.is_available(), "CUDA is unavailable")
+    def test_cpu_adapter_state_restores_onto_cuda_model(self):
+        class TinyAdapter(torch.nn.Module):
+            def __init__(self):
+                super().__init__()
+                self.projection = torch.nn.Linear(3, 2)
+
+        source = TinyAdapter().cuda()
+        saved = state(source)
+        target = TinyAdapter().cuda()
+        restore(target, saved)
+        for name, parameter in adapter(source).items():
+            self.assertTrue(torch.equal(parameter, adapter(target)[name]))
+
     def test_roster_and_limits(self):
         self.assertEqual(len(ARMS), 4)
         self.assertEqual(len(TRAIN), 2)

@@ -184,7 +184,7 @@ class VisionEngine:
             if digest(checkpoint) != choices["hashes"].get(checkpoint.name):
                 raise ValueError(f"GENESIS-20 adapter checkpoint hash mismatch: {checkpoint}")
 
-            self.model, self.tokenizer, size = load_arm("08-lineage-base")
+            self.model, self.tokenizer, size = load_arm("08-lineage-base", device="cpu")
             import torch
 
             weights = torch.load(checkpoint, weights_only=True, map_location="cpu")["adapter"]
@@ -204,7 +204,7 @@ class VisionEngine:
             checkpoint = Path("runs/GENESIS-22") / f"{model_arm}.pt"
             if digest(checkpoint) != choices["hashes"].get(checkpoint.name):
                 raise ValueError(f"GENESIS-22 adapter checkpoint hash mismatch: {checkpoint}")
-            self.model, self.tokenizer, size = load_arm("08-lineage-base")
+            self.model, self.tokenizer, size = load_arm("08-lineage-base", device="cpu")
             import torch
 
             weights = torch.load(checkpoint, weights_only=True, map_location="cpu")["adapter"]
@@ -226,7 +226,7 @@ class VisionEngine:
                 expected = choices["hashes"].get(checkpoint.name)
                 if expected is None or digest(checkpoint) != expected:
                     raise ValueError(f"GENESIS-21 adapter checkpoint hash mismatch: {checkpoint}")
-            self.model, self.tokenizer, size = load_arm(model_arm, checkpoint)
+            self.model, self.tokenizer, size = load_arm(model_arm, checkpoint, device="cpu")
             self.param_count = size["total"]
 
         self.loaded_arm = model_arm

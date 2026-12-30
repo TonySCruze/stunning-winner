@@ -3,6 +3,7 @@ from copy import deepcopy
 from pathlib import Path
 from random import Random
 from time import perf_counter
+from typing import Callable
 
 from autoresearch.runner import digest, read, save
 from evoroom.render import render_eye
@@ -10,7 +11,7 @@ from evoroom.vision import format_episode_history
 from evoroom.world import step_episode
 from genesis11.usage import peak_bytes
 from genesis21.engine import retention_check
-from genesis21.model import load as load_parent
+from genesis21.model import load as load_parent, runtime_info
 from .prepare import curriculum_records
 from .model import (
     ARMS,
@@ -39,6 +40,7 @@ from .rooms import (
 RAM_LIMIT = int(10.5 * 1024 ** 3)
 MAX_STEPS = 24
 STUDY_LOCK = "GENESIS-22-budget.lock"
+ProgressCallback = Callable[..., None]
 
 
 def memory() -> int:
@@ -103,7 +105,14 @@ def predict(model, tok, ep, prior_images, arm: str) -> dict:
     return result
 
 
-def rollout(model, tok, seed: int, split: str, arm: str) -> dict:
+def rollout(
+    model,
+    tok,
+    seed: int,
+    split: str,
+    arm: str,
+    progress: ProgressCallback | None = None,
+) -> dict:
     ep = build_room(seed, split)
     previous_images = []
     previous_states = []
@@ -113,6 +122,9 @@ def rollout(model, tok, seed: int, split: str, arm: str) -> dict:
     previous_rejected = None
     steps_to_goal = None
     for _ in range(MAX_STEPS):
+        step = ep.steps + 1
+        if progress:
+            progress("action_started", arm=arm, seed=seed, split=split, step=step)
         img = render_eye(ep)
         prior_images = previous_images[-2:] if _temporal(arm) else []
         expected_visibility = visibility_class(ep, tuple(previous_states[-2:]))
@@ -138,6 +150,17 @@ def rollout(model, tok, seed: int, split: str, arm: str) -> dict:
         )
         if outcome["state"]["goal_met"] and steps_to_goal is None:
             steps_to_goal = ep.steps
+        if progress:
+            progress(
+                "action_finished",
+                arm=arm,
+                seed=seed,
+                split=split,
+                step=step,
+                action=action,
+                accepted=outcome["ok"],
+                goal_met=outcome["state"]["goal_met"],
+            )
         if not outcome["ok"]:
             if previous_rejected == action:
                 repeated_rejections += 1
@@ -183,9 +206,24 @@ def rollout(model, tok, seed: int, split: str, arm: str) -> dict:
     }
 
 
-def probe(model, tok, row: dict, arm: str, cache: dict | None = None) -> dict:
+def probe(
+    model,
+    tok,
+    row: dict,
+    arm: str,
+    cache: dict | None = None,
+    progress: ProgressCallback | None = None,
+) -> dict:
     cache = cache if cache is not None else {}
     item = _materialize(row, cache)
+    if progress:
+        progress(
+            "probe_started",
+            arm=arm,
+            seed=row["seed"],
+            split=row["split"],
+            step=item["ep"].steps,
+        )
     result = predict(
         model,
         tok,
@@ -194,7 +232,7 @@ def probe(model, tok, row: dict, arm: str, cache: dict | None = None) -> dict:
         arm,
     )
     expected_visibility = visibility_class(item["ep"], item["prior_states"])
-    return {
+    output = {
         "seed": row["seed"],
         "split": row["split"],
         "step": item["ep"].steps,
@@ -210,6 +248,17 @@ def probe(model, tok, row: dict, arm: str, cache: dict | None = None) -> dict:
         "input_tokens": result["inputs"],
         "output_tokens": result["tokens"],
     }
+    if progress:
+        progress(
+            "probe_finished",
+            arm=arm,
+            seed=row["seed"],
+            split=row["split"],
+            format_valid=output["format_valid"],
+            action=output["action"],
+            report_class=output["reported_visibility"],
+        )
+    return output
 
 
 def evaluate_development(model, tok, arm: str) -> dict:
@@ -257,13 +306,18 @@ def _materialize_examples() -> list[dict]:
     return [_materialize(row, cache) for row in rows]
 
 
-def train(root: Path, arm: str, examples: list[dict]) -> dict:
+def train(
+    root: Path,
+    arm: str,
+    examples: list[dict],
+    device: str = "cpu",
+) -> dict:
     import torch
 
     if arm not in TRAIN:
         raise ValueError(f"Unknown GENESIS-22 train arm: {arm}")
     start = perf_counter()
-    model, tok, size = load_parent("08-lineage-base")
+    model, tok, size = load_parent("08-lineage-base", device=device)
     memory()
     optimizer = torch.optim.AdamW(adapter(model).values(), lr=1e-4)
     rng = Random(SEED)
@@ -338,6 +392,7 @@ def train(root: Path, arm: str, examples: list[dict]) -> dict:
     retention_dev = evaluate_retention(model, tok, "dev")
     result = {
         "size": size,
+        "runtime": runtime_info(model),
         "history": history,
         "exposures": sum(len(row["losses"]) for row in history),
         "seconds": perf_counter() - start,
@@ -351,12 +406,12 @@ def train(root: Path, arm: str, examples: list[dict]) -> dict:
     return result
 
 
-def develop(root: Path) -> None:
+def develop(root: Path, device: str = "cpu") -> None:
     root.mkdir(parents=True, exist_ok=True)
     records = curriculum_records()
     save(root / "training-examples.json", records)
     examples = _materialize_examples()
-    baseline, tok, size = load_parent("08-lineage-base")
+    baseline, tok, size = load_parent("08-lineage-base", device=device)
     memory()
     base_dev = evaluate_development(baseline, tok, "lineage-base")
     base_retention = evaluate_retention(baseline, tok, "dev")
@@ -369,11 +424,11 @@ def develop(root: Path) -> None:
     })
     results = {}
     for arm in TRAIN:
-        results[arm] = train(root, arm, examples)
+        results[arm] = train(root, arm, examples, device=device)
         save(root / "training.json", results)
 
 
-def evaluate(root: Path) -> None:
+def evaluate(root: Path, device: str = "cpu") -> None:
     choices = read(Path("research/GENESIS-22-choices.json"))
     probes = protected_probes()
     output = {}
@@ -383,9 +438,9 @@ def evaluate(root: Path) -> None:
             expected = choices["hashes"].get(checkpoint.name)
             if expected is None or digest(checkpoint) != expected:
                 raise ValueError(f"GENESIS-22 checkpoint hash mismatch: {checkpoint}")
-            model, tok, size = load_parent("08-lineage-base", checkpoint)
+            model, tok, size = load_parent("08-lineage-base", checkpoint, device=device)
         else:
-            model, tok, size = load_parent("08-lineage-base")
+            model, tok, size = load_parent("08-lineage-base", device=device)
         memory()
         start = perf_counter()
         evaluation = evaluate_arm(model, tok, arm, probes, PROTECTED_SEEDS)
@@ -393,6 +448,7 @@ def evaluate(root: Path) -> None:
         output[arm] = {
             **evaluation,
             "size": size,
+            "runtime": runtime_info(model),
             "retention14": retention,
             "seconds": perf_counter() - start,
             "peak_bytes": memory(),

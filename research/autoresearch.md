@@ -13,6 +13,27 @@ python -m autoresearch verify H4-P03
 
 The first command runs the full verbose unittest suite and returns a compact result. The second refits the selector, compares the rescored archive and audits records and parent hashes. It requires [the original local evidence](H4-P03-replay.md). H4-P03 is closed to development and evaluation. Routine evaluation and verification do not rerun fits or the unit suite automatically. Add `--replay` only when a particular concern or request warrants repeating fits, and `--checks` when a fresh unit-suite run is warranted. Development and `check` still run the suite.
 
+## CPU and CUDA
+
+The GENESIS-21 multimodal loader and engine functions accept an explicit device
+and default to CPU. The frozen GENESIS-21 and GENESIS-22 study entrypoints stay
+bound to their existing protocols; setting an environment variable does not
+change those conditions. GENESIS-23 is inference-only and reads
+`EVOMIND_DEVICE` (default `cpu`); use the same value for development and
+evaluation because the device and GPU identity are pinned in run metadata. On
+Windows PowerShell, set `$env:EVOMIND_DEVICE = "cuda"` before invoking that
+study. Future training studies must explicitly select and pin their device.
+Do not enable CUDA for a protocol that does not allow it, or combine CPU and
+CUDA results as one condition.
+
+LoRA adapter checkpoints are saved as CPU tensors and can be restored onto
+either CPU or CUDA model weights. EvoRoom browser practice explicitly loads
+models on CPU, so a CUDA-trained adapter remains usable there without CUDA.
+The matching base model, adapter architecture, and tokenizer are still
+required. Device-specific arithmetic can cause small output differences, so
+pin the device for each comparison and verify the CPU behavior before using a
+new adapter in browser practice.
+
 Each invocation prints a unique local folder under runs/autoresearch. Read the short output first. For a verified study, report.md contains tables with legends and review flags. summary.json gives machine-readable decisions, results.json holds full evidence, and manifest.json records the stage commands, durations, execution status and study inputs. Stage logs retain details. The original study files stay in place. The generated review report does not replace the signed-off scientific interpretation.
 
 A nonzero exit means stop and inspect the failed stage. An interrupted process may leave a running manifest. Check that the process has exited before retrying. Use the same phase to resume with intact underlying checkpoints and episode records. The runner rechecks earlier stages and the study package owns checkpoint validation. Keep failed attempts. A verified run can have scientific_pass set to false. Record that outcome without tuning on the test set.

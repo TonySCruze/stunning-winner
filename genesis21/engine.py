@@ -9,7 +9,19 @@ from genesis14.interaction import probe_score as score14
 from evoroom.world import step_episode, parse_action, save_replay
 from evoroom.render import render_eye
 from .rooms import build_room, training_examples, probe_states, DEV_ROOMS, EVAL_ROOMS, MAX_STEPS
-from .model import load, adapter, state, language_vision, predict_vision, release, ARMS, TRAIN, SEED, LR
+from .model import (
+    load,
+    adapter,
+    state,
+    language_vision,
+    predict_vision,
+    release,
+    runtime_info,
+    ARMS,
+    TRAIN,
+    SEED,
+    LR,
+)
 
 RAM_LIMIT = int(10.5 * 1024 ** 3)
 REPLAY_VIEW_DIR = Path("runs/evoroom-replays")
@@ -84,11 +96,11 @@ def retention_check(model, tok, split):
     return dict(rows=res["rows"], seconds=res["seconds"], summary=score14(js, res))
 
 
-def train(root, arm):
+def train(root, arm, device: str = "cpu"):
     import torch
 
     start = perf_counter()
-    model, tok, size = load(arm)
+    model, tok, size = load(arm, device=device)
     memory()
     dev_states = probe_states(DEV_ROOMS)
     pre_dev = eval_probes(model, tok, dev_states)
@@ -133,6 +145,7 @@ def train(root, arm):
     ret_dev = retention_check(model, tok, "dev")
     out = dict(
         size=size,
+        runtime=runtime_info(model),
         history=history,
         seconds=perf_counter() - start,
         peak_bytes=memory(),
@@ -147,14 +160,14 @@ def train(root, arm):
     return out
 
 
-def develop(root):
+def develop(root, device: str = "cpu"):
     out = {}
     for arm in TRAIN:
-        out[arm] = train(root, arm)
+        out[arm] = train(root, arm, device=device)
         save(root / "training.json", out)
 
 
-def evaluate(root):
+def evaluate(root, device: str = "cpu"):
     choices = read(Path("research/GENESIS-21-choices.json"))
     out = {}
     pstates = probe_states(EVAL_ROOMS)
@@ -162,7 +175,7 @@ def evaluate(root):
         checkpoint = root / (arm + ".pt") if arm in TRAIN else None
         if checkpoint:
             assert digest(checkpoint) == choices["hashes"][checkpoint.name]
-        model, tok, size = load(arm, checkpoint)
+        model, tok, size = load(arm, checkpoint, device=device)
         memory()
         t = perf_counter()
         view_dir = REPLAY_VIEW_DIR if arm in TRAIN else None
@@ -171,6 +184,7 @@ def evaluate(root):
         ret = retention_check(model, tok, "test")
         out[arm] = dict(
             size=size,
+            runtime=runtime_info(model),
             episodes=episodes,
             probes=probes,
             retention14=ret,

@@ -3,11 +3,33 @@ from pathlib import Path
 import tempfile
 from unittest.mock import patch
 from evoroom.server import RoomApp
-from evoroom.vision import build_user_text, format_episode_history
+from evoroom.vision import VisionEngine, build_user_text, format_episode_history
 from evoroom.world import LAYOUTS, make_layout, step_episode, parse_action, save_replay
 
 
 class EvoRoomTests(unittest.TestCase):
+    def test_browser_lineage_loader_explicitly_uses_cpu(self):
+        from genesis21.model import BASE, MLP
+
+        model = object()
+        tokenizer = object()
+        with (
+            patch("autoresearch.runner.read", return_value={"parent": "base", "mlp": "mlp"}),
+            patch(
+                "autoresearch.runner.digest",
+                side_effect=lambda path: "base" if Path(path) == BASE else "mlp",
+            ),
+            patch(
+                "genesis21.model.load",
+                return_value=(model, tokenizer, {"total": 123}),
+            ) as load,
+        ):
+            engine = VisionEngine()
+            engine.load("08-lineage-base")
+
+        load.assert_called_once_with("08-lineage-base", None, device="cpu")
+        self.assertIs(engine.model, model)
+
     def test_layouts_and_splits(self):
         splits = {lid: make_layout(lid).split for lid in LAYOUTS}
         self.assertEqual(splits["practice-1"], "practice")

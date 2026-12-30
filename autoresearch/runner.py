@@ -1,11 +1,13 @@
 """Local phase runner. One log directory per invocation, one receipt per live study."""
 import hashlib
 import json
+import codecs
 from pathlib import Path
 import platform
 import re
 import subprocess
 import sys
+import threading
 import time
 from contextlib import nullcontext
 from datetime import datetime, timezone
@@ -47,6 +49,11 @@ def save(path, data):
 
 def read(path):
     return json.loads(path.read_text(encoding="utf-8-sig"))
+
+
+def report_progress(event, **details):
+    payload = json.dumps({"event": event, **details}, sort_keys=True)
+    print(f"[progress] {payload}", flush=True)
 
 
 def receipt_path(study):
@@ -144,18 +151,91 @@ class Run:
         if study and study.name == 'GENESIS-22':
             from .genesis22_budget import Genesis22Budget
             self.budget = Genesis22Budget(study.folder, self.folder)
+        if study and study.name == 'GENESIS-23':
+            from .genesis23_budget import Genesis23Budget
+            self.budget = Genesis23Budget(study.folder, self.folder)
         self.record = dict(version=__version__, phase=phase, study=study.name if study else None,
                            started=datetime.now(timezone.utc).isoformat(), stages=[], status="running")
+        self._manifest_lock = threading.RLock()
         self.flush()
 
     def flush(self):
-        save(self.folder / "manifest.json", self.record)
+        with self._manifest_lock:
+            save(self.folder / "manifest.json", self.record)
+
+    def _follow_stage_log(self, name, info, started, done):
+        path = self.folder / (name + ".log")
+        offset = 0
+        decoder = codecs.getincrementaldecoder("utf8")("replace")
+        pending = ""
+        last_heartbeat = started
+        last_flush = started
+
+        def emit(line):
+            nonlocal last_flush
+            if not line.strip():
+                return
+            print(line, flush=True)
+            info["last_output"] = line[-500:]
+            info["last_output_at"] = datetime.now(timezone.utc).isoformat()
+            now = time.monotonic()
+            if now - last_flush >= 1.0:
+                self.flush()
+                last_flush = now
+
+        while True:
+            if path.exists():
+                with path.open("rb") as output:
+                    output.seek(offset)
+                    chunk = output.read()
+                    offset = output.tell()
+                if chunk:
+                    pending += decoder.decode(chunk).replace("\r", "\n")
+                    lines = pending.split("\n")
+                    pending = lines.pop()
+                    for line in lines:
+                        emit(line)
+            if done.wait(0.25):
+                break
+            now = time.monotonic()
+            if now - last_heartbeat >= 30:
+                elapsed = int(now - started)
+                last_output = info.get("last_output", "no output yet")
+                print(
+                    f"[AutoResearch] {name} still running ({elapsed}s elapsed; "
+                    f"last output: {last_output})",
+                    flush=True,
+                )
+                info["heartbeat_at"] = datetime.now(timezone.utc).isoformat()
+                self.flush()
+                last_heartbeat = now
+
+        if path.exists():
+            with path.open("rb") as output:
+                output.seek(offset)
+                pending += decoder.decode(output.read(), final=True).replace("\r", "\n")
+        if pending:
+            emit(pending.rstrip("\n"))
+        self.flush()
 
     def step(self, name, *args):
-        info = dict(name=name, command=[sys.executable, "-m", *map(str, args)], status="running")
+        info = dict(
+            name=name,
+            command=[sys.executable, "-m", *map(str, args)],
+            status="running",
+            started_at=datetime.now(timezone.utc).isoformat(),
+        )
         self.record["stages"].append(info)
         self.flush()
         start = time.monotonic()
+        print(f"[AutoResearch] {name} started", flush=True)
+        done = threading.Event()
+        monitor = threading.Thread(
+            target=self._follow_stage_log,
+            args=(name, info, start, done),
+            daemon=True,
+        )
+        monitor.start()
         try:
             if self.budget:
                 out = self.budget.stage(name, *map(str, args))
@@ -163,18 +243,32 @@ class Run:
                 out = stage(self.folder, name, *map(str, args))
             info["status"] = "ok"
             return out
+        except KeyboardInterrupt:
+            info["status"] = "cancelled"
+            raise
         except BaseException:
             info["status"] = "failed"
             raise
         finally:
+            done.set()
+            monitor.join()
             info["seconds"] = time.monotonic()-start
+            info["finished_at"] = datetime.now(timezone.utc).isoformat()
             self.flush()
+            print(
+                f"[AutoResearch] {name} {info['status']} "
+                f"({info['seconds']:.1f}s)",
+                flush=True,
+            )
 
     def execute(self):
         try:
             with self.budget.active() if self.budget else nullcontext():
                 self.pipeline()
             self.record["status"] = ("verified" if self.replay else "audited") if self.phase in ("verify", "evaluate") else "complete"
+        except KeyboardInterrupt:
+            self.record.update(status="cancelled", error="Interrupted by owner")
+            raise
         except BaseException as exc:
             self.record.update(status="failed", error=str(exc)[-1500:])
             raise

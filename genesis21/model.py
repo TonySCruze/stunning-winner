@@ -47,21 +47,77 @@ def state(model):
     return {n: p.detach().cpu().clone() for n, p in adapter(model).items()}
 
 
+def resolve_device(device: str = "cpu"):
+    import torch
+
+    try:
+        selected = torch.device(device)
+    except (TypeError, RuntimeError) as exc:
+        raise ValueError(f"Invalid EvoMind device: {device}") from exc
+    if selected.type not in ("cpu", "cuda"):
+        raise ValueError(f"Unsupported EvoMind device: {selected.type}")
+    if selected.type == "cuda":
+        if not torch.cuda.is_available():
+            raise RuntimeError("CUDA was requested but is unavailable")
+        index = selected.index
+        if index is None:
+            index = torch.cuda.current_device()
+        if index < 0 or index >= torch.cuda.device_count():
+            raise ValueError(f"CUDA device index is unavailable: {index}")
+        selected = torch.device("cuda", index)
+    return selected
+
+
+def device_info(device):
+    import torch
+
+    selected = resolve_device(str(device))
+    info = dict(
+        device=str(selected),
+        precision="float32",
+        accelerator=None,
+        accelerator_memory_bytes=0,
+        cuda_version=None,
+    )
+    if selected.type == "cuda":
+        properties = torch.cuda.get_device_properties(selected)
+        info.update(
+            accelerator=properties.name,
+            accelerator_memory_bytes=properties.total_memory,
+            cuda_version=torch.version.cuda,
+        )
+    return info
+
+
+def runtime_info(model):
+    import torch
+
+    device = next(model.parameters()).device
+    info = device_info(device)
+    info.update(peak_device_allocated_bytes=0, peak_device_reserved_bytes=0)
+    if device.type == "cuda":
+        torch.cuda.synchronize(device)
+        info["peak_device_allocated_bytes"] = torch.cuda.max_memory_allocated(device)
+        info["peak_device_reserved_bytes"] = torch.cuda.max_memory_reserved(device)
+    return info
+
+
 def restore(model, weights):
     import torch
     params = adapter(model)
     assert params.keys() == weights.keys(), (len(params), len(weights))
     with torch.no_grad():
         for n, p in params.items():
-            p.copy_(weights[n])
+            p.copy_(weights[n].to(device=p.device, dtype=p.dtype))
 
 
-def load(arm, checkpoint=None):
+def load(arm, checkpoint=None, *, device: str = "cpu"):
     import sys
     sys.path.insert(0, str(Path("runs/qwen-deps").resolve()))
     import torch
     import transformers as hf
 
+    selected_device = resolve_device(device)
     assert hf.__version__ == "5.4.0"
     torch.set_num_threads(3)
     torch.manual_seed(SEED)
@@ -88,16 +144,20 @@ def load(arm, checkpoint=None):
             restore(model, mapped)
         if checkpoint:
             restore(model, torch.load(checkpoint, weights_only=True, map_location="cpu")["adapter"])
+    model.to(selected_device)
+    if selected_device.type == "cuda":
+        torch.cuda.synchronize(selected_device)
+        torch.cuda.reset_peak_memory_stats(selected_device)
     trainable = sum(p.numel() for p in model.parameters() if p.requires_grad)
-    return model, tok, dict(
+    size = dict(
         total=total,
         vision=vision_params,
         text=total - vision_params,
         trainable=trainable,
         projections=projections,
-        precision="native float32 CPU (loaded from BF16, frozen ViT)",
-        device="CPU (3 threads, no CUDA)",
     )
+    size.update(runtime_info(model))
+    return model, tok, size
 
 
 def build_prompt(
@@ -163,6 +223,9 @@ def language_vision(
 
     images = [*prior_images, img]
     pixel_values, image_grid_thw, visual_tokens = preprocess_image_sequence(images)
+    device = next(model.parameters()).device
+    pixel_values = pixel_values.to(device)
+    image_grid_thw = image_grid_thw.to(device)
     prompt = build_prompt(
         tok,
         goal_text,
@@ -176,7 +239,7 @@ def language_vision(
     prefix = tok.encode(prompt, add_special_tokens=False)
     ids = tok.encode(prompt + answer + "<|im_end|>", add_special_tokens=False)
     assert ids[:len(prefix)] == prefix and len(ids) > len(prefix)
-    x = torch.tensor([ids], dtype=torch.long)
+    x = torch.tensor([ids], dtype=torch.long, device=device)
     mask = torch.ones_like(x)
     img_tok_id = getattr(model.config, "image_token_id", 248056)
     mm_types = (x[:, :-1] == img_tok_id).long()
@@ -212,6 +275,9 @@ def predict_vision(
 
     images = [*prior_images, img]
     pixel_values, image_grid_thw, visual_tokens = preprocess_image_sequence(images)
+    device = next(model.parameters()).device
+    pixel_values = pixel_values.to(device)
+    image_grid_thw = image_grid_thw.to(device)
     prompt = build_prompt(
         tok,
         goal_text,
@@ -223,7 +289,8 @@ def predict_vision(
         episode_history,
         len(images),
     )
-    x = tok(prompt, return_tensors="pt", add_special_tokens=False)
+    encoded = tok(prompt, return_tensors="pt", add_special_tokens=False)
+    x = {key: value.to(device) for key, value in encoded.items()}
     img_tok_id = getattr(model.config, "image_token_id", 248056)
     assert int((x["input_ids"] == img_tok_id).sum().item()) == visual_tokens
     stops = list(dict.fromkeys([
@@ -245,7 +312,7 @@ def predict_vision(
             pad_token_id=tok.pad_token_id,
             use_cache=True,
         )
-    ids, ended, n = final(y[0, x.input_ids.shape[1]:].tolist(), False, None, stops)
+    ids, ended, n = final(y[0, x["input_ids"].shape[1]:].tolist(), False, None, stops)
     return dict(
         text=tok.decode(ids, skip_special_tokens=True).strip(),
         ended=ended,

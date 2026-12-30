@@ -4,6 +4,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
+import time
 
 from autoresearch.profiles import Study, STUDIES
 from autoresearch.runner import Run, preflight, read, save
@@ -46,7 +47,8 @@ class PipelineTests(unittest.TestCase):
     """Exercise both live phases in an empty directory with no neural training."""
     def setUp(self):
         self.enterContext(chdir(self.enterContext(TemporaryDirectory())))
-        self.enterContext(redirect_stdout(StringIO()))
+        self.output = StringIO()
+        self.enterContext(redirect_stdout(self.output))
         Path("research").mkdir()
         self.study = Study("fixture", "stub", Path("runs/fixture"),
                            lambda data, lock: (dict(passed=False, brief="negative"), "report"))
@@ -125,3 +127,24 @@ class PipelineTests(unittest.TestCase):
         self.assertFalse(self.study.choices.exists())
         Run("develop", self.study).execute()
         self.assertTrue(self.study.choices.exists())
+
+    def test_stage_streams_live_log_output_and_records_progress(self):
+        run = Run("check")
+
+        def emit(folder, name, *args):
+            with (folder / (name + ".log")).open("w", encoding="utf8") as log:
+                log.write("model load started\n")
+                log.flush()
+                time.sleep(0.4)
+                log.write("baseline rollout started\n")
+                log.flush()
+            return "done"
+
+        with patch("autoresearch.runner.stage", emit):
+            run.step("development", "stub", "study")
+
+        stage = read(run.folder / "manifest.json")["stages"][-1]
+        self.assertEqual(stage["status"], "ok")
+        self.assertEqual(stage["last_output"], "baseline rollout started")
+        self.assertIn("model load started", self.output.getvalue())
+        self.assertIn("baseline rollout started", self.output.getvalue())
