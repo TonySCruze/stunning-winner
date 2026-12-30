@@ -96,6 +96,10 @@ On a fresh machine create a virtual environment and install requirements.txt fir
 
 Repeat the same command to resume from the last complete checkpoint. Completed arms are rescored. Each folder holds a manifest, append-only events, final results and six local checkpoints of about 12.8 MB each. The original run is in runs/pilot. Checkpoints are excluded from Git. Use a fresh directory for new code or settings. After an error, inspect events.jsonl before retrying. A machine interruption may leave a temporary file. Only complete checkpoints are loaded.
 
+### EvoRoom guided practice
+
+Run `python -m evoroom --port 8765` and open http://127.0.0.1:8765. Choose a model arm before the episode, optionally enter a mentor tip below Goal, reset to a practice room, then use **Auto Run**. The model arm is fixed until reset. Research arms load GENESIS-21's hash-verified checkpoints, including `08-lineage-trained` (GENESIS-06 final MLP + GENESIS-15 adapter + its continued GENESIS-21 LoRA). First load may take longer; only one arm is held in memory at a time. Tips are included in each vision prompt and saved with each action in the replay. For example: “Before moving or interacting, inspect your surroundings for the target. If it is not visible, look around before acting.” Prompted practice does not train or update lineage weights. GENESIS-21 arms remain research candidates, not promoted baselines; keep guided runs separate from frozen protected evaluations.
+
 ## Project scope
 
 [Foundation v1.0](research/foundation.txt) is the original supplied file. [Addenda A–C](research/addenda.md) translate the extensions into research questions. [AGENTS.md](AGENTS.md) gives future Codex sessions the research rules.

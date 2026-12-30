@@ -1,5 +1,5 @@
 import unittest
-from genesis21.model import ARMS, TRAIN, SEED
+from genesis21.model import ARMS, TRAIN, SEED, build_prompt
 from genesis21.engine import RAM_LIMIT
 from genesis21.rooms import (
     PRACTICE_ROOMS, DEV_ROOMS, EVAL_ROOMS, PROTECTED_ROOMS,
@@ -34,3 +34,21 @@ class Genesis21Tests(unittest.TestCase):
         ps = probe_states(EVAL_ROOMS)
         self.assertEqual(len(ps), 16)
         self.assertEqual(sum(p["split"] == "protected" for p in ps), 8)
+
+    def test_candidate_prompt_includes_optional_mentor_tip(self):
+        class FakeTokenizer:
+            def apply_chat_template(self, messages, **kwargs):
+                user_text = messages[1]["content"][1]["text"]
+                return f"<|image_pad|>\n{user_text}"
+
+        prompt = build_prompt(
+            FakeTokenizer(),
+            "Find the red block.",
+            "Ready.",
+            None,
+            49,
+            mentor_tip="Search before moving.",
+        )
+
+        self.assertIn("Mentor tip: Search before moving.", prompt)
+        self.assertEqual(prompt.count("<|image_pad|>"), 49)

@@ -6,7 +6,7 @@ import json
 import threading
 
 from .world import LAYOUTS, make_layout, snapshot, step_episode, save_replay, frame_sha
-from .vision import VisionEngine
+from .vision import MODEL_ARMS, VisionEngine
 
 STATIC_DIR = Path(__file__).parent / "static"
 REPLAY_DIR = Path("runs/evoroom-replays")
@@ -31,7 +31,13 @@ class RoomApp:
                 res["saved_replay"] = path.name
             return res
 
-    def vision_step(self, image_data: str, max_new_tokens: int = 12) -> dict:
+    def vision_step(
+        self,
+        image_data: str,
+        max_new_tokens: int = 12,
+        mentor_tip: str = "",
+        model_arm: str = "stock",
+    ) -> dict:
         with self.lock:
             if self.ep.done:
                 return {"ok": False, "feedback": "Episode already ended.", "state": snapshot(self.ep)}
@@ -42,6 +48,8 @@ class RoomApp:
                 last_feedback=self.ep.last_feedback,
                 holding=self.ep.agent.holding,
                 max_new_tokens=max_new_tokens,
+                mentor_tip=mentor_tip,
+                model_arm=model_arm,
             )
             v["frame_sha256"] = frame_sha(blob)
             res = step_episode(self.ep, v["text"], meta=v)
@@ -113,7 +121,18 @@ def make_handler(app: RoomApp):
                         p = save_replay(app.ep, REPLAY_DIR)
                         return self._json(200, {"saved_replay": p.name})
                 if path == "/api/vision_step":
-                    return self._json(200, app.vision_step(body.get("image", ""), int(body.get("max_new_tokens", 12))))
+                    mentor_tip = body.get("mentor_tip", "")
+                    if not isinstance(mentor_tip, str) or len(mentor_tip) > 1000:
+                        return self._json(400, {"error": "mentor_tip must be text no longer than 1000 characters"})
+                    model_arm = body.get("model_arm", "stock")
+                    if model_arm not in MODEL_ARMS:
+                        return self._json(400, {"error": "Unknown model_arm"})
+                    return self._json(200, app.vision_step(
+                        body.get("image", ""),
+                        int(body.get("max_new_tokens", 12)),
+                        mentor_tip=mentor_tip,
+                        model_arm=model_arm,
+                    ))
                 return self._json(404, {"error": "Not found"})
             except Exception as exc:
                 return self._json(500, {"error": str(exc)})

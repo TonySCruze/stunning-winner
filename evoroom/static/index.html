@@ -37,6 +37,7 @@
     background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
     padding: 12px; display: flex; flex-direction: column; gap: 10px; min-height: 0;
   }
+  .layout > .card:first-child { overflow-y: auto; }
   .card h2 { margin: 0; font-size: 12px; text-transform: uppercase; letter-spacing: 0.7px; color: var(--muted); display: flex; justify-content: space-between; }
   #eyeCanvas {
     width: 224px; height: 224px; border-radius: 8px; border: 1px solid var(--border);
@@ -48,10 +49,11 @@
   .hint { font-size: 11px; color: var(--muted); }
   .goal { background: #111824; border: 1px solid #24354d; border-radius: 8px; padding: 9px 10px; font-size: 13px; line-height: 1.4; }
   .row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
-  select, button, input[type=text] {
+  select, button, input[type=text], textarea {
     background: #1f2733; color: var(--text); border: 1px solid var(--border); border-radius: 6px;
     padding: 6px 9px; font-size: 12px;
   }
+  textarea { width: 100%; resize: vertical; font-family: inherit; }
   button { cursor: pointer; }
   button:hover { border-color: var(--accent); }
   button.primary { background: #1d4ed8; border-color: #3b82f6; font-weight: 600; }
@@ -101,6 +103,9 @@
     <div class="hint">Exact RGB frame sent to Qwen3.5-0.8B vision (~49 visual tokens).</div>
     <h2><span>Goal</span><span id="stepCounter">0 / 24</span></h2>
     <div id="goalText" class="goal">Loading…</div>
+    <label class="hint" for="mentorTip">Mentor tip · included on every vision turn (prompt only)</label>
+    <textarea id="mentorTip" rows="3" maxlength="1000" placeholder="Before moving or interacting, inspect your surroundings for the target. If it is not visible, look around before acting."></textarea>
+    <div class="hint">Edit during Auto Run; the new tip applies on the next turn. Tips are saved in practice replays but do not train or update lineage weights.</div>
     <h2><span>Controls</span><span>WASD / QE</span></h2>
     <div class="pad">
       <button data-act="turn_left" title="Q">⟲ Left</button>
@@ -136,6 +141,14 @@
 
   <section class="card">
     <h2><span>Vision Agent (CPU Only)</span><span>Qwen3.5-0.8B</span></h2>
+    <label class="hint" for="modelArm">Model arm</label>
+    <select id="modelArm">
+      <option value="stock">Stock Qwen3.5-0.8B</option>
+      <option value="08-fresh-trained">GENESIS-21 · fresh-trained</option>
+      <option value="08-lineage-base">GENESIS-21 · lineage-base</option>
+      <option value="08-lineage-trained">GENESIS-21 · lineage-trained</option>
+    </select>
+    <div class="hint">Fixed for each episode; reset to switch. Research arms load their hash-verified checkpoints and may take longer on the first turn.</div>
     <div class="row">
       <button id="visionStepBtn" class="primary" style="flex:1">Vision Step (1 frame)</button>
       <button id="autoBtn">Auto Run</button>
@@ -143,6 +156,7 @@
     <div class="kv">
       <div>Holding</div><div id="kvHold">nothing</div>
       <div>Goal met</div><div id="kvGoal">no</div>
+      <div>Model arm</div><div id="kvArm">stock</div>
       <div>Pose</div><div id="kvPose">-</div>
       <div>Last model</div><div id="kvModel">-</div>
       <div>Latency</div><div id="kvLatency">-</div>
@@ -393,6 +407,7 @@
   let state = null;
   let replayData = null;
   let autoRunning = false;
+  let episodeModelArm = null;
   let orbit = { yaw: 0.45, pitch: 0.58, dist: 9.2 };
 
   function renderAll() {
@@ -490,22 +505,35 @@
   async function doVisionStep() {
     if (replayData || !state || state.done) return;
     const btn = document.getElementById("visionStepBtn");
+    const armSelect = document.getElementById("modelArm");
+    if (!episodeModelArm) {
+      episodeModelArm = armSelect.value;
+      armSelect.disabled = true;
+    }
     btn.disabled = true;
     btn.textContent = "Thinking on CPU…";
     try {
       renderAll();
       const image = eyeCanvas.toDataURL("image/png");
-      const res = await api("/api/vision_step", { image });
+      const mentorTip = document.getElementById("mentorTip").value;
+      const res = await api("/api/vision_step", {
+        image,
+        mentor_tip: mentorTip,
+        model_arm: episodeModelArm,
+      });
       if (res.error) {
         appendLog(`VISION ERROR: ${res.error}`, false);
         autoRunning = false;
+        episodeModelArm = null;
+        armSelect.disabled = false;
       } else {
         const v = res.vision;
         document.getElementById("kvModel").textContent = JSON.stringify(v.text);
+        document.getElementById("kvArm").textContent = v.model_arm;
         document.getElementById("kvLatency").textContent = `${v.seconds}s (load ${v.load_seconds}s)`;
         document.getElementById("kvTokens").textContent = `${v.visual_tokens} img / ${v.input_tokens} in · ${v.peak_gib} GiB`;
         updateHUD(res.state);
-        appendLog(`[${res.state.steps}] VLM=${JSON.stringify(v.text)} (${v.seconds}s) → ${res.feedback}`, res.ok);
+        appendLog(`[${res.state.steps}] ARM=${v.model_arm} ${v.mentor_tip ? `TIP=${JSON.stringify(v.mentor_tip)} ` : ""}VLM=${JSON.stringify(v.text)} (${v.seconds}s) → ${res.feedback}`, res.ok);
         if (res.saved_replay) refreshReplays();
       }
     } finally {
@@ -527,6 +555,8 @@
   });
   document.getElementById("resetBtn").addEventListener("click", async () => {
     autoRunning = false; document.getElementById("autoBtn").textContent = "Auto Run";
+    episodeModelArm = null;
+    document.getElementById("modelArm").disabled = false;
     exitReplay();
     const res = await api("/api/reset", { layout_id: document.getElementById("layoutSelect").value });
     logEl.innerHTML = "";
@@ -566,7 +596,7 @@
       done: idx === replayData.trace.length - 1,
       success: replayData.success,
       goal_met: t.goal_met,
-      last_feedback: `${t.raw} → ${t.feedback}`,
+      last_feedback: `${t.meta && t.meta.model_arm ? `Arm: ${t.meta.model_arm} · ` : ""}${t.meta && t.meta.mentor_tip ? `Tip: ${t.meta.mentor_tip} · ` : ""}${t.raw} → ${t.feedback}`,
     });
   }
   function exitReplay() {
@@ -592,7 +622,7 @@
 
   // Keyboard shortcuts
   window.addEventListener("keydown", e => {
-    if (document.activeElement.tagName === "INPUT") return;
+    if (["INPUT", "TEXTAREA"].includes(document.activeElement.tagName)) return;
     const map = { w: "move_forward", s: "move_back", q: "turn_left", e: "turn_right", a: "turn_left", d: "turn_right", z: "look_down", x: "look_up", f: "pick_up", g: "drop", p: "press" };
     const act = map[e.key.toLowerCase()];
     if (act) { e.preventDefault(); doAction(act); }

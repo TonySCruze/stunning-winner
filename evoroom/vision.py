@@ -6,9 +6,11 @@ torchvision install is required.
 from pathlib import Path
 from io import BytesIO
 import base64
+import gc
 import time
 
 MODEL_DIR = Path("models/Qwen3.5-0.8B")
+MODEL_ARMS = ("stock", "08-fresh-trained", "08-lineage-base", "08-lineage-trained")
 PATCH_SIZE = 16
 TEMPORAL_PATCH_SIZE = 2
 MERGE_SIZE = 2
@@ -19,6 +21,19 @@ SYSTEM_PROMPT = (
     "Choose exactly ONE action from: move_forward, move_back, turn_left, turn_right, "
     "look_up, look_down, pick_up, drop, press, done. Reply with only the action name."
 )
+
+
+def build_user_text(
+    goal_text: str,
+    last_feedback: str = "",
+    holding: str | None = None,
+    mentor_tip: str = "",
+) -> str:
+    text = f"Goal: {goal_text}\nHolding: {holding or 'nothing'}\nLast feedback: {last_feedback}"
+    tip = mentor_tip.strip()
+    if tip:
+        text += f"\nMentor tip: {tip}"
+    return text
 
 
 def preprocess_pil(img, side: int = TARGET_SIDE):
@@ -67,23 +82,58 @@ class VisionEngine:
         self.tokenizer = None
         self.load_seconds = None
         self.param_count = 0
+        self.loaded_arm = None
 
-    def load(self) -> None:
-        if self.model is not None:
+    def _release(self) -> None:
+        self.model = None
+        self.tokenizer = None
+        self.loaded_arm = None
+        self.load_seconds = None
+        self.param_count = 0
+        gc.collect()
+
+    def load(self, model_arm: str = "stock") -> None:
+        if model_arm not in MODEL_ARMS:
+            raise ValueError(f"Unknown EvoRoom model arm: {model_arm}")
+        if self.model is not None and self.loaded_arm == model_arm:
             return
-        import sys
-        sys.path.insert(0, str(Path("runs/qwen-deps").resolve()))
-        import torch
-        import transformers as hf
+        if self.model is not None:
+            self._release()
 
-        torch.set_num_threads(self.threads)
         t0 = time.perf_counter()
-        self.tokenizer = hf.AutoTokenizer.from_pretrained(self.model_dir, local_files_only=True)
-        self.model = hf.Qwen3_5ForConditionalGeneration.from_pretrained(
-            self.model_dir, dtype=torch.bfloat16, local_files_only=True
-        ).float().eval()
-        self.model.requires_grad_(False)
-        self.param_count = sum(p.numel() for p in self.model.parameters())
+        if model_arm == "stock":
+            import sys
+            sys.path.insert(0, str(Path("runs/qwen-deps").resolve()))
+            import torch
+            import transformers as hf
+
+            torch.set_num_threads(self.threads)
+            self.tokenizer = hf.AutoTokenizer.from_pretrained(self.model_dir, local_files_only=True)
+            self.model = hf.Qwen3_5ForConditionalGeneration.from_pretrained(
+                self.model_dir, dtype=torch.bfloat16, local_files_only=True
+            ).float().eval()
+            self.model.requires_grad_(False)
+            self.param_count = sum(p.numel() for p in self.model.parameters())
+        else:
+            from autoresearch.runner import digest, read
+            from genesis21.model import BASE, MLP, TRAIN, load as load_arm
+
+            choices = read(Path("research/GENESIS-21-choices.json"))
+            if model_arm in ("08-lineage-base", "08-lineage-trained"):
+                for path, expected in ((BASE, choices["parent"]), (MLP, choices["mlp"])):
+                    actual = digest(path)
+                    if actual != expected:
+                        raise ValueError(f"GENESIS-21 parent checkpoint hash mismatch: {path}")
+            checkpoint = None
+            if model_arm in TRAIN:
+                checkpoint = Path("runs/GENESIS-21") / f"{model_arm}.pt"
+                expected = choices["hashes"].get(checkpoint.name)
+                if expected is None or digest(checkpoint) != expected:
+                    raise ValueError(f"GENESIS-21 adapter checkpoint hash mismatch: {checkpoint}")
+            self.model, self.tokenizer, size = load_arm(model_arm, checkpoint)
+            self.param_count = size["total"]
+
+        self.loaded_arm = model_arm
         self.load_seconds = round(time.perf_counter() - t0, 2)
 
     def decode_image(self, data_url_or_b64: str):
@@ -102,15 +152,44 @@ class VisionEngine:
         holding: str | None = None,
         max_new_tokens: int = 12,
         system_prompt: str = SYSTEM_PROMPT,
+        mentor_tip: str = "",
+        model_arm: str = "stock",
     ) -> dict:
         import torch
         from genesis11.usage import peak_bytes
 
-        self.load()
+        self.load(model_arm)
         tok = self.tokenizer
         t0 = time.perf_counter()
+        if model_arm != "stock":
+            from genesis21.model import predict_vision
+
+            result = predict_vision(
+                self.model,
+                tok,
+                img,
+                goal_text,
+                last_feedback,
+                holding,
+                max_new_tokens=max_new_tokens,
+                mentor_tip=mentor_tip,
+                system_prompt=system_prompt,
+            )
+            return {
+                "text": result["text"],
+                "input_tokens": result["inputs"],
+                "visual_tokens": result["visual_tokens"],
+                "output_tokens": result["tokens"],
+                "seconds": round(time.perf_counter() - t0, 2),
+                "load_seconds": self.load_seconds,
+                "peak_gib": round(peak_bytes() / (1024 ** 3), 2),
+                "params": self.param_count,
+                "device": "CPU (no CUDA)",
+                "mentor_tip": mentor_tip.strip(),
+                "model_arm": model_arm,
+            }
         pixel_values, image_grid_thw, visual_tokens = preprocess_pil(img)
-        user_text = f"Goal: {goal_text}\nHolding: {holding or 'nothing'}\nLast feedback: {last_feedback}"
+        user_text = build_user_text(goal_text, last_feedback, holding, mentor_tip)
         messages = [
             {"role": "system", "content": [{"type": "text", "text": system_prompt}]},
             {"role": "user", "content": [{"type": "image"}, {"type": "text", "text": user_text}]},
@@ -167,4 +246,6 @@ class VisionEngine:
             "peak_gib": round(peak_bytes() / (1024 ** 3), 2),
             "params": self.param_count,
             "device": "CPU (no CUDA)",
+            "mentor_tip": mentor_tip.strip(),
+            "model_arm": model_arm,
         }

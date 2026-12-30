@@ -1,6 +1,6 @@
 """Multimodal Qwen3.5-0.8B loader with matched text-MLP LoRA and frozen ViT."""
 from pathlib import Path
-from evoroom.vision import preprocess_pil, SYSTEM_PROMPT
+from evoroom.vision import build_user_text, preprocess_pil, SYSTEM_PROMPT
 
 SEED = 4021
 RANK, ALPHA, DROPOUT, LR = 8, 16, 0.05, 1e-4
@@ -100,10 +100,18 @@ def load(arm, checkpoint=None):
     )
 
 
-def build_prompt(tok, goal_text: str, feedback: str, holding: str | None, visual_tokens: int) -> str:
-    user_text = f"Goal: {goal_text}\nHolding: {holding or 'nothing'}\nLast feedback: {feedback}"
+def build_prompt(
+    tok,
+    goal_text: str,
+    feedback: str,
+    holding: str | None,
+    visual_tokens: int,
+    mentor_tip: str = "",
+    system_prompt: str = SYSTEM_PROMPT,
+) -> str:
+    user_text = build_user_text(goal_text, feedback, holding, mentor_tip)
     messages = [
-        {"role": "system", "content": [{"type": "text", "text": SYSTEM_PROMPT}]},
+        {"role": "system", "content": [{"type": "text", "text": system_prompt}]},
         {"role": "user", "content": [{"type": "image"}, {"type": "text", "text": user_text}]},
     ]
     prompt = tok.apply_chat_template(
@@ -147,12 +155,22 @@ def language_vision(model, tok, img, goal_text: str, feedback: str, holding: str
     return loss, len(ids), visual_tokens
 
 
-def predict_vision(model, tok, img, goal_text: str, feedback: str, holding: str | None, max_new_tokens: int = 12):
+def predict_vision(
+    model,
+    tok,
+    img,
+    goal_text: str,
+    feedback: str,
+    holding: str | None,
+    max_new_tokens: int = 12,
+    mentor_tip: str = "",
+    system_prompt: str = SYSTEM_PROMPT,
+):
     import torch
     from genesis04.study import final
 
     pixel_values, image_grid_thw, visual_tokens = preprocess_pil(img)
-    prompt = build_prompt(tok, goal_text, feedback, holding, visual_tokens)
+    prompt = build_prompt(tok, goal_text, feedback, holding, visual_tokens, mentor_tip, system_prompt)
     x = tok(prompt, return_tensors="pt", add_special_tokens=False)
     img_tok_id = getattr(model.config, "image_token_id", 248056)
     assert int((x["input_ids"] == img_tok_id).sum().item()) == visual_tokens
