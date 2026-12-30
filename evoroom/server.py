@@ -6,7 +6,7 @@ import json
 import threading
 
 from .world import LAYOUTS, make_layout, snapshot, step_episode, save_replay, frame_sha
-from .vision import MODEL_ARMS, VisionEngine
+from .vision import MODEL_ARMS, VisionEngine, format_episode_history
 
 STATIC_DIR = Path(__file__).parent / "static"
 REPLAY_DIR = Path("runs/evoroom-replays")
@@ -17,16 +17,18 @@ class RoomApp:
         self.lock = threading.Lock()
         self.ep = make_layout("practice-1")
         self.vision = vision or VisionEngine()
+        self.frame_history = []
 
     def reset(self, layout_id: str) -> dict:
         with self.lock:
             self.ep = make_layout(layout_id)
+            self.frame_history.clear()
             return {"state": snapshot(self.ep)}
 
     def step(self, raw_action: str, meta: dict | None = None) -> dict:
         with self.lock:
             res = step_episode(self.ep, raw_action, meta=meta)
-            if self.ep.done:
+            if self.ep.done and self.ep.split != "protected":
                 path = save_replay(self.ep, REPLAY_DIR)
                 res["saved_replay"] = path.name
             return res
@@ -42,6 +44,8 @@ class RoomApp:
             if self.ep.done:
                 return {"ok": False, "feedback": "Episode already ended.", "state": snapshot(self.ep)}
             img, blob = self.vision.decode_image(image_data)
+            episode_history = format_episode_history(self.ep.trace)
+            prior_images = tuple(self.frame_history)
             v = self.vision.act(
                 img,
                 self.ep.goal_text,
@@ -50,11 +54,17 @@ class RoomApp:
                 max_new_tokens=max_new_tokens,
                 mentor_tip=mentor_tip,
                 model_arm=model_arm,
+                episode_history=episode_history,
+                prior_images=prior_images,
             )
+            v["episode_history_steps"] = len(self.ep.trace)
             v["frame_sha256"] = frame_sha(blob)
-            res = step_episode(self.ep, v["text"], meta=v)
+            action = v.get("action", v["text"])
+            res = step_episode(self.ep, action, meta=v)
+            self.frame_history.append(img.copy())
+            del self.frame_history[:-2]
             res["vision"] = v
-            if self.ep.done:
+            if self.ep.done and self.ep.split != "protected":
                 path = save_replay(self.ep, REPLAY_DIR)
                 res["saved_replay"] = path.name
             return res
@@ -118,6 +128,8 @@ def make_handler(app: RoomApp):
                     return self._json(200, app.step(body.get("action", "")))
                 if path == "/api/save":
                     with app.lock:
+                        if app.ep.split == "protected":
+                            return self._json(403, {"error": "Protected episodes are not saved as replays"})
                         p = save_replay(app.ep, REPLAY_DIR)
                         return self._json(200, {"saved_replay": p.name})
                 if path == "/api/vision_step":

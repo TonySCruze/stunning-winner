@@ -1,6 +1,6 @@
 """Multimodal Qwen3.5-0.8B loader with matched text-MLP LoRA and frozen ViT."""
 from pathlib import Path
-from evoroom.vision import build_user_text, preprocess_pil, SYSTEM_PROMPT
+from evoroom.vision import build_user_text, preprocess_image_sequence, preprocess_pil, SYSTEM_PROMPT
 
 SEED = 4021
 RANK, ALPHA, DROPOUT, LR = 8, 16, 0.05, 1e-4
@@ -108,22 +108,39 @@ def build_prompt(
     visual_tokens: int,
     mentor_tip: str = "",
     system_prompt: str = SYSTEM_PROMPT,
+    episode_history: str = "",
+    image_count: int = 1,
 ) -> str:
-    user_text = build_user_text(goal_text, feedback, holding, mentor_tip)
+    user_text = build_user_text(goal_text, feedback, holding, mentor_tip, episode_history)
+    if image_count > 1:
+        user_text = (
+            f"Visual sequence: {image_count} frames in chronological order; "
+            "the final frame is the current view.\n" + user_text
+        )
     messages = [
         {"role": "system", "content": [{"type": "text", "text": system_prompt}]},
-        {"role": "user", "content": [{"type": "image"}, {"type": "text", "text": user_text}]},
+        {
+            "role": "user",
+            "content": ([{"type": "image"} for _ in range(image_count)]
+                        + [{"type": "text", "text": user_text}]),
+        },
     ]
     prompt = tok.apply_chat_template(
         messages, enable_thinking=False, add_generation_prompt=True, tokenize=False
     )
     placeholder = "<|image_pad|>"
-    if placeholder in prompt:
-        prompt = prompt.replace(placeholder, placeholder * visual_tokens, 1)
+    if prompt.count(placeholder) == image_count:
+        prompt = prompt.replace(placeholder, placeholder * (visual_tokens // image_count))
+    elif placeholder in prompt:
+        raise ValueError("Chat template did not preserve one image placeholder per frame")
     else:
+        image_segments = "".join(
+            f"<|vision_start|>{placeholder * (visual_tokens // image_count)}<|vision_end|>\n"
+            for _ in range(image_count)
+        )
         prompt = prompt.replace(
             user_text,
-            f"<|vision_start|>{placeholder * visual_tokens}<|vision_end|>\n{user_text}",
+            f"{image_segments}{user_text}",
             1,
         )
     return prompt
@@ -132,7 +149,7 @@ def build_prompt(
 def language_vision(model, tok, img, goal_text: str, feedback: str, holding: str | None, answer: str):
     import torch
 
-    pixel_values, image_grid_thw, visual_tokens = preprocess_pil(img)
+    pixel_values, image_grid_thw, visual_tokens = preprocess_image_sequence([img])
     prompt = build_prompt(tok, goal_text, feedback, holding, visual_tokens)
     prefix = tok.encode(prompt, add_special_tokens=False)
     ids = tok.encode(prompt + answer + "<|im_end|>", add_special_tokens=False)
@@ -165,12 +182,25 @@ def predict_vision(
     max_new_tokens: int = 12,
     mentor_tip: str = "",
     system_prompt: str = SYSTEM_PROMPT,
+    episode_history: str = "",
+    prior_images: tuple | list = (),
 ):
     import torch
     from genesis04.study import final
 
-    pixel_values, image_grid_thw, visual_tokens = preprocess_pil(img)
-    prompt = build_prompt(tok, goal_text, feedback, holding, visual_tokens, mentor_tip, system_prompt)
+    images = [*prior_images, img]
+    pixel_values, image_grid_thw, visual_tokens = preprocess_image_sequence(images)
+    prompt = build_prompt(
+        tok,
+        goal_text,
+        feedback,
+        holding,
+        visual_tokens,
+        mentor_tip,
+        system_prompt,
+        episode_history,
+        len(images),
+    )
     x = tok(prompt, return_tensors="pt", add_special_tokens=False)
     img_tok_id = getattr(model.config, "image_token_id", 248056)
     assert int((x["input_ids"] == img_tok_id).sum().item()) == visual_tokens
@@ -200,6 +230,7 @@ def predict_vision(
         tokens=n,
         inputs=int(x.input_ids.shape[1]),
         visual_tokens=visual_tokens,
+        image_count=len(images),
     )
 
 

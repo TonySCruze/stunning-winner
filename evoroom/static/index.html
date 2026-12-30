@@ -144,11 +144,12 @@
     <label class="hint" for="modelArm">Model arm</label>
     <select id="modelArm">
       <option value="stock">Stock Qwen3.5-0.8B</option>
+      <option value="genesis20-lineage-trained">GENESIS-20 · heuristic-trained lineage (text)</option>
       <option value="08-fresh-trained">GENESIS-21 · fresh-trained</option>
       <option value="08-lineage-base">GENESIS-21 · lineage-base</option>
       <option value="08-lineage-trained">GENESIS-21 · lineage-trained</option>
     </select>
-    <div class="hint">Fixed for each episode; reset to switch. Research arms load their hash-verified checkpoints and may take longer on the first turn.</div>
+    <div class="hint">Fixed for each episode; reset to switch. Auto Run includes prior actions and simulator feedback each turn. Research arms load hash-verified checkpoints; GENESIS-20 was text-trained, not vision-trained.</div>
     <div class="row">
       <button id="visionStepBtn" class="primary" style="flex:1">Vision Step (1 frame)</button>
       <button id="autoBtn">Auto Run</button>
@@ -533,7 +534,7 @@
         document.getElementById("kvLatency").textContent = `${v.seconds}s (load ${v.load_seconds}s)`;
         document.getElementById("kvTokens").textContent = `${v.visual_tokens} img / ${v.input_tokens} in · ${v.peak_gib} GiB`;
         updateHUD(res.state);
-        appendLog(`[${res.state.steps}] ARM=${v.model_arm} ${v.mentor_tip ? `TIP=${JSON.stringify(v.mentor_tip)} ` : ""}VLM=${JSON.stringify(v.text)} (${v.seconds}s) → ${res.feedback}`, res.ok);
+        appendLog(`[${res.state.steps}] ARM=${v.model_arm} FRAMES=${v.image_count} HISTORY=${v.episode_history_steps} ${v.mentor_tip ? `TIP=${JSON.stringify(v.mentor_tip)} ` : ""}VLM=${JSON.stringify(v.text)} (${v.seconds}s) → ${res.feedback}`, res.ok);
         if (res.saved_replay) refreshReplays();
       }
     } finally {
@@ -596,7 +597,7 @@
       done: idx === replayData.trace.length - 1,
       success: replayData.success,
       goal_met: t.goal_met,
-      last_feedback: `${t.meta && t.meta.model_arm ? `Arm: ${t.meta.model_arm} · ` : ""}${t.meta && t.meta.mentor_tip ? `Tip: ${t.meta.mentor_tip} · ` : ""}${t.raw} → ${t.feedback}`,
+      last_feedback: `${t.meta && t.meta.model_arm ? `Arm: ${t.meta.model_arm} · ` : ""}${t.meta && t.meta.episode_history_steps ? `History: ${t.meta.episode_history_steps} prior steps · ` : ""}${t.meta && t.meta.mentor_tip ? `Tip: ${t.meta.mentor_tip} · ` : ""}${t.raw} → ${t.feedback}`,
     });
   }
   function exitReplay() {

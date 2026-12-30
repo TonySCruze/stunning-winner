@@ -39,7 +39,8 @@ class Genesis21Tests(unittest.TestCase):
         class FakeTokenizer:
             def apply_chat_template(self, messages, **kwargs):
                 user_text = messages[1]["content"][1]["text"]
-                return f"<|image_pad|>\n{user_text}"
+                image_count = sum(item["type"] == "image" for item in messages[1]["content"])
+                return f"{'<|image_pad|>' * image_count}\n{user_text}"
 
         prompt = build_prompt(
             FakeTokenizer(),
@@ -48,7 +49,32 @@ class Genesis21Tests(unittest.TestCase):
             None,
             49,
             mentor_tip="Search before moving.",
+            episode_history="1. manual: turn_right -> accepted; feedback: Turned right.; goal not met.",
         )
 
         self.assertIn("Mentor tip: Search before moving.", prompt)
+        self.assertIn("Episode history", prompt)
+        self.assertIn("Turned right.", prompt)
         self.assertEqual(prompt.count("<|image_pad|>"), 49)
+
+    def test_temporal_prompt_keeps_images_in_order_and_expands_each(self):
+        class FakeTokenizer:
+            def apply_chat_template(self, messages, **kwargs):
+                content = messages[1]["content"]
+                image_count = sum(item["type"] == "image" for item in content)
+                user_text = next(item["text"] for item in content if item["type"] == "text")
+                return f"{'<|image_pad|>' * image_count}\n{user_text}"
+
+        prompt = build_prompt(
+            FakeTokenizer(),
+            "Find the yellow block.",
+            "Turned left.",
+            None,
+            147,
+            system_prompt="Use the visual sequence.",
+            image_count=3,
+        )
+
+        self.assertEqual(prompt.count("<|image_pad|>"), 147)
+        self.assertIn("3 frames in chronological order", prompt)
+        self.assertIn("the final frame is the current view", prompt)

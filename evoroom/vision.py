@@ -10,7 +10,13 @@ import gc
 import time
 
 MODEL_DIR = Path("models/Qwen3.5-0.8B")
-MODEL_ARMS = ("stock", "08-fresh-trained", "08-lineage-base", "08-lineage-trained")
+MODEL_ARMS = (
+    "stock",
+    "genesis20-lineage-trained",
+    "08-fresh-trained",
+    "08-lineage-base",
+    "08-lineage-trained",
+)
 PATCH_SIZE = 16
 TEMPORAL_PATCH_SIZE = 2
 MERGE_SIZE = 2
@@ -28,12 +34,44 @@ def build_user_text(
     last_feedback: str = "",
     holding: str | None = None,
     mentor_tip: str = "",
+    episode_history: str = "",
 ) -> str:
     text = f"Goal: {goal_text}\nHolding: {holding or 'nothing'}\nLast feedback: {last_feedback}"
+    history = episode_history.strip()
+    if history:
+        text += (
+            "\nEpisode history (oldest first). Use outcomes to adapt; avoid repeating "
+            "rejected actions without new evidence:\n"
+            f"{history}"
+        )
     tip = mentor_tip.strip()
     if tip:
         text += f"\nMentor tip: {tip}"
     return text
+
+
+def _compact_history_value(value: object, limit: int) -> str:
+    text = " ".join(str(value).split())
+    if len(text) > limit:
+        return text[: limit - 3] + "..."
+    return text
+
+
+def format_episode_history(trace: list[dict]) -> str:
+    rows = []
+    for entry in trace:
+        meta = entry.get("meta")
+        model_arm = meta.get("model_arm") if isinstance(meta, dict) else None
+        actor = f"model/{model_arm}" if model_arm else "manual"
+        action = _compact_history_value(entry.get("raw", ""), 120)
+        feedback = _compact_history_value(entry.get("feedback", ""), 200)
+        result = "accepted" if entry.get("ok") else "rejected"
+        goal = "goal met" if entry.get("goal_met") else "goal not met"
+        rows.append(
+            f"{entry.get('step', '?')}. {actor}: {action} -> {result}; "
+            f"feedback: {feedback}; {goal}."
+        )
+    return "\n".join(rows)
 
 
 def preprocess_pil(img, side: int = TARGET_SIDE):
@@ -72,6 +110,19 @@ def preprocess_pil(img, side: int = TARGET_SIDE):
     grid_thw = torch.tensor([[grid_t, grid_h, grid_w]], dtype=torch.long)
     visual_tokens = grid_t * (grid_h // MERGE_SIZE) * (grid_w // MERGE_SIZE)
     return flat, grid_thw, visual_tokens
+
+
+def preprocess_image_sequence(images):
+    import torch
+
+    if not images:
+        raise ValueError("At least one image is required")
+    processed = [preprocess_pil(image) for image in images]
+    return (
+        torch.cat([item[0] for item in processed], dim=0),
+        torch.cat([item[1] for item in processed], dim=0),
+        sum(item[2] for item in processed),
+    )
 
 
 class VisionEngine:
@@ -114,6 +165,32 @@ class VisionEngine:
             ).float().eval()
             self.model.requires_grad_(False)
             self.param_count = sum(p.numel() for p in self.model.parameters())
+        elif model_arm == "genesis20-lineage-trained":
+            from autoresearch.runner import digest, read
+            from genesis20.model import BASE as BASE20, MLP as MLP20
+            from genesis21.model import load as load_arm, restore
+
+            choices = read(Path("research/GENESIS-20-choices.json"))
+            choices21 = read(Path("research/GENESIS-21-choices.json"))
+            if (choices["parent"], choices["mlp"]) != (choices21["parent"], choices21["mlp"]):
+                raise ValueError("GENESIS-20 and GENESIS-21 lineage parents do not match")
+            for path, expected in ((BASE20, choices["parent"]), (MLP20, choices["mlp"])):
+                if digest(path) != expected:
+                    raise ValueError(f"GENESIS-20 parent checkpoint hash mismatch: {path}")
+            checkpoint = Path("runs/GENESIS-20/08-lineage-trained.pt")
+            if digest(checkpoint) != choices["hashes"].get(checkpoint.name):
+                raise ValueError(f"GENESIS-20 adapter checkpoint hash mismatch: {checkpoint}")
+
+            self.model, self.tokenizer, size = load_arm("08-lineage-base")
+            import torch
+
+            weights = torch.load(checkpoint, weights_only=True, map_location="cpu")["adapter"]
+            mapped = {
+                key.replace("model.layers.", "model.language_model.layers."): value
+                for key, value in weights.items()
+            }
+            restore(self.model, mapped)
+            self.param_count = size["total"]
         else:
             from autoresearch.runner import digest, read
             from genesis21.model import BASE, MLP, TRAIN, load as load_arm
@@ -154,6 +231,8 @@ class VisionEngine:
         system_prompt: str = SYSTEM_PROMPT,
         mentor_tip: str = "",
         model_arm: str = "stock",
+        episode_history: str = "",
+        prior_images: tuple | list = (),
     ) -> dict:
         import torch
         from genesis11.usage import peak_bytes
@@ -161,6 +240,7 @@ class VisionEngine:
         self.load(model_arm)
         tok = self.tokenizer
         t0 = time.perf_counter()
+        images = [*prior_images, img]
         if model_arm != "stock":
             from genesis21.model import predict_vision
 
@@ -174,11 +254,14 @@ class VisionEngine:
                 max_new_tokens=max_new_tokens,
                 mentor_tip=mentor_tip,
                 system_prompt=system_prompt,
+                episode_history=episode_history,
+                prior_images=images[:-1],
             )
             return {
                 "text": result["text"],
                 "input_tokens": result["inputs"],
                 "visual_tokens": result["visual_tokens"],
+                "image_count": result["image_count"],
                 "output_tokens": result["tokens"],
                 "seconds": round(time.perf_counter() - t0, 2),
                 "load_seconds": self.load_seconds,
@@ -187,24 +270,41 @@ class VisionEngine:
                 "device": "CPU (no CUDA)",
                 "mentor_tip": mentor_tip.strip(),
                 "model_arm": model_arm,
+                "episode_history_steps": episode_history.count("\n") + 1 if episode_history else 0,
+                "prior_image_count": max(0, result["image_count"] - 1),
             }
-        pixel_values, image_grid_thw, visual_tokens = preprocess_pil(img)
-        user_text = build_user_text(goal_text, last_feedback, holding, mentor_tip)
+        pixel_values, image_grid_thw, visual_tokens = preprocess_image_sequence(images)
+        user_text = build_user_text(goal_text, last_feedback, holding, mentor_tip, episode_history)
+        if len(images) > 1:
+            user_text = (
+                f"Visual sequence: {len(images)} frames in chronological order; "
+                "the final frame is the current view.\n" + user_text
+            )
         messages = [
             {"role": "system", "content": [{"type": "text", "text": system_prompt}]},
-            {"role": "user", "content": [{"type": "image"}, {"type": "text", "text": user_text}]},
+            {
+                "role": "user",
+                "content": ([{"type": "image"} for _ in images]
+                            + [{"type": "text", "text": user_text}]),
+            },
         ]
         prompt = tok.apply_chat_template(
             messages, enable_thinking=False, add_generation_prompt=True, tokenize=False
         )
-        # Expand single <|image_pad|> placeholder to exact merged token count.
         placeholder = "<|image_pad|>"
-        if placeholder in prompt:
-            prompt = prompt.replace(placeholder, placeholder * visual_tokens, 1)
+        if prompt.count(placeholder) == len(images):
+            per_image_tokens = visual_tokens // len(images)
+            prompt = prompt.replace(placeholder, placeholder * per_image_tokens)
+        elif placeholder in prompt:
+            raise ValueError("Chat template did not preserve one image placeholder per frame")
         else:
+            image_segments = "".join(
+                f"<|vision_start|>{placeholder * (visual_tokens // len(images))}<|vision_end|>\n"
+                for _ in images
+            )
             prompt = prompt.replace(
                 user_text,
-                f"<|vision_start|>{placeholder * visual_tokens}<|vision_end|>\n{user_text}",
+                f"{image_segments}{user_text}",
                 1,
             )
         encoded = tok(prompt, return_tensors="pt", add_special_tokens=False)
@@ -240,6 +340,7 @@ class VisionEngine:
             "text": text,
             "input_tokens": int(width),
             "visual_tokens": found_visual,
+            "image_count": len(images),
             "output_tokens": len(gen_ids),
             "seconds": round(time.perf_counter() - t0, 2),
             "load_seconds": self.load_seconds,
@@ -248,4 +349,6 @@ class VisionEngine:
             "device": "CPU (no CUDA)",
             "mentor_tip": mentor_tip.strip(),
             "model_arm": model_arm,
+            "episode_history_steps": episode_history.count("\n") + 1 if episode_history else 0,
+            "prior_image_count": len(images) - 1,
         }

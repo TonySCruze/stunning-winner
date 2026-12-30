@@ -1,8 +1,9 @@
 import unittest
 from pathlib import Path
 import tempfile
+from unittest.mock import patch
 from evoroom.server import RoomApp
-from evoroom.vision import build_user_text
+from evoroom.vision import build_user_text, format_episode_history
 from evoroom.world import LAYOUTS, make_layout, step_episode, parse_action, save_replay
 
 
@@ -27,10 +28,23 @@ class EvoRoomTests(unittest.TestCase):
             f"{base}\nMentor tip: Look around first.",
         )
 
-    def test_mentor_tip_reaches_agent_and_is_saved_in_trace(self):
+    def test_episode_history_includes_actor_action_feedback_and_goal_status(self):
+        app = RoomApp(vision=object())
+        app.step("drop")
+
+        history = format_episode_history(app.ep.trace)
+
+        self.assertIn("1. manual: drop -> rejected", history)
+        self.assertIn("feedback: Not holding anything.", history)
+        self.assertIn("goal not met", history)
+        self.assertIn("Episode history", build_user_text("goal", episode_history=history))
+
+    def test_mentor_tip_and_episode_history_reach_agent_and_replay(self):
+        from PIL import Image
+
         class FakeVision:
             def decode_image(self, data):
-                return None, b"frame"
+                return Image.new("RGB", (1, 1)), b"frame"
 
             def act(self, image, goal_text, **kwargs):
                 self.kwargs = kwargs
@@ -38,18 +52,57 @@ class EvoRoomTests(unittest.TestCase):
                     "text": "turn_left",
                     "mentor_tip": kwargs["mentor_tip"],
                     "model_arm": kwargs["model_arm"],
+                    "episode_history_steps": kwargs["episode_history"].count("\n") + 1,
                 }
 
         vision = FakeVision()
         app = RoomApp(vision=vision)
         tip = "Search the surroundings before moving."
+        app.step("drop")
 
         app.vision_step("frame-data", mentor_tip=tip, model_arm="08-lineage-trained")
 
         self.assertEqual(vision.kwargs["mentor_tip"], tip)
         self.assertEqual(vision.kwargs["model_arm"], "08-lineage-trained")
-        self.assertEqual(app.ep.trace[0]["meta"]["mentor_tip"], tip)
-        self.assertEqual(app.ep.trace[0]["meta"]["model_arm"], "08-lineage-trained")
+        self.assertIn("Not holding anything.", vision.kwargs["episode_history"])
+        self.assertEqual(app.ep.trace[0]["raw"], "drop")
+        self.assertEqual(app.ep.trace[1]["meta"]["mentor_tip"], tip)
+        self.assertEqual(app.ep.trace[1]["meta"]["model_arm"], "08-lineage-trained")
+        self.assertEqual(app.ep.trace[1]["meta"]["episode_history_steps"], 1)
+
+    def test_vision_steps_receive_only_the_two_previous_frames(self):
+        from PIL import Image
+
+        class FakeVision:
+            def decode_image(self, data):
+                return Image.new("RGB", (1, 1), color=(len(data) * 10, 20, 30)), data.encode()
+
+            def act(self, image, goal_text, **kwargs):
+                self.prior_counts.append(len(kwargs["prior_images"]))
+                return {"text": "turn_left", "model_arm": "stock"}
+
+            def __init__(self):
+                self.prior_counts = []
+
+        vision = FakeVision()
+        app = RoomApp(vision=vision)
+        for frame in ("frame-1", "frame-2", "frame-3", "frame-4"):
+            app.vision_step(frame)
+
+        self.assertEqual(vision.prior_counts, [0, 1, 2, 2])
+        self.assertEqual(len(app.frame_history), 2)
+
+        app.reset("practice-1")
+        self.assertEqual(app.frame_history, [])
+
+    def test_protected_episode_is_not_saved_as_replay(self):
+        app = RoomApp(vision=object())
+        app.ep = make_layout("protected-1")
+
+        with patch("evoroom.server.save_replay") as save:
+            app.step("done")
+
+        save.assert_not_called()
 
     def test_button_goal_and_replay(self):
         ep = make_layout("practice-2")
