@@ -317,7 +317,7 @@ def predict_vision(
         text=tok.decode(ids, skip_special_tokens=True).strip(),
         ended=ended,
         tokens=n,
-        inputs=int(x.input_ids.shape[1]),
+        inputs=int(x["input_ids"].shape[1]),
         visual_tokens=visual_tokens,
         image_count=len(images),
     )

@@ -1,5 +1,7 @@
 import io
 import unittest
+from types import SimpleNamespace
+from unittest.mock import patch
 import torch
 from genesis21.model import (
     ARMS,
@@ -12,6 +14,7 @@ from genesis21.model import (
     restore,
     runtime_info,
     state,
+    predict_vision,
 )
 from genesis21.engine import RAM_LIMIT
 from genesis21.rooms import (
@@ -21,6 +24,55 @@ from genesis21.rooms import (
 
 
 class Genesis21Tests(unittest.TestCase):
+    def test_prediction_accepts_mapping_tokenizer_output(self):
+        class FakeTokenizer:
+            eos_token_id = 1
+            pad_token_id = 0
+
+            def __call__(self, prompt, **kwargs):
+                return {
+                    "input_ids": torch.tensor([[5, 99]]),
+                    "attention_mask": torch.tensor([[1, 1]]),
+                }
+
+            def convert_tokens_to_ids(self, token):
+                return 2
+
+            def decode(self, ids, skip_special_tokens):
+                return "turn_left"
+
+        class FakeModel(torch.nn.Module):
+            def __init__(self):
+                super().__init__()
+                self.anchor = torch.nn.Parameter(torch.zeros(1))
+                self.config = SimpleNamespace(image_token_id=99)
+
+            def generate(self, input_ids, **kwargs):
+                return torch.cat((input_ids, torch.tensor([[7]])), dim=1)
+
+        with (
+            patch(
+                "genesis21.model.preprocess_image_sequence",
+                return_value=(
+                    torch.zeros((1, 1)),
+                    torch.zeros((1, 3), dtype=torch.long),
+                    1,
+                ),
+            ),
+            patch("genesis21.model.build_prompt", return_value="prompt"),
+        ):
+            result = predict_vision(
+                FakeModel(),
+                FakeTokenizer(),
+                img=object(),
+                goal_text="goal",
+                feedback="Ready.",
+                holding=None,
+            )
+
+        self.assertEqual(result["inputs"], 2)
+        self.assertEqual(result["text"], "turn_left")
+
     def test_device_selection_is_explicit_and_cpu_default(self):
         self.assertEqual(str(resolve_device()), "cpu")
         self.assertEqual(device_info(resolve_device())["accelerator"], None)
