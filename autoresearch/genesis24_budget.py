@@ -80,6 +80,7 @@ class Genesis24Budget(Budget):
                 stdout=output,
                 stderr=subprocess.STDOUT,
                 env=env,
+                start_new_session=os.name != "nt",
             )
             self.tree_exit_confirmed = False
             try:
@@ -91,6 +92,9 @@ class Genesis24Budget(Budget):
                         )
                     except subprocess.TimeoutExpired:
                         continue
+                if child.returncode:
+                    text = log.read_text(errors="replace")
+                    raise SystemExit(f"FAILED {name} (see {log})\n{text[-1200:]}")
                 self.tree_exit_confirmed = child.returncode == 0
                 self.check()
             except BaseException:
@@ -102,6 +106,4 @@ class Genesis24Budget(Budget):
                         )
                 raise
         text = log.read_text(errors="replace")
-        if child.returncode:
-            raise SystemExit(f"FAILED {name} (see {log})\n{text[-1200:]}")
         return text

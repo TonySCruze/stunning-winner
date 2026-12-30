@@ -1,9 +1,12 @@
 import math
 import unittest
 from collections import Counter
-from unittest.mock import patch
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import Mock, patch
 
 from autoresearch.prompt_review import validate as validate_prompt_review
+from autoresearch.genesis24_budget import Genesis24Budget
 from autoresearch.runner import read
 from evoroom.render import _cross, _dot, _norm3, render_eye
 from evoroom.vision import format_episode_history
@@ -74,6 +77,25 @@ def _rendered_target_pixels(ep, target):
 
 
 class Genesis24Tests(unittest.TestCase):
+    def test_failed_budget_stage_confirms_process_tree_before_unlock(self):
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            logs = root / "logs"
+            logs.mkdir()
+            budget = Genesis24Budget(root / "study", logs)
+            child = Mock()
+            child.poll.return_value = 1
+            child.returncode = 1
+            with (
+                patch.object(budget, "check"),
+                patch("autoresearch.genesis24_budget.subprocess.Popen", return_value=child),
+                patch("autoresearch.genesis24_budget.stop_tree", return_value=True) as stop_tree,
+            ):
+                with self.assertRaisesRegex(SystemExit, "FAILED tests"):
+                    budget.stage("tests", "unittest", "discover")
+            stop_tree.assert_called_once_with(child)
+            self.assertTrue(budget.tree_exit_confirmed)
+
     @patch("torch.cuda.is_available", return_value=False)
     def test_training_runtime_refuses_local_cpu(self, _cuda_available):
         with self.assertRaisesRegex(RuntimeError, "connected CUDA T4"):
