@@ -1,8 +1,6 @@
 import json, random, shutil, sys
 from pathlib import Path
-sys.path.insert(0,str(Path('local_deps').resolve()))
 import torch
-from transformers import AutoTokenizer, AutoModelForCausalLM
 from autoresearch.runner import read, save, committed, digest
 from naturalstudy.study import state_hash
 from naturalstudy.config import MODEL
@@ -25,6 +23,9 @@ def lesson(row):
     return [dict(role='user',content=row[0]),dict(role='assistant',content=row[1])]
 
 def run(root,phase):
+ sys.path.insert(0,str(Path('local_deps').resolve()))
+ from transformers import AutoTokenizer, AutoModelForCausalLM
+
     if phase not in ('dev','test'): raise ValueError('No replay authorized')
     if phase=='test':
         choice=Path('research/LM-N03-choices.json')

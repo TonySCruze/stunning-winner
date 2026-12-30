@@ -1,5 +1,6 @@
 """Reviewed study adapters. New studies must specify their own evidence checks."""
 from dataclasses import dataclass
+from importlib import import_module
 from pathlib import Path
 from typing import Callable
 
@@ -34,29 +35,36 @@ from .p05 import summarize as summarize_p05
 STUDIES['H4-P05'] = Study('H4-P05', 'acquisition', Path('runs/P05'), summarize_p05, True)
 from .p06 import summarize as summarize_p06
 STUDIES['H4-P06'] = Study('H4-P06', 'hindsight', Path('runs/P06'), summarize_p06, True)
-from .lm_p01 import summarize as summarize_lm_p01
+def _lazy_summary(module: str, name: str = "summary"):
+    def summarize(data, choices):
+        return getattr(import_module(module), name)(data, choices)
+
+    return summarize
+
+
+summarize_lm_p01 = _lazy_summary("autoresearch.lm_p01", "summarize")
 STUDIES['LM-P01'] = Study('LM-P01', 'progressive', Path('runs/LM-P01'), summarize_lm_p01, True)
 
-from .lm_p02 import summarize as summarize_lm_p02
+summarize_lm_p02 = _lazy_summary("autoresearch.lm_p02", "summarize")
 STUDIES['LM-P02'] = Study('LM-P02', 'progressive2', Path('runs/LM-P02'), summarize_lm_p02, True)
 
-from .lm_i01 import summarize as summarize_lm_i01
+summarize_lm_i01 = _lazy_summary("autoresearch.lm_i01", "summarize")
 STUDIES['LM-I01'] = Study('LM-I01', 'instructstudy', Path('runs/LM-I01'), summarize_lm_i01, True)
 
-from .lm_n01 import summarize as summarize_lm_n01
+summarize_lm_n01 = _lazy_summary("autoresearch.lm_n01", "summarize")
 STUDIES['LM-N01'] = Study('LM-N01', 'naturalstudy', Path('runs/LM-N01'), summarize_lm_n01, True)
 
-from recallstudy.score import summary as recall_summary
+recall_summary = _lazy_summary("recallstudy.score")
 STUDIES['LM-N02'] = Study('LM-N02', 'recallstudy', Path('runs/LM-N02'), recall_summary, True)
 
 
-from matchedstudy.score import summary as matched_summary
+matched_summary = _lazy_summary("matchedstudy.score")
 STUDIES['LM-N03'] = Study('LM-N03', 'matchedstudy', Path('runs/LM-N03'), matched_summary, True)
 
-from continualstudy.score import summary as continual_summary
+continual_summary = _lazy_summary("continualstudy.score")
 STUDIES['LM-N04'] = Study('LM-N04', 'continualstudy', Path('runs/LM-N04'), continual_summary, True)
 
-from sequence5.score import summary as sequence_summary
+sequence_summary = _lazy_summary("sequence5.score")
 STUDIES['LM-N05'] = Study('LM-N05', 'sequence5', Path('runs/LM-N05'), sequence_summary, True)
 
 from ruletransfer.score import summary as rule_summary
@@ -234,3 +242,6 @@ STUDIES["GENESIS-22"] = Study("GENESIS-22","genesis22",Path("runs/GENESIS-22"),g
 from genesis23.score import summary as genesis23_summary
 STUDIES["GENESIS-23"] = Study("GENESIS-23","genesis23",Path("runs/GENESIS-23"),genesis23_summary,True)
 STUDIES["GENESIS-23R1"] = Study("GENESIS-23R1","genesis23",Path("runs/GENESIS-23R1"),genesis23_summary,False)
+
+from genesis24.score import summary as genesis24_summary
+STUDIES["GENESIS-24"] = Study("GENESIS-24","genesis24",Path("runs/GENESIS-24"),genesis24_summary,False)

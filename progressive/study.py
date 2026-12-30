@@ -6,9 +6,7 @@ import sys
 import time
 from pathlib import Path
 
-sys.path.insert(0, str(Path('local_deps').resolve()))
 import torch
-from transformers import AutoModelForCausalLM, AutoTokenizer
 from combined.study import read, write
 from .config import ARMS, CHOICE, DEV, MODEL, SPLIT_SEED, STEPS, TEST
 from .data import TASKS, dataset, fingerprint
@@ -34,6 +32,9 @@ def state_hash(layer):
 
 
 def run(root, seed, phase, verify=False):
+    sys.path.insert(0, str(Path('local_deps').resolve()))
+    from transformers import AutoModelForCausalLM, AutoTokenizer
+
     torch.set_num_threads(2)
     torch.use_deterministic_algorithms(True)
     torch.manual_seed(seed)

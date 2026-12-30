@@ -154,6 +154,9 @@ class Run:
         if study and study.name in ('GENESIS-23', 'GENESIS-23R1'):
             from .genesis23_budget import Genesis23Budget
             self.budget = Genesis23Budget(study.folder, self.folder, study.name)
+        if study and study.name == 'GENESIS-24':
+            from .genesis24_budget import Genesis24Budget
+            self.budget = Genesis24Budget(study.folder, self.folder)
         self.record = dict(version=__version__, phase=phase, study=study.name if study else None,
                            started=datetime.now(timezone.utc).isoformat(), stages=[], status="running")
         self._manifest_lock = threading.RLock()

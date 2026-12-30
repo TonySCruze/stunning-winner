@@ -1,8 +1,6 @@
 import sys,json,shutil,hashlib
 from pathlib import Path
-sys.path.insert(0,str(Path('local_deps').resolve()))
 import torch
-from transformers import AutoTokenizer,AutoModelForCausalLM
 from autoresearch.runner import read,save,digest,committed
 from naturalstudy.study import state_hash
 from naturalstudy.prepare import fingerprints
@@ -18,6 +16,9 @@ def rest_hash(model,layer):
  return h.hexdigest()
 
 def run(root,phase):
+ sys.path.insert(0,str(Path('local_deps').resolve()))
+ from transformers import AutoTokenizer,AutoModelForCausalLM
+
  if phase not in WORLDS: raise ValueError('No extra fits authorized')
  if phase=='test':
   choice=Path('research/LM-N05-choices.json'); committed(choice)
