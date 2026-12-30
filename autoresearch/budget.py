@@ -127,5 +127,11 @@ def stop_tree(child):
             os.killpg(child.pid, signal.SIGKILL)
         child.wait(timeout=5)
         return True
+    except ProcessLookupError:
+        try:
+            child.wait(timeout=5)
+            return True
+        except subprocess.TimeoutExpired:
+            return False
     except (OSError, subprocess.TimeoutExpired):
         return False

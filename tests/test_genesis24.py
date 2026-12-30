@@ -5,6 +5,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import Mock, patch
 
+from autoresearch.budget import stop_tree
 from autoresearch.prompt_review import validate as validate_prompt_review
 from autoresearch.genesis24_budget import Genesis24Budget
 from autoresearch.runner import read
@@ -77,6 +78,21 @@ def _rendered_target_pixels(ep, target):
 
 
 class Genesis24Tests(unittest.TestCase):
+    def test_stop_tree_accepts_an_already_gone_process_group(self):
+        child = Mock()
+        child.pid = 123
+        with (
+            patch("autoresearch.budget.os.name", "posix"),
+            patch("autoresearch.budget.signal.SIGKILL", 9, create=True),
+            patch(
+                "autoresearch.budget.os.killpg",
+                side_effect=ProcessLookupError,
+                create=True,
+            ),
+        ):
+            self.assertTrue(stop_tree(child))
+        child.wait.assert_called_once_with(timeout=5)
+
     def test_failed_budget_stage_confirms_process_tree_before_unlock(self):
         with TemporaryDirectory() as directory:
             root = Path(directory)

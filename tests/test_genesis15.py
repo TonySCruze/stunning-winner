@@ -1,12 +1,61 @@
 """Prospective deterministic checks for GENESIS-15."""
 import unittest
 from unittest.mock import patch
+import torch
 from genesis15.world import jobs,begin,teacher,apply,classify,call
-from genesis15.interaction import rollouts,rollout_score
+from genesis15.interaction import generate,rollouts,rollout_score
 from genesis15.engine import keep,protected_indices
 
 
 class Genesis15Tests(unittest.TestCase):
+    def test_generate_moves_tokenizer_tensors_to_model_device(self):
+        class Encoding(dict):
+            __getattr__ = dict.__getitem__
+
+            def to(self, device):
+                self.device = device
+                return self
+
+        class FakeTokenizer:
+            eos_token_id = 1
+            pad_token_id = 0
+
+            def __init__(self):
+                self.encoding = None
+
+            def __call__(self, prompts, **kwargs):
+                self.encoding = Encoding(
+                    input_ids=torch.tensor([[3, 4] for _ in prompts]),
+                    attention_mask=torch.ones((len(prompts), 2), dtype=torch.long),
+                )
+                return self.encoding
+
+            def convert_tokens_to_ids(self, token):
+                return 2
+
+            def decode(self, ids):
+                return "response"
+
+        class FakeParameter:
+            device = torch.device("cuda")
+
+        class FakeModel:
+            def parameters(self):
+                return iter((FakeParameter(),))
+
+            def eval(self):
+                return self
+
+            def generate(self, **inputs):
+                return torch.tensor([[3, 4, 5] for _ in inputs["input_ids"]])
+
+        model = FakeModel()
+        tokenizer = FakeTokenizer()
+        rows = generate(model, tokenizer, ["prompt"])
+
+        self.assertEqual(tokenizer.encoding.device, torch.device("cuda"))
+        self.assertEqual(rows[0]["text"], "response")
+
     def test_failed_histories_can_be_recovered(self):
         for job in jobs("dev"):
             s,chat=begin(job)

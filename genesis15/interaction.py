@@ -24,6 +24,8 @@ def generate(model,tok,prompts,batch_size=BATCH):
     for off in range(0,len(prompts),batch_size):
         chunk=prompts[off:off+batch_size]
         x=tok(chunk,padding=True,return_tensors="pt",add_special_tokens=False)
+        device=next(model.parameters()).device
+        x=x.to(device)
         width=x.input_ids.shape[1]
         stops=[tok.eos_token_id,tok.convert_tokens_to_ids("<|endoftext|>")]
         with torch.inference_mode():
