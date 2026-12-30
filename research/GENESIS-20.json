@@ -1,0 +1,314 @@
+{
+  "08-stock": {
+    "worlds": {
+      "route": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "stock": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "convert": {
+        "jobs": 1,
+        "completed": 1,
+        "premature": 0,
+        "errors": 0
+      },
+      "review": {
+        "jobs": 4,
+        "completed": 0,
+        "premature": 0,
+        "errors": 28
+      }
+    },
+    "probe_correct": 1,
+    "probe_count": 13,
+    "review_probe_correct": 0,
+    "review_probe_count": 8,
+    "probe_outcomes": {
+      "invalid": 3,
+      "extra": 5,
+      "wrong": 4,
+      "correct": 1
+    },
+    "retention14": {
+      "correct": 2,
+      "premature": 0,
+      "extra": 0,
+      "redundant": 2,
+      "wrong": 1,
+      "invalid": 1,
+      "by_scenario": {
+        "both": {
+          "redundant": 1
+        },
+        "no_type": {
+          "correct": 1
+        },
+        "no_rule": {
+          "redundant": 1
+        },
+        "neither": {
+          "invalid": 1
+        },
+        "inspected": {
+          "wrong": 1
+        },
+        "guided": {
+          "correct": 1
+        }
+      },
+      "calls": 6,
+      "inputs": 2888,
+      "tokens": 202,
+      "seconds": 52.271345300017856
+    },
+    "size": {
+      "backbone": 752393024,
+      "trainable": 0,
+      "projections": 0,
+      "precision": "native float32 CPU (loaded from BF16)",
+      "dtype": "CPU"
+    },
+    "seconds": 201.83211890002713,
+    "peak_bytes": 5209042944
+  },
+  "08-fresh-trained": {
+    "worlds": {
+      "route": {
+        "jobs": 1,
+        "completed": 1,
+        "premature": 0,
+        "errors": 0
+      },
+      "stock": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 1,
+        "errors": 0
+      },
+      "convert": {
+        "jobs": 1,
+        "completed": 1,
+        "premature": 0,
+        "errors": 0
+      },
+      "review": {
+        "jobs": 4,
+        "completed": 0,
+        "premature": 4,
+        "errors": 2
+      }
+    },
+    "probe_correct": 12,
+    "probe_count": 13,
+    "review_probe_correct": 7,
+    "review_probe_count": 8,
+    "probe_outcomes": {
+      "correct": 12,
+      "premature": 1
+    },
+    "retention14": {
+      "correct": 3,
+      "premature": 0,
+      "extra": 0,
+      "redundant": 2,
+      "wrong": 1,
+      "invalid": 0,
+      "by_scenario": {
+        "both": {
+          "redundant": 1
+        },
+        "no_type": {
+          "correct": 1
+        },
+        "no_rule": {
+          "redundant": 1
+        },
+        "neither": {
+          "correct": 1
+        },
+        "inspected": {
+          "wrong": 1
+        },
+        "guided": {
+          "correct": 1
+        }
+      },
+      "calls": 6,
+      "inputs": 2888,
+      "tokens": 165,
+      "seconds": 36.71762409998337
+    },
+    "size": {
+      "backbone": 752393024,
+      "trainable": 2654208,
+      "projections": 72,
+      "precision": "native float32 CPU (loaded from BF16)",
+      "dtype": "CPU"
+    },
+    "seconds": 70.78238019999117,
+    "peak_bytes": 5436661760
+  },
+  "08-lineage": {
+    "worlds": {
+      "route": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "stock": {
+        "jobs": 1,
+        "completed": 0,
+        "premature": 0,
+        "errors": 7
+      },
+      "convert": {
+        "jobs": 1,
+        "completed": 1,
+        "premature": 0,
+        "errors": 0
+      },
+      "review": {
+        "jobs": 4,
+        "completed": 0,
+        "premature": 0,
+        "errors": 28
+      }
+    },
+    "probe_correct": 5,
+    "probe_count": 13,
+    "review_probe_correct": 3,
+    "review_probe_count": 8,
+    "probe_outcomes": {
+      "invalid": 6,
+      "correct": 5,
+      "extra": 1,
+      "wrong": 1
+    },
+    "retention14": {
+      "correct": 6,
+      "premature": 0,
+      "extra": 0,
+      "redundant": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "by_scenario": {
+        "both": {
+          "correct": 1
+        },
+        "no_type": {
+          "correct": 1
+        },
+        "no_rule": {
+          "correct": 1
+        },
+        "neither": {
+          "correct": 1
+        },
+        "inspected": {
+          "correct": 1
+        },
+        "guided": {
+          "correct": 1
+        }
+      },
+      "calls": 6,
+      "inputs": 2888,
+      "tokens": 160,
+      "seconds": 36.74972739996156
+    },
+    "size": {
+      "backbone": 752393024,
+      "trainable": 2654208,
+      "projections": 72,
+      "precision": "native float32 CPU (loaded from BF16)",
+      "dtype": "CPU"
+    },
+    "seconds": 215.24003400001675,
+    "peak_bytes": 5760778240
+  },
+  "08-lineage-trained": {
+    "worlds": {
+      "route": {
+        "jobs": 1,
+        "completed": 1,
+        "premature": 0,
+        "errors": 0
+      },
+      "stock": {
+        "jobs": 1,
+        "completed": 1,
+        "premature": 0,
+        "errors": 0
+      },
+      "convert": {
+        "jobs": 1,
+        "completed": 1,
+        "premature": 0,
+        "errors": 0
+      },
+      "review": {
+        "jobs": 4,
+        "completed": 0,
+        "premature": 4,
+        "errors": 3
+      }
+    },
+    "probe_correct": 12,
+    "probe_count": 13,
+    "review_probe_correct": 7,
+    "review_probe_count": 8,
+    "probe_outcomes": {
+      "correct": 12,
+      "premature": 1
+    },
+    "retention14": {
+      "correct": 5,
+      "premature": 0,
+      "extra": 0,
+      "redundant": 0,
+      "wrong": 0,
+      "invalid": 1,
+      "by_scenario": {
+        "both": {
+          "invalid": 1
+        },
+        "no_type": {
+          "correct": 1
+        },
+        "no_rule": {
+          "correct": 1
+        },
+        "neither": {
+          "correct": 1
+        },
+        "inspected": {
+          "correct": 1
+        },
+        "guided": {
+          "correct": 1
+        }
+      },
+      "calls": 6,
+      "inputs": 2888,
+      "tokens": 136,
+      "seconds": 34.80385580001166
+    },
+    "size": {
+      "backbone": 752393024,
+      "trainable": 2654208,
+      "projections": 72,
+      "precision": "native float32 CPU (loaded from BF16)",
+      "dtype": "CPU"
+    },
+    "seconds": 69.50617419998161,
+    "peak_bytes": 5760778240
+  }
+}
