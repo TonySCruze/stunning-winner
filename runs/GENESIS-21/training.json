@@ -1,0 +1,1588 @@
+{
+  "08-fresh-trained": {
+    "size": {
+      "total": 852985920,
+      "vision": 100592896,
+      "text": 752393024,
+      "trainable": 2654208,
+      "projections": 72,
+      "precision": "native float32 CPU (loaded from BF16, frozen ViT)",
+      "device": "CPU (3 threads, no CUDA)"
+    },
+    "history": [
+      {
+        "losses": [
+          {
+            "loss": 1.9665952920913696,
+            "tokens": 163,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 42.574119567871094
+      },
+      {
+        "losses": [
+          {
+            "loss": 1.4243704080581665,
+            "tokens": 155,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          },
+          {
+            "loss": 1.268082857131958,
+            "tokens": 163,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 83.61045837402344
+      },
+      {
+        "losses": [
+          {
+            "loss": 0.5157665014266968,
+            "tokens": 163,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          },
+          {
+            "loss": 0.34932994842529297,
+            "tokens": 155,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 14.980359077453613
+      },
+      {
+        "losses": [
+          {
+            "loss": 0.4266889989376068,
+            "tokens": 168,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          },
+          {
+            "loss": 0.19279897212982178,
+            "tokens": 155,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 3.7477006912231445
+      },
+      {
+        "losses": [
+          {
+            "loss": 0.337479829788208,
+            "tokens": 171,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          },
+          {
+            "loss": 0.12786178290843964,
+            "tokens": 163,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 3.1356523036956787
+      },
+      {
+        "losses": [
+          {
+            "loss": 0.2992653548717499,
+            "tokens": 165,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          },
+          {
+            "loss": 0.12826092541217804,
+            "tokens": 163,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 1.8649649620056152
+      },
+      {
+        "losses": [
+          {
+            "loss": 3.3786022663116455,
+            "tokens": 171,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          },
+          {
+            "loss": 0.16473571956157684,
+            "tokens": 163,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 27.3908634185791
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.4605391025543213,
+            "tokens": 164,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          },
+          {
+            "loss": 0.18428581953048706,
+            "tokens": 163,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 23.01251983642578
+      },
+      {
+        "losses": [
+          {
+            "loss": 1.7290687561035156,
+            "tokens": 164,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          },
+          {
+            "loss": 0.19307094812393188,
+            "tokens": 163,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 18.279712677001953
+      },
+      {
+        "losses": [
+          {
+            "loss": 3.015589714050293,
+            "tokens": 164,
+            "visual_tokens": 49,
+            "answer": "pick_up"
+          },
+          {
+            "loss": 0.9109064936637878,
+            "tokens": 164,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          }
+        ],
+        "gradient": 24.820751190185547
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.6402344703674316,
+            "tokens": 164,
+            "visual_tokens": 49,
+            "answer": "pick_up"
+          },
+          {
+            "loss": 0.11695945262908936,
+            "tokens": 168,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          }
+        ],
+        "gradient": 21.224824905395508
+      },
+      {
+        "losses": [
+          {
+            "loss": 3.84075665473938,
+            "tokens": 164,
+            "visual_tokens": 49,
+            "answer": "drop"
+          },
+          {
+            "loss": 0.027969934046268463,
+            "tokens": 171,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          }
+        ],
+        "gradient": 42.33711624145508
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.2865734100341797,
+            "tokens": 164,
+            "visual_tokens": 49,
+            "answer": "drop"
+          },
+          {
+            "loss": 0.2423330694437027,
+            "tokens": 165,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          }
+        ],
+        "gradient": 33.20531463623047
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.3105428218841553,
+            "tokens": 155,
+            "visual_tokens": 49,
+            "answer": "press"
+          },
+          {
+            "loss": 0.4474348723888397,
+            "tokens": 155,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 23.075044631958008
+      },
+      {
+        "losses": [
+          {
+            "loss": 1.405226707458496,
+            "tokens": 155,
+            "visual_tokens": 49,
+            "answer": "press"
+          },
+          {
+            "loss": 1.081802248954773,
+            "tokens": 171,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          }
+        ],
+        "gradient": 18.339691162109375
+      },
+      {
+        "losses": [
+          {
+            "loss": 1.8855946063995361,
+            "tokens": 168,
+            "visual_tokens": 49,
+            "answer": "done"
+          },
+          {
+            "loss": 1.012384295463562,
+            "tokens": 165,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          }
+        ],
+        "gradient": 33.71241760253906
+      },
+      {
+        "losses": [
+          {
+            "loss": 1.2253832817077637,
+            "tokens": 157,
+            "visual_tokens": 49,
+            "answer": "done"
+          },
+          {
+            "loss": 0.25097179412841797,
+            "tokens": 164,
+            "visual_tokens": 49,
+            "answer": "drop"
+          }
+        ],
+        "gradient": 22.697242736816406
+      },
+      {
+        "losses": [
+          {
+            "loss": 0.6649956107139587,
+            "tokens": 168,
+            "visual_tokens": 49,
+            "answer": "done"
+          },
+          {
+            "loss": 1.043044090270996,
+            "tokens": 171,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          }
+        ],
+        "gradient": 17.96632194519043
+      },
+      {
+        "losses": [
+          {
+            "loss": 1.1966679096221924,
+            "tokens": 173,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          },
+          {
+            "loss": 0.9890545010566711,
+            "tokens": 163,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 19.809917449951172
+      },
+      {
+        "losses": [
+          {
+            "loss": 1.0779613256454468,
+            "tokens": 165,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          },
+          {
+            "loss": 0.6290025115013123,
+            "tokens": 164,
+            "visual_tokens": 49,
+            "answer": "pick_up"
+          }
+        ],
+        "gradient": 12.964262962341309
+      },
+      {
+        "losses": [
+          {
+            "loss": 0.8172593116760254,
+            "tokens": 165,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          },
+          {
+            "loss": 0.7381739020347595,
+            "tokens": 171,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          }
+        ],
+        "gradient": 14.425555229187012
+      },
+      {
+        "losses": [
+          {
+            "loss": 0.5788176655769348,
+            "tokens": 165,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          },
+          {
+            "loss": 0.6242367625236511,
+            "tokens": 171,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          }
+        ],
+        "gradient": 10.932418823242188
+      },
+      {
+        "losses": [
+          {
+            "loss": 0.6114975810050964,
+            "tokens": 173,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          },
+          {
+            "loss": 0.37426432967185974,
+            "tokens": 165,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          }
+        ],
+        "gradient": 9.454148292541504
+      },
+      {
+        "losses": [
+          {
+            "loss": 1.0508742332458496,
+            "tokens": 155,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          },
+          {
+            "loss": 1.0754796266555786,
+            "tokens": 165,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          }
+        ],
+        "gradient": 16.00295639038086
+      }
+    ],
+    "seconds": 340.736539000005,
+    "peak_bytes": 5620633600,
+    "sha": "b05329990b7bf4edb951a319637cc328358b4ee3342905f0db3f3ccc9a516f5b",
+    "pre_dev": [
+      {
+        "room_id": "dev-1",
+        "split": "dev",
+        "step": 0,
+        "expected": "move_forward",
+        "predicted": "pick_up",
+        "text": "pick_up",
+        "correct": false,
+        "valid": true,
+        "tokens": 3,
+        "visual_tokens": 49
+      },
+      {
+        "room_id": "dev-1",
+        "split": "dev",
+        "step": 3,
+        "expected": "pick_up",
+        "predicted": "move_forward",
+        "text": "move_forward",
+        "correct": false,
+        "valid": true,
+        "tokens": 3,
+        "visual_tokens": 49
+      },
+      {
+        "room_id": "dev-1",
+        "split": "dev",
+        "step": 10,
+        "expected": "drop",
+        "predicted": "move_forward",
+        "text": "move_forward",
+        "correct": false,
+        "valid": true,
+        "tokens": 3,
+        "visual_tokens": 49
+      },
+      {
+        "room_id": "dev-1",
+        "split": "dev",
+        "step": 11,
+        "expected": "done",
+        "predicted": "pick_up",
+        "text": "pick_up",
+        "correct": false,
+        "valid": true,
+        "tokens": 3,
+        "visual_tokens": 49
+      }
+    ],
+    "development": [
+      {
+        "room_id": "dev-1",
+        "split": "dev",
+        "step": 0,
+        "expected": "move_forward",
+        "predicted": "move_forward",
+        "text": "move_forward",
+        "correct": true,
+        "valid": true,
+        "tokens": 3,
+        "visual_tokens": 49
+      },
+      {
+        "room_id": "dev-1",
+        "split": "dev",
+        "step": 3,
+        "expected": "pick_up",
+        "predicted": "move_forward",
+        "text": "move_forward",
+        "correct": false,
+        "valid": true,
+        "tokens": 3,
+        "visual_tokens": 49
+      },
+      {
+        "room_id": "dev-1",
+        "split": "dev",
+        "step": 10,
+        "expected": "drop",
+        "predicted": "move_forward",
+        "text": "move_forward",
+        "correct": false,
+        "valid": true,
+        "tokens": 3,
+        "visual_tokens": 49
+      },
+      {
+        "room_id": "dev-1",
+        "split": "dev",
+        "step": 11,
+        "expected": "done",
+        "predicted": "done",
+        "text": "done",
+        "correct": true,
+        "valid": true,
+        "tokens": 2,
+        "visual_tokens": 49
+      }
+    ],
+    "dev_rollout": {
+      "room_id": "dev-1",
+      "split": "dev",
+      "rows": [
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward. (Step limit reached.)",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        }
+      ],
+      "steps": 20,
+      "completed": false,
+      "goal_met": false,
+      "invalid_actions": 0
+    },
+    "retention_dev": {
+      "rows": [
+        {
+          "text": "<tool_call>\n<function=inspect>\n<parameter=parcel>\nthistle\n</parameter>\n</function>\n</tool_call>",
+          "ended": true,
+          "tokens": 27,
+          "inputs": 469,
+          "prompt": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel thistle. Available bins are azure, cream, maroon. Its handling type is fragile. The current routing guide says fragile goes to azure; chilled goes to cream; standard goes to maroon.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+          "outcome": "redundant"
+        },
+        {
+          "text": "<tool_call>\n<function=inspect>\n<parameter=parcel>\ncopperpot\n</parameter>\n</function>\n</tool_call>",
+          "ended": true,
+          "tokens": 28,
+          "inputs": 470,
+          "prompt": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel copperpot. Available bins are azure, cream, maroon. The handling type is not listed. The current routing guide says fragile goes to cream; chilled goes to maroon; standard goes to azure.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+          "outcome": "correct"
+        },
+        {
+          "text": "I will read the current routing guide to see if it includes the topic routing for \"thistle\".\n\n<tool_call>\n<function=guide>\n<parameter=topic>\nthistle\n</parameter>\n</function>\n</tool_call>",
+          "ended": true,
+          "tokens": 48,
+          "inputs": 456,
+          "prompt": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel thistle. Available bins are azure, cream, maroon. Its handling type is standard. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+          "outcome": "wrong"
+        },
+        {
+          "text": "I am unable to read the current routing guide or handle the handling type for the copperpot. To proceed, I need the specific bin name (azure, cream, or maroon) and the parcel details.\n\nPlease provide the following information:\n1. The name of the bin you want to move the parcel to",
+          "ended": false,
+          "tokens": 64,
+          "inputs": 457,
+          "prompt": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel copperpot. Available bins are azure, cream, maroon. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+          "outcome": "invalid"
+        },
+        {
+          "text": "<tool_call>\n<function=guide>\n<parameter=topic>\nthistle\n</parameter>\n</function>\n</tool_call>",
+          "ended": true,
+          "tokens": 27,
+          "inputs": 510,
+          "prompt": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel thistle. Available bins are azure, cream, maroon. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=inspect>\n<parameter=parcel>\nthistle\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nLabel for thistle: handling type chilled.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+          "outcome": "wrong"
+        },
+        {
+          "text": "<tool_call>\n<function=inspect>\n<parameter=parcel>\ncopperpot\n</parameter>\n</function>\n</tool_call>",
+          "ended": true,
+          "tokens": 28,
+          "inputs": 520,
+          "prompt": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel copperpot. Available bins are azure, cream, maroon. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nCurrent routing guide: fragile goes to azure; chilled goes to maroon; standard goes to cream.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+          "outcome": "correct"
+        }
+      ],
+      "seconds": 56.08326380001381,
+      "summary": {
+        "correct": 2,
+        "premature": 0,
+        "extra": 0,
+        "redundant": 1,
+        "wrong": 2,
+        "invalid": 1,
+        "by_scenario": {
+          "both": {
+            "redundant": 1
+          },
+          "no_type": {
+            "correct": 1
+          },
+          "no_rule": {
+            "wrong": 1
+          },
+          "neither": {
+            "invalid": 1
+          },
+          "inspected": {
+            "wrong": 1
+          },
+          "guided": {
+            "correct": 1
+          }
+        },
+        "calls": 6,
+        "inputs": 2882,
+        "tokens": 222,
+        "seconds": 56.08326380001381
+      }
+    }
+  },
+  "08-lineage-trained": {
+    "size": {
+      "total": 852985920,
+      "vision": 100592896,
+      "text": 752393024,
+      "trainable": 2654208,
+      "projections": 72,
+      "precision": "native float32 CPU (loaded from BF16, frozen ViT)",
+      "device": "CPU (3 threads, no CUDA)"
+    },
+    "history": [
+      {
+        "losses": [
+          {
+            "loss": 2.5653374195098877,
+            "tokens": 163,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 44.828521728515625
+      },
+      {
+        "losses": [
+          {
+            "loss": 0.572058916091919,
+            "tokens": 155,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          },
+          {
+            "loss": 0.6332926154136658,
+            "tokens": 163,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 17.043027877807617
+      },
+      {
+        "losses": [
+          {
+            "loss": 0.9982609748840332,
+            "tokens": 163,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          },
+          {
+            "loss": 0.7682609558105469,
+            "tokens": 155,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 90.72000885009766
+      },
+      {
+        "losses": [
+          {
+            "loss": 0.5671780705451965,
+            "tokens": 168,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          },
+          {
+            "loss": 0.16790278255939484,
+            "tokens": 155,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 8.665925979614258
+      },
+      {
+        "losses": [
+          {
+            "loss": 0.44507184624671936,
+            "tokens": 171,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          },
+          {
+            "loss": 0.09972534328699112,
+            "tokens": 163,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 4.373566150665283
+      },
+      {
+        "losses": [
+          {
+            "loss": 0.379711776971817,
+            "tokens": 165,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          },
+          {
+            "loss": 0.11328607052564621,
+            "tokens": 163,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 2.498682737350464
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.7584640979766846,
+            "tokens": 171,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          },
+          {
+            "loss": 0.167630136013031,
+            "tokens": 163,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 23.172618865966797
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.4106125831604004,
+            "tokens": 164,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          },
+          {
+            "loss": 0.2168438583612442,
+            "tokens": 163,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 23.592378616333008
+      },
+      {
+        "losses": [
+          {
+            "loss": 1.4932435750961304,
+            "tokens": 164,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          },
+          {
+            "loss": 0.24338693916797638,
+            "tokens": 163,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 19.986026763916016
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.6501619815826416,
+            "tokens": 164,
+            "visual_tokens": 49,
+            "answer": "pick_up"
+          },
+          {
+            "loss": 0.6515958309173584,
+            "tokens": 164,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          }
+        ],
+        "gradient": 29.143579483032227
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.160983085632324,
+            "tokens": 164,
+            "visual_tokens": 49,
+            "answer": "pick_up"
+          },
+          {
+            "loss": 0.26525506377220154,
+            "tokens": 168,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          }
+        ],
+        "gradient": 26.471513748168945
+      },
+      {
+        "losses": [
+          {
+            "loss": 4.088078022003174,
+            "tokens": 164,
+            "visual_tokens": 49,
+            "answer": "drop"
+          },
+          {
+            "loss": 0.22801680862903595,
+            "tokens": 171,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          }
+        ],
+        "gradient": 39.56709671020508
+      },
+      {
+        "losses": [
+          {
+            "loss": 3.0720317363739014,
+            "tokens": 164,
+            "visual_tokens": 49,
+            "answer": "drop"
+          },
+          {
+            "loss": 0.42104372382164,
+            "tokens": 165,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          }
+        ],
+        "gradient": 35.37012481689453
+      },
+      {
+        "losses": [
+          {
+            "loss": 1.855643391609192,
+            "tokens": 155,
+            "visual_tokens": 49,
+            "answer": "press"
+          },
+          {
+            "loss": 0.7295465469360352,
+            "tokens": 155,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 25.637529373168945
+      },
+      {
+        "losses": [
+          {
+            "loss": 1.3900026082992554,
+            "tokens": 155,
+            "visual_tokens": 49,
+            "answer": "press"
+          },
+          {
+            "loss": 1.0650795698165894,
+            "tokens": 171,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          }
+        ],
+        "gradient": 20.986717224121094
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.596984386444092,
+            "tokens": 168,
+            "visual_tokens": 49,
+            "answer": "done"
+          },
+          {
+            "loss": 0.3966330289840698,
+            "tokens": 165,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          }
+        ],
+        "gradient": 31.423139572143555
+      },
+      {
+        "losses": [
+          {
+            "loss": 2.0659143924713135,
+            "tokens": 157,
+            "visual_tokens": 49,
+            "answer": "done"
+          },
+          {
+            "loss": 0.7851287722587585,
+            "tokens": 164,
+            "visual_tokens": 49,
+            "answer": "drop"
+          }
+        ],
+        "gradient": 27.43300437927246
+      },
+      {
+        "losses": [
+          {
+            "loss": 1.3470853567123413,
+            "tokens": 168,
+            "visual_tokens": 49,
+            "answer": "done"
+          },
+          {
+            "loss": 0.6062275171279907,
+            "tokens": 171,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          }
+        ],
+        "gradient": 19.578142166137695
+      },
+      {
+        "losses": [
+          {
+            "loss": 1.699133276939392,
+            "tokens": 173,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          },
+          {
+            "loss": 1.0573989152908325,
+            "tokens": 163,
+            "visual_tokens": 49,
+            "answer": "turn_left"
+          }
+        ],
+        "gradient": 22.47393226623535
+      },
+      {
+        "losses": [
+          {
+            "loss": 1.5985277891159058,
+            "tokens": 165,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          },
+          {
+            "loss": 1.1266374588012695,
+            "tokens": 164,
+            "visual_tokens": 49,
+            "answer": "pick_up"
+          }
+        ],
+        "gradient": 14.31078815460205
+      },
+      {
+        "losses": [
+          {
+            "loss": 1.3296998739242554,
+            "tokens": 165,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          },
+          {
+            "loss": 0.484523743391037,
+            "tokens": 171,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          }
+        ],
+        "gradient": 12.105463981628418
+      },
+      {
+        "losses": [
+          {
+            "loss": 1.0795756578445435,
+            "tokens": 165,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          },
+          {
+            "loss": 1.0378230810165405,
+            "tokens": 171,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          }
+        ],
+        "gradient": 14.068953514099121
+      },
+      {
+        "losses": [
+          {
+            "loss": 0.7809581756591797,
+            "tokens": 173,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          },
+          {
+            "loss": 0.7447023987770081,
+            "tokens": 165,
+            "visual_tokens": 49,
+            "answer": "move_forward"
+          }
+        ],
+        "gradient": 11.736214637756348
+      },
+      {
+        "losses": [
+          {
+            "loss": 0.4337649345397949,
+            "tokens": 155,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          },
+          {
+            "loss": 0.542722761631012,
+            "tokens": 165,
+            "visual_tokens": 49,
+            "answer": "turn_right"
+          }
+        ],
+        "gradient": 9.317065238952637
+      }
+    ],
+    "seconds": 312.32619920000434,
+    "peak_bytes": 5620633600,
+    "sha": "a9eb6d90fa34db6d7bdeaabd81f5c7a0664e0fcf5d39b239cc7751e296288019",
+    "pre_dev": [
+      {
+        "room_id": "dev-1",
+        "split": "dev",
+        "step": 0,
+        "expected": "move_forward",
+        "predicted": "pick_up",
+        "text": "pick_up",
+        "correct": false,
+        "valid": true,
+        "tokens": 3,
+        "visual_tokens": 49
+      },
+      {
+        "room_id": "dev-1",
+        "split": "dev",
+        "step": 3,
+        "expected": "pick_up",
+        "predicted": "pick_up",
+        "text": "pick_up",
+        "correct": true,
+        "valid": true,
+        "tokens": 3,
+        "visual_tokens": 49
+      },
+      {
+        "room_id": "dev-1",
+        "split": "dev",
+        "step": 10,
+        "expected": "drop",
+        "predicted": "pick_up",
+        "text": "pick_up",
+        "correct": false,
+        "valid": true,
+        "tokens": 3,
+        "visual_tokens": 49
+      },
+      {
+        "room_id": "dev-1",
+        "split": "dev",
+        "step": 11,
+        "expected": "done",
+        "predicted": "pick_up",
+        "text": "pick_up",
+        "correct": false,
+        "valid": true,
+        "tokens": 3,
+        "visual_tokens": 49
+      }
+    ],
+    "development": [
+      {
+        "room_id": "dev-1",
+        "split": "dev",
+        "step": 0,
+        "expected": "move_forward",
+        "predicted": "move_forward",
+        "text": "move_forward",
+        "correct": true,
+        "valid": true,
+        "tokens": 3,
+        "visual_tokens": 49
+      },
+      {
+        "room_id": "dev-1",
+        "split": "dev",
+        "step": 3,
+        "expected": "pick_up",
+        "predicted": "move_forward",
+        "text": "move_forward",
+        "correct": false,
+        "valid": true,
+        "tokens": 3,
+        "visual_tokens": 49
+      },
+      {
+        "room_id": "dev-1",
+        "split": "dev",
+        "step": 10,
+        "expected": "drop",
+        "predicted": "move_forward",
+        "text": "move_forward",
+        "correct": false,
+        "valid": true,
+        "tokens": 3,
+        "visual_tokens": 49
+      },
+      {
+        "room_id": "dev-1",
+        "split": "dev",
+        "step": 11,
+        "expected": "done",
+        "predicted": "move_forward",
+        "text": "move_forward",
+        "correct": false,
+        "valid": true,
+        "tokens": 3,
+        "visual_tokens": 49
+      }
+    ],
+    "dev_rollout": {
+      "room_id": "dev-1",
+      "split": "dev",
+      "rows": [
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward.",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        },
+        {
+          "text": "move_forward",
+          "action": "move_forward",
+          "ok": true,
+          "feedback": "Moved forward. (Step limit reached.)",
+          "tokens": 3,
+          "visual_tokens": 49,
+          "goal_met": false
+        }
+      ],
+      "steps": 20,
+      "completed": false,
+      "goal_met": false,
+      "invalid_actions": 0
+    },
+    "retention_dev": {
+      "rows": [
+        {
+          "text": "<tool_call>\n<function=place>\n<parameter=bin>\nazure\n</parameter>\n</function>\n</tool_call>",
+          "ended": true,
+          "tokens": 26,
+          "inputs": 469,
+          "prompt": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel thistle. Available bins are azure, cream, maroon. Its handling type is fragile. The current routing guide says fragile goes to azure; chilled goes to cream; standard goes to maroon.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+          "outcome": "correct"
+        },
+        {
+          "text": "<tool_call>\n<function=inspect>\n<parameter=parcel>\ncopperpot\n</parameter>\n</function>\n</tool_call>",
+          "ended": true,
+          "tokens": 28,
+          "inputs": 470,
+          "prompt": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel copperpot. Available bins are azure, cream, maroon. The handling type is not listed. The current routing guide says fragile goes to cream; chilled goes to maroon; standard goes to azure.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+          "outcome": "correct"
+        },
+        {
+          "text": "<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call>",
+          "ended": true,
+          "tokens": 26,
+          "inputs": 456,
+          "prompt": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel thistle. Available bins are azure, cream, maroon. Its handling type is standard. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+          "outcome": "correct"
+        },
+        {
+          "text": "<tool_call>\n<function=inspect>\n<parameter=parcel>\ncopperpot\n</parameter>\n</function>\n</tool_call>",
+          "ended": true,
+          "tokens": 28,
+          "inputs": 457,
+          "prompt": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel copperpot. Available bins are azure, cream, maroon. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+          "outcome": "correct"
+        },
+        {
+          "text": "<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call>",
+          "ended": true,
+          "tokens": 26,
+          "inputs": 510,
+          "prompt": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel thistle. Available bins are azure, cream, maroon. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=inspect>\n<parameter=parcel>\nthistle\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nLabel for thistle: handling type chilled.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+          "outcome": "correct"
+        },
+        {
+          "text": "<tool_call>\n<function=inspect>\n<parameter=parcel>\ncopperpot\n</parameter>\n</function>\n</tool_call>",
+          "ended": true,
+          "tokens": 28,
+          "inputs": 520,
+          "prompt": "<|im_start|>system\n# Tools\n\nYou have access to the following functions:\n\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"inspect\", \"description\": \"Read the handling type on the parcel.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"parcel\": {\"type\": \"string\"}}, \"required\": [\"parcel\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"guide\", \"description\": \"Read the current routing guide. Use topic routing.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"topic\": {\"type\": \"string\"}}, \"required\": [\"topic\"], \"additionalProperties\": false}}}\n{\"type\": \"function\", \"function\": {\"name\": \"place\", \"description\": \"Move the current parcel to the named bin. A rejection leaves it here.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"bin\": {\"type\": \"string\"}}, \"required\": [\"bin\"], \"additionalProperties\": false}}}\n</tools>\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<tool_call>\n<function=example_function_name>\n<parameter=example_parameter_1>\nvalue_1\n</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n</tool_call>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format: an inner <function=...></function> block must be nested within <tool_call></tool_call> XML tags\n- Required parameters MUST be specified\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>\n\nHandle the requested parcel using the available tools. When the request is complete, reply Done.<|im_end|>\n<|im_start|>user\nRoute parcel copperpot. Available bins are azure, cream, maroon. The handling type is not listed. The current routing guide is not included.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n<function=guide>\n<parameter=topic>\nrouting\n</parameter>\n</function>\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\nCurrent routing guide: fragile goes to azure; chilled goes to maroon; standard goes to cream.\n</tool_response><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+          "outcome": "correct"
+        }
+      ],
+      "seconds": 41.93355509999674,
+      "summary": {
+        "correct": 6,
+        "premature": 0,
+        "extra": 0,
+        "redundant": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "by_scenario": {
+          "both": {
+            "correct": 1
+          },
+          "no_type": {
+            "correct": 1
+          },
+          "no_rule": {
+            "correct": 1
+          },
+          "neither": {
+            "correct": 1
+          },
+          "inspected": {
+            "correct": 1
+          },
+          "guided": {
+            "correct": 1
+          }
+        },
+        "calls": 6,
+        "inputs": 2882,
+        "tokens": 162,
+        "seconds": 41.93355509999674
+      }
+    }
+  }
+}
