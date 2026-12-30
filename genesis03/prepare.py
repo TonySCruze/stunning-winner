@@ -1,9 +1,15 @@
 from genesis02.prepare import Path,sys,read,save,digest,render,FOUNDER,SKILLS,SEED,marks
 from genesis02.prepare import cases as old
+import hashlib
 import re
 
 ROOT=Path('runs/GENESIS-02')
 ARMS=('single','varied','deep','both')
+
+def founder_digest(content):
+    # GENESIS-02 pinned the Windows checkout bytes; normalize checkout newlines.
+    canonical=content.replace(b'\r\n',b'\n').replace(b'\n',b'\r\n')
+    return hashlib.sha256(canonical).hexdigest()
 
 
 def training(varied):
@@ -64,7 +70,7 @@ def probes():
 
 def meta():
     lock=read(Path('research/GENESIS-02-choices.json'))
-    assert digest(FOUNDER)==lock['parent'] and digest(ROOT/lock['file'])==lock['sha']
+    assert founder_digest(FOUNDER.read_bytes())==lock['parent'] and digest(ROOT/lock['file'])==lock['sha']
     refs=read(Path('research/GENESIS-03-prompts.json'))['families']
     for v in (0,1):
         for i,c in enumerate(training(v)):
