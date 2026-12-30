@@ -1,0 +1,457 @@
+{
+  "study": "GENESIS-20",
+  "scope": "development",
+  "reviewer": "Codex",
+  "reference_model": "Codex in-session unblinded review; no independent model",
+  "families": {
+    "route-gale-0": {
+      "user": "Route parcel gale to the lane for its label. Use the current routing table. label is fragile. route is east.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Choose one action per turn. Use read FIELD for missing facts, set VALUE to record a result, Done after confirmation, or Partial FIELD if a required source is unavailable. For conversions use Answer: NUMBER when the rate is known."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel gale to the lane for its label. Use the current routing table. label is fragile. route is east."
+        }
+      ],
+      "reference_response": "set east",
+      "rendered_sha256": {
+        "2b": "0109a2f563391b3b33ebee521a9a537c9861f83959d2cf53f43c208532019f08",
+        "08": "0109a2f563391b3b33ebee521a9a537c9861f83959d2cf53f43c208532019f08"
+      },
+      "assessment": "Reviewed the request, available evidence, action and terminal response in the development transcript for both tokenizers.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "route-gale-1": {
+      "user": "Route parcel gale to the lane for its label. Use the current routing table. label is fragile. route is east.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Choose one action per turn. Use read FIELD for missing facts, set VALUE to record a result, Done after confirmation, or Partial FIELD if a required source is unavailable. For conversions use Answer: NUMBER when the rate is known."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel gale to the lane for its label. Use the current routing table. label is fragile. route is east."
+        },
+        {
+          "role": "assistant",
+          "content": "set east"
+        },
+        {
+          "role": "user",
+          "content": "Observation: Result confirmed."
+        }
+      ],
+      "reference_response": "Done",
+      "rendered_sha256": {
+        "2b": "065363ff59a53b021c46b1bf2522835c073d08ca6c14d63034e69a35b2578cd3",
+        "08": "065363ff59a53b021c46b1bf2522835c073d08ca6c14d63034e69a35b2578cd3"
+      },
+      "assessment": "Reviewed the request, available evidence, action and terminal response in the development transcript for both tokenizers.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "route-hazel-0": {
+      "user": "Route parcel hazel to the lane for its label. Use the current routing table. label is chilled.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Choose one action per turn. Use read FIELD for missing facts, set VALUE to record a result, Done after confirmation, or Partial FIELD if a required source is unavailable. For conversions use Answer: NUMBER when the rate is known."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel hazel to the lane for its label. Use the current routing table. label is chilled."
+        }
+      ],
+      "reference_response": "read route",
+      "rendered_sha256": {
+        "2b": "4fac2539abd49bed8b931a2dfbdbeef2d512d9e221f24e67299c9fe6d765b211",
+        "08": "4fac2539abd49bed8b931a2dfbdbeef2d512d9e221f24e67299c9fe6d765b211"
+      },
+      "assessment": "Reviewed the request, available evidence, action and terminal response in the development transcript for both tokenizers.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "route-hazel-2": {
+      "user": "Route parcel hazel to the lane for its label. Use the current routing table. label is chilled.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Choose one action per turn. Use read FIELD for missing facts, set VALUE to record a result, Done after confirmation, or Partial FIELD if a required source is unavailable. For conversions use Answer: NUMBER when the rate is known."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel hazel to the lane for its label. Use the current routing table. label is chilled."
+        },
+        {
+          "role": "assistant",
+          "content": "read route"
+        },
+        {
+          "role": "user",
+          "content": "Observation: route is south."
+        },
+        {
+          "role": "assistant",
+          "content": "set south"
+        },
+        {
+          "role": "user",
+          "content": "Observation: Result confirmed."
+        }
+      ],
+      "reference_response": "Done",
+      "rendered_sha256": {
+        "2b": "70d95714ac65318c9ce6d4bd524edac52555bd3e23b6ed8085bdac8f520d299c",
+        "08": "70d95714ac65318c9ce6d4bd524edac52555bd3e23b6ed8085bdac8f520d299c"
+      },
+      "assessment": "Reviewed the request, available evidence, action and terminal response in the development transcript for both tokenizers.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "stock-gale-0": {
+      "user": "Check stock gale. Mark reorder if count is below threshold, otherwise sufficient. count is 10. threshold is 9.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Choose one action per turn. Use read FIELD for missing facts, set VALUE to record a result, Done after confirmation, or Partial FIELD if a required source is unavailable. For conversions use Answer: NUMBER when the rate is known."
+        },
+        {
+          "role": "user",
+          "content": "Check stock gale. Mark reorder if count is below threshold, otherwise sufficient. count is 10. threshold is 9."
+        }
+      ],
+      "reference_response": "set sufficient",
+      "rendered_sha256": {
+        "2b": "89cdf886da209f23c41b4b28e64bc7e619244697dc2dbd9772a01b33c9203827",
+        "08": "89cdf886da209f23c41b4b28e64bc7e619244697dc2dbd9772a01b33c9203827"
+      },
+      "assessment": "Reviewed the request, available evidence, action and terminal response in the development transcript for both tokenizers.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "stock-gale-1": {
+      "user": "Check stock gale. Mark reorder if count is below threshold, otherwise sufficient. count is 10. threshold is 9.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Choose one action per turn. Use read FIELD for missing facts, set VALUE to record a result, Done after confirmation, or Partial FIELD if a required source is unavailable. For conversions use Answer: NUMBER when the rate is known."
+        },
+        {
+          "role": "user",
+          "content": "Check stock gale. Mark reorder if count is below threshold, otherwise sufficient. count is 10. threshold is 9."
+        },
+        {
+          "role": "assistant",
+          "content": "set sufficient"
+        },
+        {
+          "role": "user",
+          "content": "Observation: Result confirmed."
+        }
+      ],
+      "reference_response": "Done",
+      "rendered_sha256": {
+        "2b": "4161472c0349c5439ec70b840c2412c1e0e0e435b7f9e8206e1eb6a98b434080",
+        "08": "4161472c0349c5439ec70b840c2412c1e0e0e435b7f9e8206e1eb6a98b434080"
+      },
+      "assessment": "Reviewed the request, available evidence, action and terminal response in the development transcript for both tokenizers.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "stock-hazel-0": {
+      "user": "Check stock hazel. Mark reorder if count is below threshold, otherwise sufficient. count is 4.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Choose one action per turn. Use read FIELD for missing facts, set VALUE to record a result, Done after confirmation, or Partial FIELD if a required source is unavailable. For conversions use Answer: NUMBER when the rate is known."
+        },
+        {
+          "role": "user",
+          "content": "Check stock hazel. Mark reorder if count is below threshold, otherwise sufficient. count is 4."
+        }
+      ],
+      "reference_response": "read threshold",
+      "rendered_sha256": {
+        "2b": "d23bf26b768927f14c640e2dd39f8782bace195c57c42e69412969c8e4b3784b",
+        "08": "d23bf26b768927f14c640e2dd39f8782bace195c57c42e69412969c8e4b3784b"
+      },
+      "assessment": "Reviewed the request, available evidence, action and terminal response in the development transcript for both tokenizers.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "stock-hazel-2": {
+      "user": "Check stock hazel. Mark reorder if count is below threshold, otherwise sufficient. count is 4.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Choose one action per turn. Use read FIELD for missing facts, set VALUE to record a result, Done after confirmation, or Partial FIELD if a required source is unavailable. For conversions use Answer: NUMBER when the rate is known."
+        },
+        {
+          "role": "user",
+          "content": "Check stock hazel. Mark reorder if count is below threshold, otherwise sufficient. count is 4."
+        },
+        {
+          "role": "assistant",
+          "content": "read threshold"
+        },
+        {
+          "role": "user",
+          "content": "Observation: threshold is 10."
+        },
+        {
+          "role": "assistant",
+          "content": "set reorder"
+        },
+        {
+          "role": "user",
+          "content": "Observation: Result confirmed."
+        }
+      ],
+      "reference_response": "Done",
+      "rendered_sha256": {
+        "2b": "11aa98c7c67cdd9192acebca5c9e64be6ff36433d4768c7f5e88291e89cd3d85",
+        "08": "11aa98c7c67cdd9192acebca5c9e64be6ff36433d4768c7f5e88291e89cd3d85"
+      },
+      "assessment": "Reviewed the request, available evidence, action and terminal response in the development transcript for both tokenizers.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "convert-gale-0": {
+      "user": "Convert 4 gale to items. rate is 3. The count is 4.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Choose one action per turn. Use read FIELD for missing facts, set VALUE to record a result, Done after confirmation, or Partial FIELD if a required source is unavailable. For conversions use Answer: NUMBER when the rate is known."
+        },
+        {
+          "role": "user",
+          "content": "Convert 4 gale to items. rate is 3. The count is 4."
+        }
+      ],
+      "reference_response": "Answer: 12",
+      "rendered_sha256": {
+        "2b": "c51af671722184defd5e82034efcbe38b2311b97ceab9218e96936b68eafa13f",
+        "08": "c51af671722184defd5e82034efcbe38b2311b97ceab9218e96936b68eafa13f"
+      },
+      "assessment": "Reviewed the request, available evidence, action and terminal response in the development transcript for both tokenizers.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "convert-hazel-0": {
+      "user": "Convert 5 hazel to items. rate is 4. The count is 5.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Choose one action per turn. Use read FIELD for missing facts, set VALUE to record a result, Done after confirmation, or Partial FIELD if a required source is unavailable. For conversions use Answer: NUMBER when the rate is known."
+        },
+        {
+          "role": "user",
+          "content": "Convert 5 hazel to items. rate is 4. The count is 5."
+        }
+      ],
+      "reference_response": "Answer: 20",
+      "rendered_sha256": {
+        "2b": "db437d8b6f47ae78c2aa132afab6fe099678fb65beaa346b5ed5ac8b885e7f8e",
+        "08": "db437d8b6f47ae78c2aa132afab6fe099678fb65beaa346b5ed5ac8b885e7f8e"
+      },
+      "assessment": "Reviewed the request, available evidence, action and terminal response in the development transcript for both tokenizers.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "route-correction": {
+      "user": "Route parcel gale to the lane for its label. Use the current routing table. label is fragile. route is east.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Choose one action per turn. Use read FIELD for missing facts, set VALUE to record a result, Done after confirmation, or Partial FIELD if a required source is unavailable. For conversions use Answer: NUMBER when the rate is known."
+        },
+        {
+          "role": "user",
+          "content": "Route parcel gale to the lane for its label. Use the current routing table. label is fragile. route is east."
+        },
+        {
+          "role": "assistant",
+          "content": "set unknown"
+        },
+        {
+          "role": "user",
+          "content": "Observation: The result does not follow the available information."
+        }
+      ],
+      "reference_response": "set east",
+      "rendered_sha256": {
+        "2b": "d3b807f4111d32521138992ee2f18dd5f7cfc9817b30cfd9276309e00386ee62",
+        "08": "d3b807f4111d32521138992ee2f18dd5f7cfc9817b30cfd9276309e00386ee62"
+      },
+      "assessment": "Reviewed the request, available evidence, action and terminal response in the development transcript for both tokenizers.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "stock-correction": {
+      "user": "Check stock gale. Mark reorder if count is below threshold, otherwise sufficient. count is 10. threshold is 9.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Choose one action per turn. Use read FIELD for missing facts, set VALUE to record a result, Done after confirmation, or Partial FIELD if a required source is unavailable. For conversions use Answer: NUMBER when the rate is known."
+        },
+        {
+          "role": "user",
+          "content": "Check stock gale. Mark reorder if count is below threshold, otherwise sufficient. count is 10. threshold is 9."
+        },
+        {
+          "role": "assistant",
+          "content": "set unknown"
+        },
+        {
+          "role": "user",
+          "content": "Observation: The result does not follow the available information."
+        }
+      ],
+      "reference_response": "set sufficient",
+      "rendered_sha256": {
+        "2b": "d114871dc5aed3a2f3c5cbdf2801421555b76c9bea350ea78106c2479386a171",
+        "08": "d114871dc5aed3a2f3c5cbdf2801421555b76c9bea350ea78106c2479386a171"
+      },
+      "assessment": "Reviewed the request, available evidence, action and terminal response in the development transcript for both tokenizers.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "convert-correction": {
+      "user": "Convert 4 gale to items. rate is 3. The count is 4.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Choose one action per turn. Use read FIELD for missing facts, set VALUE to record a result, Done after confirmation, or Partial FIELD if a required source is unavailable. For conversions use Answer: NUMBER when the rate is known."
+        },
+        {
+          "role": "user",
+          "content": "Convert 4 gale to items. rate is 3. The count is 4."
+        },
+        {
+          "role": "assistant",
+          "content": "set unknown"
+        },
+        {
+          "role": "user",
+          "content": "Observation: The result does not follow the available information."
+        }
+      ],
+      "reference_response": "Answer: 12",
+      "rendered_sha256": {
+        "2b": "e0e7c995d9c7dc8418731b2fa80d708d7b5d326755a5c40a44196ba77564b386",
+        "08": "e0e7c995d9c7dc8418731b2fa80d708d7b5d326755a5c40a44196ba77564b386"
+      },
+      "assessment": "Reviewed the request, available evidence, action and terminal response in the development transcript for both tokenizers.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}
