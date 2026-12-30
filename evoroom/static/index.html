@@ -31,7 +31,7 @@
   .badge.dev { color: #fcd34d; border-color: #6b5320; }
   .badge.protected { color: #f87171; border-color: #6e2b2b; }
   .layout {
-    flex: 1; display: grid; grid-template-columns: 280px 1fr 330px; gap: 12px; padding: 12px; min-height: 0;
+    flex: 1; display: grid; grid-template-columns: 270px minmax(480px, 1fr) 310px; gap: 12px; padding: 12px; min-height: 0;
   }
   .card {
     background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
@@ -296,7 +296,7 @@
     gl.drawArrays(gl.TRIANGLES, 0, ctx.count);
   }
 
-  function renderScene(ctx, state, proj, view, showAgent) {
+  function renderScene(ctx, state, proj, view, showAgent, camPos = null) {
     const { gl } = ctx;
     gl.viewport(0, 0, gl.canvas.width, gl.canvas.height);
     gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
@@ -311,16 +311,37 @@
         drawBox(ctx, x + 0.5, -0.05, z + 0.5, 1.0, 0.1, 1.0, c);
       }
     }
-    // Walls with distinct landmark color stripes
+    // Walls with distinct landmark color stripes (dollhouse cutaway on observer-facing walls)
     const wh = 2.6;
-    drawBox(ctx, 0, wh/2, -R, R*2, wh, 0.2, [0.85, 0.88, 0.92]); // North
-    drawBox(ctx, 0, 1.7, -R+0.11, R*1.6, 0.22, 0.04, [0.22, 0.52, 0.94], 0, 0.08);
-    drawBox(ctx, R, wh/2, 0, 0.2, wh, R*2, [0.82, 0.86, 0.84]); // East
-    drawBox(ctx, R-0.11, 1.7, 0, 0.04, 0.22, R*1.6, [0.22, 0.76, 0.38], 0, 0.08);
-    drawBox(ctx, 0, wh/2, R, R*2, wh, 0.2, [0.88, 0.86, 0.80]); // South
-    drawBox(ctx, 0, 1.7, R-0.11, R*1.6, 0.22, 0.04, [0.95, 0.72, 0.18], 0, 0.08);
-    drawBox(ctx, -R, wh/2, 0, 0.2, wh, R*2, [0.88, 0.82, 0.82]); // West
-    drawBox(ctx, -R+0.11, 1.7, 0, 0.04, 0.22, R*1.6, [0.92, 0.34, 0.30], 0, 0.08);
+    const cut = 0.24;
+    const hideN = camPos && camPos[2] < -1.5;
+    const hideS = camPos && camPos[2] > 1.5;
+    const hideE = camPos && camPos[0] > 1.5;
+    const hideW = camPos && camPos[0] < -1.5;
+    if (!hideN) {
+      drawBox(ctx, 0, wh/2, -R, R*2, wh, 0.2, [0.85, 0.88, 0.92]); // North
+      drawBox(ctx, 0, 1.7, -R+0.11, R*1.6, 0.22, 0.04, [0.22, 0.52, 0.94], 0, 0.08);
+    } else {
+      drawBox(ctx, 0, cut/2, -R, R*2, cut, 0.2, [0.22, 0.52, 0.94]);
+    }
+    if (!hideE) {
+      drawBox(ctx, R, wh/2, 0, 0.2, wh, R*2, [0.82, 0.86, 0.84]); // East
+      drawBox(ctx, R-0.11, 1.7, 0, 0.04, 0.22, R*1.6, [0.22, 0.76, 0.38], 0, 0.08);
+    } else {
+      drawBox(ctx, R, cut/2, 0, 0.2, cut, R*2, [0.22, 0.76, 0.38]);
+    }
+    if (!hideS) {
+      drawBox(ctx, 0, wh/2, R, R*2, wh, 0.2, [0.88, 0.86, 0.80]); // South
+      drawBox(ctx, 0, 1.7, R-0.11, R*1.6, 0.22, 0.04, [0.95, 0.72, 0.18], 0, 0.08);
+    } else {
+      drawBox(ctx, 0, cut/2, R, R*2, cut, 0.2, [0.95, 0.72, 0.18]);
+    }
+    if (!hideW) {
+      drawBox(ctx, -R, wh/2, 0, 0.2, wh, R*2, [0.88, 0.82, 0.82]); // West
+      drawBox(ctx, -R+0.11, 1.7, 0, 0.04, 0.22, R*1.6, [0.92, 0.34, 0.30], 0, 0.08);
+    } else {
+      drawBox(ctx, -R, cut/2, 0, 0.2, cut, R*2, [0.92, 0.34, 0.30]);
+    }
 
     // Room objects
     for (const o of state.objects) {
@@ -397,7 +418,7 @@
       const ex = Math.sin(orbit.yaw) * Math.cos(orbit.pitch) * orbit.dist;
       const ey = Math.max(1.2, Math.sin(orbit.pitch) * orbit.dist);
       const ez = Math.cos(orbit.yaw) * Math.cos(orbit.pitch) * orbit.dist;
-      renderScene(obsGL, state, mat4Perspective(52, w / h, 0.1, 60), mat4LookAt([ex, ey, ez], [0, 0.4, -0.3], [0, 1, 0]), true);
+      renderScene(obsGL, state, mat4Perspective(52, w / h, 0.1, 60), mat4LookAt([ex, ey, ez], [0, 0.4, -0.3], [0, 1, 0]), true, [ex, ey, ez]);
     }
   }
 

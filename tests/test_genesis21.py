@@ -1,0 +1,36 @@
+import unittest
+from genesis21.model import ARMS, TRAIN, SEED
+from genesis21.engine import RAM_LIMIT
+from genesis21.rooms import (
+    PRACTICE_ROOMS, DEV_ROOMS, EVAL_ROOMS, PROTECTED_ROOMS,
+    trajectory, training_examples, probe_states,
+)
+
+
+class Genesis21Tests(unittest.TestCase):
+    def test_roster_and_limits(self):
+        self.assertEqual(len(ARMS), 4)
+        self.assertEqual(len(TRAIN), 2)
+        self.assertEqual(SEED, 4021)
+        self.assertEqual(RAM_LIMIT, int(10.5 * 1024 ** 3))
+
+    def test_teacher_solves_all_rooms_and_splits_isolated(self):
+        all_rooms = tuple(dict.fromkeys(PRACTICE_ROOMS + DEV_ROOMS + EVAL_ROOMS))
+        for rid in all_rooms:
+            traj = trajectory(rid)
+            self.assertTrue(len(traj) >= 2)
+            self.assertEqual(traj[-1]["answer"], "done")
+        train_ids = {r["room_id"] for r in training_examples()}
+        self.assertTrue(train_ids.issubset(set(PRACTICE_ROOMS)))
+        self.assertTrue(train_ids.isdisjoint(set(DEV_ROOMS)))
+        self.assertTrue(train_ids.isdisjoint(set(PROTECTED_ROOMS)))
+
+    def test_curriculum_covers_all_action_phases(self):
+        ex = training_examples()
+        self.assertEqual(len(ex), 24)
+        acts = {r["answer"] for r in ex}
+        for need in ("turn_left", "turn_right", "move_forward", "pick_up", "drop", "press", "done"):
+            self.assertIn(need, acts, f"Missing action {need}")
+        ps = probe_states(EVAL_ROOMS)
+        self.assertEqual(len(ps), 16)
+        self.assertEqual(sum(p["split"] == "protected" for p in ps), 8)

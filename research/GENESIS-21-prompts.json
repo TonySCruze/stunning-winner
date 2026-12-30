@@ -1,0 +1,68 @@
+{
+  "study": "GENESIS-21",
+  "scope": "development",
+  "reviewer": "Antigravity",
+  "reference_model": "In-session unblinded review; no independent external model",
+  "families": {
+    "evoroom-block-approach": {
+      "user": "Goal: Find the red block, pick it up, drop it in the blue bin, then say done.\nHolding: nothing\nLast feedback: Ready.",
+      "reference_response": "turn_left",
+      "assessment": "First-person 224x224 EvoRoom frame paired with clear single-action instruction and state metadata (goal, holding, feedback). Matches practice-1 teacher step 0.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "evoroom-dev-block-bin": {
+      "user": "Goal: Pick up the yellow block, place it in the red bin, then say done.\nHolding: nothing\nLast feedback: Ready.",
+      "reference_response": "move_forward",
+      "assessment": "Development-only room dev-1 (distinct colors and positions from practice and protected rooms). Verified exact action vocabulary matches evoroom.world.parse_action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "evoroom-button-press": {
+      "user": "Goal: Walk over and press the green button, then say done.\nHolding: nothing\nLast feedback: Moved forward.",
+      "reference_response": "press",
+      "assessment": "Action-phase frame when agent is within reach of the green button pedestal. Clear feedback and exact single-token/word action target.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    },
+    "evoroom-terminal-done": {
+      "user": "Goal: Find the red block, pick it up, drop it in the blue bin, then say done.\nHolding: nothing\nLast feedback: Dropped red_block inside blue_bin.",
+      "reference_response": "done",
+      "assessment": "Post-goal confirmation state teaching the organism to terminate with done only after the objective is confirmed complete.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      }
+    }
+  }
+}
