@@ -26,3 +26,27 @@ Because the runtime fixes changed committed inputs after the original
 `runs/GENESIS-24-retry-01`; the original failed folder and all run evidence
 remain unchanged. The protocol, prompt review, parent checkpoints, seeds,
 controls, and evaluation gates are unchanged. No protected example was used.
+
+## Development outcome
+
+The fresh-folder Colab run `runs/autoresearch/20261230-212549-837884`
+completed on the Tesla T4 at commit `52983e0`. Its suite passed 315 tests with two skips.
+Training performed 32 updates and 63 exposures in 163 seconds. The model has
+852,985,920 total parameters and 2,654,208 trainable LoRA parameters. Peak
+working set was 7.21 GiB host RAM and 10.57 GiB CUDA reserved; both stayed
+within the protocol limits. Cumulative GENESIS-24 budget use is 681.39 of
+3,600 seconds, including the 243 seconds charged for the earlier attempts.
+
+On the four development rooms and eight development probes, all three arms
+were identical: 0/4 room completions, 96/96 invalid responses, 92 repeated
+rejections, 0/4 search scans, 0/8 correct probe actions, and 0/8 correct
+visibility reports. All arms retained 6/6 GENESIS-14 text probes. The
+candidate checkpoint SHA-256 is
+`216f57f6a39e3f3935068d568009063330d8255223e9787cf9cdabb9b2537e34`.
+
+This is a negative development result, not the protected verdict. The
+development choice record currently names `search-trained` for possible
+evaluation but remains uncommitted on Colab. Per the owner's review-only
+direction, no protected evaluation or baseline promotion was performed; the
+checkpoint and choice record have not yet been transferred to the local
+workspace.
