@@ -148,8 +148,10 @@
       <option value="08-fresh-trained">GENESIS-21 · fresh-trained</option>
       <option value="08-lineage-base">GENESIS-21 · lineage-base</option>
       <option value="08-lineage-trained">GENESIS-21 · lineage-trained</option>
+      <option value="spatial-single-frame">GENESIS-22 · single-frame reasoning</option>
+      <option value="spatial-three-frame">GENESIS-22 · three-frame spatial</option>
     </select>
-    <div class="hint">Fixed for each episode; reset to switch. Auto Run includes prior actions and simulator feedback each turn. Research arms load hash-verified checkpoints; GENESIS-20 was text-trained, not vision-trained.</div>
+    <div class="hint">Fixed for each episode; reset to switch. Auto Run includes prior actions, feedback, and up to two prior frames. GENESIS-22 reports Observation / Next / Action; GENESIS-20 was text-trained, not vision-trained.</div>
     <div class="row">
       <button id="visionStepBtn" class="primary" style="flex:1">Vision Step (1 frame)</button>
       <button id="autoBtn">Auto Run</button>
@@ -597,7 +599,7 @@
       done: idx === replayData.trace.length - 1,
       success: replayData.success,
       goal_met: t.goal_met,
-      last_feedback: `${t.meta && t.meta.model_arm ? `Arm: ${t.meta.model_arm} · ` : ""}${t.meta && t.meta.episode_history_steps ? `History: ${t.meta.episode_history_steps} prior steps · ` : ""}${t.meta && t.meta.mentor_tip ? `Tip: ${t.meta.mentor_tip} · ` : ""}${t.raw} → ${t.feedback}`,
+      last_feedback: `${t.meta && t.meta.model_arm ? `Arm: ${t.meta.model_arm} · ` : ""}${t.meta && t.meta.text ? `Self-report: ${t.meta.text} · ` : ""}${t.meta && t.meta.episode_history_steps ? `History: ${t.meta.episode_history_steps} prior steps · ` : ""}${t.meta && t.meta.mentor_tip ? `Tip: ${t.meta.mentor_tip} · ` : ""}${t.raw} → ${t.feedback}`,
     });
   }
   function exitReplay() {

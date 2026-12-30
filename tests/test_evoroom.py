@@ -95,6 +95,33 @@ class EvoRoomTests(unittest.TestCase):
         app.reset("practice-1")
         self.assertEqual(app.frame_history, [])
 
+    def test_structured_self_report_is_logged_but_only_action_is_executed(self):
+        from PIL import Image
+
+        class FakeVision:
+            def decode_image(self, data):
+                return Image.new("RGB", (1, 1)), b"frame"
+
+            def act(self, image, goal_text, **kwargs):
+                return {
+                    "text": (
+                        "Observation: I have not seen the red block yet.\n"
+                        "Next: Inspect another part of the room.\n"
+                        "Action: turn_left"
+                    ),
+                    "action": "turn_left",
+                    "format_valid": True,
+                    "model_arm": "spatial-three-frame",
+                }
+
+        app = RoomApp(vision=FakeVision())
+        app.vision_step("frame-data", model_arm="spatial-three-frame")
+
+        entry = app.ep.trace[0]
+        self.assertEqual(entry["raw"], "turn_left")
+        self.assertIn("Observation: I have not seen", entry["meta"]["text"])
+        self.assertEqual(entry["action"], "turn_left")
+
     def test_protected_episode_is_not_saved_as_replay(self):
         app = RoomApp(vision=object())
         app.ep = make_layout("protected-1")

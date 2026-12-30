@@ -16,6 +16,8 @@ MODEL_ARMS = (
     "08-fresh-trained",
     "08-lineage-base",
     "08-lineage-trained",
+    "spatial-single-frame",
+    "spatial-three-frame",
 )
 PATCH_SIZE = 16
 TEMPORAL_PATCH_SIZE = 2
@@ -62,7 +64,8 @@ def format_episode_history(trace: list[dict]) -> str:
     for entry in trace:
         meta = entry.get("meta")
         model_arm = meta.get("model_arm") if isinstance(meta, dict) else None
-        actor = f"model/{model_arm}" if model_arm else "manual"
+        source = meta.get("actor") if isinstance(meta, dict) else None
+        actor = f"model/{model_arm}" if model_arm else source or "manual"
         action = _compact_history_value(entry.get("raw", ""), 120)
         feedback = _compact_history_value(entry.get("feedback", ""), 200)
         result = "accepted" if entry.get("ok") else "rejected"
@@ -191,6 +194,22 @@ class VisionEngine:
             }
             restore(self.model, mapped)
             self.param_count = size["total"]
+        elif model_arm in ("spatial-single-frame", "spatial-three-frame"):
+            from autoresearch.runner import digest, read
+            from genesis21.model import BASE, MLP, load as load_arm, restore
+
+            choices = read(Path("research/GENESIS-22-choices.json"))
+            if digest(BASE) != choices["parent"] or digest(MLP) != choices["mlp"]:
+                raise ValueError("GENESIS-22 inherited lineage checkpoint hash mismatch")
+            checkpoint = Path("runs/GENESIS-22") / f"{model_arm}.pt"
+            if digest(checkpoint) != choices["hashes"].get(checkpoint.name):
+                raise ValueError(f"GENESIS-22 adapter checkpoint hash mismatch: {checkpoint}")
+            self.model, self.tokenizer, size = load_arm("08-lineage-base")
+            import torch
+
+            weights = torch.load(checkpoint, weights_only=True, map_location="cpu")["adapter"]
+            restore(self.model, weights)
+            self.param_count = size["total"]
         else:
             from autoresearch.runner import digest, read
             from genesis21.model import BASE, MLP, TRAIN, load as load_arm
@@ -241,6 +260,13 @@ class VisionEngine:
         tok = self.tokenizer
         t0 = time.perf_counter()
         images = [*prior_images, img]
+        if model_arm == "spatial-single-frame":
+            images = [img]
+        if model_arm in ("spatial-single-frame", "spatial-three-frame"):
+            from genesis22.model import MAX_NEW_TOKENS, SYSTEM_PROMPT, parse_response
+
+            system_prompt = SYSTEM_PROMPT
+            max_new_tokens = MAX_NEW_TOKENS
         if model_arm != "stock":
             from genesis21.model import predict_vision
 
@@ -257,7 +283,7 @@ class VisionEngine:
                 episode_history=episode_history,
                 prior_images=images[:-1],
             )
-            return {
+            result_data = {
                 "text": result["text"],
                 "input_tokens": result["inputs"],
                 "visual_tokens": result["visual_tokens"],
@@ -273,6 +299,10 @@ class VisionEngine:
                 "episode_history_steps": episode_history.count("\n") + 1 if episode_history else 0,
                 "prior_image_count": max(0, result["image_count"] - 1),
             }
+            if model_arm in ("spatial-single-frame", "spatial-three-frame"):
+                parsed = parse_response(result["text"])
+                result_data.update(parsed, self_report=result["text"])
+            return result_data
         pixel_values, image_grid_thw, visual_tokens = preprocess_image_sequence(images)
         user_text = build_user_text(goal_text, last_feedback, holding, mentor_tip, episode_history)
         if len(images) > 1:

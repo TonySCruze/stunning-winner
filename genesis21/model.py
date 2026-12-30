@@ -146,11 +146,33 @@ def build_prompt(
     return prompt
 
 
-def language_vision(model, tok, img, goal_text: str, feedback: str, holding: str | None, answer: str):
+def language_vision(
+    model,
+    tok,
+    img,
+    goal_text: str,
+    feedback: str,
+    holding: str | None,
+    answer: str,
+    *,
+    prior_images: tuple | list = (),
+    episode_history: str = "",
+    system_prompt: str = SYSTEM_PROMPT,
+):
     import torch
 
-    pixel_values, image_grid_thw, visual_tokens = preprocess_image_sequence([img])
-    prompt = build_prompt(tok, goal_text, feedback, holding, visual_tokens)
+    images = [*prior_images, img]
+    pixel_values, image_grid_thw, visual_tokens = preprocess_image_sequence(images)
+    prompt = build_prompt(
+        tok,
+        goal_text,
+        feedback,
+        holding,
+        visual_tokens,
+        system_prompt=system_prompt,
+        episode_history=episode_history,
+        image_count=len(images),
+    )
     prefix = tok.encode(prompt, add_special_tokens=False)
     ids = tok.encode(prompt + answer + "<|im_end|>", add_special_tokens=False)
     assert ids[:len(prefix)] == prefix and len(ids) > len(prefix)

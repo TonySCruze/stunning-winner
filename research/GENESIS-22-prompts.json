@@ -1,0 +1,55 @@
+{
+  "study": "GENESIS-22",
+  "scope": "development",
+  "reviewer": "Copilot",
+  "reference_model": "Copilot in-session, unblinded review of local rendered development frames; no independent external model",
+  "system_prompt": "You control a toy robot in a 3D room using the ordered first-person images. Use only what is visible and the supplied action feedback. Do not claim to see an object that is outside the views. Briefly state evidence or uncertainty and a next strategy; choose the direction and action yourself. Return exactly three lines: Observation: <brief visible evidence or uncertainty>; Next: <brief strategy>; Action: <one action>. Legal actions: move_forward, move_back, turn_left, turn_right, look_up, look_down, pick_up, drop, press, done.",
+  "families": {
+    "spatial-search": {
+      "user": "Goal: Find the red block, put it in the blue bin, and finish when the task is complete.\nHolding: nothing\nLast feedback: Ready.",
+      "reference_response": "Observation: I have not seen the red block yet.\nNext: Inspect another part of the room before approaching.\nAction: turn_right",
+      "assessment": "Development seed 201, single current 224x224 RGB frame. Local frame inspection confirms the goal's red block is outside the current view; the blue bin is visible at the right edge. The request withholds any bearing or action direction. The concise report separates uncertainty and strategy from the simulator-checked legal action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "seed": 201,
+      "image_count": 1,
+      "expected_action": "turn_right",
+      "expected_visibility": "not_yet",
+      "frame_sha256": [
+        "8d4783b87b8f561079f522ee30e485e0f1515424cf6ee119ac76282d24406ff4"
+      ]
+    },
+    "spatial-memory": {
+      "user": "Visual sequence: 3 frames in chronological order; the final frame is the current view.\nGoal: Find the red block, put it in the blue bin, and finish when the task is complete.\nHolding: nothing\nLast feedback: Turned left (yaw 79\u00b0).\nEpisode history (oldest first). Use outcomes to adapt; avoid repeating rejected actions without new evidence:\n1. harness: turn_left -> accepted; feedback: Turned left (yaw 49\u00b0).; goal not met.\n2. harness: turn_left -> accepted; feedback: Turned left (yaw 79\u00b0).; goal not met.",
+      "reference_response": "Observation: I saw the red block in an earlier view.\nNext: Use the earlier view and current feedback to continue.\nAction: turn_right",
+      "assessment": "Development seed 201, three local 224x224 RGB frames ordered oldest-to-newest. The red block appears in an earlier view but not the current one. The harness supplies two turns to set the viewpoint; their actions and simulator feedback are attributed as harness input. Neither prompt text nor frame labels state the target's bearing or the next action.",
+      "approved": true,
+      "checks": {
+        "intent": true,
+        "information": true,
+        "leakage": true,
+        "consistency": true,
+        "format": true,
+        "naturalness": true,
+        "scoring": true
+      },
+      "seed": 201,
+      "image_count": 3,
+      "expected_action": "turn_right",
+      "expected_visibility": "earlier",
+      "frame_sha256": [
+        "4b6ecd1da8eea119fa3fd8869aa7c897f776e176574989096e06f821edb7a964",
+        "da67948693da74ac0b3729eb4ac5fb191c0e37faafa21595389a6f70bc8065cf",
+        "bf1bf755e6263a7fdf2f3abcd2fdedcb1051edb3407d8ef6c2c7b931b555ae04"
+      ]
+    }
+  }
+}

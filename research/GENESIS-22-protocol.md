@@ -3,7 +3,7 @@
 ## Question
 
 Can a continuing GENESIS-15 lineage learn to search a 3D room, retain useful
-visual evidence across turns, and complete object/button tasks without being
+visual evidence across turns, and find and place a colored block without being
 told which direction or action to choose? Does a short visual sequence improve
 that ability beyond the same training with only the current frame?
 
@@ -49,13 +49,33 @@ parameters and trainable adapter parameters.
 ## Training experience and prompt behavior
 
 Generate training episodes only from procedural practice layouts and fixed
-development episodes from a disjoint layout seed. Vary start pose, object
-positions, target colors, target visibility, distractors, and objective type.
+development episodes from disjoint layout seeds. Vary start pose, object
+positions, target colors, target visibility, and distractors; keep the objective
+fixed to block-in-bin placement.
 Include targets initially outside the camera view, turns that reveal them,
 approach and interaction stages, terminal verification, and bounded rejected
 attempts followed by simulator feedback. The simulator teacher may label
 training actions from state, but no target direction, coordinate, teacher
 action, or answer is inserted into the agent's input.
+
+Use eight practice seeds and 32 selected supervised states spanning search,
+approach, pickup, carrying, placement, completion, and four rejected-action
+recovery examples. Each arm receives one AdamW update per selected state and
+one uniformly sampled earlier-state rehearsal after the first update: 63 total
+exposures per arm. Use seed 4022, learning rate `1e-4`, dropout `0.05`, and
+gradient clipping at `1.0`; preserve all 32 examples and selection metadata.
+The inherited adapter initialization remains the pinned GENESIS-15 state.
+Training seeds are 100-107; development seeds are 201-204; protected rollout
+seeds are 500-507. Four development probes use the initial search view and four
+use prior-view memory. Use separate protected probe seeds 520-527: seeds
+520-523 are search probes and 524-527 are prior-view memory probes. Keeping
+probe layouts separate from protected rollout layouts prevents counting the
+same initial state as two independent protected outcomes.
+The visibility classifier uses a target-bounding-radius camera-frustum check.
+Additionally, all frozen probe labels are checked against target-colored pixels
+inside the target's projected renderer footprint: search frames contain no
+target pixels, while memory probes show target pixels in an earlier frame and
+none in the current frame.
 
 At inference the agent receives only the task, current holding/feedback,
 recorded prior actions and outcomes, and the permitted RGB frame window. It
@@ -95,6 +115,10 @@ or not yet observed. Report each task and probe, not just aggregate totals.
 Report exact model and adapter hashes, all seeds, exposure and rehearsal
 counts, CPU time, peak working set, storage, and inference-time frame/context
 costs.
+
+Also measure the six established GENESIS-14 text-retention probes on
+development and protected splits. Report these as incidental-skill diagnostics;
+they do not veto spatial progress by themselves.
 
 ## Resources, stopping, and preservation
 
