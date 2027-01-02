@@ -20,6 +20,7 @@ from genesis21.model import (
 )
 from genesis22.model import (
     MAX_NEW_TOKENS,
+    SYSTEM_PROMPT,
     classify_observation,
     loss,
     parse_response,
@@ -131,6 +132,7 @@ def predict(model, tok, ep, prior_images: list, arm: str) -> dict:
         ep.last_feedback,
         ep.agent.holding,
         max_new_tokens=MAX_NEW_TOKENS,
+        system_prompt=SYSTEM_PROMPT,
         episode_history=format_episode_history(ep.trace),
         prior_images=prior_images[-2:],
     )

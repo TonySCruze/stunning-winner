@@ -11,8 +11,8 @@ from autoresearch.genesis24_budget import Genesis24Budget
 from autoresearch.runner import read
 from evoroom.render import _cross, _dot, _norm3, render_eye
 from evoroom.vision import format_episode_history
-from genesis22.model import parse_response
-from genesis24.engine import require_t4
+from genesis22.model import SYSTEM_PROMPT, parse_response
+from genesis24.engine import predict, require_t4
 from genesis24.prepare import PROMPTS, _prompt_bindings, curriculum_records
 from genesis24.rooms import (
     DEV_PROBE_SEEDS,
@@ -217,6 +217,29 @@ class Genesis24Tests(unittest.TestCase):
         self.assertTrue(parsed["format_valid"])
         self.assertIn(parsed["action"], ("turn_left", "turn_right"))
         self.assertFalse(parse_response("Action: look")["format_valid"])
+
+    def test_predict_passes_structured_genesis22_system_prompt(self):
+        probe = development_probes()[0]
+        fake_result = {
+            "text": (
+                "Observation: I have not seen the yellow block yet.\n"
+                "Next: Turn left to inspect the room.\n"
+                "Action: turn_left"
+            ),
+            "ended": True,
+            "tokens": 20,
+            "inputs": 100,
+            "visual_tokens": 49,
+            "image_count": 1,
+        }
+        with (
+            patch("genesis24.engine.render_eye", return_value=object()),
+            patch("genesis24.engine.predict_vision", return_value=dict(fake_result)) as mock_predict,
+        ):
+            result = predict(object(), object(), probe["ep"], [], "search-trained")
+        self.assertEqual(mock_predict.call_args.kwargs.get("system_prompt"), SYSTEM_PROMPT)
+        self.assertTrue(result["format_valid"])
+        self.assertEqual(result["action"], "turn_left")
 
 
 if __name__ == "__main__":
