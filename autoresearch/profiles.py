@@ -244,4 +244,4 @@ STUDIES["GENESIS-23"] = Study("GENESIS-23","genesis23",Path("runs/GENESIS-23"),g
 STUDIES["GENESIS-23R1"] = Study("GENESIS-23R1","genesis23",Path("runs/GENESIS-23R1"),genesis23_summary,False)
 
 from genesis24.score import summary as genesis24_summary
-STUDIES["GENESIS-24"] = Study("GENESIS-24","genesis24",Path("runs/GENESIS-24-retry-01"),genesis24_summary,False)
+STUDIES["GENESIS-24"] = Study("GENESIS-24","genesis24",Path("runs/GENESIS-24-retry-02"),genesis24_summary,False)

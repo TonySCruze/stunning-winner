@@ -50,3 +50,25 @@ evaluation but remains uncommitted on Colab. Per the owner's review-only
 direction, no protected evaluation or baseline promotion was performed; the
 checkpoint and choice record have not yet been transferred to the local
 workspace.
+
+## System-prompt mismatch fix (`retry-02`)
+
+Post-run inspection of `genesis24/engine.py` identified an inference-time prompt
+mismatch affecting all three arms in `runs/GENESIS-24-retry-01`:
+
+- Training (`genesis22.model.loss`) used `genesis22.model.SYSTEM_PROMPT`, which
+  requests the three-line `Observation:` / `Next:` / `Action:` format.
+- Inference (`genesis24.engine.predict`) called `genesis21.model.predict_vision`
+  without passing `system_prompt`, so it silently fell back to
+  `evoroom.vision.SYSTEM_PROMPT` (`"Reply with only the action name."`).
+- `genesis22.model.parse_response` then rejected every response as `"invalid"`,
+  accounting for the uniform `96/96` invalid responses and `92` repeated
+  rejections across all three arms (and `action: 'invalid'`,
+  `reported_visibility: 'unknown'` on the search probes), even though
+  `search-trained` training loss had already dropped to `0.051` after 32 updates.
+
+Commit `ef29224` passes `genesis22.model.SYSTEM_PROMPT` in
+`genesis24.engine.predict` and adds a regression test in
+`tests/test_genesis24.py`. Because this changes committed evaluation code, the
+next T4 development run uses the fresh folder `runs/GENESIS-24-retry-02`,
+preserving `runs/GENESIS-24-retry-01` intact.
